@@ -265,15 +265,17 @@ export default function ForumPage() {
             </p>
           </div>
 
-          <div className="shrink-0 flex items-center gap-3">
-            <button
-              onClick={handleOpenCreateModal}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold shadow-lg hover:shadow-xl transition-all cursor-pointer hover:scale-102"
-            >
-              <Plus className="w-4 h-4 stroke-[3]" />
-              <span>Ajukan Pertanyaan Kasus</span>
-            </button>
-          </div>
+          {currentUser && (
+            <div className="shrink-0 flex items-center gap-3">
+              <button
+                onClick={handleOpenCreateModal}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold shadow-lg hover:shadow-xl transition-all cursor-pointer hover:scale-102"
+              >
+                <Plus className="w-4 h-4 stroke-[3]" />
+                <span>Ajukan Pertanyaan Kasus</span>
+              </button>
+            </div>
+          )}
         </div>
 
         {/* Search Bar Terpadu */}
@@ -405,13 +407,23 @@ export default function ForumPage() {
                     ? 'Buka dialektika yuridis baru atau jelajahi kategori lain.'
                     : 'Jadilah yang pertama membuka dialektika yuridis atas kasus ini!'}
                 </p>
-                <button
-                  onClick={handleOpenCreateModal}
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
-                >
-                  <Plus className="w-3.5 h-3.5" />
-                  <span>Ajukan Pertanyaan Kasus</span>
-                </button>
+                {currentUser ? (
+                  <button
+                    onClick={handleOpenCreateModal}
+                    className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
+                  >
+                    <Plus className="w-3.5 h-3.5" />
+                    <span>Ajukan Pertanyaan Kasus</span>
+                  </button>
+                ) : (
+                  <Link
+                    href="/masuk?redirect=/forum"
+                    className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
+                  >
+                    <LogIn className="w-3.5 h-3.5" />
+                    <span>Login untuk Berdiskusi</span>
+                  </Link>
+                )}
               </div>
             ) : (
               threads.map((thread) => {

@@ -227,15 +227,17 @@ export default function RepositoriPage() {
             </p>
           </div>
 
-          <div className="shrink-0">
-            <button
-              onClick={handleOpenCreateModal}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold shadow-lg hover:shadow-xl transition-all cursor-pointer hover:scale-102"
-            >
-              <Plus className="w-4 h-4 stroke-[3]" />
-              <span>Tambah Entri Repositori</span>
-            </button>
-          </div>
+          {currentUser && (
+            <div className="shrink-0">
+              <button
+                onClick={handleOpenCreateModal}
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs sm:text-sm font-bold shadow-lg hover:shadow-xl transition-all cursor-pointer hover:scale-102"
+              >
+                <Plus className="w-4 h-4 stroke-[3]" />
+                <span>Tambah Entri Repositori</span>
+              </button>
+            </div>
+          )}
         </div>
 
         {/* Search Bar */}
@@ -334,13 +336,23 @@ export default function RepositoriPage() {
             <p className="text-xs text-slate-500 mt-1 mb-4">
               Mulai arsipkan analisis hukum Anda atau simpan hasil penalaran asisten AI langsung ke repositori ini.
             </p>
-            <button
-              onClick={handleOpenCreateModal}
-              className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
-            >
-              <Plus className="w-3.5 h-3.5" />
-              <span>Tambah Entri Pertama</span>
-            </button>
+            {currentUser ? (
+              <button
+                onClick={handleOpenCreateModal}
+                className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
+              >
+                <Plus className="w-3.5 h-3.5" />
+                <span>Tambah Entri Pertama</span>
+              </button>
+            ) : (
+              <Link
+                href="/masuk?redirect=/repositori"
+                className="inline-flex items-center gap-2 px-4 py-2 bg-[#94191C] text-white rounded-xl text-xs font-bold shadow-xs hover:bg-[#861619] cursor-pointer"
+              >
+                <LogIn className="w-3.5 h-3.5" />
+                <span>Login untuk Menambah</span>
+              </Link>
+            )}
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
