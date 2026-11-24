@@ -26,6 +26,7 @@ import {
   AlertCircle,
   Tag,
   GraduationCap,
+  LogIn,
 } from 'lucide-react';
 import { LatinTermBadge } from '@/app/components/LatinTermPopup';
 import {
@@ -88,6 +89,7 @@ export default function ThreadDetailPage() {
   const [copied, setCopied] = useState(false);
   const [bookmarked, setBookmarked] = useState(false);
   const [currentUser, setCurrentUser] = useState<{ id: string; role: string; name: string } | null>(null);
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
 
   // Verifikasi Modal (BPMN 20: Verifikasi Argumen)
   const [verifyingCommentId, setVerifyingCommentId] = useState<string | null>(null);
@@ -125,6 +127,10 @@ export default function ThreadDetailPage() {
 
   const handleThreadUpvote = async () => {
     if (!thread) return;
+    if (!currentUser) {
+      setIsAuthModalOpen(true);
+      return;
+    }
     try {
       const res = await fetch(`${API_BASE}/api/v1/forum/threads/${thread.id}/upvote`, {
         method: 'POST',
@@ -144,6 +150,10 @@ export default function ThreadDetailPage() {
   };
 
   const handleCommentUpvote = async (commentId: string) => {
+    if (!currentUser) {
+      setIsAuthModalOpen(true);
+      return;
+    }
     try {
       const res = await fetch(`${API_BASE}/api/v1/forum/comments/${commentId}/upvote`, {
         method: 'POST',
@@ -169,6 +179,10 @@ export default function ThreadDetailPage() {
 
   const handleSubmitComment = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (!currentUser) {
+      setIsAuthModalOpen(true);
+      return;
+    }
     if (!newComment.trim()) return;
 
     setSubmitting(true);
@@ -602,7 +616,7 @@ export default function ThreadDetailPage() {
               )}
             </div>
 
-            {/* ── FORMULIR KIRIM JAWABAN (YOUR ANSWER) ── */}
+            {/* ── FORMULIR KIRIM JAWABAN (YOUR ANSWER ALA STACK OVERFLOW) ── */}
             <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-xs">
               <div className="flex items-center justify-between mb-2">
                 <h4 className="text-base font-bold font-serif text-slate-900">
@@ -618,54 +632,90 @@ export default function ThreadDetailPage() {
                 untuk memunculkan kartu intisari otomatis saat di-hover.
               </p>
 
-              {/* Toolbar Pintasan Sisipkan Rujukan WikiLink */}
-              <div className="flex flex-wrap items-center gap-1.5 mb-3 p-2 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-                <span className="text-slate-400 text-[11px] font-semibold flex items-center gap-1 mr-1">
-                  <Scale className="w-3.5 h-3.5 text-[#94191C]" />
-                  Sisipkan Cepat:
-                </span>
-                {[
-                  '[[UU Tipikor]]',
-                  '[[UU ITE]]',
-                  '[[KUHP]]',
-                  '[[UUD 1945]]',
-                  '[[Pasal 27A UU ITE]]',
-                  '[[Pasal 2 UU Tipikor]]',
-                ].map((snippet) => (
-                  <button
-                    key={snippet}
-                    type="button"
-                    onClick={() => insertQuickReference(snippet)}
-                    className="font-mono text-[10px] font-bold px-2 py-1 rounded bg-white hover:bg-rose-50 text-[#861619] border border-slate-200 hover:border-rose-300 transition-all cursor-pointer shadow-2xs"
-                  >
-                    + {snippet}
-                  </button>
-                ))}
-              </div>
-
-              <form onSubmit={handleSubmitComment} className="space-y-4">
-                <textarea
-                  required
-                  rows={6}
-                  placeholder="Tuliskan telaah hukum terstruktur Anda... Contoh: Menurut hemat saya berdasar [[UU Tipikor]] dan putusan MK, unsur melawan hukum harus dimaknai secara materiil..."
-                  value={newComment}
-                  onChange={(e) => setNewComment(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#94191C] leading-relaxed"
-                />
-
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] text-slate-400">
-                    Mendukung format Markdown, WikiLink <code className="text-slate-600 font-mono">[[UU]]</code>, dan deteksi glosarium Latin.
-                  </span>
-                  <button
-                    type="submit"
-                    disabled={submitting || !newComment.trim()}
-                    className="px-6 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm disabled:opacity-50 cursor-pointer"
-                  >
-                    {submitting ? 'Mengirim...' : 'Kirim Argumentasi (+2 Reputasi)'}
-                  </button>
+              {!currentUser ? (
+                <div className="p-6 rounded-2xl bg-gradient-to-br from-slate-50 to-red-50/40 border border-dashed border-red-200 text-center">
+                  <div className="w-10 h-10 rounded-2xl bg-red-100 text-[#94191C] flex items-center justify-center mx-auto mb-3">
+                    <LogIn className="w-5 h-5 stroke-[2.5]" />
+                  </div>
+                  <h5 className="text-sm font-bold text-slate-900">Masuk untuk Menyampaikan Argumen</h5>
+                  <p className="text-xs text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
+                    Untuk menjaga integritas diskursus hukum dan mendapatkan akumulasi +2 poin reputasi akademik,
+                    Anda harus masuk menggunakan akun sivitas terlebih dahulu.
+                  </p>
+                  <div className="mt-4">
+                    <Link
+                      href={`/masuk?redirect=/forum/${id}`}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
+                    >
+                      <span>Masuk Sekarang &rarr;</span>
+                    </Link>
+                  </div>
                 </div>
-              </form>
+              ) : (
+                <>
+                  {/* Info Penjawab Aktif */}
+                  <div className="mb-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between text-xs text-slate-700">
+                    <div className="flex items-center gap-2">
+                      <div className="w-5 h-5 rounded-full bg-[#94191C] text-white flex items-center justify-center font-bold text-[10px]">
+                        {currentUser.name.charAt(0).toUpperCase()}
+                      </div>
+                      <span>
+                        Menjawab sebagai: <strong>{currentUser.name}</strong> ({currentUser.role})
+                      </span>
+                    </div>
+                    <span className="font-mono text-[10px] text-emerald-700 font-bold">Aktif</span>
+                  </div>
+
+                  {/* Toolbar Pintasan Sisipkan Rujukan WikiLink */}
+                  <div className="flex flex-wrap items-center gap-1.5 mb-3 p-2 rounded-xl bg-slate-50 border border-slate-200 text-xs">
+                    <span className="text-slate-400 text-[11px] font-semibold flex items-center gap-1 mr-1">
+                      <Scale className="w-3.5 h-3.5 text-[#94191C]" />
+                      Sisipkan Cepat:
+                    </span>
+                    {[
+                      '[[UU Tipikor]]',
+                      '[[UU ITE]]',
+                      '[[KUHP]]',
+                      '[[UUD 1945]]',
+                      '[[Pasal 27A UU ITE]]',
+                      '[[Pasal 2 UU Tipikor]]',
+                    ].map((snippet) => (
+                      <button
+                        key={snippet}
+                        type="button"
+                        onClick={() => insertQuickReference(snippet)}
+                        className="font-mono text-[10px] font-bold px-2 py-1 rounded bg-white hover:bg-rose-50 text-[#861619] border border-slate-200 hover:border-rose-300 transition-all cursor-pointer shadow-2xs"
+                      >
+                        + {snippet}
+                      </button>
+                    ))}
+                  </div>
+
+                  <form onSubmit={handleSubmitComment} className="space-y-4">
+                    <textarea
+                      required
+                      rows={6}
+                      placeholder="Tuliskan telaah hukum terstruktur Anda... Contoh: Menurut hemat saya berdasar [[UU Tipikor]] dan putusan MK, unsur melawan hukum harus dimaknai secara materiil..."
+                      value={newComment}
+                      onChange={(e) => setNewComment(e.target.value)}
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl p-4 text-xs sm:text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#94191C] leading-relaxed"
+                    />
+
+                    <div className="flex items-center justify-between">
+                      <span className="text-[11px] text-slate-400">
+                        Mendukung format Markdown, WikiLink <code className="text-slate-600 font-mono">[[UU]]</code>, dan deteksi glosarium Latin.
+                      </span>
+                      <button
+                        type="submit"
+                        disabled={submitting || !newComment.trim()}
+                        className="px-6 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm disabled:opacity-50 cursor-pointer"
+                      >
+                        {submitting ? 'Mengirim...' : 'Kirim Argumentasi (+2 Reputasi)'}
+                      </button>
+                    </div>
+                  </form>
+                </>
+              )}
             </div>
           </div>
 
@@ -878,6 +928,51 @@ export default function ThreadDetailPage() {
                 </div>
               </form>
             )}
+          </div>
+        </div>
+      )}
+      {/* ── MODAL PERLU LOGIN TERLEBIH DAHULU ── */}
+      {isAuthModalOpen && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs animate-in fade-in duration-150">
+          <div className="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+            <div className="w-12 h-12 rounded-2xl bg-red-100 text-[#94191C] flex items-center justify-center mb-4 mx-auto">
+              <LogIn className="w-6 h-6 stroke-[2.5]" />
+            </div>
+
+            <h3 className="text-lg font-bold font-serif text-slate-900 text-center">
+              Akses Masuk Diperlukan
+            </h3>
+            <p className="text-xs text-slate-600 text-center mt-2 leading-relaxed">
+              Untuk melakukan interaksi (upvote, bookmark, atau mengajukan pertanyaan kasus baru),
+              Anda harus masuk (login) terlebih dahulu menggunakan akun sivitas akademika SIPAKA.
+            </p>
+
+            <div className="my-5 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 text-xs text-slate-700">
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                <span>Terhubung dengan reputasi akun terverifikasi</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
+                <span>Dukungan upvote akuntabel dan tercatat di profil</span>
+              </div>
+            </div>
+
+            <div className="flex flex-col sm:flex-row items-center gap-2">
+              <button
+                type="button"
+                onClick={() => setIsAuthModalOpen(false)}
+                className="w-full sm:w-1/2 py-2.5 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer"
+              >
+                Batal
+              </button>
+              <Link
+                href={`/masuk?redirect=/forum/${id}`}
+                className="w-full sm:w-1/2 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold text-center transition-all shadow-sm cursor-pointer"
+              >
+                Masuk Sekarang &rarr;
+              </Link>
+            </div>
           </div>
         </div>
       )}

@@ -26,21 +26,32 @@ export function registerRepositoryRoutes(server: FastifyInstance): void {
       where.visibility = 'PUBLIK';
     }
 
-    if (query.category && query.category !== 'SEMUA') {
-      where.category = query.category;
+    const categoriesParam = (query as any).categories || query.category;
+    if (categoriesParam && categoriesParam !== 'SEMUA') {
+      const catList = String(categoriesParam)
+        .split(',')
+        .map((c) => c.trim())
+        .filter(Boolean);
+      if (catList.length === 1) {
+        where.category = { contains: catList[0] };
+      } else if (catList.length > 1) {
+        where.OR = catList.map((c) => ({ category: { contains: c } }));
+      }
     }
 
     if (query.search) {
-      where.AND = [
-        {
-          OR: [
-            { title: { contains: query.search } },
-            { caseFact: { contains: query.search } },
-            { legalAnalysis: { contains: query.search } },
-            { tags: { contains: query.search } },
-          ],
-        },
+      const searchWhere = [
+        { title: { contains: query.search } },
+        { caseFact: { contains: query.search } },
+        { legalAnalysis: { contains: query.search } },
+        { tags: { contains: query.search } },
       ];
+      if (where.OR) {
+        where.AND = [{ OR: where.OR }, { OR: searchWhere }];
+        delete where.OR;
+      } else {
+        where.AND = [{ OR: searchWhere }];
+      }
     }
 
     const entries = await prisma.repositoryEntry.findMany({
@@ -62,19 +73,18 @@ export function registerRepositoryRoutes(server: FastifyInstance): void {
 
   // POST /api/v1/repository
   server.post('/api/v1/repository', async (request, reply) => {
-    let user = await getCurrentUser(request);
+    const user = await getCurrentUser(request);
     if (!user) {
-      const defaultUser = await prisma.user.findFirst({ where: { role: 'MAHASISWA' } });
-      if (defaultUser) {
-        user = { id: defaultUser.id, email: defaultUser.email, name: defaultUser.name, role: defaultUser.role };
-      } else {
-        return reply.code(401).send({ error: 'UNAUTHORIZED', message: 'Silakan masuk.' });
-      }
+      return reply.code(401).send({
+        error: 'UNAUTHORIZED',
+        message: 'Anda harus masuk (login) terlebih dahulu untuk menambah entri repositori.',
+      });
     }
 
     const body = request.body as {
       title?: string;
       category?: string;
+      categories?: string[];
       caseFact?: string;
       legalAnalysis?: string;
       attachedProvisions?: any;
@@ -89,11 +99,15 @@ export function registerRepositoryRoutes(server: FastifyInstance): void {
       return reply.code(400).send({ error: 'VALIDATION_ERROR', message: 'Analisis hukum minimal 10 karakter.' });
     }
 
+    const categoryValue = Array.isArray(body.categories) && body.categories.length > 0
+      ? body.categories.join(', ')
+      : (body.category || 'STUDI_KASUS');
+
     const entry = await prisma.repositoryEntry.create({
       data: {
         userId: user.id,
         title: body.title.trim(),
-        category: body.category || 'STUDI_KASUS',
+        category: categoryValue,
         caseFact: body.caseFact ? body.caseFact.trim() : null,
         legalAnalysis: body.legalAnalysis.trim(),
         attachedProvisions: body.attachedProvisions || null,

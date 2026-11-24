@@ -34,7 +34,7 @@ export function registerForumRoutes(server: FastifyInstance): void {
       category?: string;
       type?: string;
       search?: string;
-      sort?: 'latest' | 'top' | 'commented';
+      sort?: 'latest' | 'top' | 'commented' | 'unanswered';
       page?: string;
       limit?: string;
     };
@@ -44,19 +44,34 @@ export function registerForumRoutes(server: FastifyInstance): void {
     const skip = (page - 1) * limit;
 
     const where: any = {};
-    if (query.category && query.category !== 'SEMUA') {
-      where.category = query.category;
+    const categoriesParam = (query as any).categories || query.category;
+    if (categoriesParam && categoriesParam !== 'SEMUA') {
+      const catList = String(categoriesParam)
+        .split(',')
+        .map((c) => c.trim())
+        .filter(Boolean);
+      if (catList.length === 1) {
+        where.category = { contains: catList[0] };
+      } else if (catList.length > 1) {
+        where.OR = catList.map((c) => ({ category: { contains: c } }));
+      }
     }
     if (query.type) {
       where.type = query.type;
     }
     if (query.search) {
-      where.OR = [
+      const searchWhere = [
         { title: { contains: query.search } },
         { content: { contains: query.search } },
         { tags: { contains: query.search } },
         { pasalLabel: { contains: query.search } },
       ];
+      if (where.OR) {
+        where.AND = [{ OR: where.OR }, { OR: searchWhere }];
+        delete where.OR;
+      } else {
+        where.OR = searchWhere;
+      }
     }
 
     let orderBy: any = { createdAt: 'desc' };
@@ -64,6 +79,9 @@ export function registerForumRoutes(server: FastifyInstance): void {
       orderBy = { upvotesCount: 'desc' };
     } else if (query.sort === 'commented') {
       orderBy = { commentsCount: 'desc' };
+    } else if (query.sort === 'unanswered') {
+      where.commentsCount = 0;
+      orderBy = { createdAt: 'desc' };
     }
 
     const [threads, total] = await Promise.all([
@@ -105,21 +123,19 @@ export function registerForumRoutes(server: FastifyInstance): void {
 
   // POST /api/v1/forum/threads
   server.post('/api/v1/forum/threads', async (request, reply) => {
-    let user = await getCurrentUser(request);
+    const user = await getCurrentUser(request);
     if (!user) {
-      // Fallback untuk kemudahan interaksi: jika belum login, gunakan demo mahasiswa jika ada
-      const defaultUser = await prisma.user.findFirst({ where: { role: 'MAHASISWA' } });
-      if (defaultUser) {
-        user = { id: defaultUser.id, email: defaultUser.email, name: defaultUser.name, role: defaultUser.role };
-      } else {
-        return reply.code(401).send({ error: 'UNAUTHORIZED', message: 'Silakan masuk untuk membuat thread diskusi.' });
-      }
+      return reply.code(401).send({
+        error: 'UNAUTHORIZED',
+        message: 'Anda harus masuk (login) terlebih dahulu untuk membuat diskusi kasus baru.',
+      });
     }
 
     const body = request.body as {
       title?: string;
       content?: string;
       category?: string;
+      categories?: string[];
       type?: string;
       canonicalPath?: string;
       pasalLabel?: string;
@@ -133,12 +149,16 @@ export function registerForumRoutes(server: FastifyInstance): void {
       return reply.code(400).send({ error: 'VALIDATION_ERROR', message: 'Konten minimal 10 karakter.' });
     }
 
+    const categoryValue = Array.isArray(body.categories) && body.categories.length > 0
+      ? body.categories.join(', ')
+      : (body.category || 'UMUM');
+
     const thread = await prisma.forumThread.create({
       data: {
         userId: user.id,
         title: body.title.trim(),
         content: body.content.trim(),
-        category: body.category || 'UMUM',
+        category: categoryValue,
         type: body.type || 'KASUS',
         canonicalPath: body.canonicalPath || null,
         pasalLabel: body.pasalLabel || null,
@@ -226,14 +246,12 @@ export function registerForumRoutes(server: FastifyInstance): void {
 
   // POST /api/v1/forum/threads/:id/comments
   server.post('/api/v1/forum/threads/:id/comments', async (request, reply) => {
-    let user = await getCurrentUser(request);
+    const user = await getCurrentUser(request);
     if (!user) {
-      const defaultUser = await prisma.user.findFirst({ where: { role: 'MAHASISWA' } });
-      if (defaultUser) {
-        user = { id: defaultUser.id, email: defaultUser.email, name: defaultUser.name, role: defaultUser.role };
-      } else {
-        return reply.code(401).send({ error: 'UNAUTHORIZED', message: 'Silakan masuk untuk mengirim komentar.' });
-      }
+      return reply.code(401).send({
+        error: 'UNAUTHORIZED',
+        message: 'Anda harus masuk (login) terlebih dahulu untuk mengirim argumen yuridis.',
+      });
     }
 
     const { id } = request.params as { id: string };
@@ -283,14 +301,12 @@ export function registerForumRoutes(server: FastifyInstance): void {
 
   // POST /api/v1/forum/threads/:id/upvote
   server.post('/api/v1/forum/threads/:id/upvote', async (request, reply) => {
-    let user = await getCurrentUser(request);
+    const user = await getCurrentUser(request);
     if (!user) {
-      const defaultUser = await prisma.user.findFirst();
-      if (defaultUser) {
-        user = { id: defaultUser.id, email: defaultUser.email, name: defaultUser.name, role: defaultUser.role };
-      } else {
-        return reply.code(401).send({ error: 'UNAUTHORIZED', message: 'Silakan masuk untuk upvote.' });
-      }
+      return reply.code(401).send({
+        error: 'UNAUTHORIZED',
+        message: 'Anda harus masuk (login) terlebih dahulu untuk memberikan dukungan (upvote).',
+      });
     }
 
     const { id } = request.params as { id: string };
@@ -348,14 +364,12 @@ export function registerForumRoutes(server: FastifyInstance): void {
 
   // POST /api/v1/forum/comments/:commentId/upvote
   server.post('/api/v1/forum/comments/:commentId/upvote', async (request, reply) => {
-    let user = await getCurrentUser(request);
+    const user = await getCurrentUser(request);
     if (!user) {
-      const defaultUser = await prisma.user.findFirst();
-      if (defaultUser) {
-        user = { id: defaultUser.id, email: defaultUser.email, name: defaultUser.name, role: defaultUser.role };
-      } else {
-        return reply.code(401).send({ error: 'UNAUTHORIZED', message: 'Silakan masuk untuk upvote.' });
-      }
+      return reply.code(401).send({
+        error: 'UNAUTHORIZED',
+        message: 'Anda harus masuk (login) terlebih dahulu untuk memberikan dukungan (upvote).',
+      });
     }
 
     const { commentId } = request.params as { commentId: string };
