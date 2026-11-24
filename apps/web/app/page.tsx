@@ -60,14 +60,6 @@ export default function HomePage() {
           </div>
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-30">
-            {/* Pill Atas */}
-            <div className="inline-flex items-center gap-2 p-1 pl-3 pr-3.5 rounded-full bg-black/30 border border-white/20 text-xs font-medium text-white shadow-md mb-4 backdrop-blur-md">
-              <span className="flex h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Akses Terbuka Publik Tanpa Login</span>
-              <span className="text-white/40">·</span>
-              <span className="text-amber-300 font-mono font-semibold">Naskah Konsolidasi Deterministik</span>
-            </div>
-
             {/* Headline Utama */}
             <h1 className="font-sans text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15]">
               Sistem Informasi Pelacakan{' '}
@@ -91,31 +83,6 @@ export default function HomePage() {
                 placeholder="Cari undang-undang, nomor, tahun, atau topik hukum… (mis. KUHP, ITE, Cipta Kerja)"
                 showQuickPills={true}
               />
-            </div>
-
-            {/* Shortcut Kategori Hukum Langsung di Bawah Kotak Pencarian */}
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 max-w-3xl mx-auto text-xs font-medium">
-              <span className="text-white/70 text-[11px] font-semibold uppercase tracking-wider mr-1">
-                Kategori Populer:
-              </span>
-              {[
-                { label: 'Hukum Pidana', query: 'pidana' },
-                { label: 'Hukum Perdata', query: 'perdata' },
-                { label: 'Hukum HAM', query: 'ham' },
-                { label: 'Hukum Internasional', query: 'internasional' },
-                { label: 'Tata Kelola Negara', query: 'tata negara' },
-                { label: 'Hukum Bisnis', query: 'bisnis' },
-                { label: 'Siber & Teknologi', query: 'siber' },
-              ].map((chip) => (
-                <Link
-                  key={chip.label}
-                  href={`/katalog?q=${encodeURIComponent(chip.query)}`}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/25 hover:bg-black/40 border border-white/20 text-white/95 hover:text-amber-300 transition-all text-xs font-semibold backdrop-blur-xs cursor-pointer shadow-2xs hover:scale-105 active:scale-95"
-                >
-                  <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
-                  <span>{chip.label}</span>
-                </Link>
-              ))}
             </div>
           </div>
         </section>
@@ -176,43 +143,6 @@ export default function HomePage() {
             </div>
           </div>
         </section>
-
-        {/* ── 3 Pilar Keunggulan Akademik ──────────────────────────── */}
-        <section className="py-12 sm:py-16 bg-white">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs">
-                <CheckCircle2 className="w-6 h-6 text-emerald-600 mb-3" />
-                <h4 className="font-sans font-bold text-sm text-slate-900 mb-1">
-                  100% Deterministik
-                </h4>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Semua naskah direkonstruksi murni dari data Lembaran Negara resmi. Nol karangan mesin, nol asumsi spekulatif.
-                </p>
-              </div>
-
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs">
-                <ShieldCheck className="w-6 h-6 text-[#94191C] mb-3" />
-                <h4 className="font-sans font-bold text-sm text-slate-900 mb-1">
-                  Integritas Kriptografi SHA-256
-                </h4>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Dokumen sumber primer di-hash secara kriptografis dan diverifikasi menggunakan *golden test suite* berparitas karakter.
-                </p>
-              </div>
-
-              <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs">
-                <Network className="w-6 h-6 text-[#94191C] mb-3" />
-                <h4 className="font-sans font-bold text-sm text-slate-900 mb-1">
-                  Hierarki Teori Stufenbau
-                </h4>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Memetakan relasi hierarki antara Putusan Mahkamah Konstitusi, Undang-Undang Pokok, PP, dan Peraturan Menteri.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
       </main>
 
       {/* ── Footer Bernuansa Mahogani Gelap (#2B0B06 & #1E0507) ─── */}
@@ -233,7 +163,7 @@ export default function HomePage() {
             <Link href="/katalog" className="hover:text-amber-300 transition-colors">Pencarian UU</Link>
             <Link href="/neuron" className="hover:text-amber-300 transition-colors">Peta Silsilah</Link>
             <Link href="/tentang" className="hover:text-amber-300 transition-colors">Metodologi</Link>
-            <Link href="/masuk" className="hover:text-amber-300 transition-colors">Masuk Akun</Link>
+            <Link href="/masuk" className="hover:text-amber-300 transition-colors">Login</Link>
           </div>
         </div>
       </footer>

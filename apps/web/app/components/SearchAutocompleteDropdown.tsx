@@ -231,11 +231,7 @@ export default function SearchAutocompleteDropdown({
 
       {/* ── Quick Recommendation Chips (Pills) ── */}
       {showQuickPills && (
-        <div className="mt-3 flex items-center gap-1.5 flex-wrap">
-          <span className="text-xs text-slate-400 font-medium mr-1 flex items-center gap-1">
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>Paling Sering Dicari:</span>
-          </span>
+        <div className="mt-3 flex items-center justify-center gap-1.5 flex-wrap">
           {POPULAR_LEGAL_ALIASES.slice(0, 6).map((alias) => (
             <button
               key={alias.id}

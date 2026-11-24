@@ -109,25 +109,6 @@ export default function GlobalHeader() {
         isVisible ? 'translate-y-0 shadow-md' : '-translate-y-full pointer-events-none shadow-none'
       }`}
     >
-      {/* ── Top Notice Bar (Palet Sesuai Desain Resmi: #861619 & Pill #6A2225) ── */}
-      <div className="bg-[#861619] text-white text-xs py-1.5 px-4 sm:px-6 border-b border-[#6A2225]">
-        <div className="max-w-6xl mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <span className="bg-[#6A2225] text-amber-300 px-2 py-0.5 rounded font-mono font-bold text-[10px] tracking-wide uppercase shadow-2xs">
-              Terbaru
-            </span>
-            <span className="text-white/95 text-[11px] truncate font-medium">
-              Sistem Informasi Pelacakan Amandemen &amp; Kodifikasi (SIPAKA) · Akses Terbuka Tanpa Login
-            </span>
-          </div>
-          <div className="hidden md:flex items-center gap-3 text-[11px] text-white/80">
-            <span>Standar Naskah: Lembaran Negara RI (LNRI)</span>
-            <span>·</span>
-            <span className="text-amber-300 font-semibold">UUD 1945 s.d. Perda</span>
-          </div>
-        </div>
-      </div>
-
       {/* ── Header Area dengan Navbar Tunggal Bersih & Melayang ── */}
       <div className="bg-[#94191C] pt-2.5 pb-3 sm:pt-3 sm:pb-3.5 border-b border-[#861619]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
@@ -175,7 +156,7 @@ export default function GlobalHeader() {
               })}
             </nav>
 
-            {/* Tombol Masuk / Login Sisi Kanan */}
+            {/* Tombol Login Sisi Kanan */}
             <div className="flex items-center gap-3">
               {currentUser ? (
                 <Link
@@ -194,7 +175,7 @@ export default function GlobalHeader() {
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm hover:shadow-md cursor-pointer hover:scale-102"
                 >
                   <LogIn className="w-3.5 h-3.5 text-white" />
-                  <span>Masuk / Login</span>
+                  <span>Login</span>
                 </Link>
               )}
             </div>

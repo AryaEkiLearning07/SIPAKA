@@ -45,10 +45,7 @@ export default function LivePreview() {
     <section className="py-12 sm:py-16 bg-white border-b border-slate-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto mb-10">
-          <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#94191C] bg-red-50 px-3 py-1 rounded-full border border-red-200">
-            Dari Database — Data Nyata
-          </span>
-          <h2 className="font-sans text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mt-3">
+          <h2 className="font-sans text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
             Peraturan Tersedia di SIPAKA
           </h2>
           <p className="mt-2 text-xs sm:text-sm text-slate-600">

@@ -66,20 +66,8 @@ export default function GlosariumPage() {
       {/* ── Banner Atas ── */}
       <section className="bg-gradient-to-b from-[#861619] via-[#94191C] to-[#6A2225] text-white pt-10 pb-12 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-white/80 hover:text-white text-xs font-semibold mb-6 transition-colors"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Kembali ke Beranda</span>
-          </Link>
-
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-xs border border-white/20 text-amber-300 text-xs font-mono font-bold tracking-wide mb-3">
-                <BookOpen className="w-3.5 h-3.5" />
-                <span>KAMUS DOKTRIN &amp; MAKSIMA YURIDIS</span>
-              </div>
               <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
                 Glosarium Istilah Latin Hukum
               </h1>

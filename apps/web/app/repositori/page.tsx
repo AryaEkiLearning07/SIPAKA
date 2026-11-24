@@ -218,10 +218,6 @@ export default function RepositoriPage() {
       <section className="bg-gradient-to-b from-[#861619] via-[#94191C] to-[#6A2225] text-white pt-10 pb-12 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-xs border border-white/20 text-amber-300 text-xs font-mono font-bold tracking-wide mb-3">
-              <FolderGit2 className="w-3.5 h-3.5" />
-              <span>REPOSITORI DIGITAL RISET &amp; KASUS HUKUM</span>
-            </div>
             <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
               Repositori Studi Kasus Yuridis
             </h1>
