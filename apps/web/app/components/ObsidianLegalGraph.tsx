@@ -491,6 +491,7 @@ export default function ObsidianLegalGraph({
   const [dragNodeId, setDragNodeId] = useState<string | null>(null);
   const [isDarkTheme, setIsDarkTheme] = useState<boolean>(true);
   const [searchFilter, setSearchFilter] = useState<string>('');
+  const [showInspector, setShowInspector] = useState<boolean>(false);
 
   const containerRef = useRef<HTMLDivElement>(null);
   const panStartRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
@@ -684,23 +685,36 @@ export default function ObsidianLegalGraph({
           >
             {isDarkTheme ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-700" />}
           </button>
+
+          {/* Toggle Panel Detail */}
+          <button
+            type="button"
+            onClick={() => setShowInspector(!showInspector)}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-xl border text-xs font-semibold transition-all cursor-pointer ${
+              showInspector
+                ? 'bg-amber-400 text-slate-950 border-amber-300 shadow-sm'
+                : 'bg-black/30 hover:bg-white/10 border-white/10 text-slate-300'
+            }`}
+            title="Buka / Tutup Panel Inspeksi Detail"
+          >
+            <Info className="w-3.5 h-3.5" />
+            <span>{showInspector ? 'Tutup Detail' : 'Detail Simpul'}</span>
+          </button>
         </div>
       </div>
 
-      {/* ── Main Canvas Area (Force / SVG Graph + Right Inspector) ── */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[580px] relative">
-        {/* Graph Canvas Container (9 Cols) */}
-        <div
-          ref={containerRef}
-          onMouseDown={handleCanvasMouseDown}
-          onMouseMove={handleMouseMove}
-          onMouseUp={handleMouseUp}
-          onWheel={handleWheel}
-          className={`lg:col-span-8 relative overflow-hidden select-none cursor-grab active:cursor-grabbing ${
-            isDarkTheme ? 'bg-[#080C15]' : 'bg-[#F4F6F9]'
-          }`}
-          style={{ minHeight: compact ? '440px' : '580px' }}
-        >
+      {/* ── Main Canvas Area: Full 100% Width Immersive Canvas ── */}
+      <div
+        ref={containerRef}
+        onMouseDown={handleCanvasMouseDown}
+        onMouseMove={handleMouseMove}
+        onMouseUp={handleMouseUp}
+        onWheel={handleWheel}
+        className={`w-full relative overflow-hidden select-none cursor-grab active:cursor-grabbing ${
+          isDarkTheme ? 'bg-[#080C15]' : 'bg-[#F4F6F9]'
+        }`}
+        style={{ minHeight: compact ? '480px' : '640px', height: compact ? '480px' : '640px' }}
+      >
           {/* Subtle Ambient Grid Background */}
           <div
             className="absolute inset-0 pointer-events-none opacity-20"
@@ -864,6 +878,7 @@ export default function ObsidianLegalGraph({
                   onClick={(e) => {
                     e.stopPropagation();
                     setSelectedNodeId(node.id);
+                    setShowInspector(true);
                   }}
                   className={`absolute p-4 rounded-2xl border-2 transition-transform cursor-pointer select-none ${
                     cfg.border
@@ -913,47 +928,81 @@ export default function ObsidianLegalGraph({
               );
             })}
           </div>
-        </div>
 
-        {/* ── Right Inspector Panel (4 Cols) ── */}
-        <div
-          className={`lg:col-span-4 p-6 border-l flex flex-col justify-between overflow-y-auto ${
-            isDarkTheme ? 'bg-[#0A0F1E] border-slate-800' : 'bg-white border-slate-200'
-          }`}
-          style={{ maxHeight: compact ? '440px' : '580px' }}
-        >
-          {selectedNode ? (
-            <div className="space-y-5">
-              {/* Header Card Detail */}
-              <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span
-                    className={`text-[10px] font-mono font-black uppercase px-2.5 py-0.5 rounded-full border ${
-                      COLOR_CONFIG[selectedNode.type].badge
-                    }`}
-                  >
-                    {COLOR_CONFIG[selectedNode.type].name}
-                  </span>
-                  <span className="text-xs font-mono text-slate-400 font-bold">
-                    Tahun {selectedNode.year}
-                  </span>
+          {/* ── Floating Minimalist Legend Bar (Centered at Bottom) ── */}
+          <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex flex-wrap items-center justify-center gap-2.5 px-4 py-2 rounded-full bg-slate-900/85 backdrop-blur-md border border-white/10 text-[11px] shadow-lg pointer-events-auto">
+            <div className="flex items-center gap-1.5 font-bold text-red-400">
+              <span className="w-2.5 h-2.5 rounded-xs bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.7)]" />
+              <span>Dicabut</span>
+            </div>
+            <span className="text-slate-600">·</span>
+            <div className="flex items-center gap-1.5 font-bold text-amber-400">
+              <span className="w-2.5 h-2.5 rounded-xs bg-amber-400 shadow-[0_0_8px_rgba(251,191,36,0.7)]" />
+              <span>UU Pokok</span>
+            </div>
+            <span className="text-slate-600">·</span>
+            <div className="flex items-center gap-1.5 font-bold text-sky-400">
+              <span className="w-2.5 h-2.5 rounded-xs bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.7)]" />
+              <span>Amandemen</span>
+            </div>
+            <span className="text-slate-600">·</span>
+            <div className="flex items-center gap-1.5 font-bold text-emerald-400">
+              <span className="w-2.5 h-2.5 rounded-xs bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.7)]" />
+              <span>Regulasi Terkait</span>
+            </div>
+          </div>
+
+          {/* ── Floating Inspector Card (Slide-In Glass Panel) ── */}
+          {showInspector && selectedNode && (
+            <div
+              className={`absolute top-4 right-4 z-40 w-80 sm:w-96 max-h-[calc(100%-2rem)] p-5 rounded-2xl border shadow-2xl overflow-y-auto backdrop-blur-xl animate-in fade-in slide-in-from-right-4 duration-200 pointer-events-auto ${
+                isDarkTheme
+                  ? 'bg-[#0A0F1E]/95 border-slate-700/80 text-white'
+                  : 'bg-white/95 border-slate-200 text-slate-900'
+              }`}
+              style={{ filter: 'drop-shadow(0 20px 30px rgba(0,0,0,0.45))' }}
+            >
+              {/* Header Card Detail dengan Tombol Tutup [X] */}
+              <div className="flex items-start justify-between gap-3 pb-3 border-b border-slate-700/40">
+                <div>
+                  <div className="flex items-center gap-2 mb-1.5">
+                    <span
+                      className={`text-[10px] font-mono font-black uppercase px-2 py-0.5 rounded-full border ${
+                        COLOR_CONFIG[selectedNode.type].badge
+                      }`}
+                    >
+                      {COLOR_CONFIG[selectedNode.type].name}
+                    </span>
+                    <span className="text-xs font-mono text-slate-400 font-bold">
+                      Tahun {selectedNode.year}
+                    </span>
+                  </div>
+
+                  <h3 className="text-base font-bold font-serif leading-snug">
+                    {selectedNode.label}
+                  </h3>
+                  <p className="text-[11px] text-amber-300/90 font-medium mt-0.5">
+                    {selectedNode.subLabel}
+                  </p>
                 </div>
 
-                <h3 className="text-lg font-black tracking-tight leading-snug text-white">
-                  {selectedNode.label}
-                </h3>
-                <p className="text-xs text-amber-300/90 font-medium mt-1">
-                  {selectedNode.subLabel}
-                </p>
+                <button
+                  type="button"
+                  onClick={() => setShowInspector(false)}
+                  className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors shrink-0 cursor-pointer"
+                  title="Tutup Panel Detail (Jadikan Kanvas Bersih)"
+                >
+                  <X className="w-4 h-4" />
+                </button>
               </div>
 
               {/* Deskripsi Yuridis */}
               <div
-                className={`p-3.5 rounded-xl border text-xs leading-relaxed ${
-                  isDarkTheme ? 'bg-black/30 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
+                className={`p-3 rounded-xl border text-xs leading-relaxed mt-3.5 ${
+                  isDarkTheme ? 'bg-black/40 border-slate-800 text-slate-300' : 'bg-slate-50 border-slate-200 text-slate-700'
                 }`}
               >
-                <div className="flex items-center gap-1.5 font-bold mb-1 text-slate-200 text-[11px] uppercase tracking-wider font-mono">
+                <div className="flex items-center gap-1.5 font-bold mb-1 text-slate-200 text-[10px] uppercase tracking-wider font-mono">
                   <Info className="w-3.5 h-3.5 text-amber-400" />
                   Konteks &amp; Posisi Yuridis
                 </div>
@@ -963,7 +1012,7 @@ export default function ObsidianLegalGraph({
               {/* Dampak Pasal */}
               {selectedNode.pasalImpact && (
                 <div
-                  className={`p-3.5 rounded-xl border text-xs leading-relaxed ${
+                  className={`p-3 rounded-xl border text-xs leading-relaxed mt-2.5 ${
                     selectedNode.type === 'MERAH'
                       ? 'bg-red-950/20 border-red-800/50 text-red-300'
                       : selectedNode.type === 'BIRU'
@@ -973,7 +1022,7 @@ export default function ObsidianLegalGraph({
                       : 'bg-amber-950/20 border-amber-800/50 text-amber-300'
                   }`}
                 >
-                  <div className="font-bold text-[11px] uppercase tracking-wider font-mono mb-1 flex items-center gap-1.5">
+                  <div className="font-bold text-[10px] uppercase tracking-wider font-mono mb-1 flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5" />
                     Materi Muatan &amp; Dampak Pasal
                   </div>
@@ -982,11 +1031,11 @@ export default function ObsidianLegalGraph({
               )}
 
               {/* Hubungan Terhubung (Connected Relations) */}
-              <div>
-                <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-400 mb-2">
+              <div className="mt-3.5">
+                <h5 className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-400 mb-1.5">
                   Hubungan Silsilah ({connectedEdges.length}):
                 </h5>
-                <div className="space-y-1.5">
+                <div className="space-y-1">
                   {connectedEdges.map((edge) => {
                     const isOutgoing = edge.from === selectedNode.id;
                     const otherNode = nodes.find(
@@ -996,7 +1045,7 @@ export default function ObsidianLegalGraph({
                       <div
                         key={edge.id}
                         onClick={() => otherNode && setSelectedNodeId(otherNode.id)}
-                        className={`p-2.5 rounded-xl border text-xs flex items-center justify-between cursor-pointer transition-all ${
+                        className={`p-2 rounded-xl border text-[11px] flex items-center justify-between cursor-pointer transition-all ${
                           isDarkTheme
                             ? 'bg-white/5 hover:bg-white/10 border-white/10 text-slate-200'
                             : 'bg-slate-100 hover:bg-slate-200 border-slate-200 text-slate-800'
@@ -1024,64 +1073,20 @@ export default function ObsidianLegalGraph({
 
               {/* Action Button: Buka Naskah Konsolidasi */}
               {selectedNode.slug && (
-                <div className="pt-2">
+                <div className="pt-3 mt-3 border-t border-slate-700/40">
                   <Link
                     href={`/uu/${selectedNode.slug}`}
-                    className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#94191C] to-[#B91C1C] hover:from-[#861619] hover:to-[#94191C] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition-all"
+                    className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-[#94191C] to-[#B91C1C] hover:from-[#861619] hover:to-[#94191C] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition-all"
                   >
-                    <BookOpen className="w-4 h-4" />
-                    <span>Buka Naskah Konsolidasi Deterministik</span>
-                    <ArrowRight className="w-3.5 h-3.5 ml-auto" />
+                    <BookOpen className="w-3.5 h-3.5" />
+                    <span>Buka Naskah Konsolidasi</span>
+                    <ArrowRight className="w-3 h-3 ml-auto" />
                   </Link>
                 </div>
               )}
             </div>
-          ) : (
-            <div className="text-center py-12 text-slate-400 text-xs">
-              Pilih salah satu simpul untuk melihat silsilah dan pasal terkait.
-            </div>
           )}
         </div>
       </div>
-
-      {/* ── Bottom Legend Bar: 4 Warna Persis Gambar Pengguna ── */}
-      <div
-        className={`px-5 py-3 border-t grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs ${
-          isDarkTheme ? 'bg-[#0A0E1A] border-slate-800' : 'bg-slate-100 border-slate-200'
-        }`}
-      >
-        <div className="flex items-center gap-2.5">
-          <div className="w-3.5 h-3.5 rounded-md bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.7)] shrink-0" />
-          <div>
-            <span className="font-bold text-red-400 block">Kotak Merah</span>
-            <span className="text-[11px] text-slate-400">UU Tidak Berlaku / Dicabut</span>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2.5">
-          <div className="w-3.5 h-3.5 rounded-md bg-amber-400 shadow-[0_0_8px_rgba(251,191,36,0.7)] shrink-0" />
-          <div>
-            <span className="font-bold text-amber-300 block">Kotak Kuning</span>
-            <span className="text-[11px] text-slate-400">UU Pokok Pengganti (Titik Pusat)</span>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2.5">
-          <div className="w-3.5 h-3.5 rounded-md bg-sky-400 shadow-[0_0_8px_rgba(56,189,248,0.7)] shrink-0" />
-          <div>
-            <span className="font-bold text-sky-300 block">Kotak Biru</span>
-            <span className="text-[11px] text-slate-400">UU Pengubah (Amandemen Pasal)</span>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2.5">
-          <div className="w-3.5 h-3.5 rounded-md bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.7)] shrink-0" />
-          <div>
-            <span className="font-bold text-emerald-300 block">Kotak Hijau</span>
-            <span className="text-[11px] text-slate-400">UU Rujukan / Regulasi Terkait</span>
-          </div>
-        </div>
-      </div>
-    </div>
   );
 }

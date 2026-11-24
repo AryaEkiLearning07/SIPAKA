@@ -138,36 +138,27 @@ function NeuronContent() {
       <main className="flex-1 max-w-7xl mx-auto w-full p-6 space-y-6">
         {/* Dynamic Contextual Guide Banner */}
         {activeTab === 'OBSIDIAN' ? (
-          <div className="bg-gradient-to-r from-slate-900 via-[#111726] to-[#1E293B] text-white border border-slate-700/60 rounded-2xl p-5 shadow-md">
-            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-              <div className="space-y-1.5 max-w-3xl">
-                <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold uppercase tracking-wider text-amber-300 bg-amber-950/80 border border-amber-700/60 px-2 py-0.5 rounded">
-                    Obsidian Interactive Knowledge Graph
-                  </span>
-                  <span className="text-xs text-slate-300 font-medium">Jejaring Relasi Hukum 4 Warna</span>
-                </div>
-                <h2 className="text-base font-bold text-white">
-                  Pohon Silsilah Relasi Undang-Undang Interaktif
-                </h2>
-                <p className="text-xs text-slate-300 leading-relaxed">
-                  Menghubungkan undang-undang pokok dengan instrumen yang dicabut (merah), undang-undang pengubah/amandemen (biru), dan regulasi terkait yang dirujuk (hijau). Geser (drag) kotak simpul untuk eksplorasi visual.
-                </p>
-              </div>
+          <div className="flex flex-wrap items-center justify-between gap-3 px-1 py-0.5">
+            <div className="flex items-center gap-2">
+              <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-lg">
+                Jejaring Silsilah 4 Warna
+              </span>
+              <span className="text-xs text-slate-500 font-medium">
+                Pohon relasi undang-undang interaktif. Geser kanvas atau klik simpul untuk inspeksi materi muatan.
+              </span>
+            </div>
 
-              {/* Selector Cepat */}
-              <div className="shrink-0 flex items-center gap-2 bg-black/40 px-3.5 py-2 rounded-xl border border-white/10 text-xs">
-                <span className="text-slate-400 font-semibold">Fokus:</span>
-                <select
-                  value={selectedSlug}
-                  onChange={(e) => setSelectedSlug(e.target.value)}
-                  className="font-bold text-amber-300 bg-transparent focus:outline-none cursor-pointer"
-                >
-                  <option value="tipikor" className="bg-slate-900 text-white">UU Tipikor (31/1999 &amp; 20/2001)</option>
-                  <option value="ite" className="bg-slate-900 text-white">UU ITE (11/2008 &rarr; 19/2016 &rarr; 1/2024)</option>
-                  <option value="uu-1-2023" className="bg-slate-900 text-white">KUHP Nasional (UU 1/2023)</option>
-                </select>
-              </div>
+            <div className="flex items-center gap-2 text-xs">
+              <span className="text-slate-400 font-medium">Pilih Regulasi:</span>
+              <select
+                value={selectedSlug}
+                onChange={(e) => setSelectedSlug(e.target.value)}
+                className="font-bold text-slate-900 bg-white border border-slate-200 rounded-lg px-2.5 py-1 shadow-2xs focus:outline-none cursor-pointer"
+              >
+                <option value="tipikor">UU Tipikor (31/1999 &amp; 20/2001)</option>
+                <option value="ite">UU ITE (11/2008 &rarr; 19/2016 &rarr; 1/2024)</option>
+                <option value="uu-1-2023">KUHP Nasional (UU 1/2023)</option>
+              </select>
             </div>
           </div>
         ) : activeTab === 'TREE' ? (
