@@ -150,18 +150,91 @@ export default function InspectorTabs(p: InspectorTabsProps) {
               </div>
             )}
           </div>
+
+          {p.setShowSplitDiffModal && (
+            <button
+              type="button"
+              onClick={() => p.setShowSplitDiffModal?.(true)}
+              className="w-full py-2 px-3 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-800 font-bold text-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer shadow-2xs"
+            >
+              <span>Buka Komparasi Berdampingan (Split-Screen)</span>
+            </button>
+          )}
         </div>
       )}
 
-      {/* Tab 2: Seluruh Operasi Perubahan Instrumen Ini (dari database) */}
-      {p.inspectorTab === 'affected_list' && (
-        <div className="space-y-2.5 pt-1">
-          <div className="flex items-center justify-between text-[11px] text-slate-500 pb-0.5">
-            <span>Seluruh operasi perubahan yang tersimpan di database:</span>
-            <span className="font-mono font-bold text-slate-700">{p.operations.length} Operasi</span>
-          </div>
+      {/* Tab 2: Gabungan Dampak Pasal & Peraturan Terkait */}
+      {(p.inspectorTab === 'affected_list' || p.inspectorTab === 'relasi') && (
+        <div className="space-y-4 pt-1 max-h-[450px] overflow-y-auto pr-1">
+          {/* Peraturan Terkait / Terdampak (Klik langsung buka UU) */}
+          {p.relations && (p.relations.incoming.length > 0 || p.relations.outgoing.length > 0) && (
+            <div className="space-y-2">
+              <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
+                Peraturan Terkait ({p.relations.incoming.length + p.relations.outgoing.length})
+              </span>
+              {p.relations.incoming.map((r) => {
+                const src = r.source;
+                return (
+                  <div key={r.id} className="p-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-50 text-amber-900 border border-amber-200">
+                        {r.jenis}
+                      </span>
+                      {src?.slug && (
+                        <Link
+                          href={`/uu/${src.slug}`}
+                          className="text-[10px] text-[#94191C] hover:underline font-semibold flex items-center gap-0.5"
+                        >
+                          <span>Buka UU</span>
+                          <ChevronRight className="w-3 h-3" />
+                        </Link>
+                      )}
+                    </div>
+                    <h5 className="font-sans font-bold text-xs text-slate-900 leading-tight">
+                      {src?.shortTitle || src?.title || 'Instrumen Hukum'}
+                    </h5>
+                  </div>
+                );
+              })}
+              {p.relations.outgoing.map((r) => {
+                const tgt = r.target;
+                return (
+                  <div key={r.id} className="p-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-1">
+                    <div className="flex items-center justify-between gap-1">
+                      <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-blue-50 text-blue-900 border border-blue-200">
+                        {r.jenis}
+                      </span>
+                      {tgt?.slug && (
+                        <Link
+                          href={`/uu/${tgt.slug}`}
+                          className="text-[10px] text-[#94191C] hover:underline font-semibold flex items-center gap-0.5"
+                        >
+                          <span>Buka UU</span>
+                          <ChevronRight className="w-3 h-3" />
+                        </Link>
+                      )}
+                    </div>
+                    <h5 className="font-sans font-bold text-xs text-slate-900 leading-tight">
+                      {tgt?.shortTitle || tgt?.title || 'Instrumen Hukum'}
+                    </h5>
+                  </div>
+                );
+              })}
+            </div>
+          )}
 
-          <div className="space-y-2 max-h-[420px] overflow-y-auto pr-1">
+          {/* Pasal Terdampak di UU Ini */}
+          <div className="space-y-2">
+            <div className="flex items-center justify-between text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500">
+              <span>Pasal Terdampak ({p.operations.length})</span>
+            </div>
+
+            {p.operations.length === 0 ? (
+              <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 text-[11px] text-slate-500">
+                Tidak ada mutasi pasal tercatat pada versi ini.
+              </div>
+            ) : (
+              <div className="space-y-2">
             {p.operations.map((op) => {
               const isCurrentActive = node.canonicalPath === op.targetCanonicalPath;
               const jenis = op.operationType.replace('_PROVISION', '');
@@ -238,111 +311,9 @@ export default function InspectorTabs(p: InspectorTabsProps) {
                 </div>
               );
             })}
+              </div>
+            )}
           </div>
-        </div>
-      )}
-
-      {/* Tab Relasi: Data nyata live dari basis data */}
-      {p.inspectorTab === 'relasi' && (
-        <div className="space-y-3 pt-1">
-          {(!p.relations || (p.relations.incoming.length === 0 && p.relations.outgoing.length === 0)) ? (
-            <div className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-[11px] leading-relaxed text-slate-600">
-              <span className="font-bold text-slate-800 block mb-1">Belum ada jaring relasi terhubung.</span>
-              Mesin relasi akan menghubungkan instrumen ini saat dokumen pengubah atau yang dirujuk masuk ke database.
-            </div>
-          ) : (
-            <div className="space-y-3 max-h-[420px] overflow-y-auto pr-1">
-              {/* Relasi Masuk (Incoming: UU lain yang MENGUBAH / MERUJUK dokumen ini) */}
-              {p.relations.incoming.length > 0 && (
-                <div className="space-y-1.5">
-                  <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
-                    Diubah / Dirujuk Oleh ({p.relations.incoming.length}):
-                  </span>
-                  {p.relations.incoming.map((r) => {
-                    const src = r.source;
-                    const badgeCls = r.jenis === 'MENGUBAH'
-                      ? 'bg-amber-100 text-amber-900 border-amber-300'
-                      : r.jenis === 'MENCABUT'
-                        ? 'bg-rose-100 text-rose-900 border-rose-300'
-                        : r.jenis === 'DASAR_HUKUM'
-                          ? 'bg-purple-100 text-purple-900 border-purple-300'
-                          : 'bg-blue-100 text-blue-900 border-blue-300';
-                    return (
-                      <div key={r.id} className="p-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-1">
-                        <div className="flex items-center justify-between gap-1">
-                          <span className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded border ${badgeCls}`}>
-                            {r.jenis}
-                          </span>
-                          {src?.slug && (
-                            <Link
-                              href={`/uu/${src.slug}`}
-                              className="text-[10px] text-[#94191C] hover:underline font-semibold flex items-center gap-0.5"
-                            >
-                              <span>Buka Naskah</span>
-                              <ChevronRight className="w-3 h-3" />
-                            </Link>
-                          )}
-                        </div>
-                        <h5 className="font-sans font-bold text-xs text-slate-900 leading-tight">
-                          {src?.shortTitle || src?.title || 'Instrumen Hukum'}
-                        </h5>
-                        {r.sumberKlausa && (
-                          <p className="text-[10px] text-slate-500 font-mono line-clamp-2">
-                            {r.sumberKlausa}
-                          </p>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
-              )}
-
-              {/* Relasi Keluar (Outgoing: Dokumen ini MERUJUK / MENCABUT UU lain) */}
-              {p.relations.outgoing.length > 0 && (
-                <div className="space-y-1.5 pt-2 border-t border-slate-100">
-                  <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
-                    Merujuk / Mencabut Aturan Lain ({p.relations.outgoing.length}):
-                  </span>
-                  {p.relations.outgoing.map((r) => {
-                    const tgt = r.target;
-                    const badgeCls = r.jenis === 'MENCABUT'
-                      ? 'bg-rose-100 text-rose-900 border-rose-300'
-                      : r.jenis === 'MENGUBAH'
-                        ? 'bg-amber-100 text-amber-900 border-amber-300'
-                        : r.jenis === 'DASAR_HUKUM'
-                          ? 'bg-purple-100 text-purple-900 border-purple-300'
-                          : 'bg-blue-100 text-blue-900 border-blue-300';
-                    return (
-                      <div key={r.id} className="p-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-1">
-                        <div className="flex items-center justify-between gap-1">
-                          <span className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded border ${badgeCls}`}>
-                            {r.jenis}
-                          </span>
-                          {tgt?.slug && (
-                            <Link
-                              href={`/uu/${tgt.slug}`}
-                              className="text-[10px] text-[#94191C] hover:underline font-semibold flex items-center gap-0.5"
-                            >
-                              <span>Buka Naskah</span>
-                              <ChevronRight className="w-3 h-3" />
-                            </Link>
-                          )}
-                        </div>
-                        <h5 className="font-sans font-bold text-xs text-slate-900 leading-tight">
-                          {tgt?.shortTitle || tgt?.title || 'Instrumen Hukum'}
-                        </h5>
-                        {r.sumberKlausa && (
-                          <p className="text-[10px] text-slate-500 font-mono line-clamp-2">
-                            {r.sumberKlausa}
-                          </p>
-                        )}
-                      </div>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-          )}
         </div>
       )}
 

@@ -28,44 +28,35 @@ interface InspectorPanelProps {
   setShowSplitDiffModal: (v: boolean) => void;
 }
 
-/** Kartu tindakan hukum atas node (taksonomi UU 12/2011). */
-function KartuTindakan({ ops }: { ops: OpsRow[] }) {
+/** Strip status ringkas atas node (taksonomi UU 12/2011). */
+function StatusBadge({ ops }: { ops: OpsRow[] }) {
   if (!ops || ops.length === 0) {
     return (
-      <div className="p-3.5 rounded-xl bg-gradient-to-br from-slate-700 to-slate-800 border border-slate-600 text-white shadow-sm">
-        <div className="flex items-center justify-between gap-1 text-[10px] font-mono tracking-wider uppercase font-bold opacity-90 mb-1">
-          <span>STATUS NORMA HUKUM</span>
-          <span className="px-1.5 py-0.5 rounded border bg-slate-850 border-slate-500 text-slate-200">TETAP BERLAKU</span>
-        </div>
-        <h4 className="font-sans font-black text-sm tracking-wide flex items-center gap-1.5">
-          <span>🔵</span>
-          <span>NORMA ASLI TETAP UTUH (TIDAK DIUBAH)</span>
-        </h4>
-        <p className="text-[11px] opacity-90 leading-relaxed mt-1 font-medium">
-          Ketentuan norma ini berlaku utuh sejak naskah awal dan belum pernah mengalami mutasi amandemen materiil.
-        </p>
-      </div>
+      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
+        Utuh / Berlaku
+      </span>
     );
   }
   const dicabut = ops.some((o) => o.operationType === 'REPEAL_PROVISION');
   const disisipkan = ops.some((o) => o.operationType === 'ADD_PROVISION') && !dicabut;
-  const tema = dicabut
-    ? { cls: 'from-rose-600 to-rose-700 border-rose-500', badge: 'bg-rose-800/80 border-rose-400/40 text-rose-100', badgeT: 'DICABUT', emoji: '🔴', judul: 'DIHAPUS / DICABUT DARI HUKUM POSITIF', ket: 'Ketentuan norma ditiadakan secara permanen dan tidak lagi memiliki daya laku atau kekuatan hukum mengikat.' }
-    : disisipkan
-      ? { cls: 'from-emerald-600 to-emerald-700 border-emerald-500', badge: 'bg-emerald-800/80 border-emerald-400/40 text-emerald-100', badgeT: 'SISIPAN', emoji: '🟢', judul: 'DISISIPKAN (NORMA SISIPAN BARU)', ket: 'Ketentuan norma baru yang disisipkan di antara pasal yang ada tanpa merombak nomor urut pasal lainnya.' }
-      : { cls: 'from-amber-500 to-amber-600 border-amber-400', badge: 'bg-amber-700/80 border-amber-300/40 text-amber-100', badgeT: 'DIUBAH', emoji: '🟡', judul: 'DIUBAH (REDAKSI & SUBSTANSI DIPERBARUI)', ket: 'Rumusan teks kalimat dan materi muatan norma diperbaiki, disesuaikan, atau digantikan dengan konstruksi hukum baru.' };
+  if (dicabut) {
+    return (
+      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200">
+        🔴 Dicabut / Dihapus
+      </span>
+    );
+  }
+  if (disisipkan) {
+    return (
+      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+        🟢 Sisipan Baru
+      </span>
+    );
+  }
   return (
-    <div className={`p-3.5 rounded-xl bg-gradient-to-br ${tema.cls} text-white shadow-sm`}>
-      <div className="flex items-center justify-between gap-1 text-[10px] font-mono tracking-wider uppercase font-bold opacity-90 mb-1">
-        <span>TINDAKAN HUKUM (UU 12/2011)</span>
-        <span className={`px-1.5 py-0.5 rounded border ${tema.badge}`}>{tema.badgeT}</span>
-      </div>
-      <h4 className="font-sans font-black text-sm tracking-wide flex items-center gap-1.5">
-        <span>{tema.emoji}</span>
-        <span>{tema.judul}</span>
-      </h4>
-      <p className="text-[11px] opacity-90 leading-relaxed mt-1 font-medium">{tema.ket}</p>
-    </div>
+    <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200">
+      🟡 Diubah
+    </span>
   );
 }
 
@@ -132,11 +123,11 @@ export default function InspectorPanel(p: InspectorPanelProps) {
   return (
     <aside className="w-84 lg:w-96 bg-white border-l border-slate-200/80 flex flex-col shrink-0 z-10 overflow-hidden shadow-xl animate-in slide-in-from-right duration-200">
       {/* Header Atas Panel */}
-      <div className="h-14 px-4 border-b border-slate-200/70 flex items-center justify-between shrink-0 bg-white">
+      <div className="h-12 px-4 border-b border-slate-200/70 flex items-center justify-between shrink-0 bg-white">
         <div className="flex items-center gap-2">
           <Scale className="w-4 h-4 text-[#94191C]" />
           <span className="font-sans font-bold text-xs uppercase tracking-wider text-slate-900">
-            Inspeksi Amandemen Norma
+            Detail Pasal
           </span>
         </div>
         <div className="flex items-center gap-1">
@@ -162,23 +153,20 @@ export default function InspectorPanel(p: InspectorPanelProps) {
       </div>
 
       {/* Isi Panel Scrollable */}
-      <div className="flex-1 overflow-y-auto p-4 space-y-4 text-xs">
-        <div className="space-y-4 animate-in fade-in duration-150">
-          {/* 1. Tindakan hukum */}
-          <KartuTindakan ops={ops} />
-
-          {/* Label Nama Pasal Aktif & Tombol Bookmark */}
-          <div className="pt-1 flex items-start justify-between gap-2">
-            <div>
-              <h3 className="font-sans font-extrabold text-lg text-slate-900 leading-snug">
-                {node.label}
-                {node.parentLabel && (
-                  <span className="text-slate-400 text-xs font-normal ml-2">({node.parentLabel})</span>
-                )}
-              </h3>
-              <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200 mt-1 inline-block">
-                {node.canonicalPath}
-              </span>
+      <div className="flex-1 overflow-y-auto p-4 space-y-3.5 text-xs">
+        <div className="space-y-3.5 animate-in fade-in duration-150">
+          {/* 1. Identitas & Status Ringkas + Tombol Markah */}
+          <div className="flex items-start justify-between gap-2">
+            <div className="space-y-1.5">
+              <div className="flex items-center gap-2 flex-wrap">
+                <h3 className="font-sans font-extrabold text-base text-slate-900 leading-snug">
+                  {node.label}
+                </h3>
+                <StatusBadge ops={ops} />
+              </div>
+              {node.parentLabel && (
+                <p className="text-[11px] text-slate-500 font-medium">{node.parentLabel}</p>
+              )}
             </div>
 
             {/* Tombol Simpan Markah Buku (Bookmark) */}
@@ -186,7 +174,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
               onClick={handleToggleBookmark}
               disabled={bookmarkLoading}
               title={isBookmarked ? 'Hapus dari Markah Buku' : 'Simpan ke Markah Buku Pribadi'}
-              className={`p-2 rounded-xl border transition-all cursor-pointer flex items-center gap-1 shrink-0 ${
+              className={`px-2.5 py-1.5 rounded-xl border transition-all cursor-pointer flex items-center gap-1 shrink-0 ${
                 isBookmarked
                   ? 'bg-amber-50 border-amber-300 text-amber-800 shadow-2xs'
                   : 'bg-white border-slate-200 hover:border-slate-300 text-slate-500 hover:text-slate-900'
@@ -194,151 +182,100 @@ export default function InspectorPanel(p: InspectorPanelProps) {
             >
               {isBookmarked ? (
                 <>
-                  <BookmarkCheck className="w-4 h-4 text-amber-600 fill-amber-500" />
-                  <span className="text-[11px] font-bold text-amber-900 pr-1">Tersimpan</span>
+                  <BookmarkCheck className="w-3.5 h-3.5 text-amber-600 fill-amber-500" />
+                  <span className="text-[11px] font-bold text-amber-900">Ditandai</span>
                 </>
               ) : (
                 <>
-                  <Bookmark className="w-4 h-4 text-slate-400" />
-                  <span className="text-[11px] font-semibold text-slate-600 pr-1">Markah</span>
+                  <Bookmark className="w-3.5 h-3.5 text-slate-400" />
+                  <span className="text-[11px] font-semibold text-slate-600">Tandai</span>
                 </>
               )}
             </button>
           </div>
 
-          {/* 2. Kartu Aturan Pengubah — seluruh data dari operasi database */}
+          {/* 2. Asal-Usul Perubahan (ringkas & dapat diklik) */}
           {opUtama && (
-            <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-2">
-              <div className="flex items-center justify-between">
-                <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 flex items-center gap-1">
-                  <FileText className="w-3.5 h-3.5 text-[#94191C]" />
-                  <span>Instrumen Regulasi Pengubah:</span>
-                </span>
-                <span className="text-[10px] font-mono font-bold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
-                  Hukum Positif Berlaku
-                </span>
-              </div>
-
-              <div>
-                <h5 className="font-sans font-extrabold text-xs text-slate-900 leading-snug">
-                  {opUtama.amender}
-                </h5>
-                <p className="text-[11px] text-slate-600 mt-0.5">{opUtama.changeSetTitle}</p>
-              </div>
-
-              <div className="space-y-1.5 pt-2 border-t border-slate-200/70 text-[11px]">
-                <div className="flex items-start gap-1.5 text-slate-600">
-                  <span className="text-slate-400 shrink-0 min-w-[75px]">Dasar Klausul:</span>
-                  <span className="text-slate-900 font-semibold">{opUtama.sourceReference}</span>
-                </div>
-                <div className="flex items-start gap-1.5 text-slate-600">
-                  <span className="text-slate-400 shrink-0 min-w-[75px]">Berlaku Sejak:</span>
-                  <span className="text-slate-800 font-medium">
-                    {new Date(opUtama.effectiveFrom).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+            <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/90 space-y-2">
+              <div className="flex items-start justify-between gap-2">
+                <div>
+                  <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
+                    Diubah Oleh
                   </span>
+                  <h5 className="font-sans font-bold text-xs text-slate-900 leading-snug mt-0.5">
+                    {opUtama.amender}
+                  </h5>
                 </div>
-                {(opUtama.amenderLnNumber || opUtama.amenderTlnNumber) && (
-                  <div className="flex items-start gap-1.5 text-slate-600">
-                    <span className="text-slate-400 shrink-0 min-w-[75px]">Lembaran Negara:</span>
-                    <span className="text-slate-900 font-mono text-[10.5px]">
-                      {opUtama.amenderLnNumber ? `LN Tahun ${opUtama.amenderYear ?? ''} No. ${opUtama.amenderLnNumber}` : ''}
-                      {opUtama.amenderTlnNumber ? `, TLN No. ${opUtama.amenderTlnNumber}` : ''}
-                    </span>
-                  </div>
-                )}
-                {opUtama.amenderPromulgatedAt && (
-                  <div className="flex items-start gap-1.5 text-slate-600">
-                    <span className="text-slate-400 shrink-0 min-w-[75px]">Diundangkan:</span>
-                    <span className="text-slate-700">
-                      {new Date(opUtama.amenderPromulgatedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
-                    </span>
-                  </div>
-                )}
+                <span className="text-[10px] font-mono font-semibold text-slate-600 shrink-0">
+                  {new Date(opUtama.effectiveFrom).toLocaleDateString('id-ID', { day: 'numeric', month: 'short', year: 'numeric' })}
+                </span>
               </div>
 
-              {amenderSlug && (
-                <Link
-                  href={`/uu/${amenderSlug}`}
-                  className="w-full py-2 px-3 rounded-lg bg-white border border-slate-200 hover:border-[#94191C] hover:bg-red-50/60 text-[#94191C] font-bold text-xs flex items-center justify-between transition-all group shadow-2xs mt-2 cursor-pointer"
-                  title="Buka naskah undang-undang pengubah di platform ini"
-                >
-                  <span className="flex items-center gap-1.5">
-                    <ExternalLink className="w-3.5 h-3.5 shrink-0" />
-                    <span>Buka Naskah Lengkap Aturan Pengubah</span>
-                  </span>
-                  <ArrowRight className="w-3.5 h-3.5 shrink-0 group-hover:translate-x-0.5 transition-transform" />
-                </Link>
-              )}
+              <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-200/70">
+                <details className="text-[11px] text-slate-600">
+                  <summary className="cursor-pointer font-semibold text-slate-500 hover:text-slate-800 select-none">
+                    Detail LNRI &amp; Klausul
+                  </summary>
+                  <div className="mt-1.5 space-y-1 text-[11px]">
+                    <div><span className="text-slate-400">Klausul:</span> {opUtama.sourceReference}</div>
+                    {(opUtama.amenderLnNumber || opUtama.amenderTlnNumber) && (
+                      <div className="font-mono text-[10.5px]">
+                        {opUtama.amenderLnNumber ? `LN ${opUtama.amenderYear ?? ''} No. ${opUtama.amenderLnNumber}` : ''}
+                        {opUtama.amenderTlnNumber ? `, TLN No. ${opUtama.amenderTlnNumber}` : ''}
+                      </div>
+                    )}
+                    {opUtama.amenderPromulgatedAt && (
+                      <div>
+                        <span className="text-slate-400">Diundangkan:</span>{' '}
+                        {new Date(opUtama.amenderPromulgatedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+                      </div>
+                    )}
+                  </div>
+                </details>
+
+                {amenderSlug && (
+                  <Link
+                    href={`/uu/${amenderSlug}`}
+                    className="text-[11px] font-bold text-[#94191C] hover:underline inline-flex items-center gap-1 shrink-0"
+                  >
+                    <span>Buka UU Pengubah</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
+                )}
+              </div>
             </div>
           )}
 
-          {/* Tombol Komparasi Berdampingan Split-Screen */}
-          <button
-            onClick={() => p.setShowSplitDiffModal(true)}
-            className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#94191C] to-[#7c1417] hover:from-[#851619] hover:to-[#6d1215] text-white font-bold text-xs flex items-center justify-center gap-2 transition-all shadow-sm hover:shadow cursor-pointer"
-          >
-            <Columns2 className="w-4 h-4" />
-            <span>Buka Komparasi Berdampingan (Split-Screen)</span>
-          </button>
-
-          {/* 3. TAB SWITCHER (6 Tab Analisis Termasuk 2 Inovasi Utama) */}
+          {/* 3. Tab Switcher (3 Tab Utama Clean) */}
           <div className="grid grid-cols-3 gap-1 bg-slate-100 p-1 rounded-xl text-[11px] font-medium">
             <button
               onClick={() => p.setInspectorTab('diff')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer ${
+              className={`py-1.5 px-1.5 rounded-lg text-center transition-all cursor-pointer ${
                 p.inspectorTab === 'diff'
                   ? 'bg-white text-slate-900 font-bold shadow-2xs'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              Komparasi
+              Perbandingan
             </button>
             <button
               onClick={() => p.setInspectorTab('affected_list')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                p.inspectorTab === 'affected_list'
+              className={`py-1.5 px-1.5 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
+                p.inspectorTab === 'affected_list' || p.inspectorTab === 'relasi'
                   ? 'bg-white text-slate-900 font-bold shadow-2xs'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <span>Perubahan</span>
-              <span className="w-3.5 h-3.5 rounded-full bg-red-100 text-[#94191C] text-[9px] flex items-center justify-center font-bold">
-                {p.operations.length}
-              </span>
-            </button>
-            <button
-              onClick={() => p.setInspectorTab('internasional')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                p.inspectorTab === 'internasional'
-                  ? 'bg-white text-[#94191C] font-bold shadow-2xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <span>🌐 Int'l</span>
-            </button>
-            <button
-              onClick={() => p.setInspectorTab('risalah')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
-                p.inspectorTab === 'risalah'
-                  ? 'bg-white text-[#94191C] font-bold shadow-2xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <span>🏛️ Risalah/NA</span>
-            </button>
-            <button
-              onClick={() => p.setInspectorTab('relasi')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer ${
-                p.inspectorTab === 'relasi'
-                  ? 'bg-white text-slate-900 font-bold shadow-2xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              Relasi
+              <span>Dampak</span>
+              {(p.operations.length + (p.relations?.incoming.length ?? 0) + (p.relations?.outgoing.length ?? 0)) > 0 && (
+                <span className="px-1.5 py-0.2 rounded-full bg-red-100 text-[#94191C] text-[9px] font-bold">
+                  {p.operations.length + (p.relations?.incoming.length ?? 0) + (p.relations?.outgoing.length ?? 0)}
+                </span>
+              )}
             </button>
             <button
               onClick={() => p.setInspectorTab('catatan')}
-              className={`py-1.5 px-1 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
+              className={`py-1.5 px-1.5 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
                 p.inspectorTab === 'catatan'
                   ? 'bg-white text-[#94191C] font-bold shadow-2xs'
                   : 'text-slate-600 hover:text-slate-900'
@@ -348,10 +285,6 @@ export default function InspectorPanel(p: InspectorPanelProps) {
               <span>Catatan</span>
             </button>
           </div>
-
-          <p className="text-[10px] leading-relaxed text-slate-500 bg-slate-50 border border-slate-100 rounded-lg px-2.5 py-1.5">
-            Sumber data panel ini: <strong className="text-slate-700">Komparasi, Riwayat, Perjanjian Internasional (Kemlu), Naskah Akademik &amp; Risalah Terbuka MKRI</strong>. Tab <strong className="text-slate-700">Relasi</strong> terisi otomatis dari graf hukum.
-          </p>
 
           {/* Isi Tab */}
           <InspectorTabs
