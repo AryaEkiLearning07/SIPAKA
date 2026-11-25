@@ -22,6 +22,154 @@ interface AiConsultRequest {
 const LEGAL_AI_DISCLAIMER =
   'Pemberitahuan Resmi: Hasil analisis penalaran hukum ini dihasilkan oleh Asisten AI SIPAKA sebagai alat bantu riset akademis dan perbandingan norma hukum. Analisis ini bukan merupakan nasihat hukum formal atau pendapat hukum mengikat dari penasihat hukum resmi.';
 
+interface LegalAnalysisResult {
+  summary: string;
+  unsurDelik: Array<{ unsur: string; penjelasan: string; terpenuhi?: string }>;
+  pertimbanganYuridis: string[];
+  rekomendasiAdvokasi: string;
+  sitasiResmi: string[];
+  disclaimer: string;
+}
+
+/**
+ * Mengambil konteks norma hukum riil dari database SIPAKA (RAG ringan)
+ * ketika pengguna bertanya bebas atau belum menyertakan teks pasal.
+ */
+async function retrieveLegalContext(req: AiConsultRequest): Promise<string> {
+  if (req.content && req.content.trim().length > 20) {
+    return req.content.trim();
+  }
+  const queryText = (req.question || req.caseFact || req.pasalLabel || '').trim();
+  if (!queryText) return '';
+
+  try {
+    const keywords = queryText
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 4)
+      .slice(0, 4);
+
+    if (keywords.length === 0) return '';
+
+    const revisions = await prisma.provisionRevision.findMany({
+      where: {
+        effectiveUntil: null,
+        OR: keywords.map((kw) => ({ content: { contains: kw } })),
+      },
+      take: 4,
+      select: {
+        content: true,
+        provision: {
+          select: {
+            label: true,
+            canonicalPath: true,
+            legalInstrument: { select: { title: true } },
+          },
+        },
+      },
+    });
+
+    if (revisions.length === 0) return '';
+    return revisions
+      .map(
+        (r) =>
+          `[${r.provision.legalInstrument.title || r.provision.canonicalPath} - ${r.provision.label}]\n${r.content.slice(0, 500)}`
+      )
+      .join('\n\n');
+  } catch {
+    return '';
+  }
+}
+
+/**
+ * Memanggil Google Gemini API (AI Studio) dengan format JSON terstruktur
+ * sesuai skema antarmuka SIPAKA. Mengembalikan null jika API key tidak ada atau gagal.
+ */
+async function generateGeminiLegalAnalysis(
+  req: AiConsultRequest
+): Promise<LegalAnalysisResult | null> {
+  const apiKey = process.env.GEMINI_API_KEY?.trim();
+  if (!apiKey) return null;
+
+  const ragContext = await retrieveLegalContext(req);
+  const mode = req.mode || 'DEKOMPOSISI';
+  const label = req.pasalLabel || 'Norma Hukum Indonesia';
+  const userQuery = req.question || req.caseFact || '';
+
+  const modeInstruction: Record<string, string> = {
+    DEKOMPOSISI: 'Dekomposisi unsur delik/norma secara sistematis (subjektif, objektif, pengecualian/alasan pembenar, sanksi).',
+    LEGAL_OPINION: 'Susun Legal Opinion singkat (Kasus Posisi, Isu Hukum, Dasar Hukum, Subsumsi Fakta, Kesimpulan).',
+    MOOT_COURT: 'Susun strategi pembelaan/pledoi peradilan semu, titik lemah dakwaan, eksepsi, dan alat bukti.',
+    LEX_FAVOR_REO: 'Analisis perbandingan asas retroaktif menguntungkan (Lex Favor Reo) antara aturan lama dan baru (termasuk UU 1/2023 KUHP Baru bila relevan).',
+    JELASKAN_PASAL: 'Jelaskan ratio legis, subjek hukum, perbuatan yang diatur, dan pengecualian pasal secara jelas.',
+    RINGKAS_AMANDEMEN: 'Ringkas riwayat amandemen/perubahan norma hukum dan implikasi praktisnya.',
+    KASUS_SERUPA: 'Bandingkan dengan pola preseden/yurisprudensi dan pembuktian kasus serupa di Indonesia.',
+    TANYA_BEBAS: 'Jawab pertanyaan hukum pengguna secara akurat berbasis peraturan perundang-undangan Indonesia.',
+  };
+
+  const prompt = [
+    'Anda adalah Asisten Riset Hukum Indonesia pada platform SIPAKA (Sistem Informasi Peraturan Perundang-Undangan & Perubahan Hukum Indonesia).',
+    `Mode analisis: ${mode} — ${modeInstruction[mode] || modeInstruction.DEKOMPOSISI}`,
+    `Label Pasal/Topik: ${label}`,
+    req.canonicalPath ? `Canonical Path: ${req.canonicalPath}` : '',
+    ragContext ? `Konteks Naskah Peraturan:\n${ragContext.slice(0, 3500)}` : '',
+    userQuery ? `Pertanyaan / Fakta Kasus Pengguna:\n${userQuery}` : '',
+    'Jawab HANYA dalam JSON valid (tanpa markdown) dengan struktur persis berikut:',
+    '{"summary":"ringkasan eksekutif 1-2 kalimat","unsurDelik":[{"unsur":"judul poin","penjelasan":"penjelasan hukum presisi","terpenuhi":"status/catatan pembuktian singkat"}],"pertimbanganYuridis":["poin pertimbangan doktrin/asas hukum"],"rekomendasiAdvokasi":"rekomendasi langkah riset/pembuktian praktis","sitasiResmi":["nama UU / pasal / putusan MK terkait"]}',
+    'Pastikan bahasa Indonesia formal, presisi, tidak mengarang nomor putusan jika tidak yakin, dan berisi minimal 3 item unsurDelik.',
+  ]
+    .filter(Boolean)
+    .join('\n\n');
+
+  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash';
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 18000);
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      signal: controller.signal,
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.2,
+          responseMimeType: 'application/json',
+        },
+      }),
+    });
+    clearTimeout(timer);
+
+    if (!res.ok) {
+      return null;
+    }
+
+    const json = (await res.json()) as {
+      candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+    };
+    const rawText = json.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!rawText) return null;
+
+    const cleaned = rawText.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+    const parsed = JSON.parse(cleaned) as Partial<LegalAnalysisResult>;
+    if (!parsed.summary || !Array.isArray(parsed.unsurDelik)) {
+      return null;
+    }
+
+    return {
+      summary: parsed.summary,
+      unsurDelik: parsed.unsurDelik,
+      pertimbanganYuridis: Array.isArray(parsed.pertimbanganYuridis) ? parsed.pertimbanganYuridis : [],
+      rekomendasiAdvokasi: parsed.rekomendasiAdvokasi || '',
+      sitasiResmi: Array.isArray(parsed.sitasiResmi) ? parsed.sitasiResmi : [label],
+      disclaimer: LEGAL_AI_DISCLAIMER,
+    };
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Mesin Penalaran Yuridis Internal SIPAKA (Legal Reasoning Engine)
  * Menghasilkan analisis hukum presisi berbasis naskah perundang-undangan Indonesia,
@@ -280,10 +428,12 @@ export function registerAiRoutes(server: FastifyInstance): void {
       });
     }
 
-    const analysis = generateLegalAnalysis(body);
+    const geminiAnalysis = await generateGeminiLegalAnalysis(body);
+    const analysis = geminiAnalysis ?? generateLegalAnalysis(body);
 
     return {
       success: true,
+      provider: geminiAnalysis ? 'gemini' : 'local-fallback',
       user: user ? { name: user.name, role: user.role } : null,
       mode: body.mode || 'DEKOMPOSISI',
       data: analysis,
