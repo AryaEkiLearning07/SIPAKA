@@ -92,17 +92,9 @@ export default function AiAnalysisModal({
               <Sparkles className="w-5 h-5 text-[#94191C]" />
             </div>
             <div>
-              <div className="flex items-center gap-2">
-                <h3 className="font-sans font-bold text-base sm:text-lg text-slate-900">
-                  AI Legal Co-Pilot: {node.label}
-                </h3>
-                <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-red-50 text-[#94191C] border border-red-200">
-                  Fakultas Hukum
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 mt-0.5">
-                Konsultasi &amp; Dekomposisi Kasus untuk <strong className="text-slate-800">{currentUser?.name}</strong> ({currentUser?.role})
-              </p>
+              <h3 className="font-sans font-bold text-base sm:text-lg text-slate-900">
+                Hasil Analisis AI
+              </h3>
             </div>
           </div>
           <button
