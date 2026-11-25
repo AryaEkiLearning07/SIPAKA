@@ -256,7 +256,7 @@ export default function ForumPage() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
-              Forum Diskusi
+              Forum Kasus
             </h1>
             <p className="text-white/80 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
               Tempat berdiskusi, berbagi pendapat, dan bertukar informasi seputar kasus hukum.

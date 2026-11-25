@@ -339,7 +339,7 @@ export default function ProfilPage() {
                 : 'border-transparent text-slate-500 hover:text-slate-800'
             }`}
           >
-            Diskusi Forum
+            Forum Kasus
           </button>
         </div>
 
@@ -443,7 +443,7 @@ export default function ProfilPage() {
         {activeTab === 'diskusi' && (
           <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs">
             <div className="flex items-center justify-between mb-4">
-              <h4 className="text-sm font-bold text-slate-900">Aktivitas di Forum Dialektika</h4>
+              <h4 className="text-sm font-bold text-slate-900">Aktivitas di Forum Kasus</h4>
               <Link href="/forum" className="text-xs font-bold text-[#94191C] hover:underline">
                 Buka Forum Kasus &rarr;
               </Link>
