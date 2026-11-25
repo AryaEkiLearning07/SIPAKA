@@ -31,9 +31,14 @@ export default function MasukAuthCard({ mode = 'login' }: MasukAuthCardProps) {
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [authSuccessUser, setAuthSuccessUser] = useState<PublicUser | null>(null);
+  const [showRegisterDisabledModal, setShowRegisterDisabledModal] = useState(mode === 'register');
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (mode === 'register') {
+      setShowRegisterDisabledModal(true);
+      return;
+    }
     setError(null);
     setBusy(true);
     try {
@@ -64,6 +69,37 @@ export default function MasukAuthCard({ mode = 'login' }: MasukAuthCardProps) {
 
   return (
     <main className="flex-1 w-full mx-auto px-4 -mt-16 sm:-mt-20 pb-16 relative z-10 max-w-5xl">
+      {/* ── Popup Modal Pendaftaran Dinonaktifkan ── */}
+      {showRegisterDisabledModal && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-150">
+          <div className="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 text-center space-y-4">
+            <div className="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mx-auto">
+              <AlertCircle className="w-8 h-8" />
+            </div>
+            <div>
+              <h3 className="text-lg font-extrabold text-slate-900">
+                Pendaftaran Dinonaktifkan
+              </h3>
+              <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">
+                Fitur daftar akun baru saat ini dinonaktifkan karena platform SIPAKA masih dalam tahap pengembangan.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                setShowRegisterDisabledModal(false);
+                if (mode === 'register') {
+                  router.replace(`/masuk${redirectQuery}`);
+                }
+              }}
+              className="w-full py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
+            >
+              Mengerti
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* ── Popup Modal Berhasil Masuk / Daftar ── */}
       {authSuccessUser && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-150">
@@ -169,9 +205,10 @@ export default function MasukAuthCard({ mode = 'login' }: MasukAuthCardProps) {
                 <LogIn className="w-3.5 h-3.5" />
                 <span>Masuk</span>
               </Link>
-              <Link
-                href={`/daftar${redirectQuery}`}
-                className={`flex-1 py-2 rounded-xl transition-all flex items-center justify-center gap-1.5 ${
+              <button
+                type="button"
+                onClick={() => setShowRegisterDisabledModal(true)}
+                className={`flex-1 py-2 rounded-xl transition-all flex items-center justify-center gap-1.5 cursor-pointer ${
                   mode === 'register'
                     ? 'bg-[#94191C] text-white shadow-sm font-bold'
                     : 'text-slate-600 hover:text-slate-900'
@@ -179,7 +216,7 @@ export default function MasukAuthCard({ mode = 'login' }: MasukAuthCardProps) {
               >
                 <UserPlus className="w-3.5 h-3.5" />
                 <span>Daftar</span>
-              </Link>
+              </button>
             </div>
 
             <div className="mb-5">

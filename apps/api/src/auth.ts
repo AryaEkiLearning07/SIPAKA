@@ -76,7 +76,14 @@ export async function getCurrentAdmin(request: {
 export function registerAuthRoutes(server: FastifyInstance): void {
   // Registrasi terbuka untuk peran pembaca (mahasiswa/dosen).
   // KURATOR & ADMIN dibuat lewat seeder/panel admin, bukan registrasi bebas.
-  server.post('/api/v1/auth/register', async (request, reply) => {
+  server.post('/api/v1/auth/register', async (_request, reply) => {
+    return reply.code(403).send({
+      error: 'REGISTRATION_DISABLED',
+      message: 'Pendaftaran akun baru dinonaktifkan karena platform masih dalam tahap pengembangan.',
+    });
+  });
+
+  server.post('/api/v1/auth/register-legacy-disabled', async (request, reply) => {
     const body = request.body as {
       email?: string;
       name?: string;
