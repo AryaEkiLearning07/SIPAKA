@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
@@ -83,7 +83,9 @@ export default function MasukPage() {
       </div>
 
       {/* ── Main Form Area (Floating Elegant Card -mt-16) ─────────── */}
-      <MasukAuthCard user={user} onAuthSuccess={setUser} onLogout={logout} />
+      <Suspense fallback={<div className="flex-1" />}>
+        <MasukAuthCard user={user} onAuthSuccess={setUser} onLogout={logout} />
+      </Suspense>
 
       {/* ── Footer Bernuansa Mahogani Gelap ───────────────────────── */}
       <footer className="border-t border-[#3A0F08] bg-[#1E0507] text-white py-6">

@@ -179,7 +179,7 @@ export default function GlobalHeader() {
                 </Link>
               ) : (
                 <Link
-                  href="/masuk"
+                  href={pathname && pathname !== '/' ? `/masuk?redirect=${encodeURIComponent(pathname)}` : '/masuk'}
                   className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm hover:shadow-md cursor-pointer hover:scale-102"
                 >
                   <LogIn className="w-3.5 h-3.5 text-white" />

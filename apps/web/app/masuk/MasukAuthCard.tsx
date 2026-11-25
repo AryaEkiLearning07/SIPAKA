@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import {
   LogIn, UserPlus, CheckCircle2, AlertCircle,
   BookOpen, LogOut, Lock, Mail, User as UserIcon,
@@ -20,6 +20,10 @@ interface MasukAuthCardProps {
 /** Kartu utama autentikasi: sesi aktif, form masuk/daftar, dan panel transparansi. */
 export default function MasukAuthCard({ user, onAuthSuccess, onLogout }: MasukAuthCardProps) {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const rawRedirect = searchParams.get('redirect') || '/';
+  const redirectTarget = rawRedirect.startsWith('/') && !rawRedirect.startsWith('//') ? rawRedirect : '/';
+
   const [mode, setMode] = useState<'login' | 'register'>('login');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -28,6 +32,7 @@ export default function MasukAuthCard({ user, onAuthSuccess, onLogout }: MasukAu
   const [role, setRole] = useState<'MAHASISWA' | 'DOSEN'>('MAHASISWA');
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  const [loginSuccessUser, setLoginSuccessUser] = useState<PublicUser | null>(null);
 
   const [userTab, setUserTab] = useState<'profile' | 'bookmarks' | 'notes'>('profile');
   const [bookmarks, setBookmarks] = useState<any[]>([]);
@@ -82,8 +87,11 @@ export default function MasukAuthCard({ user, onAuthSuccess, onLogout }: MasukAu
         setError(json?.message || json?.error || `Gagal masuk (HTTP ${res.status})`);
         return;
       }
-      onAuthSuccess(json.user);
-      router.refresh();
+      setLoginSuccessUser(json.user);
+      setTimeout(() => {
+        router.push(redirectTarget);
+        router.refresh();
+      }, 1200);
     } catch {
       setError('API backend tidak terjangkau. Pastikan server API berjalan di port 4000.');
     } finally {
@@ -102,9 +110,36 @@ export default function MasukAuthCard({ user, onAuthSuccess, onLogout }: MasukAu
   };
 
   return (
-    <main className={`flex-1 w-full mx-auto px-4 -mt-16 sm:-mt-20 pb-16 relative z-10 ${user ? 'max-w-2xl' : 'max-w-5xl'}`}>
-      <div className={user ? '' : 'grid grid-cols-1 lg:grid-cols-12 gap-8 items-start'}>
-        {!user && (
+    <main className={`flex-1 w-full mx-auto px-4 -mt-16 sm:-mt-20 pb-16 relative z-10 ${user && !loginSuccessUser ? 'max-w-2xl' : 'max-w-5xl'}`}>
+      {/* ── Popup Modal Berhasil Login ── */}
+      {loginSuccessUser && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs animate-in fade-in duration-150">
+          <div className="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 text-center space-y-4">
+            <div className="w-14 h-14 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+              <CheckCircle2 className="w-8 h-8" />
+            </div>
+            <div>
+              <h3 className="text-lg font-extrabold text-slate-900">Berhasil Login</h3>
+              <p className="text-xs text-slate-600 mt-1">
+                Selamat datang, <strong>{loginSuccessUser.name}</strong>. Mengalihkan kembali ke halaman tujuan...
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => {
+                router.push(redirectTarget);
+                router.refresh();
+              }}
+              className="w-full py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm cursor-pointer"
+            >
+              Lanjutkan Sekarang
+            </button>
+          </div>
+        </div>
+      )}
+
+      <div className={user && !loginSuccessUser ? '' : 'grid grid-cols-1 lg:grid-cols-12 gap-8 items-start'}>
+        {(!user || loginSuccessUser) && (
           /* Kolom Kiri: Transparansi Nilai & Fitur Ruang Kerja Akademik */
           <div className="lg:col-span-6 bg-gradient-to-br from-[#94191C] via-[#7d1417] to-[#4d0c0e] rounded-3xl p-6 sm:p-8 text-white shadow-xl space-y-6 border border-red-900/40">
             <div className="space-y-2">
@@ -165,10 +200,10 @@ export default function MasukAuthCard({ user, onAuthSuccess, onLogout }: MasukAu
         )}
 
         {/* Kolom Kanan / Kartu Utama */}
-        <div className={`${user ? 'w-full' : 'lg:col-span-6'} bg-white rounded-3xl border border-slate-200 shadow-2xl overflow-hidden`}>
+        <div className={`${user && !loginSuccessUser ? 'w-full' : 'lg:col-span-6'} bg-white rounded-3xl border border-slate-200 shadow-2xl overflow-hidden`}>
           <div className="h-1.5 bg-gradient-to-r from-[#94191C] via-[#861619] to-amber-500" />
           <div className="p-6 sm:p-8">
-          {user ? (
+          {user && !loginSuccessUser ? (
             /* State: Sesi Sudah Aktif */
             <div>
               <div className="text-center mb-5">
