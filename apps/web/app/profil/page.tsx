@@ -42,10 +42,10 @@ interface ProfileData {
 
 interface NoteItem {
   id: string;
-  instrumentSlug: string;
   canonicalPath: string;
-  label?: string;
-  content: string;
+  noteText: string;
+  color: string;
+  createdAt: string;
   updatedAt: string;
 }
 
@@ -375,34 +375,37 @@ export default function ProfilPage() {
                 </p>
               ) : (
                 <div className="space-y-3">
-                  {notes.map((n) => (
-                    <div
-                      key={n.id}
-                      className="p-4 rounded-2xl border border-amber-200/80 bg-amber-50/40 flex flex-col sm:flex-row sm:items-start justify-between gap-3"
-                    >
-                      <div className="space-y-1">
-                        <div className="flex items-center gap-2 flex-wrap">
-                          <span className="text-[11px] font-mono font-bold text-[#94191C] bg-red-50 px-2 py-0.5 rounded border border-red-200">
-                            {n.label || n.canonicalPath}
-                          </span>
-                          <span className="text-[11px] font-mono text-slate-400">
-                            {n.instrumentSlug.toUpperCase()}
-                          </span>
-                          <span className="text-[11px] text-slate-400">
-                            · {new Date(n.updatedAt).toLocaleDateString('id-ID')}
-                          </span>
-                        </div>
-                        <p className="text-xs text-slate-800 leading-relaxed whitespace-pre-wrap">{n.content}</p>
-                      </div>
-                      <Link
-                        href={`/uu/${n.instrumentSlug}?focus=${encodeURIComponent(n.canonicalPath)}`}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-[#94191C] shrink-0 shadow-2xs"
+                  {notes.map((n) => {
+                    const slug = n.canonicalPath.split('/')[0] || 'ite';
+                    return (
+                      <div
+                        key={n.id}
+                        className="p-4 rounded-2xl border border-amber-200/80 bg-amber-50/40 flex flex-col sm:flex-row sm:items-start justify-between gap-3"
                       >
-                        <span>Buka Pasal</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </Link>
-                    </div>
-                  ))}
+                        <div className="space-y-1">
+                          <div className="flex items-center gap-2 flex-wrap">
+                            <span className="text-[11px] font-mono font-bold text-[#94191C] bg-red-50 px-2 py-0.5 rounded border border-red-200">
+                              {n.canonicalPath}
+                            </span>
+                            <span className="text-[11px] font-mono text-slate-400">
+                              {slug.toUpperCase()}
+                            </span>
+                            <span className="text-[11px] text-slate-400">
+                              · {new Date(n.updatedAt || n.createdAt).toLocaleDateString('id-ID')}
+                            </span>
+                          </div>
+                          <p className="text-xs text-slate-800 leading-relaxed whitespace-pre-wrap">{n.noteText}</p>
+                        </div>
+                        <Link
+                          href={`/uu/${slug}?focus=${encodeURIComponent(n.canonicalPath)}`}
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-[#94191C] shrink-0 shadow-2xs"
+                        >
+                          <span>Buka Pasal</span>
+                          <ExternalLink className="w-3 h-3" />
+                        </Link>
+                      </div>
+                    );
+                  })}
                 </div>
               )}
             </div>

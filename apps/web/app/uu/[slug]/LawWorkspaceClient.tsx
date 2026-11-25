@@ -79,7 +79,13 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
         if (notesRes.ok) {
           const nj = await notesRes.json();
           const list = Array.isArray(nj?.data) ? nj.data : [];
-          setNotedPaths(new Set(list.filter((n: any) => n.instrumentSlug === slug).map((n: any) => n.canonicalPath)));
+          setNotedPaths(
+            new Set(
+              list
+                .filter((n: any) => typeof n.canonicalPath === 'string' && n.canonicalPath.startsWith(`${slug}/`))
+                .map((n: any) => n.canonicalPath)
+            )
+          );
         }
         if (bmRes.ok) {
           const bj = await bmRes.json();
