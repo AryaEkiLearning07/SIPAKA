@@ -56,8 +56,40 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
   const [showLoginPrompt, setShowLoginPrompt] = useState<boolean>(false);
   const [showAiModal, setShowAiModal] = useState<boolean>(false);
   const [showSplitDiffModal, setShowSplitDiffModal] = useState<boolean>(false);
+  const [notedPaths, setNotedPaths] = useState<Set<string>>(new Set());
+  const [bookmarkedPaths, setBookmarkedPaths] = useState<Set<string>>(new Set());
 
   const inspector = useInspector(slug, selectedTimeline, meta?.availableTimelines ?? [], setActiveNodePath, operations);
+
+  // Sinkronkan penanda visual catatan & markah pengguna untuk instrumen ini
+  useEffect(() => {
+    if (!currentUser) {
+      setNotedPaths(new Set());
+      setBookmarkedPaths(new Set());
+      return;
+    }
+    let cancelled = false;
+    (async () => {
+      try {
+        const [notesRes, bmRes] = await Promise.all([
+          fetch(`${API_BASE}/api/v1/notes`, { credentials: 'include' }),
+          fetch(`${API_BASE}/api/v1/bookmarks`, { credentials: 'include' }),
+        ]);
+        if (cancelled) return;
+        if (notesRes.ok) {
+          const nj = await notesRes.json();
+          const list = Array.isArray(nj?.data) ? nj.data : [];
+          setNotedPaths(new Set(list.filter((n: any) => n.instrumentSlug === slug).map((n: any) => n.canonicalPath)));
+        }
+        if (bmRes.ok) {
+          const bj = await bmRes.json();
+          const list = Array.isArray(bj?.data) ? bj.data : [];
+          setBookmarkedPaths(new Set(list.filter((b: any) => b.instrumentSlug === slug).map((b: any) => b.canonicalPath)));
+        }
+      } catch { /* abaikan */ }
+    })();
+    return () => { cancelled = true; };
+  }, [currentUser, slug, inspector.inspectorNode]);
 
   // Operasi perubahan instrumen (jika belum ada dari SSR)
   useEffect(() => {
@@ -404,6 +436,8 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                     fontSize={fontSize}
                     fontType={fontType}
                     handleOpenInspector={inspector.handleOpenInspector}
+                    notedPaths={notedPaths}
+                    bookmarkedPaths={bookmarkedPaths}
                   />
                 )}
                 <NaskahFooter meta={meta} />

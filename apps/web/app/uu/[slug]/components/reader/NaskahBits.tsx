@@ -40,7 +40,7 @@ export default function VersiLamaBanner({
 
 /** Satu baris ayat dengan penanda status & tombol arsip versi lama. */
 export function AyatRow({
-  ayat, pasalLabel, ops: opsPasal, showAnnotations, activeNodePath, provisionVersions, setProvisionVersions, fontSizeCls, fontFamilyCls, handleOpenInspector,
+  ayat, pasalLabel, ops: opsPasal, showAnnotations, activeNodePath, provisionVersions, setProvisionVersions, fontSizeCls, fontFamilyCls, handleOpenInspector, hasUserNote, hasUserBookmark,
 }: {
   ayat: ProvisionNode;
   pasalLabel: string;
@@ -52,6 +52,8 @@ export function AyatRow({
   fontSizeCls: string;
   fontFamilyCls: string;
   handleOpenInspector: (node: ProvisionNode, parentLabel?: string) => void;
+  hasUserNote?: boolean;
+  hasUserBookmark?: boolean;
 }) {
   const op = opsPasal.find((o) => o.targetCanonicalPath === ayat.canonicalPath);
   const ayatIsNew = op?.operationType === 'ADD_PROVISION';
@@ -72,7 +74,9 @@ export function AyatRow({
           ? 'bg-emerald-50/70 border-l-4 border-emerald-500 font-medium text-slate-900'
           : ayatIsAmended
             ? 'bg-amber-50/70 border-l-4 border-amber-400 font-medium text-slate-900'
-            : '';
+            : hasUserNote || hasUserBookmark
+              ? 'bg-amber-50/40 border-l-4 border-amber-400'
+              : '';
 
   return (
     <div
@@ -123,6 +127,16 @@ export function AyatRow({
               ⚖️ Terikat Putusan MK
             </span>
           )}
+          {hasUserNote && (
+            <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-300">
+              📝 Catatan
+            </span>
+          )}
+          {hasUserBookmark && (
+            <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-red-50 text-[#94191C] border border-red-200">
+              🔖 Ditandai
+            </span>
+          )}
 
           {hasAyatAmendment && op?.previousContent && !isAyatPreviousSelected && (
             <button
@@ -145,7 +159,7 @@ export function AyatRow({
 
 /** Pasal satu-paragraf (tanpa ayat) — sejajar dengan margin ayat. */
 export function PasalParagraf({
-  pasal, ops, activeNodePath, provisionVersions, setProvisionVersions, fontSizeCls, fontFamilyCls, handleOpenInspector,
+  pasal, ops, activeNodePath, provisionVersions, setProvisionVersions, fontSizeCls, fontFamilyCls, handleOpenInspector, hasUserNote, hasUserBookmark,
 }: {
   pasal: ProvisionNode;
   ops: OpsRow[];
@@ -155,6 +169,8 @@ export function PasalParagraf({
   fontSizeCls: string;
   fontFamilyCls: string;
   handleOpenInspector: (node: ProvisionNode, parentLabel?: string) => void;
+  hasUserNote?: boolean;
+  hasUserBookmark?: boolean;
 }) {
   const isPasalPreviousSelected = provisionVersions[pasal.canonicalPath] === 'PREVIOUS';
   const opLama = ops.find((o) => o.previousContent);
@@ -166,7 +182,9 @@ export function PasalParagraf({
       className={`flex items-start gap-3 py-2 px-2.5 rounded-lg transition-colors cursor-pointer ${
         activeNodePath === pasal.canonicalPath && hasPasalAmendment
           ? 'bg-amber-50/80 font-medium'
-          : 'hover:bg-slate-50/70'
+          : hasUserNote || hasUserBookmark
+            ? 'bg-amber-50/40 border-l-4 border-amber-400'
+            : 'hover:bg-slate-50/70'
       }`}
     >
       <div className="min-w-[36px] sm:min-w-[42px] shrink-0 select-none text-right font-sans font-bold text-xs text-slate-400 pt-1">
@@ -185,19 +203,33 @@ export function PasalParagraf({
           </p>
         )}
 
-        {hasPasalAmendment && opLama?.previousContent && !isPasalPreviousSelected && (
-          <div className="pt-1 flex justify-end">
-            <button
-              onClick={(e) => {
-                e.stopPropagation();
-                setProvisionVersions((prev) => ({ ...prev, [pasal.canonicalPath]: 'PREVIOUS' }));
-              }}
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 transition-colors shadow-2xs cursor-pointer"
-              title="Klik untuk melihat teks naskah sebelum amandemen"
-            >
-              <History className="w-3 h-3 text-amber-700" />
-              <span>Lihat Naskah Sebelumnya</span>
-            </button>
+        {(hasUserNote || hasUserBookmark || (hasPasalAmendment && opLama?.previousContent && !isPasalPreviousSelected)) && (
+          <div className="pt-1 flex items-center gap-2 flex-wrap justify-between">
+            <div className="flex items-center gap-2">
+              {hasUserNote && (
+                <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-300">
+                  📝 Catatan
+                </span>
+              )}
+              {hasUserBookmark && (
+                <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-red-50 text-[#94191C] border border-red-200">
+                  🔖 Ditandai
+                </span>
+              )}
+            </div>
+            {hasPasalAmendment && opLama?.previousContent && !isPasalPreviousSelected && (
+              <button
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setProvisionVersions((prev) => ({ ...prev, [pasal.canonicalPath]: 'PREVIOUS' }));
+                }}
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 transition-colors shadow-2xs cursor-pointer ml-auto"
+                title="Klik untuk melihat teks naskah sebelum amandemen"
+              >
+                <History className="w-3 h-3 text-amber-700" />
+                <span>Lihat Naskah Sebelumnya</span>
+              </button>
+            )}
           </div>
         )}
       </div>

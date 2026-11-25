@@ -15,6 +15,7 @@ import {
   Building,
   Bookmark,
   Scale,
+  ExternalLink,
 } from 'lucide-react';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || '';
@@ -38,21 +39,29 @@ interface ProfileData {
   };
 }
 
-interface LeaderboardUser {
+interface NoteItem {
   id: string;
-  name: string;
-  role: string;
-  institution?: string;
-  reputationPoints: number;
-  reputationTitle: string;
-  rank: number;
+  instrumentSlug: string;
+  canonicalPath: string;
+  label?: string;
+  content: string;
+  updatedAt: string;
+}
+
+interface BookmarkItem {
+  id: string;
+  instrumentSlug: string;
+  canonicalPath: string;
+  label: string;
+  createdAt: string;
 }
 
 export default function ProfilPage() {
   const [profile, setProfile] = useState<ProfileData | null>(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState<'repositori' | 'diskusi' | 'leaderboard'>('repositori');
-  const [leaderboard, setLeaderboard] = useState<LeaderboardUser[]>([]);
+  const [activeTab, setActiveTab] = useState<'repositori' | 'diskusi' | 'catatan'>('catatan');
+  const [notes, setNotes] = useState<NoteItem[]>([]);
+  const [bookmarks, setBookmarks] = useState<BookmarkItem[]>([]);
 
   // Edit Mode
   const [isEditing, setIsEditing] = useState(false);
@@ -78,21 +87,28 @@ export default function ProfilPage() {
     }
   };
 
-  const fetchLeaderboard = async () => {
+  const fetchNotesAndBookmarks = async () => {
     try {
-      const res = await fetch(`${API_BASE}/api/v1/profile/leaderboard`);
-      if (res.ok) {
-        const json = await res.json();
-        setLeaderboard(json.data || []);
+      const [notesRes, bmRes] = await Promise.all([
+        fetch(`${API_BASE}/api/v1/notes`, { credentials: 'include' }),
+        fetch(`${API_BASE}/api/v1/bookmarks`, { credentials: 'include' }),
+      ]);
+      if (notesRes.ok) {
+        const json = await notesRes.json();
+        setNotes(json.data || []);
+      }
+      if (bmRes.ok) {
+        const json = await bmRes.json();
+        setBookmarks(json.data || []);
       }
     } catch (err) {
-      console.error('Failed to load leaderboard:', err);
+      console.error('Failed to load notes/bookmarks:', err);
     }
   };
 
   useEffect(() => {
     fetchProfile();
-    fetchLeaderboard();
+    fetchNotesAndBookmarks();
   }, []);
 
   const handleSaveProfile = async (e: React.FormEvent) => {
@@ -296,6 +312,16 @@ export default function ProfilPage() {
         {/* ── Tab Navigasi Aktivitas ── */}
         <div className="border-b border-slate-200 flex items-center gap-4">
           <button
+            onClick={() => setActiveTab('catatan')}
+            className={`pb-3 text-xs sm:text-sm font-bold border-b-2 transition-all cursor-pointer ${
+              activeTab === 'catatan'
+                ? 'border-[#94191C] text-[#94191C]'
+                : 'border-transparent text-slate-500 hover:text-slate-800'
+            }`}
+          >
+            Catatan &amp; Markah ({notes.length + bookmarks.length})
+          </button>
+          <button
             onClick={() => setActiveTab('repositori')}
             className={`pb-3 text-xs sm:text-sm font-bold border-b-2 transition-all cursor-pointer ${
               activeTab === 'repositori'
@@ -315,19 +341,88 @@ export default function ProfilPage() {
           >
             Diskusi Forum
           </button>
-          <button
-            onClick={() => setActiveTab('leaderboard')}
-            className={`pb-3 text-xs sm:text-sm font-bold border-b-2 transition-all cursor-pointer ${
-              activeTab === 'leaderboard'
-                ? 'border-[#94191C] text-[#94191C]'
-                : 'border-transparent text-slate-500 hover:text-slate-800'
-            }`}
-          >
-            Papan Peringkat Yuris (Leaderboard)
-          </button>
         </div>
 
         {/* Tab Content */}
+        {activeTab === 'catatan' && (
+          <div className="space-y-4">
+            <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs">
+              <div className="flex items-center justify-between mb-4">
+                <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2">
+                  <MessageSquare className="w-4 h-4 text-[#94191C]" />
+                  <span>Catatan Yuridis Saya ({notes.length})</span>
+                </h4>
+                <Link href="/katalog" className="text-xs font-bold text-[#94191C] hover:underline">
+                  Jelajahi Peraturan &rarr;
+                </Link>
+              </div>
+              {notes.length === 0 ? (
+                <p className="text-xs text-slate-500">
+                  Belum ada catatan. Buka naskah peraturan lalu klik salah satu pasal/ayat untuk menambahkan catatan.
+                </p>
+              ) : (
+                <div className="space-y-3">
+                  {notes.map((n) => (
+                    <div
+                      key={n.id}
+                      className="p-4 rounded-2xl border border-amber-200/80 bg-amber-50/40 flex flex-col sm:flex-row sm:items-start justify-between gap-3"
+                    >
+                      <div className="space-y-1">
+                        <div className="flex items-center gap-2 flex-wrap">
+                          <span className="text-[11px] font-mono font-bold text-[#94191C] bg-red-50 px-2 py-0.5 rounded border border-red-200">
+                            {n.label || n.canonicalPath}
+                          </span>
+                          <span className="text-[11px] font-mono text-slate-400">
+                            {n.instrumentSlug.toUpperCase()}
+                          </span>
+                          <span className="text-[11px] text-slate-400">
+                            · {new Date(n.updatedAt).toLocaleDateString('id-ID')}
+                          </span>
+                        </div>
+                        <p className="text-xs text-slate-800 leading-relaxed whitespace-pre-wrap">{n.content}</p>
+                      </div>
+                      <Link
+                        href={`/uu/${n.instrumentSlug}?focus=${encodeURIComponent(n.canonicalPath)}`}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white hover:bg-slate-50 border border-slate-200 text-xs font-bold text-[#94191C] shrink-0 shadow-2xs"
+                      >
+                        <span>Buka Pasal</span>
+                        <ExternalLink className="w-3 h-3" />
+                      </Link>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+
+            <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs">
+              <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2 mb-4">
+                <Bookmark className="w-4 h-4 text-amber-600" />
+                <span>Pasal Ditandai ({bookmarks.length})</span>
+              </h4>
+              {bookmarks.length === 0 ? (
+                <p className="text-xs text-slate-500">
+                  Belum ada pasal yang ditandai (markah).
+                </p>
+              ) : (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                  {bookmarks.map((bm) => (
+                    <Link
+                      key={bm.id}
+                      href={`/uu/${bm.instrumentSlug}?focus=${encodeURIComponent(bm.canonicalPath)}`}
+                      className="p-3.5 rounded-2xl border border-slate-200 bg-slate-50/60 hover:bg-red-50/40 hover:border-[#94191C]/40 flex items-center justify-between gap-2 transition-colors"
+                    >
+                      <div className="min-w-0">
+                        <span className="block text-xs font-bold text-slate-900 truncate">{bm.label}</span>
+                        <span className="block text-[10px] font-mono text-slate-400 truncate">{bm.canonicalPath}</span>
+                      </div>
+                      <ExternalLink className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        )}
         {activeTab === 'repositori' && (
           <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs">
             <div className="flex items-center justify-between mb-4">
@@ -356,51 +451,6 @@ export default function ProfilPage() {
             <p className="text-xs text-slate-600">
               Anda telah berpartisipasi aktif dalam {profile.stats.threadsCount} thread dan {profile.stats.commentsCount} tanggapan hukum.
             </p>
-          </div>
-        )}
-
-        {activeTab === 'leaderboard' && (
-          <div className="bg-white rounded-3xl p-6 border border-slate-200 shadow-xs">
-            <h4 className="text-sm font-bold text-slate-900 mb-1 flex items-center gap-2">
-              <Trophy className="w-4 h-4 text-amber-500" />
-              <span>Papan Peringkat Kontributor Hukum Nasional</span>
-            </h4>
-            <p className="text-xs text-slate-500 mb-4">
-              Peringkat sivitas akademika berdasarkan poin kontribusi telaah kasus dan verifikasi argumen.
-            </p>
-
-            <div className="divide-y divide-slate-100">
-              {leaderboard.map((item) => (
-                <div key={item.id} className="py-3 flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <span
-                      className={`w-6 h-6 rounded-full flex items-center justify-center font-mono font-bold text-xs ${
-                        item.rank === 1
-                          ? 'bg-amber-400 text-slate-950'
-                          : item.rank === 2
-                          ? 'bg-slate-300 text-slate-900'
-                          : item.rank === 3
-                          ? 'bg-amber-600 text-white'
-                          : 'bg-slate-100 text-slate-600'
-                      }`}
-                    >
-                      {item.rank}
-                    </span>
-                    <div>
-                      <span className="block text-xs font-bold text-slate-900">{item.name}</span>
-                      <span className="block text-[11px] text-slate-500">{item.institution || 'Fakultas Hukum'}</span>
-                    </div>
-                  </div>
-
-                  <div className="text-right">
-                    <span className="text-xs font-bold font-mono text-[#94191C] block">
-                      {item.reputationPoints} Pts
-                    </span>
-                    <span className="text-[10px] text-slate-400">{item.reputationTitle}</span>
-                  </div>
-                </div>
-              ))}
-            </div>
           </div>
         )}
       </main>

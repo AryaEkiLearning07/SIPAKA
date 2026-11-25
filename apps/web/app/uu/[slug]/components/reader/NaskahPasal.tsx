@@ -18,6 +18,8 @@ interface NaskahPasalProps {
   fontSize: 'sm' | 'base' | 'lg' | 'xl';
   fontType: 'serif' | 'sans';
   handleOpenInspector: (node: ProvisionNode, parentLabel?: string) => void;
+  notedPaths?: Set<string>;
+  bookmarkedPaths?: Set<string>;
 }
 
 /**
@@ -172,6 +174,8 @@ export default function NaskahPasal(p: NaskahPasalProps) {
                         fontSizeCls={fsCls}
                         fontFamilyCls={ffCls}
                         handleOpenInspector={p.handleOpenInspector}
+                        hasUserNote={p.notedPaths?.has(ayat.canonicalPath)}
+                        hasUserBookmark={p.bookmarkedPaths?.has(ayat.canonicalPath)}
                       />
                     ))}
                   </div>
@@ -185,6 +189,8 @@ export default function NaskahPasal(p: NaskahPasalProps) {
                     fontSizeCls={fsCls}
                     fontFamilyCls={ffCls}
                     handleOpenInspector={p.handleOpenInspector}
+                    hasUserNote={p.notedPaths?.has(pasal.canonicalPath)}
+                    hasUserBookmark={p.bookmarkedPaths?.has(pasal.canonicalPath)}
                   />
                 )}
               </div>
