@@ -76,13 +76,6 @@ export default function GlosariumPage() {
                 penerapannya dalam peradilan serta peraturan perundang-undangan Indonesia.
               </p>
             </div>
-
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/20 text-center shrink-0">
-              <span className="block text-3xl font-black text-amber-300 font-mono">
-                {terms.length}
-              </span>
-              <span className="text-xs text-white/90 font-medium">Istilah Terkodifikasi</span>
-            </div>
           </div>
 
           {/* Search Box */}
