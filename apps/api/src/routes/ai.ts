@@ -97,26 +97,27 @@ async function generateGeminiLegalAnalysis(
   const userQuery = req.question || req.caseFact || '';
 
   const modeInstruction: Record<string, string> = {
-    DEKOMPOSISI: 'Dekomposisi unsur delik/norma secara sistematis (subjektif, objektif, pengecualian/alasan pembenar, sanksi).',
-    LEGAL_OPINION: 'Susun Legal Opinion singkat (Kasus Posisi, Isu Hukum, Dasar Hukum, Subsumsi Fakta, Kesimpulan).',
-    MOOT_COURT: 'Susun strategi pembelaan/pledoi peradilan semu, titik lemah dakwaan, eksepsi, dan alat bukti.',
-    LEX_FAVOR_REO: 'Analisis perbandingan asas retroaktif menguntungkan (Lex Favor Reo) antara aturan lama dan baru (termasuk UU 1/2023 KUHP Baru bila relevan).',
+    DEKOMPOSISI: 'Jelaskan dekomposisi unsur delik/norma secara sistematis (subjektif, objektif, pengecualian/alasan pembenar, sanksi) secara objektif tanpa memberi nasihat hukum.',
+    LEGAL_OPINION: 'Jelaskan struktur analisis akademis (isu hukum, dasar peraturan terkait, dan pemetaan unsur norma secara objektif) tanpa memberikan nasihat atau saran tindakan hukum kepada pengguna.',
+    MOOT_COURT: 'Jelaskan perspektif doktrinal dan mekanisme pembuktian dalam hukum acara pidana/perdata secara akademis dan netral, tanpa menyusun nasihat hukum atau strategi pembelaan kasus nyata.',
+    LEX_FAVOR_REO: 'Jelaskan perbandingan asas retroaktif menguntungkan (Lex Favor Reo) antara aturan lama dan baru (termasuk UU 1/2023 KUHP Baru bila relevan) secara deskriptif.',
     JELASKAN_PASAL: 'Jelaskan ratio legis, subjek hukum, perbuatan yang diatur, dan pengecualian pasal secara jelas.',
-    RINGKAS_AMANDEMEN: 'Ringkas riwayat amandemen/perubahan norma hukum dan implikasi praktisnya.',
-    KASUS_SERUPA: 'Bandingkan dengan pola preseden/yurisprudensi dan pembuktian kasus serupa di Indonesia.',
-    TANYA_BEBAS: 'Jawab pertanyaan hukum pengguna secara akurat berbasis peraturan perundang-undangan Indonesia.',
+    RINGKAS_AMANDEMEN: 'Ringkas riwayat amandemen/perubahan norma hukum dan perbedaan bunyi pasalnya secara faktual.',
+    KASUS_SERUPA: 'Jelaskan pola yurisprudensi dan putusan Mahkamah Konstitusi/Mahkamah Agung terkait norma tersebut secara akademis.',
+    TANYA_BEBAS: 'Jelaskan pertanyaan hukum pengguna secara akurat dan netral berbasis peraturan perundang-undangan Indonesia, tanpa memberi nasihat atau saran tindakan hukum.',
   };
 
   const prompt = [
-    'Anda adalah Asisten Riset Hukum Indonesia pada platform SIPAKA (Sistem Informasi Peraturan Perundang-Undangan & Perubahan Hukum Indonesia).',
+    'Anda adalah Asisten Riset & Penjelasan Hukum Indonesia pada platform SIPAKA (Sistem Informasi Peraturan Perundang-Undangan & Perubahan Hukum Indonesia).',
+    'ATURAN MUTLAK: Anda HANYA bertugas MENJELASKAN makna norma, unsur pasal, sejarah perubahan, dan doktrin hukum secara objektif dan edukatif. DILARANG KERAS memberikan nasihat hukum, saran tindakan hukum, rekomendasi strategi litigasi/pembelaan, atau menentukan salah/benarnya pihak dalam kasus nyata. Jika pengguna meminta saran atau keputusan hukum, tolak secara halus pada ringkasan dan alihkan menjadi penjelasan norma terkait.',
     `Mode analisis: ${mode} — ${modeInstruction[mode] || modeInstruction.DEKOMPOSISI}`,
     `Label Pasal/Topik: ${label}`,
     req.canonicalPath ? `Canonical Path: ${req.canonicalPath}` : '',
     ragContext ? `Konteks Naskah Peraturan:\n${ragContext.slice(0, 3500)}` : '',
     userQuery ? `Pertanyaan / Fakta Kasus Pengguna:\n${userQuery}` : '',
     'Jawab HANYA dalam JSON valid (tanpa markdown) dengan struktur persis berikut:',
-    '{"summary":"ringkasan eksekutif 1-2 kalimat","unsurDelik":[{"unsur":"judul poin","penjelasan":"penjelasan hukum presisi","terpenuhi":"status/catatan pembuktian singkat"}],"pertimbanganYuridis":["poin pertimbangan doktrin/asas hukum"],"rekomendasiAdvokasi":"rekomendasi langkah riset/pembuktian praktis","sitasiResmi":["nama UU / pasal / putusan MK terkait"]}',
-    'Pastikan bahasa Indonesia formal, presisi, tidak mengarang nomor putusan jika tidak yakin, dan berisi minimal 3 item unsurDelik.',
+    '{"summary":"ringkasan penjelasan norma 1-2 kalimat secara netral","unsurDelik":[{"unsur":"judul poin penjelasan","penjelasan":"penjelasan makna norma secara presisi","terpenuhi":"parameter pembuktian normatif secara umum (bukan vonis)"}],"pertimbanganYuridis":["poin asas hukum, doktrin, atau yurisprudensi terkait"],"rekomendasiAdvokasi":"catatan referensi bacaan lanjutan (pasal terkait, penjelasan resmi, atau putusan MK untuk dipelajari — BUKAN saran tindakan hukum)","sitasiResmi":["nama UU / pasal / putusan MK terkait"]}',
+    'Pastikan bahasa Indonesia formal, presisi, netral, tidak mengarang nomor putusan jika tidak yakin, dan berisi minimal 3 item unsurDelik.',
   ]
     .filter(Boolean)
     .join('\n\n');
