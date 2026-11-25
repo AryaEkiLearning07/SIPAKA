@@ -6,7 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import {
   Search, BookOpen, ArrowRight,
   AlertTriangle, RotateCcw, Calendar,
-  FileText, History, Gavel, ChevronDown, Check, SlidersHorizontal,
+  FileText, History, Gavel, ChevronDown, ChevronLeft, ChevronRight, Check, SlidersHorizontal,
   X, Layers, Clock, Sparkles, Download, CheckCircle2, GitBranch
 } from 'lucide-react';
 import {
@@ -171,6 +171,8 @@ function CatalogContent() {
   const [laws, setLaws] = useState<LawItem[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [apiDown, setApiDown] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
+  const ITEMS_PER_PAGE = 20;
   const [searchMode, setSearchMode] = useState<'METADATA' | 'PROVISIONS'>('METADATA');
   const [provisionResults, setProvisionResults] = useState<any[]>([]);
   const [isSearchingProvisions, setIsSearchingProvisions] = useState<boolean>(false);
@@ -393,12 +395,41 @@ function CatalogContent() {
     if (sortBy === 'terlama') return [...result].sort((a, b) => a.item.year - b.item.year || Number(a.item.number) - Number(b.item.number)).map(({ item }) => item);
     if (sortBy === 'pasal_terbanyak') return [...result].sort((a, b) => (b.item.totalArticles || 0) - (a.item.totalArticles || 0)).map(({ item }) => item);
     
-    const sorted = [...result].sort((a, b) => b.item.year - a.item.year || Number(b.item.number) - Number(a.item.number)).map(({ item }) => item);
-    if (!q && selectedType === 'SEMUA' && selectedStatus === 'SEMUA' && selectedField === 'SEMUA' && selectedEra === 'SEMUA' && !customYearMin && !customYearMax) {
-      return sorted.slice(0, 20);
-    }
-    return sorted;
+    return [...result].sort((a, b) => b.item.year - a.item.year || Number(b.item.number) - Number(a.item.number)).map(({ item }) => item);
   }, [laws, query, matchedAlias, searchMode, provisionsBySlug, selectedType, selectedStatus, selectedFormat, selectedConsolidation, selectedField, selectedEra, customYearMin, customYearMax, sortBy]);
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [query, selectedType, selectedStatus, selectedFormat, selectedConsolidation, selectedField, selectedEra, customYearMin, customYearMax, sortBy]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredAndSortedLaws.length / ITEMS_PER_PAGE));
+
+  const paginatedLaws = useMemo(() => {
+    const start = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredAndSortedLaws.slice(start, start + ITEMS_PER_PAGE);
+  }, [filteredAndSortedLaws, currentPage]);
+
+  const paginationNumbers = useMemo(() => {
+    const maxButtons = 6;
+    if (totalPages <= maxButtons) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+    let start = Math.max(1, currentPage - 2);
+    let end = start + maxButtons - 1;
+    if (end > totalPages) {
+      end = totalPages;
+      start = Math.max(1, end - maxButtons + 1);
+    }
+    return Array.from({ length: end - start + 1 }, (_, i) => start + i);
+  }, [totalPages, currentPage]);
+
+  const handlePageChange = (page: number) => {
+    const next = Math.min(Math.max(1, page), totalPages);
+    setCurrentPage(next);
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
 
   const resetAllFilters = () => {
     setQuery('');
@@ -1022,7 +1053,7 @@ function CatalogContent() {
             )}
 
             {/* List */}
-            {!isLoading && filteredAndSortedLaws.map((law) => {
+            {!isLoading && paginatedLaws.map((law) => {
               const identity = getLegalIdentity(law);
               const fieldName = inferLegalField(law);
               const isAmended = law.amendedBy && law.amendedBy.length > 0;
@@ -1232,6 +1263,54 @@ function CatalogContent() {
                 </article>
               );
             })}
+
+            {/* Pagination (20 data per halaman) */}
+            {!isLoading && totalPages > 1 && (
+              <div className="pt-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <p className="text-xs text-slate-500">
+                  Menampilkan <strong className="text-slate-800">{(currentPage - 1) * ITEMS_PER_PAGE + 1}</strong>–
+                  <strong className="text-slate-800">{Math.min(currentPage * ITEMS_PER_PAGE, filteredAndSortedLaws.length)}</strong> dari{' '}
+                  <strong className="text-slate-800">{filteredAndSortedLaws.length}</strong> peraturan
+                </p>
+                <div className="flex items-center gap-1.5">
+                  <button
+                    type="button"
+                    onClick={() => handlePageChange(currentPage - 1)}
+                    disabled={currentPage === 1}
+                    aria-label="Halaman sebelumnya"
+                    className="w-10 h-10 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center shadow-2xs transition-colors cursor-pointer"
+                  >
+                    <ChevronLeft className="w-4 h-4" />
+                  </button>
+                  {paginationNumbers.map((pageNum) => {
+                    const isActive = pageNum === currentPage;
+                    return (
+                      <button
+                        key={pageNum}
+                        type="button"
+                        onClick={() => handlePageChange(pageNum)}
+                        className={`w-10 h-10 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center justify-center ${
+                          isActive
+                            ? 'bg-gradient-to-br from-[#94191C] to-orange-500 text-white shadow-md scale-105'
+                            : 'border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 shadow-2xs'
+                        }`}
+                      >
+                        {pageNum}
+                      </button>
+                    );
+                  })}
+                  <button
+                    type="button"
+                    onClick={() => handlePageChange(currentPage + 1)}
+                    disabled={currentPage === totalPages}
+                    aria-label="Halaman berikutnya"
+                    className="w-10 h-10 rounded-xl border border-slate-200 bg-white text-slate-600 hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed flex items-center justify-center shadow-2xs transition-colors cursor-pointer"
+                  >
+                    <ChevronRight className="w-4 h-4" />
+                  </button>
+                </div>
+              </div>
+            )}
           </section>
         </div>
       </main>
