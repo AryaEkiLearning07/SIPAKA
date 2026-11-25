@@ -1,35 +1,53 @@
 'use client';
 
-import React, { useState, useEffect, Suspense } from 'react';
+import React, { useEffect, useState, Suspense } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowLeft, ShieldCheck } from 'lucide-react';
-import { API_BASE, PublicUser } from './auth-shared';
+import { API_BASE } from './auth-shared';
 import MasukAuthCard from './MasukAuthCard';
 
-export default function MasukPage() {
-  const [user, setUser] = useState<PublicUser | null>(null);
+function AuthPageShell({ mode }: { mode: 'login' | 'register' }) {
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const rawRedirect = searchParams.get('redirect') || '/';
+  const redirectTarget = rawRedirect.startsWith('/') && !rawRedirect.startsWith('//') ? rawRedirect : '/';
+  const [checkingSession, setCheckingSession] = useState(true);
 
-  // Periksa sesi aktif saat halaman dibuka
   useEffect(() => {
+    let cancelled = false;
     (async () => {
       try {
         const res = await fetch(`${API_BASE}/api/v1/auth/me`, { credentials: 'include' });
         if (res.ok) {
           const json = await res.json();
-          if (json.user) setUser(json.user);
+          if (json.user) {
+            router.replace(redirectTarget);
+            return;
+          }
         }
       } catch {
         // Tamu / belum login
+      } finally {
+        if (!cancelled) setCheckingSession(false);
       }
     })();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [router, redirectTarget]);
 
-  const logout = () => setUser(null);
+  if (checkingSession) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-slate-50 text-xs text-slate-500">
+        Memeriksa sesi...
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 font-sans text-slate-800">
-      {/* ── Top Notice Bar (Palet Fakultas Hukum #861619 & Pill #6A2225) ── */}
       <div className="bg-[#861619] text-white text-xs py-1.5 px-4 sm:px-6 border-b border-[#6A2225] select-none">
         <div className="max-w-5xl mx-auto flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -47,7 +65,6 @@ export default function MasukPage() {
         </div>
       </div>
 
-      {/* ── Header Brand Area (Rich Crimson #94191C) ─────────────── */}
       <div className="bg-[#94191C] pt-6 pb-24 sm:pb-28 border-b border-[#861619] text-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
@@ -82,17 +99,21 @@ export default function MasukPage() {
         </div>
       </div>
 
-      {/* ── Main Form Area (Floating Elegant Card -mt-16) ─────────── */}
-      <Suspense fallback={<div className="flex-1" />}>
-        <MasukAuthCard user={user} onAuthSuccess={setUser} onLogout={logout} />
-      </Suspense>
+      <MasukAuthCard mode={mode} />
 
-      {/* ── Footer Bernuansa Mahogani Gelap ───────────────────────── */}
       <footer className="border-t border-[#3A0F08] bg-[#1E0507] text-white py-6">
         <div className="max-w-5xl mx-auto px-4 text-center text-xs text-white/60">
           SIPAKA · Sistem Informasi Pelacakan Amandemen, Kodifikasi, dan Advokasi Hukum
         </div>
       </footer>
     </div>
+  );
+}
+
+export default function MasukPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-slate-50" />}>
+      <AuthPageShell mode="login" />
+    </Suspense>
   );
 }

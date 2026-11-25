@@ -105,6 +105,8 @@ export default function GlobalHeader() {
     pathname.startsWith('/uu/') ||
     pathname === '/masuk' ||
     pathname.startsWith('/masuk/') ||
+    pathname === '/daftar' ||
+    pathname.startsWith('/daftar/') ||
     pathname === '/admin' ||
     pathname.startsWith('/admin/')
   ) {

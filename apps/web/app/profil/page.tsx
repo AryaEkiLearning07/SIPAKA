@@ -16,6 +16,7 @@ import {
   Bookmark,
   Scale,
   ExternalLink,
+  LogOut,
 } from 'lucide-react';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || '';
@@ -183,13 +184,25 @@ export default function ProfilPage() {
               </div>
             </div>
 
-            <div className="shrink-0">
+            <div className="shrink-0 flex items-center gap-2">
               <button
                 onClick={() => setIsEditing(!isEditing)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/20 transition-colors"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold border border-white/20 transition-colors cursor-pointer"
               >
                 <Edit3 className="w-3.5 h-3.5" />
                 <span>{isEditing ? 'Batal Ubah' : 'Ubah Profil'}</span>
+              </button>
+              <button
+                onClick={async () => {
+                  try {
+                    await fetch(`${API_BASE}/api/v1/auth/logout`, { method: 'POST', credentials: 'include' });
+                  } catch { /* ignore */ }
+                  window.location.href = '/';
+                }}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-black/25 hover:bg-black/40 text-white text-xs font-semibold border border-white/20 transition-colors cursor-pointer"
+              >
+                <LogOut className="w-3.5 h-3.5" />
+                <span>Keluar</span>
               </button>
             </div>
           </div>
