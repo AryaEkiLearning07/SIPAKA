@@ -256,12 +256,10 @@ export default function ForumPage() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
-              Tanya Jawab &amp; Diskusi Kasus Yuridis
+              Forum Diskusi
             </h1>
             <p className="text-white/80 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
-              Komunitas tanya jawab hukum ala Stack Overflow. Ajukan pertanyaan fakta perkara,
-              rujuk undang-undang dengan format <code className="bg-white/20 px-1 py-0.5 rounded font-mono text-amber-200">[[Nama UU]]</code>,
-              dan raih verifikasi kurator dosen untuk argumen terbaik.
+              Tempat berdiskusi, berbagi pendapat, dan bertukar informasi seputar kasus hukum.
             </p>
           </div>
 
@@ -299,7 +297,7 @@ export default function ForumPage() {
             <div className="flex items-center gap-2">
               <Filter className="w-4 h-4 text-[#94191C]" />
               <span className="text-xs font-bold text-slate-800 uppercase tracking-wider font-mono">
-                Filter Kategori (Ceklis):
+                Filter Kategori:
               </span>
               {selectedFilterCats.length > 0 && (
                 <span className="text-[11px] font-bold text-[#94191C] bg-red-50 border border-red-200 px-2 py-0.5 rounded-full">
@@ -578,34 +576,6 @@ export default function ForumPage() {
               </div>
             </div>
 
-            {/* Kartu Peringkat Reputasi */}
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
-              <div className="flex items-center gap-2 pb-3 border-b border-slate-100 mb-3">
-                <Award className="w-4 h-4 text-amber-600" />
-                <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 font-mono">
-                  Sistem Poin Reputasi
-                </h4>
-              </div>
-              <div className="space-y-2 text-xs text-slate-600">
-                <div className="flex items-center justify-between py-1 border-b border-slate-50">
-                  <span>Buat Diskusi Kasus (Wajib Login)</span>
-                  <strong className="text-emerald-600 font-mono font-bold">+5 Pts</strong>
-                </div>
-                <div className="flex items-center justify-between py-1 border-b border-slate-50">
-                  <span>Kirim Argumen Yuridis</span>
-                  <strong className="text-emerald-600 font-mono font-bold">+2 Pts</strong>
-                </div>
-                <div className="flex items-center justify-between py-1 border-b border-slate-50">
-                  <span>Mendapat Upvote Pengguna</span>
-                  <strong className="text-emerald-600 font-mono font-bold">+5 Pts</strong>
-                </div>
-                <div className="flex items-center justify-between py-1">
-                  <span>Verifikasi Argumen oleh Dosen</span>
-                  <strong className="text-amber-600 font-mono font-bold">+15 Pts</strong>
-                </div>
-              </div>
-            </div>
-
             {/* Kartu Akses Kilat */}
             <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
               <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900 font-mono mb-2">
@@ -617,7 +587,7 @@ export default function ForumPage() {
                   className="p-3 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 flex flex-col items-center justify-center text-center font-bold text-slate-800 transition-colors"
                 >
                   <BookOpen className="w-4 h-4 text-[#94191C] mb-1" />
-                  <span>Graf Obsidian</span>
+                  <span>Peta Hukum</span>
                 </Link>
                 <Link
                   href="/katalog"
@@ -644,7 +614,7 @@ export default function ForumPage() {
               Akses Masuk Diperlukan
             </h3>
             <p className="text-xs text-slate-600 text-center mt-2 leading-relaxed">
-              Untuk menambahkan diskusi kasus hukum baru dan mengumpulkan reputasi akademik,
+              Untuk menambahkan diskusi kasus hukum baru,
               Anda harus masuk (login) terlebih dahulu menggunakan akun sivitas akademika SIPAKA.
             </p>
 
@@ -652,10 +622,6 @@ export default function ForumPage() {
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>Terhubung dengan identitas resmi (Mahasiswa / Dosen / Kurator)</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Mendapatkan +5 Poin Reputasi Akun setiap membuka diskusi</span>
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
@@ -693,7 +659,6 @@ export default function ForumPage() {
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-slate-900">Mulai Diskusi Kasus Baru</h3>
-                  <span className="text-[11px] text-emerald-600 font-semibold">+5 Poin Reputasi Akun</span>
                 </div>
               </div>
               <button
@@ -746,7 +711,7 @@ export default function ForumPage() {
               <div>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="text-xs font-bold text-slate-700">
-                    Kategori Hukum <span className="text-red-500">*</span> (Ceklis satu atau lebih yang relevan)
+                    Kategori Hukum <span className="text-red-500">*</span>
                   </label>
                   <span className="text-[11px] font-mono text-[#94191C] font-semibold">
                     {formData.categories.length} terpilih
@@ -856,7 +821,7 @@ export default function ForumPage() {
                   disabled={submitting}
                   className="px-5 py-2 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm disabled:opacity-50 cursor-pointer"
                 >
-                  {submitting ? 'Menerbitkan...' : 'Terbitkan Diskusi (+5 Reputasi)'}
+                  {submitting ? 'Menerbitkan...' : 'Terbitkan Diskusi'}
                 </button>
               </div>
             </form>

@@ -584,7 +584,7 @@ export default function ThreadDetailPage() {
                               className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg text-xs font-bold transition-all shadow-2xs cursor-pointer hover:scale-102"
                             >
                               <ShieldCheck className="w-3.5 h-3.5" />
-                              <span>Verifikasi Argumen (+15 Reputasi)</span>
+                              <span>Verifikasi Argumen</span>
                             </button>
                           )}
                         </div>
@@ -622,9 +622,6 @@ export default function ThreadDetailPage() {
                 <h4 className="text-base font-bold font-serif text-slate-900">
                   Tuliskan Argumentasi Yuridis Anda
                 </h4>
-                <span className="font-mono text-[11px] text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 font-bold">
-                  +2 Poin Reputasi
-                </span>
               </div>
               <p className="text-xs text-slate-500 mb-4">
                 Sampaikan analisis berbasis norma perundang-undangan, asas hukum, atau putusan pengadilan.
@@ -639,7 +636,7 @@ export default function ThreadDetailPage() {
                   </div>
                   <h5 className="text-sm font-bold text-slate-900">Masuk untuk Menyampaikan Argumen</h5>
                   <p className="text-xs text-slate-600 mt-1 max-w-md mx-auto leading-relaxed">
-                    Untuk menjaga integritas diskursus hukum dan mendapatkan akumulasi +2 poin reputasi akademik,
+                    Untuk menjaga integritas diskursus hukum,
                     Anda harus masuk menggunakan akun sivitas terlebih dahulu.
                   </p>
                   <div className="mt-4">
@@ -710,7 +707,7 @@ export default function ThreadDetailPage() {
                         disabled={submitting || !newComment.trim()}
                         className="px-6 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-sm disabled:opacity-50 cursor-pointer"
                       >
-                        {submitting ? 'Mengirim...' : 'Kirim Argumentasi (+2 Reputasi)'}
+                        {submitting ? 'Mengirim...' : 'Kirim Argumentasi'}
                       </button>
                     </div>
                   </form>
@@ -823,8 +820,7 @@ export default function ThreadDetailPage() {
               <h3 className="text-base font-bold text-slate-900">Verifikasi Argumen Hukum</h3>
             </div>
             <p className="text-xs text-slate-600 mb-4 leading-relaxed">
-              Sebagai Dosen/Kurator, Anda memvalidasi bahwa argumen ini sahih secara metodologi hukum. Penulis akan
-              menerima <strong>+15 Poin Reputasi</strong>.
+              Sebagai Dosen/Kurator, Anda memvalidasi bahwa argumen ini sahih secara metodologi hukum.
             </p>
 
             <label className="block text-xs font-bold text-slate-700 mb-1">

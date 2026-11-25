@@ -70,20 +70,28 @@ export default function GlobalHeader() {
   }, []);
 
   useEffect(() => {
+    let cancelled = false;
     (async () => {
       try {
         const res = await fetch(`${API_BASE}/api/v1/auth/me`, { credentials: 'include' });
         if (res.ok) {
           const json = await res.json();
-          if (json.user) {
-            setCurrentUser(json.user);
+          if (!cancelled) {
+            setCurrentUser(json.user || null);
           }
+        } else if (!cancelled) {
+          setCurrentUser(null);
         }
       } catch {
-        // Tamu / belum login
+        if (!cancelled) {
+          setCurrentUser(null);
+        }
       }
     })();
-  }, []);
+    return () => {
+      cancelled = true;
+    };
+  }, [pathname]);
 
   const isActive = (item: NavItem) => {
     if (item.exact) {

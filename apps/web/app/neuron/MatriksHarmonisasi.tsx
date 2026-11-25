@@ -67,16 +67,8 @@ export default function MatriksHarmonisasi() {
       <div className="bg-white rounded-2xl border border-slate-200/80 p-5 shadow-xs">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
           <div>
-            <div className="flex items-center gap-2 mb-1">
-              <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
-                Stufenbau Ripple Effect Engine
-              </span>
-              <span className="text-[11px] font-bold px-2 py-0.5 rounded-full bg-red-50 text-[#94191C] border border-red-200">
-                Regulatory Impact Matrix
-              </span>
-            </div>
             <h2 className="font-sans font-bold text-lg text-slate-900">
-              Matriks Analisis Dampak Regulasi &amp; Delegasi Turunan
+              Matriks Analisis
             </h2>
             <p className="text-xs text-slate-500 mt-0.5">
               Pilih undang-undang pokok untuk mengaudit ketidaksinkronan norma vertikal (PP &amp; Permen) serta kekosongan aturan pelaksana.

@@ -279,7 +279,7 @@ export function LegalWikiChip({ label }: { label: string }) {
                 className="inline-flex items-center gap-1 font-mono text-[10px] font-bold text-slate-600 hover:text-[#94191C] transition-colors"
               >
                 <GitBranch className="w-3 h-3 text-[#94191C]" />
-                <span>Graf Obsidian</span>
+                <span>Peta Hukum</span>
               </Link>
             ) : (
               <span className="text-[10px] text-slate-400">SIPAKA Database</span>

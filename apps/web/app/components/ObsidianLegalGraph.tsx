@@ -604,21 +604,8 @@ export default function ObsidianLegalGraph({
           isDarkTheme ? 'bg-[#0E1424]/90 border-slate-800' : 'bg-white/90 border-slate-200'
         }`}
       >
-        {/* Left: Family Selector & Kicker */}
+        {/* Left: Family Selector */}
         <div className="flex items-center gap-3">
-          <div className="flex items-center gap-2">
-            <span
-              className={`w-3 h-3 rounded-full animate-ping ${
-                COLOR_CONFIG.KUNING.stroke === '#FBBF24' ? 'bg-amber-400' : 'bg-amber-500'
-              }`}
-            />
-            <span className="font-mono text-xs font-black tracking-wider uppercase text-amber-400">
-              Obsidian Legal Graph
-            </span>
-          </div>
-
-          <div className="h-4 w-[1px] bg-slate-700/60 hidden sm:block" />
-
           {/* Preset Selector */}
           <div className="flex items-center gap-1.5 bg-black/30 p-1 rounded-xl border border-white/10 text-xs">
             <span className="text-[11px] font-semibold text-slate-400 px-2">Keluarga UU:</span>
@@ -897,18 +884,6 @@ export default function ObsidianLegalGraph({
                     width: isCenter ? '240px' : '210px',
                   }}
                 >
-                  {/* Header Simpul: Badge Status & Tahun */}
-                  <div className="flex items-center justify-between gap-1 mb-1.5">
-                    <span
-                      className={`text-[9px] font-mono font-black uppercase px-2 py-0.5 rounded-md border ${cfg.badge}`}
-                    >
-                      {cfg.name.split('(')[0].trim()}
-                    </span>
-                    <span className="font-mono text-[10px] font-bold text-slate-400">
-                      Th. {node.year}
-                    </span>
-                  </div>
-
                   {/* Judul Simpul */}
                   <h4 className="font-sans font-black text-xs leading-snug line-clamp-2">
                     {node.label}

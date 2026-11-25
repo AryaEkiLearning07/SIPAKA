@@ -219,11 +219,10 @@ export default function RepositoriPage() {
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
-              Repositori Studi Kasus Yuridis
+              Repositori
             </h1>
             <p className="text-white/80 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
-              Arsip terstruktur telaah fakta perkara, analisis doktrin perundang-undangan, dan memorandum hukum yang
-              dihasilkan oleh mahasiswa, dosen, serta asisten riset AI.
+              Kumpulan dokumen dan bahan referensi yang berkaitan dengan berbagai kasus hukum.
             </p>
           </div>
 
@@ -260,7 +259,7 @@ export default function RepositoriPage() {
             <div className="flex items-center gap-2">
               <Filter className="w-4 h-4 text-[#94191C]" />
               <span className="text-xs font-bold text-slate-800 uppercase tracking-wider font-mono">
-                Filter Kategori Riset (Ceklis):
+                Filter Kategori Riset:
               </span>
               {selectedFilterCats.length > 0 && (
                 <span className="text-[11px] font-bold text-[#94191C] bg-red-50 border border-red-200 px-2 py-0.5 rounded-full">
@@ -456,10 +455,6 @@ export default function RepositoriPage() {
               </div>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-                <span>Mendapatkan +5 Poin Reputasi Akun setiap karya tersimpan</span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                 <span>Arsip riset dapat diatur privat maupun publik untuk sivitas</span>
               </div>
             </div>
@@ -550,7 +545,6 @@ export default function RepositoriPage() {
                 </div>
                 <div>
                   <h3 className="text-base font-bold text-slate-900">Tambah Entri Repositori Hukum</h3>
-                  <span className="text-[11px] text-emerald-600 font-semibold">+5 Poin Reputasi Akun</span>
                 </div>
               </div>
               <button
@@ -603,7 +597,7 @@ export default function RepositoriPage() {
               <div>
                 <div className="flex items-center justify-between mb-1.5">
                   <label className="text-xs font-bold text-slate-700">
-                    Kategori Riset <span className="text-red-500">*</span> (Ceklis satu atau lebih yang relevan)
+                    Kategori Riset <span className="text-red-500">*</span>
                   </label>
                   <span className="text-[11px] font-mono text-[#94191C] font-semibold">
                     {formData.categories.length} terpilih
@@ -706,7 +700,7 @@ export default function RepositoriPage() {
                   disabled={submitting}
                   className="px-5 py-2 bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold rounded-xl shadow-sm cursor-pointer"
                 >
-                  {submitting ? 'Menyimpan...' : 'Simpan ke Repositori (+5 Reputasi)'}
+                  {submitting ? 'Menyimpan...' : 'Simpan ke Repositori'}
                 </button>
               </div>
             </form>

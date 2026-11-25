@@ -79,17 +79,9 @@ function NeuronContent() {
               <ArrowLeft className="w-4 h-4" />
             </Link>
             <div>
-              <div className="flex items-center gap-2">
-                <span className="font-sans font-bold text-base text-slate-900 tracking-tight">
-                  Peta Silsilah Regulasi &amp; Dampak Yuridis
-                </span>
-                <span className="font-mono text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">
-                  Visual Tree Live
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 mt-0.5">
-                Pemetaan visual hierarki norma berbasis Teori <em>Stufenbau</em> (Hans Kelsen) &amp; UU No. 12/2011
-              </p>
+              <span className="font-sans font-bold text-base text-slate-900 tracking-tight">
+                Analisis Peraturan Hukum
+              </span>
             </div>
           </div>
 
@@ -102,7 +94,7 @@ function NeuronContent() {
                 }`}
               >
                 <Sparkles className="w-3.5 h-3.5" />
-                Graf Obsidian (Simpul UU)
+                Peta Hukum
               </button>
               <button
                 onClick={() => setActiveTab('TREE')}
@@ -123,13 +115,6 @@ function NeuronContent() {
                 Matriks Harmonisasi
               </button>
             </div>
-            <Link
-              href="/admin?tab=PIPELINE"
-              className="px-3.5 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 font-semibold text-xs transition-colors flex items-center gap-1.5 shadow-2xs"
-            >
-              <Cpu className="w-3.5 h-3.5 text-[#94191C]" />
-              Pabrik Pipeline
-            </Link>
           </div>
         </div>
       </header>
@@ -138,16 +123,7 @@ function NeuronContent() {
       <main className="flex-1 max-w-7xl mx-auto w-full p-6 space-y-6">
         {/* Dynamic Contextual Guide Banner */}
         {activeTab === 'OBSIDIAN' ? (
-          <div className="flex flex-wrap items-center justify-between gap-3 px-1 py-0.5">
-            <div className="flex items-center gap-2">
-              <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold uppercase tracking-wider text-amber-800 bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-lg">
-                Jejaring Silsilah 4 Warna
-              </span>
-              <span className="text-xs text-slate-500 font-medium">
-                Pohon relasi undang-undang interaktif. Geser kanvas atau klik simpul untuk inspeksi materi muatan.
-              </span>
-            </div>
-
+          <div className="flex flex-wrap items-center justify-end gap-3 px-1 py-0.5">
             <div className="flex items-center gap-2 text-xs">
               <span className="text-slate-400 font-medium">Pilih Regulasi:</span>
               <select
@@ -198,27 +174,7 @@ function NeuronContent() {
               </div>
             </div>
           </div>
-        ) : (
-          <div className="bg-gradient-to-r from-indigo-50/80 via-white to-slate-50 border border-indigo-100/80 rounded-2xl p-5 shadow-xs">
-            <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
-              <div className="space-y-1.5 max-w-3xl">
-                <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center gap-1 text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-700 bg-indigo-100/70 px-2 py-0.5 rounded">
-                    Audit Harmonisasi Regulasi
-                  </span>
-                  <span className="text-xs text-slate-500 font-medium">Sinkronisasi Vertikal &amp; Horizontal</span>
-                </div>
-                <h2 className="text-base font-bold text-slate-900">
-                  Deteksi Benturan Aturan (Disharmoni Norma)
-                </h2>
-                <p className="text-xs text-slate-600 leading-relaxed">
-                  Mengaudit pasal-pasal rawan pasca-amandemen agar praktisi hukum dan pembentuk kebijakan terhindar dari
-                  penerapan peraturan turunan yang telah kedaluwarsa atau bertentangan dengan norma induk yang baru.
-                </p>
-              </div>
-            </div>
-          </div>
-        )}
+        ) : null}
 
         {isLoading ? (
           <div className="flex items-center justify-center h-64 text-slate-400 gap-2">

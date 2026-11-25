@@ -537,7 +537,7 @@ function CatalogContent() {
                 className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-300/40 text-amber-200 hover:text-amber-100 font-bold text-xs transition-all shadow-xs"
               >
                 <GitBranch className="w-3.5 h-3.5 text-amber-300" />
-                <span>Buka Graf Obsidian (Peta Relasi)</span>
+                <span>Buka Peta Hukum</span>
               </Link>
             </div>
 
