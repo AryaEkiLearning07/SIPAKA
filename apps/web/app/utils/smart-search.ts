@@ -222,7 +222,6 @@ export function calculateRelevanceScore(
   const q = rawQuery.trim().toLowerCase();
   if (!q) return 1;
 
-  let score = 0;
   const titleLower = law.title.toLowerCase();
   const shortLower = (law.shortTitle || '').toLowerCase();
   const slugLower = (law.slug || '').toLowerCase();
@@ -230,21 +229,43 @@ export function calculateRelevanceScore(
   const yrStr = String(law.year || '');
   const descLower = (law.description || '').toLowerCase();
 
+  // 0. Deteksi pencarian terstruktur Nomor & Tahun (misal: "UU 1 2024", "PP 71/2019", "1 2024")
+  const numYearMatch = q.match(/^(?:(?:uu|pp|perpres|perppu|permen)\s+)?(?:(?:no\.?|nomor)\s*)?(\d{1,4})\s*(?:tahun|thn|\/|-|\s)\s*(\d{4})$/i);
+  if (numYearMatch) {
+    const [, targetNum, targetYear] = numYearMatch;
+    if (numStr === targetNum && yrStr === targetYear) {
+      return 200;
+    }
+    return 0;
+  }
+
+  let score = 0;
+
+  // Helper kecocokan kata utuh untuk singkatan pendek (<= 4 huruf) agar "ite" tidak cocok "arsitek"/"militer"
+  const containsTerm = (haystack: string, term: string): boolean => {
+    if (!haystack || !term) return false;
+    if (term.length <= 4 && /^[a-z0-9]+$/i.test(term)) {
+      const escaped = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return new RegExp(`\\b${escaped}\\b`, 'i').test(haystack);
+    }
+    return haystack.includes(term);
+  };
+
   // 1. Jika cocok dengan alias hukum yang dimaksud
   if (matchedAlias) {
     if (matchedAlias.canonicalSlug && (slugLower === matchedAlias.canonicalSlug || slugLower.includes(matchedAlias.canonicalSlug))) {
       score += 100;
     }
     for (const kw of matchedAlias.searchKeywords) {
-      if (titleLower.includes(kw)) score += 30;
-      if (shortLower.includes(kw)) score += 40;
+      if (containsTerm(titleLower, kw)) score += 30;
+      if (containsTerm(shortLower, kw)) score += 40;
     }
   }
 
-  // 2. Exact match substring
-  if (titleLower.includes(q)) score += 50;
-  if (shortLower.includes(q)) score += 60;
-  if (slugLower.includes(q)) score += 40;
+  // 2. Exact match (pakai word boundary untuk singkatan pendek)
+  if (containsTerm(titleLower, q)) score += 50;
+  if (containsTerm(shortLower, q)) score += 60;
+  if (containsTerm(slugLower, q)) score += 40;
 
   // 3. Multi-token match (semua kata ada, meski urutan acak)
   const tokens = q.split(/\s+/).filter((t) => t.length > 0 && !['uu', 'undang', 'undang-undang', 'nomor', 'no', 'tahun', 'tentang'].includes(t));
@@ -252,17 +273,16 @@ export function calculateRelevanceScore(
     let tokensMatched = 0;
     for (const token of tokens) {
       if (
-        titleLower.includes(token) ||
-        shortLower.includes(token) ||
+        containsTerm(titleLower, token) ||
+        containsTerm(shortLower, token) ||
         numStr === token ||
         yrStr === token ||
-        slugLower.includes(token) ||
-        descLower.includes(token)
+        containsTerm(slugLower, token) ||
+        containsTerm(descLower, token)
       ) {
         tokensMatched++;
         score += 15;
-      } else {
-        // Cek fuzzy per kata
+      } else if (token.length >= 4) {
         const wordsInTitle = titleLower.split(/[\s,.-]+/);
         if (wordsInTitle.some((w) => isFuzzyMatch(token, w))) {
           tokensMatched++;
@@ -270,12 +290,13 @@ export function calculateRelevanceScore(
         }
       }
     }
-    // Jika semua token substansial cocok
+    if (tokens.length > 1 && tokensMatched < tokens.length && score < 50) {
+      return 0;
+    }
     if (tokensMatched === tokens.length) {
       score += 35;
     }
   } else {
-    // Pengguna hanya mengetik kata umum seperti "uu 1 2023"
     const numberMatches = q.match(/\b\d+\b/g);
     if (numberMatches) {
       for (const n of numberMatches) {

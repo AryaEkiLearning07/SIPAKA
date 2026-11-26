@@ -94,7 +94,7 @@ function inferLegalField(law: LawItem): string {
   if (law.field) return law.field;
   const str = `${law.title} ${law.slug} ${law.shortTitle || ''}`.toLowerCase();
   if (str.includes('pidana') || str.includes('kuhp')) return 'Hukum Pidana & Kodifikasi';
-  if (str.includes('elektronik') || str.includes('ite') || str.includes('data pribadi') || str.includes('siber')) return 'Teknologi Informasi & Siber';
+  if (str.includes('elektronik') || /\bite\b/i.test(str) || str.includes('data pribadi') || str.includes('siber')) return 'Teknologi Informasi & Siber';
   if (str.includes('perseroan') || str.includes('bisnis') || str.includes('perdagangan') || str.includes('konsumen')) return 'Hukum Bisnis & Korporasi';
   if (str.includes('cipta kerja') || str.includes('tenaga kerja') || str.includes('buruh')) return 'Ketenagakerjaan & Investasi';
   if (str.includes('korupsi') || str.includes('kpk') || str.includes('tipikor')) return 'Pemberantasan Tindak Pidana Korupsi';
@@ -315,7 +315,7 @@ function CatalogContent() {
   const countByEra = useMemo(() => {
     let lima = 0, reformasi = 0, orba = 0, orla = 0;
     for (const l of laws) {
-      if (l.year >= 2021) lima++;
+      if (l.year >= 2022) lima++;
       if (l.year >= 1998) reformasi++;
       if (l.year >= 1966 && l.year < 1998) orba++;
       if (l.year >= 1945 && l.year < 1966) orla++;
@@ -376,7 +376,7 @@ function CatalogContent() {
 
       // 7. Era & Year Range
       let matchEra = true;
-      if (selectedEra === '5_TAHUN') matchEra = item.year >= 2021;
+      if (selectedEra === '5_TAHUN') matchEra = item.year >= 2022;
       else if (selectedEra === 'REFORMASI') matchEra = item.year >= 1998;
       else if (selectedEra === 'ORDE_BARU') matchEra = item.year >= 1966 && item.year < 1998;
       else if (selectedEra === 'ORDE_LAMA') matchEra = item.year >= 1945 && item.year < 1966;
@@ -886,8 +886,8 @@ function CatalogContent() {
                   <div className="space-y-1">
                     {[
                       { value: 'SEMUA', label: 'Semua Tahun', count: countByEra.SEMUA },
-                      { value: '5_TAHUN', label: '5 Tahun Terakhir (2021–2026)', count: countByEra['5_TAHUN'] },
-                      { value: 'REFORMASI', label: 'Era Reformasi (1998–skrg)', count: countByEra.REFORMASI },
+                      { value: '5_TAHUN', label: '5 Tahun Terakhir (2022–2026)', count: countByEra['5_TAHUN'] },
+                      { value: 'REFORMASI', label: 'Era Reformasi (1998–Sekarang)', count: countByEra.REFORMASI },
                       { value: 'ORDE_BARU', label: 'Era Orde Baru (1966–1998)', count: countByEra.ORDE_BARU },
                       { value: 'ORDE_LAMA', label: 'Era Kemerdekaan (1945–1966)', count: countByEra.ORDE_LAMA },
                     ].map((opt) => (
