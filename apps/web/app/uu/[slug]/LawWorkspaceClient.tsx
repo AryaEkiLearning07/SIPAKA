@@ -58,6 +58,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
   const [showSplitDiffModal, setShowSplitDiffModal] = useState<boolean>(false);
   const [notedPaths, setNotedPaths] = useState<Set<string>>(new Set());
   const [bookmarkedPaths, setBookmarkedPaths] = useState<Set<string>>(new Set());
+  const [amenderOps, setAmenderOps] = useState<OpsRow[]>([]);
 
   const inspector = useInspector(slug, selectedTimeline, meta?.availableTimelines ?? [], setActiveNodePath, operations);
 
@@ -249,6 +250,25 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
     return amenderRel?.target ?? relations.outgoing[0]?.target ?? null;
   }, [relations]);
 
+  // Operasi perubahan yang dilakukan oleh UU pengubah ini terhadap UU Pokok
+  useEffect(() => {
+    if (!parentTarget?.slug) return;
+    let cancelled = false;
+    (async () => {
+      try {
+        const res = await fetch(`${API_BASE}/api/v1/instruments/${parentTarget.slug}/operations`);
+        if (!res.ok) return;
+        const json = await res.json();
+        const allOps: OpsRow[] = Array.isArray(json?.operations) ? json.operations : [];
+        const matched = allOps.filter(
+          (o) => o.amenderSlug === slug || (meta?.year && o.amenderYear === meta.year)
+        );
+        if (!cancelled) setAmenderOps(matched);
+      } catch { /* abaikan */ }
+    })();
+    return () => { cancelled = true; };
+  }, [parentTarget?.slug, slug, meta?.year]);
+
   // ---------- Guard: error / loading ----------
   if (apiError && !meta && !currentDoc) {
     return (
@@ -348,18 +368,68 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                           </Link>
                         </div>
 
-                        <div className="p-4 bg-white/80 rounded-xl border border-slate-200/80 space-y-2 text-xs">
-                          <span className="font-mono text-[10px] font-bold uppercase text-slate-500 tracking-wider block">
-                            Struktur Ketentuan Peralihan &amp; Penutup:
-                          </span>
-                          <div className="space-y-1.5 text-slate-700 leading-relaxed">
-                            <p>
-                              <strong className="text-slate-900">Pasal I:</strong> Beberapa ketentuan dalam Undang-Undang {parentTarget?.type ?? 'Pokok'} diubah, disisipkan norma baru, dan/atau dihapus sebagaimana tercantum dalam naskah perubahan.
-                            </p>
-                            <p>
-                              <strong className="text-slate-900">Pasal II:</strong> Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
-                            </p>
+                        <div className="p-4 bg-white/90 rounded-xl border border-slate-200/80 space-y-3 text-xs">
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-mono text-[10px] font-bold uppercase text-slate-500 tracking-wider">
+                              Pasal &amp; Bunyi Perubahan yang Diterapkan ({amenderOps.length})
+                            </span>
                           </div>
+
+                          {amenderOps.length > 0 ? (
+                            <div className="space-y-2.5">
+                              {amenderOps.map((op) => {
+                                const isRepeal = op.operationType === 'REPEAL_PROVISION';
+                                const isAdd = op.operationType === 'ADD_PROVISION';
+                                return (
+                                  <div
+                                    key={op.id}
+                                    className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-1.5"
+                                  >
+                                    <div className="flex items-center justify-between gap-2 flex-wrap">
+                                      <div className="flex items-center gap-2">
+                                        <span
+                                          className={`text-[10px] font-mono font-bold px-2 py-0.5 rounded border ${
+                                            isRepeal
+                                              ? 'bg-rose-50 text-rose-800 border-rose-200'
+                                              : isAdd
+                                              ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+                                              : 'bg-amber-50 text-amber-900 border-amber-200'
+                                          }`}
+                                        >
+                                          {isRepeal ? 'Dihapus' : isAdd ? 'Disisipkan' : 'Direvisi'}
+                                        </span>
+                                        <strong className="text-slate-900">{op.targetLabel}</strong>
+                                      </div>
+                                      <Link
+                                        href={`/uu/${parentTarget.slug}?focus=${encodeURIComponent(op.targetCanonicalPath)}`}
+                                        className="font-mono text-[11px] font-bold text-[#94191C] hover:underline inline-flex items-center gap-1"
+                                      >
+                                        <span>Lihat Pasal</span>
+                                        <ArrowRight className="w-3 h-3" />
+                                      </Link>
+                                    </div>
+                                    {op.sourceReference && (
+                                      <p className="text-[11px] font-mono text-slate-500">{op.sourceReference}</p>
+                                    )}
+                                    {op.newContent && (
+                                      <p className="text-slate-800 leading-relaxed bg-white p-2.5 rounded-lg border border-slate-200/70">
+                                        {op.newContent}
+                                      </p>
+                                    )}
+                                    {op.previousContent && (
+                                      <p className="text-slate-500 text-[11px] leading-relaxed line-through">
+                                        Sebelumnya: {op.previousContent}
+                                      </p>
+                                    )}
+                                  </div>
+                                );
+                              })}
+                            </div>
+                          ) : (
+                            <p className="text-slate-600 leading-relaxed">
+                              Peraturan ini mengubah ketentuan pada {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year}. Klik tombol <strong>Buka Naskah Konsolidasi</strong> di atas untuk melihat pasal yang telah dikodifikasikan.
+                            </p>
+                          )}
                         </div>
                       </div>
                     ) : (
