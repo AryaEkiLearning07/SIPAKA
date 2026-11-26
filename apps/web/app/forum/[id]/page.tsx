@@ -399,25 +399,7 @@ export default function ThreadDetailPage() {
 
               {/* Isi Konten Pertanyaan */}
               <div className="flex-1 min-w-0">
-                {/* Rujukan Pasal Terkait Jika Ada */}
-                {thread.pasalLabel && (
-                  <div className="mb-4 p-3 rounded-xl bg-amber-50/70 border border-amber-200 flex items-center justify-between gap-3 text-xs text-amber-900">
-                    <div className="flex items-center gap-2 min-w-0">
-                      <Scale className="w-4 h-4 text-amber-700 shrink-0" />
-                      <span className="font-serif italic font-semibold truncate">
-                        Fokus Kajian: {thread.pasalLabel}
-                      </span>
-                    </div>
-                    <Link
-                      href={`/katalog?q=${encodeURIComponent(thread.pasalLabel)}`}
-                      className="font-mono text-[11px] font-bold text-[#94191C] hover:underline shrink-0"
-                    >
-                      Konsolidasi &rarr;
-                    </Link>
-                  </div>
-                )}
-
-                {/* Teks Duduk Perkara dengan Parser WikiLink Otomatis [[...]] */}
+                {/* Teks Duduk Perkara dengan Parser Rujukan UU & Pasal Otomatis */}
                 <div className="text-sm sm:text-base text-slate-800 leading-relaxed whitespace-pre-line font-sans">
                   <LegalWikiLinkParser text={thread.content} />
                 </div>

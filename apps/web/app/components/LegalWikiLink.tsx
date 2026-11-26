@@ -59,11 +59,11 @@ const KNOWN_LAWS: Record<string, LawMetadata> = {
     status: 'BERLAKU',
     statusLabel: 'Berlaku Efektif 2026',
     year: 2023,
-    slug: 'kuhp-2023',
+    slug: 'uu-1-2023',
     summary:
       'Kodifikasi hukum pidana materiil nasional modern yang mereformasi sistem pidana WvS Belanda dengan konsep keadilan restoratif dan pidana alternatif.',
-    destinationUrl: '/katalog?q=kuhp',
-    graphUrl: '/neuron',
+    destinationUrl: '/uu/uu-1-2023',
+    graphUrl: '/neuron?id=uu-1-2023',
   },
   kpk: {
     officialTitle: 'UU No. 30 Tahun 2002 jo. UU No. 19 Tahun 2019',
@@ -109,24 +109,35 @@ export function resolveLawMetadata(rawText: string): LawMetadata {
     matchedKey = 'tipikor';
   } else if (lower.includes('ite') || lower.includes('11/2008') || lower.includes('1/2024') || lower.includes('19/2016')) {
     matchedKey = 'ite';
-  } else if (lower.includes('kuhp') || lower.includes('1/2023') || lower.includes('pidana')) {
+  } else if (lower.includes('kuhp') || lower.includes('1/2023') || lower.includes('1 tahun 2023') || lower.includes('pidana')) {
     matchedKey = 'kuhp';
   } else if (lower.includes('kpk') || lower.includes('30/2002') || lower.includes('19/2019')) {
     matchedKey = 'kpk';
   } else if (lower.includes('uud') || lower.includes('konstitusi')) {
     matchedKey = 'uud1945';
-  } else if (lower.includes('cipta kerja') || lower.includes('ciptaker') || lower.includes('6/2023')) {
+  } else if (lower.includes('cipta kerja') || lower.includes('ciptaker') || lower.includes('6/2023') || lower.includes('6 tahun 2023')) {
     matchedKey = 'ciptaker';
   }
 
   // 2. Deteksi apakah merujuk Pasal tertentu
   let articleSnippet: string | undefined = undefined;
-  if (/pasal\s+27\s*(ayat\s*\(?3\)?)?/i.test(clean)) {
+  let focusAnchor = '';
+  if (/pasal\s+613(?:\s*[-–]\s*618)?/i.test(clean)) {
     articleSnippet =
-      'Pasal 27 ayat (3): Melarang distribusi/transmisi muatan penghinaan atau pencemaran nama baik. Dicatat: Diharmonisasi ke Pasal 27A UU 1/2024 (delik aduan absolut, batas ancaman pidana turun).';
+      'Pasal 613–618 UU No. 1 Tahun 2023 (Ketentuan Peralihan): Dalam hal terjadi perubahan peraturan perundang-undangan sesudah perbuatan dilakukan, diberlakukan peraturan yang paling menguntungkan bagi tersangka atau terdakwa (Asas Lex Favor Reo).';
+    focusAnchor = '?focus=uu-1-2023%2Fpasal-613';
+  } else if (/pasal\s+433/i.test(clean)) {
+    articleSnippet =
+      'Pasal 433 UU No. 1 Tahun 2023: Penyerangan kehormatan atau nama baik secara lisan (pencemaran) dipidana penjara paling lama 9 bulan atau denda kategori II; dikecualikan untuk kepentingan umum atau pembelaan diri.';
+    focusAnchor = '?focus=uu-1-2023%2Fpasal-433';
   } else if (/pasal\s+27a/i.test(clean)) {
     articleSnippet =
-      'Pasal 27A: Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik... Pidana penjara maks 2 tahun.';
+      'Pasal 27A UU ITE (UU 1/2024): Setiap Orang yang dengan sengaja menyerang kehormatan atau nama baik orang lain dengan menuduhkan suatu hal melalui sistem elektronik agar diketahui umum. Delik aduan absolut.';
+    focusAnchor = '?focus=uu-11-2008%2Fpasal-27a';
+  } else if (/pasal\s+27\s*(ayat\s*\(?3\)?)?/i.test(clean)) {
+    articleSnippet =
+      'Pasal 27 ayat (3) UU ITE: Melarang distribusi/transmisi muatan penghinaan atau pencemaran nama baik. Dicatat: Diharmonisasi ke Pasal 27A UU 1/2024 (delik aduan absolut, batas ancaman pidana turun).';
+    focusAnchor = '?focus=uu-11-2008%2Fpasal-27%2Fayat-3';
   } else if (/pasal\s+2(\s+ayat\s*\(?1\)?)?/i.test(clean) && lower.includes('tipikor')) {
     articleSnippet =
       'Pasal 2 ayat (1): Setiap orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri/orang lain/korporasi yang dapat merugikan keuangan negara...';
@@ -137,11 +148,12 @@ export function resolveLawMetadata(rawText: string): LawMetadata {
 
   if (matchedKey && KNOWN_LAWS[matchedKey]) {
     const base = KNOWN_LAWS[matchedKey];
+    const baseUrl = base.slug ? `/uu/${base.slug}` : base.destinationUrl;
     return {
       ...base,
       shortTitle: clean.length < 40 ? clean : base.shortTitle,
       articleSnippet: articleSnippet || base.articleSnippet,
-      destinationUrl: base.slug ? `/uu/${base.slug}` : base.destinationUrl,
+      destinationUrl: base.slug && focusAnchor ? `${baseUrl}${focusAnchor}` : baseUrl,
     };
   }
 
@@ -289,7 +301,7 @@ export function LegalWikiChip({ label }: { label: string }) {
               href={data.destinationUrl}
               className="inline-flex items-center gap-1 px-3 py-1 bg-[#94191C] hover:bg-[#861619] text-white rounded-lg font-bold text-[10px] shadow-2xs transition-all hover:scale-102"
             >
-              <span>Naskah Konsolidasi</span>
+              <span>Buka Reader</span>
               <ExternalLink className="w-3 h-3" />
             </Link>
           </div>
@@ -302,21 +314,21 @@ export function LegalWikiChip({ label }: { label: string }) {
   );
 }
 
-// ── Parser Teks Utama: Mengurai teks dengan sintaks `[[Rujukan UU]]` ──
+// ── Parser Teks Utama: Mengurai `[[Rujukan UU]]` dan sitasi UU/Pasal inline ──
 export function LegalWikiLinkParser({ text }: { text: string }) {
   if (!text) return null;
 
-  // Regex mendeteksi `[[nama undang-undang]]`
-  const regex = /\[\[(.*?)\]\]/g;
+  // Regex mendeteksi `[[...]]` ATAU sitasi alami seperti "Pasal 613-618 UU No. 1 Tahun 2023", "Pasal 27A UU ITE", "UU No. 1 Tahun 2023"
+  const regex =
+    /\[\[(.*?)\]\]|((?:Pasal\s+\d+[A-Za-z]?(?:\s*[-–]\s*\d+[A-Za-z]?)?(?:\s+ayat\s*\(\d+\))?\s+)?(?:UU|Undang-Undang|PP|Perpres|Perppu)\s+(?:No\.?|Nomor)\s*\d+\s+Tahun\s+\d{4}|(?:Pasal\s+\d+[A-Za-z]?(?:\s*[-–]\s*\d+[A-Za-z]?)?(?:\s+ayat\s*\(\d+\))?\s+)?UU\s+(?:ITE|Tipikor|PDP|KUHP|Cipta\s+Kerja))/gi;
   const elements: React.ReactNode[] = [];
   let lastIndex = 0;
   let match;
 
   while ((match = regex.exec(text)) !== null) {
     const matchIndex = match.index;
-    const rawLabel = match[1];
+    const rawLabel = (match[1] ?? match[2] ?? '').trim();
 
-    // Teks sebelum match
     if (matchIndex > lastIndex) {
       elements.push(
         <React.Fragment key={`text-${lastIndex}`}>
@@ -325,15 +337,15 @@ export function LegalWikiLinkParser({ text }: { text: string }) {
       );
     }
 
-    // Chip interaktif rujukan hukum
-    elements.push(
-      <LegalWikiChip key={`chip-${matchIndex}`} label={rawLabel} />
-    );
+    if (rawLabel) {
+      elements.push(
+        <LegalWikiChip key={`chip-${matchIndex}`} label={rawLabel} />
+      );
+    }
 
     lastIndex = regex.lastIndex;
   }
 
-  // Sisa teks setelah match terakhir
   if (lastIndex < text.length) {
     elements.push(
       <React.Fragment key={`text-${lastIndex}`}>
