@@ -84,23 +84,6 @@ export default function HomePage() {
                 showQuickPills={true}
               />
             </div>
-
-            <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/asisten-ai"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-xs font-bold text-white backdrop-blur-xs transition-all"
-              >
-                <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                <span>Coba Asisten Riset AI</span>
-                <ArrowRight className="w-3.5 h-3.5" />
-              </Link>
-              <Link
-                href="/katalog"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-black/25 hover:bg-black/35 border border-white/15 text-xs font-semibold text-white/90 transition-all"
-              >
-                <span>Jelajahi Katalog Peraturan</span>
-              </Link>
-            </div>
           </div>
         </section>
 
