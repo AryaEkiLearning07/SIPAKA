@@ -74,7 +74,7 @@ export default function ReaderToc(p: ReaderTocProps) {
   }, [searchQuery, p.currentDoc]);
 
   return (
-    <aside className="w-80 bg-slate-50/70 border-r border-slate-200/80 flex flex-col shrink-0">
+    <aside className="hidden lg:flex w-80 bg-slate-50/70 border-r border-slate-200/80 flex-col shrink-0">
       <div className="p-3.5 border-b border-slate-200/70 font-semibold text-xs text-slate-500 uppercase tracking-wider flex items-center justify-between bg-white/50">
         <span>Daftar Isi Norma</span>
         <span className="text-[11px] font-mono bg-slate-200/70 text-slate-700 px-2 py-0.5 rounded-md font-semibold">

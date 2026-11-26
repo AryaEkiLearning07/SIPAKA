@@ -293,7 +293,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                 </span>
               </div>
             ) : (
-              <div className="max-w-4xl w-full bg-white shadow-xl rounded-2xl border border-slate-200/90 px-8 sm:px-14 lg:px-20 py-12 sm:py-16 text-slate-800 mb-12">
+              <div className="max-w-4xl w-full bg-white shadow-xl rounded-2xl border border-slate-200/90 px-4 sm:px-12 lg:px-20 py-8 sm:py-16 text-slate-800 mb-12">
                 <NaskahKop meta={meta} fontType={fontType} />
 
                 {currentDoc.nodes.length === 0 ? (
@@ -331,7 +331,9 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                               Undang-Undang Pokok yang Diubah:
                             </span>
                             <h4 className="font-sans font-bold text-sm text-slate-900 mt-0.5">
-                              {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year} tentang {parentTarget.title}
+                              {/^(?:UU|Undang-Undang|PP|Perpres|Perppu)\b/i.test(parentTarget.title)
+                                ? parentTarget.title
+                                : `${parentTarget.type} No. ${parentTarget.number} Tahun ${parentTarget.year} tentang ${parentTarget.title}`}
                             </h4>
                             {parentTarget.shortTitle && (
                               <span className="text-xs text-slate-500 font-medium">({parentTarget.shortTitle})</span>

@@ -86,9 +86,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
+    alternates: {
+      canonical: `https://sipaka.my.id/uu/${slug}`,
+    },
     openGraph: {
       title,
       description,
+      url: `https://sipaka.my.id/uu/${slug}`,
       type: 'article',
       locale: 'id_ID',
       siteName: 'SIPAKA - Platform Kodifikasi Hukum Indonesia',
@@ -177,16 +181,36 @@ export default async function LawWorkspacePage({ params, searchParams }: PagePro
     // fallback
   }
 
+  const jsonLd = initialMeta
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'Legislation',
+        name: `${initialMeta.type} No. ${initialMeta.number} Tahun ${initialMeta.year} tentang ${initialMeta.title}`,
+        legislationIdentifier: `${initialMeta.type} ${initialMeta.number}/${initialMeta.year}`,
+        legislationJurisdiction: 'ID',
+        inLanguage: 'id',
+        url: `https://sipaka.my.id/uu/${slug}`,
+      }
+    : null;
+
   return (
-    <LawWorkspaceClient
-      slug={slug}
-      focusPath={focus}
-      initialMeta={initialMeta}
-      initialDoc={initialDoc}
-      initialTimeline={initialTimeline}
-      initialOperations={initialOperations}
-      initialRelations={initialRelations}
-      initialApiError={initialApiError}
-    />
+    <>
+      {jsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      )}
+      <LawWorkspaceClient
+        slug={slug}
+        focusPath={focus}
+        initialMeta={initialMeta}
+        initialDoc={initialDoc}
+        initialTimeline={initialTimeline}
+        initialOperations={initialOperations}
+        initialRelations={initialRelations}
+        initialApiError={initialApiError}
+      />
+    </>
   );
 }

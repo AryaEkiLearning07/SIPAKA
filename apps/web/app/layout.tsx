@@ -3,12 +3,36 @@ import './globals.css';
 import GlobalHeader from './components/GlobalHeader';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://sipaka.my.id'),
   title: {
     default: 'SIPAKA — Sistem Informasi Pelacakan Amandemen & Kodifikasi Hukum',
     template: '%s | SIPAKA',
   },
   description:
     'Sistem Informasi Pelacakan Amandemen & Kodifikasi Peraturan Perundang-undangan Republik Indonesia. Naskah konsolidasi deterministik berbasis Lembaran Negara RI.',
+  keywords: [
+    'SIPAKA',
+    'undang-undang indonesia',
+    'konsolidasi peraturan',
+    'pelacakan amandemen uu',
+    'uu ite',
+    'kuhp baru',
+    'uu pdp',
+    'jdih indonesia',
+  ],
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'id_ID',
+    siteName: 'SIPAKA',
+    url: 'https://sipaka.my.id',
+  },
   icons: {
     icon: '/logoSIPAKA.png',
     shortcut: '/logoSIPAKA.png',

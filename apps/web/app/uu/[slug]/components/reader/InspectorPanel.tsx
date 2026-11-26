@@ -121,7 +121,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
   };
 
   return (
-    <aside className="w-84 lg:w-96 bg-white border-l border-slate-200/80 flex flex-col shrink-0 z-10 overflow-hidden shadow-xl animate-in slide-in-from-right duration-200">
+    <aside className="fixed inset-0 z-40 w-full md:static md:w-84 lg:w-96 md:z-10 bg-white border-l border-slate-200/80 flex flex-col shrink-0 overflow-hidden shadow-xl animate-in slide-in-from-right duration-200">
       {/* Header Atas Panel */}
       <div className="h-12 px-4 border-b border-slate-200/70 flex items-center justify-between shrink-0 bg-white">
         <div className="flex items-center gap-2">
