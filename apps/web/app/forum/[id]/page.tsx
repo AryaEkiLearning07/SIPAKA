@@ -470,10 +470,9 @@ export default function ThreadDetailPage() {
               </div>
 
               {thread.comments.length === 0 ? (
-                <div className="bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center text-slate-500">
-                  <Sparkles className="w-10 h-10 text-amber-500/60 mx-auto mb-2" />
-                  <h4 className="text-sm font-bold text-slate-800">Belum ada tanggapan hukum</h4>
-                  <p className="text-xs text-slate-500 mt-1">
+                <div className="py-8 text-center text-slate-400">
+                  <h4 className="text-sm font-semibold text-slate-500">Belum ada tanggapan hukum</h4>
+                  <p className="text-xs text-slate-400 mt-1">
                     Jadilah yang pertama memberikan argumentasi hukum berdasarkan norma dan ratio decidendi!
                   </p>
                 </div>
@@ -777,17 +776,6 @@ export default function ThreadDetailPage() {
                 <div>Contoh: <span className="text-[#94191C]">[[UU ITE]]</span></div>
                 <div>Contoh: <span className="text-[#94191C]">[[Pasal 27A UU ITE]]</span></div>
               </div>
-            </div>
-
-            {/* 3. STANDAR TATA TERTIB VERIFIKASI DOSEN (BPMN 20) */}
-            <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs text-xs">
-              <div className="flex items-center gap-2 font-bold mb-2 text-slate-900 font-serif">
-                <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>Standar Verifikasi Kurator</span>
-              </div>
-              <p className="text-slate-600 leading-relaxed">
-                Argumen yang memperoleh lencana hijau terverifikasi telah ditelaah oleh Dosen Fakultas Hukum dan memenuhi standar penafsiran yuridis (gramatikal, historis, dan teleologis).
-              </p>
             </div>
           </div>
         </div>

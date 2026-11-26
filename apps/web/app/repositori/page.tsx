@@ -478,12 +478,12 @@ export default function RepositoriPage() {
         </div>
       )}
 
-      {/* ── Modal Detail Entri ── */}
+      {/* ── Modal Detail Entri (Tampilan Artikel Studi Kasus) ── */}
       {selectedEntry && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-xs">
-          <div className="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[90vh] overflow-y-auto">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-4">
-              <div className="flex flex-wrap gap-1">
+          <article className="bg-white rounded-3xl max-w-3xl w-full p-6 sm:p-10 shadow-2xl border border-slate-200 max-h-[90vh] overflow-y-auto overscroll-contain">
+            <div className="flex items-center justify-between pb-3 border-b border-slate-100 mb-5">
+              <div className="flex flex-wrap gap-1.5">
                 {selectedEntry.category.split(',').map((catStr, idx) => (
                   <span
                     key={idx}
@@ -501,28 +501,49 @@ export default function RepositoriPage() {
               </button>
             </div>
 
-            <h2 className="text-xl font-bold font-serif text-slate-900 leading-snug">{selectedEntry.title}</h2>
-            <div className="flex items-center gap-2 text-xs text-slate-500 mt-2 mb-5">
-              <span>Penulis: <strong>{selectedEntry.user.name}</strong> ({selectedEntry.user.institution || 'Fakultas Hukum'})</span>
+            <h2 className="text-2xl sm:text-3xl font-bold font-serif text-slate-900 leading-snug">{selectedEntry.title}</h2>
+            <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 mt-3 mb-6 pb-4 border-b border-slate-100">
+              <span>Oleh <strong className="text-slate-800">{selectedEntry.user.name}</strong> ({selectedEntry.user.institution || 'Fakultas Hukum'})</span>
               <span>·</span>
-              <span>{new Date(selectedEntry.createdAt).toLocaleDateString('id-ID')}</span>
+              <span>{new Date(selectedEntry.createdAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
             </div>
 
             {selectedEntry.caseFact && (
-              <div className="mb-4 p-4 rounded-2xl bg-slate-50 border border-slate-100 text-xs sm:text-sm text-slate-800">
-                <strong className="block text-slate-900 font-bold mb-1">Duduk Perkara (Kasus Posisi):</strong>
-                <p className="leading-relaxed whitespace-pre-line">{selectedEntry.caseFact}</p>
+              <div className="mb-6 p-5 rounded-2xl bg-slate-50 border border-slate-200/80 text-sm text-slate-800">
+                <strong className="block text-slate-900 font-bold mb-1.5 font-sans text-xs uppercase tracking-wider">Duduk Perkara (Kasus Posisi)</strong>
+                <p className="leading-relaxed whitespace-pre-line font-serif">{selectedEntry.caseFact}</p>
               </div>
             )}
 
-            <div className="text-xs sm:text-sm text-slate-800 leading-relaxed whitespace-pre-line mb-4">
-              <strong className="block text-slate-900 font-bold mb-1 text-sm">Telaah &amp; Analisis Hukum Yuridis:</strong>
+            <div className="text-sm sm:text-base text-slate-800 leading-[1.85] whitespace-pre-line mb-6 font-serif">
+              <strong className="block text-slate-900 font-bold mb-2 font-sans text-xs uppercase tracking-wider">Telaah &amp; Analisis Hukum</strong>
               {selectedEntry.legalAnalysis}
             </div>
 
             <LatinTermBadge text={selectedEntry.legalAnalysis} />
 
-            <div className="flex justify-end pt-4 border-t border-slate-100">
+            {selectedEntry.attachedProvisions && Array.isArray(selectedEntry.attachedProvisions) && selectedEntry.attachedProvisions.length > 0 && (
+              <div className="mt-5 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+                <span className="text-[11px] font-mono font-bold uppercase text-slate-500 mr-1">Dasar Peraturan:</span>
+                {selectedEntry.attachedProvisions.map((p, idx) => {
+                  const slug = p.canonicalPath ? p.canonicalPath.split('/')[0] : '';
+                  const targetHref = slug ? `/uu/${slug}${p.canonicalPath ? `?focus=${encodeURIComponent(p.canonicalPath)}` : ''}` : '/katalog';
+                  return (
+                    <Link
+                      key={idx}
+                      href={targetHref}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors"
+                    >
+                      <Scale className="w-3.5 h-3.5 text-amber-700" />
+                      <span>{p.label || 'Buka Peraturan'}</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  );
+                })}
+              </div>
+            )}
+
+            <div className="flex justify-end pt-4 mt-4 border-t border-slate-100">
               <button
                 onClick={() => setSelectedEntry(null)}
                 className="px-5 py-2 bg-slate-900 text-white rounded-xl text-xs font-semibold hover:bg-slate-800 cursor-pointer"
@@ -530,7 +551,7 @@ export default function RepositoriPage() {
                 Tutup
               </button>
             </div>
-          </div>
+          </article>
         </div>
       )}
 
