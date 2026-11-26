@@ -75,14 +75,22 @@ export default function NaskahPasal(p: NaskahPasalProps) {
 
           {/* Pasal-Pasal */}
           {chapter.children?.map((pasal) => {
-            const pasalOps = opsUntuk(p.operations, pasal.canonicalPath, p.selectedTimeline, p.baseYear);
+            const hasChildren = (pasal.children ?? []).length > 0;
+            const directPasalOps = hasChildren
+              ? opsUntuk(p.operations, pasal.canonicalPath, p.selectedTimeline, p.baseYear).filter(
+                  (o) => o.targetCanonicalPath === pasal.canonicalPath
+                )
+              : opsUntuk(p.operations, pasal.canonicalPath, p.selectedTimeline, p.baseYear);
+            const pasalOps = directPasalOps;
             const isNewInsert = pasalOps.some((o) => o.operationType === 'ADD_PROVISION');
             const isAmended = pasalOps.some((o) => o.operationType === 'REPLACE_PROVISION' || o.operationType === 'PARTIAL_REPEAL');
             const isRepealed = pasal.isRepealed || pasalOps.some((o) => o.operationType === 'REPEAL_PROVISION');
-            const mkAnnotations = [
-              ...(pasal.judicialAnnotations || []),
-              ...((pasal.children || []).flatMap((c) => c.judicialAnnotations || [])),
-            ];
+            const mkAnnotations = hasChildren
+              ? (pasal.judicialAnnotations || [])
+              : [
+                  ...(pasal.judicialAnnotations || []),
+                  ...((pasal.children || []).flatMap((c) => c.judicialAnnotations || [])),
+                ];
             const hasMk = mkAnnotations.length > 0;
             const hasAnyMutation = isNewInsert || isAmended || isRepealed || hasMk;
             const isSelected = p.activeNodePath === pasal.canonicalPath || p.activeNodePath.startsWith(pasal.canonicalPath + '/');

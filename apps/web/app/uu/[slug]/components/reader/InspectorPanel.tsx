@@ -63,7 +63,10 @@ function StatusBadge({ ops }: { ops: OpsRow[] }) {
 export default function InspectorPanel(p: InspectorPanelProps) {
   const node = p.inspectorNode;
   const ops = node.ops ?? [];
-  const opUtama = ops[0];
+  const sortedOps = [...ops].sort(
+    (a, b) => new Date(b.effectiveFrom).getTime() - new Date(a.effectiveFrom).getTime()
+  );
+  const opUtama = sortedOps[0];
   const amenderSlug = opUtama?.amenderSlug ?? null;
 
   const [isBookmarked, setIsBookmarked] = React.useState<boolean>(false);
@@ -211,36 +214,26 @@ export default function InspectorPanel(p: InspectorPanelProps) {
                 </span>
               </div>
 
-              <div className="flex items-center justify-between gap-2 pt-1 border-t border-slate-200/70">
-                <details className="text-[11px] text-slate-600">
-                  <summary className="cursor-pointer font-semibold text-slate-500 hover:text-slate-800 select-none">
-                    Detail LNRI &amp; Klausul
-                  </summary>
-                  <div className="mt-1.5 space-y-1 text-[11px]">
-                    <div><span className="text-slate-400">Klausul:</span> {opUtama.sourceReference}</div>
-                    {(opUtama.amenderLnNumber || opUtama.amenderTlnNumber) && (
-                      <div className="font-mono text-[10.5px]">
-                        {opUtama.amenderLnNumber ? `LN ${opUtama.amenderYear ?? ''} No. ${opUtama.amenderLnNumber}` : ''}
-                        {opUtama.amenderTlnNumber ? `, TLN No. ${opUtama.amenderTlnNumber}` : ''}
-                      </div>
-                    )}
-                    {opUtama.amenderPromulgatedAt && (
-                      <div>
-                        <span className="text-slate-400">Diundangkan:</span>{' '}
-                        {new Date(opUtama.amenderPromulgatedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
-                      </div>
-                    )}
+              <div className="space-y-1.5 pt-1.5 border-t border-slate-200/70 text-[11px] text-slate-600">
+                <div><span className="text-slate-400">Klausul:</span> {opUtama.sourceReference}</div>
+                {(opUtama.amenderLnNumber || opUtama.amenderTlnNumber) && (
+                  <div className="font-mono text-[10.5px]">
+                    <span className="text-slate-400 font-sans">Lembaran Negara:</span>{' '}
+                    {opUtama.amenderLnNumber ? `LN ${opUtama.amenderYear ?? ''} No. ${opUtama.amenderLnNumber}` : ''}
+                    {opUtama.amenderTlnNumber ? `, TLN No. ${opUtama.amenderTlnNumber}` : ''}
                   </div>
-                </details>
-
+                )}
+                <div><span className="text-slate-400">Disahkan oleh:</span> Presiden RI &amp; DPR RI</div>
                 {amenderSlug && (
-                  <Link
-                    href={`/uu/${amenderSlug}`}
-                    className="text-[11px] font-bold text-[#94191C] hover:underline inline-flex items-center gap-1 shrink-0"
-                  >
-                    <span>Buka UU Pengubah</span>
-                    <ArrowRight className="w-3 h-3" />
-                  </Link>
+                  <div className="pt-0.5">
+                    <Link
+                      href={`/uu/${amenderSlug}`}
+                      className="text-[11px] font-bold text-[#94191C] hover:underline inline-flex items-center gap-1"
+                    >
+                      <span>Buka UU Pengubah ({opUtama.amender})</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  </div>
                 )}
               </div>
             </div>
@@ -282,7 +275,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
               }`}
             >
               <MessageSquare className="w-3 h-3" />
-              <span>Catatan</span>
+              <span>Catatan Saya</span>
             </button>
           </div>
 

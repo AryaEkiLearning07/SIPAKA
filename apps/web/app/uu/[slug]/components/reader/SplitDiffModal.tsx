@@ -43,7 +43,12 @@ export default function SplitDiffModal({
   const ops = node.ops ?? operations.filter(
     (o) => o.targetCanonicalPath === node.canonicalPath || o.targetCanonicalPath.startsWith(node.canonicalPath + '/')
   );
-  const opUtama = ops[0];
+  const sortedOps = [...ops].sort(
+    (a, b) => new Date(b.effectiveFrom).getTime() - new Date(a.effectiveFrom).getTime()
+  );
+  const opUtama = sortedOps[0];
+  const beforeText = node.fromText || opUtama?.previousContent || '';
+  const afterText = node.toText || opUtama?.newContent || '';
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-150">
@@ -114,9 +119,9 @@ export default function SplitDiffModal({
               onScroll={() => handleScroll('left')}
               className="flex-1 overflow-y-auto p-6 font-serif text-sm leading-[1.85] text-slate-800 text-justify bg-white selection:bg-rose-100"
             >
-              {node.fromText ? (
+              {beforeText ? (
                 <div className="p-4 rounded-2xl bg-rose-50/30 border border-rose-100/80">
-                  <p className="whitespace-pre-wrap">{node.fromText}</p>
+                  <p className="whitespace-pre-wrap">{beforeText}</p>
                 </div>
               ) : (
                 <div className="h-full flex items-center justify-center text-slate-400 italic font-sans text-xs">
@@ -139,9 +144,9 @@ export default function SplitDiffModal({
               onScroll={() => handleScroll('right')}
               className="flex-1 overflow-y-auto p-6 font-serif text-sm leading-[1.85] text-slate-900 text-justify bg-white selection:bg-emerald-100"
             >
-              {node.toText ? (
+              {afterText ? (
                 <div className="p-4 rounded-2xl bg-emerald-50/30 border border-emerald-100/80">
-                  <p className="whitespace-pre-wrap">{node.toText}</p>
+                  <p className="whitespace-pre-wrap">{afterText}</p>
                 </div>
               ) : (
                 <div className="h-full flex items-center justify-center text-slate-400 italic font-sans text-xs">
