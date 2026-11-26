@@ -120,10 +120,13 @@ function NeuronContent() {
       </header>
 
       {/* Main */}
-      <main className="flex-1 max-w-7xl mx-auto w-full p-6 space-y-6">
+      <main className={activeTab === 'OBSIDIAN' ? 'flex-1 w-full flex flex-col' : 'flex-1 max-w-7xl mx-auto w-full p-6 space-y-6'}>
         {/* Dynamic Contextual Guide Banner */}
         {activeTab === 'OBSIDIAN' ? (
-          <div className="flex flex-wrap items-center justify-end gap-3 px-1 py-0.5">
+          <div className="flex flex-wrap items-center justify-between gap-3 px-6 py-2 bg-white border-b border-slate-200/80">
+            <span className="text-xs text-slate-500">
+              Menampilkan peta regulasi untuk <strong className="text-slate-800">{selectedSlug}</strong>
+            </span>
             <div className="flex items-center gap-2 text-xs">
               <span className="text-slate-400 font-medium">Pilih Regulasi:</span>
               <select
@@ -182,7 +185,17 @@ function NeuronContent() {
             <span className="text-sm">Memuat data silsilah dari database…</span>
           </div>
         ) : activeTab === 'OBSIDIAN' ? (
-          <ObsidianLegalGraph initialFamily={selectedSlug === 'ite' ? 'ite' : selectedSlug === 'uu-1-2023' ? 'kuhp' : 'tipikor'} />
+          <ObsidianLegalGraph
+            initialFamily={
+              selectedSlug.includes('1-2023') || selectedSlug.includes('kuhp')
+                ? 'kuhp'
+                : selectedSlug.includes('ite') || selectedSlug.includes('19-2016') || selectedSlug.includes('1-2024') || selectedSlug.includes('27-2022')
+                ? 'ite'
+                : 'tipikor'
+            }
+            focusSlug={selectedSlug}
+            fullHeight
+          />
         ) : activeTab === 'TREE' ? (
           <VisualLineageTree slug={selectedSlug} />
         ) : (

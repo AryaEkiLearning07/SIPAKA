@@ -471,9 +471,13 @@ const COLOR_CONFIG = {
 export default function ObsidianLegalGraph({
   initialFamily = 'tipikor',
   compact = false,
+  focusSlug,
+  fullHeight = false,
 }: {
   initialFamily?: string;
   compact?: boolean;
+  focusSlug?: string;
+  fullHeight?: boolean;
 }) {
   const [activeFamilyKey, setActiveFamilyKey] = useState<string>(initialFamily);
   const currentDataset = GRAPH_PRESETS[activeFamilyKey] || GRAPH_PRESETS.tipikor;
@@ -481,7 +485,9 @@ export default function ObsidianLegalGraph({
   // Node Positions State (editable via drag)
   const [nodes, setNodes] = useState<LegalGraphNode[]>(currentDataset.nodes);
   const [selectedNodeId, setSelectedNodeId] = useState<string>(
-    currentDataset.nodes.find((n) => n.type === 'KUNING')?.id || currentDataset.nodes[0]?.id
+    (focusSlug && currentDataset.nodes.find((n) => n.slug === focusSlug)?.id) ||
+      currentDataset.nodes.find((n) => n.type === 'KUNING')?.id ||
+      currentDataset.nodes[0]?.id
   );
 
   // Canvas Viewport Pan & Zoom
@@ -497,13 +503,14 @@ export default function ObsidianLegalGraph({
   const panStartRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
   const dragOffsetRef = useRef<{ x: number; y: number }>({ x: 0, y: 0 });
 
-  // Update nodes when family changes
+  // Update nodes when family or focusSlug changes
   useEffect(() => {
     const dataset = GRAPH_PRESETS[activeFamilyKey] || GRAPH_PRESETS.tipikor;
     setNodes(dataset.nodes);
-    const root = dataset.nodes.find((n) => n.type === 'KUNING');
+    const focused = focusSlug ? dataset.nodes.find((n) => n.slug === focusSlug) : null;
+    const root = focused || dataset.nodes.find((n) => n.type === 'KUNING');
     if (root) setSelectedNodeId(root.id);
-  }, [activeFamilyKey]);
+  }, [activeFamilyKey, focusSlug]);
 
   // Selected Node Data
   const selectedNode = useMemo(() => {
@@ -734,7 +741,10 @@ export default function ObsidianLegalGraph({
         className={`w-full relative overflow-hidden select-none cursor-grab active:cursor-grabbing ${
           isDarkTheme ? 'bg-[#080C15]' : 'bg-[#F4F6F9]'
         }`}
-        style={{ minHeight: compact ? '480px' : '640px', height: compact ? '480px' : '640px' }}
+        style={{
+          minHeight: compact ? '480px' : fullHeight ? 'calc(100vh - 180px)' : '640px',
+          height: compact ? '480px' : fullHeight ? 'calc(100vh - 180px)' : '640px',
+        }}
       >
           {/* Subtle Ambient Grid Background */}
           <div
@@ -964,7 +974,9 @@ export default function ObsidianLegalGraph({
           {/* ── Floating Inspector Card (Slide-In Glass Panel) ── */}
           {showInspector && selectedNode && (
             <div
-              className={`absolute top-4 right-4 z-40 w-80 sm:w-96 max-h-[calc(100%-2rem)] p-5 rounded-2xl border shadow-2xl overflow-y-auto backdrop-blur-xl animate-in fade-in slide-in-from-right-4 duration-200 pointer-events-auto ${
+              onWheel={(e) => e.stopPropagation()}
+              onMouseDown={(e) => e.stopPropagation()}
+              className={`absolute top-4 right-4 z-40 w-80 sm:w-96 max-h-[calc(100%-2rem)] p-5 rounded-2xl border shadow-2xl overflow-y-auto overscroll-contain backdrop-blur-xl animate-in fade-in slide-in-from-right-4 duration-200 pointer-events-auto ${
                 isDarkTheme
                   ? 'bg-[#0A0F1E]/95 border-slate-700/80 text-white'
                   : 'bg-white/95 border-slate-200 text-slate-900'
@@ -1100,16 +1112,16 @@ export default function ObsidianLegalGraph({
                 </div>
               </div>
 
-              {/* Action Button: Buka Naskah Konsolidasi */}
+              {/* Action Button: Baca [Nama Peraturan] */}
               {selectedNode.slug && (
                 <div className="pt-3 mt-3 border-t border-slate-700/40">
                   <Link
                     href={`/uu/${selectedNode.slug}`}
                     className="w-full py-2 px-3 rounded-xl bg-gradient-to-r from-[#94191C] to-[#B91C1C] hover:from-[#861619] hover:to-[#94191C] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition-all"
                   >
-                    <BookOpen className="w-3.5 h-3.5" />
-                    <span>Buka Naskah Konsolidasi</span>
-                    <ArrowRight className="w-3 h-3 ml-auto" />
+                    <BookOpen className="w-3.5 h-3.5 shrink-0" />
+                    <span className="truncate">Baca {selectedNode.label}</span>
+                    <ArrowRight className="w-3 h-3 ml-auto shrink-0" />
                   </Link>
                 </div>
               )}

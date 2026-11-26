@@ -122,14 +122,14 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
             </a>
           )}
 
-          {/* Tombol Peta Silsilah */}
+          {/* Tombol Peta Peraturan */}
           <Link
             href={`/neuron?id=${p.slug}`}
             className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-900 text-white hover:bg-slate-800 text-xs font-semibold transition-all shadow-xs"
-            title="Lihat Pohon Silsilah & Hubungan Antar-Regulasi"
+            title="Lihat Peta Peraturan & Hubungan Antar-Regulasi"
           >
             <Network className="w-3.5 h-3.5 text-amber-400" />
-            <span className="hidden sm:inline">Peta Silsilah</span>
+            <span className="hidden sm:inline">Peta Peraturan</span>
           </Link>
 
           {/* Akun Pengguna */}
