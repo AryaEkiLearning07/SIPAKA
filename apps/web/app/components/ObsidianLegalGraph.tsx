@@ -21,7 +21,8 @@ import {
   X,
   Layers,
   Sun,
-  Moon
+  Moon,
+  ArrowLeft
 } from 'lucide-react';
 
 export type NodeType = 'MERAH' | 'KUNING' | 'BIRU' | 'HIJAU';
@@ -494,11 +495,13 @@ export default function ObsidianLegalGraph({
   compact = false,
   focusSlug,
   fullHeight = false,
+  backHref,
 }: {
   initialFamily?: string;
   compact?: boolean;
   focusSlug?: string;
   fullHeight?: boolean;
+  backHref?: string;
 }) {
   const [activeFamilyKey, setActiveFamilyKey] = useState<string>(initialFamily);
   const currentDataset = GRAPH_PRESETS[activeFamilyKey] || GRAPH_PRESETS.tipikor;
@@ -632,8 +635,18 @@ export default function ObsidianLegalGraph({
           isDarkTheme ? 'bg-[#0E1424]/90 border-slate-800' : 'bg-white/90 border-slate-200'
         }`}
       >
-        {/* Left: Family Selector */}
+        {/* Left: Back Button + Family Selector */}
         <div className="flex items-center gap-3">
+          {backHref && (
+            <Link
+              href={backHref}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 hover:text-slate-900 text-xs font-semibold border border-slate-200 transition-colors"
+              title="Kembali"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>Kembali</span>
+            </Link>
+          )}
           {/* Preset Selector */}
           <div
             className={`flex items-center gap-1.5 p-1 rounded-xl border text-xs ${
@@ -749,8 +762,8 @@ export default function ObsidianLegalGraph({
           isDarkTheme ? 'bg-[#080C15]' : 'bg-[#F4F6F9]'
         }`}
         style={{
-          minHeight: compact ? '480px' : fullHeight ? 'calc(100vh - 180px)' : '640px',
-          height: compact ? '480px' : fullHeight ? 'calc(100vh - 180px)' : '640px',
+          minHeight: compact ? '480px' : fullHeight ? 'calc(100vh - 128px)' : '640px',
+          height: compact ? '480px' : fullHeight ? 'calc(100vh - 128px)' : '640px',
         }}
       >
           {/* Subtle Ambient Grid Background */}
