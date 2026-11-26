@@ -36,6 +36,10 @@ export interface LegalGraphNode {
   slug?: string;
   description: string;
   pasalImpact?: string;
+  changedLocation?: string;
+  changeAction?: string;
+  causalReason?: string;
+  targetFocusPath?: string;
   x?: number;
   y?: number;
   vx?: number;
@@ -239,6 +243,10 @@ export const GRAPH_PRESETS: Record<string, LegalGraphDataset> = {
         slug: 'ite',
         description: 'Amandemen pertama yang menurunkan ancaman pidana Pasal 27 ayat 3 dari 6 tahun menjadi 4 tahun.',
         pasalImpact: 'Mengubah Pasal 27 ayat (3), Pasal 31, Pasal 40, dan Pasal 45 UU 11/2008.',
+        changedLocation: 'Bab VII · Pasal 27 ayat (3), Pasal 31, Pasal 40, Pasal 45',
+        changeAction: 'DIREVISI',
+        causalReason: 'Merevisi rumusan delik penghinaan menjadi delik aduan dan menurunkan ancaman pidana agar selaras dengan asas proporsionalitas.',
+        targetFocusPath: 'uu-11-2008/pasal-27/ayat-3',
         x: 780,
         y: 190,
       },
@@ -252,6 +260,10 @@ export const GRAPH_PRESETS: Record<string, LegalGraphDataset> = {
         slug: 'ite',
         description: 'Amandemen kedua yang merestrukturisasi pasal pencemaran nama baik, perlindungan anak, dan bukti elektronik.',
         pasalImpact: 'Mengubah Pasal 27 ayat 1, 3, 4; menambah Pasal 27A, 27B, serta Pasal 40A.',
+        changedLocation: 'Bab VII · Pasal 27A, Pasal 27B, Pasal 28, Pasal 40A',
+        changeAction: 'DISISIPKAN & DIREVISI',
+        causalReason: 'Menyisipkan Pasal 27A & 27B serta menghapus ketentuan lama Pasal 27 ayat (3) agar harmonis dengan KUHP Baru dan pedoman MK.',
+        targetFocusPath: 'uu-11-2008/pasal-27a',
         x: 780,
         y: 370,
       },
@@ -265,6 +277,10 @@ export const GRAPH_PRESETS: Record<string, LegalGraphDataset> = {
         slug: 'uu-27-2022',
         description: 'Mengambil alih ketentuan perlindungan data pribadi yang sebelumnya diatur secara umum di Pasal 26 UU ITE.',
         pasalImpact: 'Rezim hukum data pribadi terspesialisasi (lex specialis derogat legi generali).',
+        changedLocation: 'Bab VI · Pasal 26 UU ITE -> UU PDP Pasal 1–76',
+        changeAction: 'DIHARMONISASIKAN',
+        causalReason: 'Karena Pasal 26 UU No. 11 Tahun 2008 hanya mengatur persetujuan data secara umum, UU PDP dibentuk sebagai aturan khusus yang merinci hak subjek data.',
+        targetFocusPath: 'uu-27-2022/pasal-1',
         x: 200,
         y: 450,
       },
@@ -275,8 +291,13 @@ export const GRAPH_PRESETS: Record<string, LegalGraphDataset> = {
         type: 'HIJAU',
         year: 2021,
         status: 'BERLAKU',
+        slug: 'ite',
         description: 'Pedoman implementasi bersama agar penegak hukum tidak multi-tafsir menerapkan Pasal 27, 28, dan 29.',
         pasalImpact: 'Rujukan operasional sebelum diundangkannya UU 1/2024.',
+        changedLocation: 'Pedoman Implementasi Pasal 27, 28, 29 UU ITE',
+        changeAction: 'DILAKSANAKAN',
+        causalReason: 'Diterbitkan karena multi-tafsir atas Pasal 27 dan 28 UU No. 11 Tahun 2008 sebelum substansinya dikodifikasikan ke dalam UU No. 1 Tahun 2024.',
+        targetFocusPath: 'uu-11-2008/pasal-27',
         x: 460,
         y: 470,
       },
@@ -843,8 +864,19 @@ export default function ObsidianLegalGraph({
                 const cy2 = ty;
                 const pathD = `M ${sx} ${sy} C ${cx1} ${cy1}, ${cx2} ${cy2}, ${tx} ${ty}`;
 
-                const isConnected =
-                  edge.from === selectedNodeId || edge.to === selectedNodeId;
+                const centerNodeId = nodes.find((n) => n.type === 'KUNING')?.id;
+                const selectedTouchesCenter = currentDataset.edges.some(
+                  (e) =>
+                    (e.from === selectedNodeId && e.to === centerNodeId) ||
+                    (e.to === selectedNodeId && e.from === centerNodeId)
+                );
+                const isDirect = edge.from === selectedNodeId || edge.to === selectedNodeId;
+                const isDownstreamFromCenter =
+                  Boolean(centerNodeId) &&
+                  selectedTouchesCenter &&
+                  edge.from === centerNodeId &&
+                  (edge.type === 'MERUJUK' || edge.type === 'MELAKSANAKAN' || edge.type === 'MENCABUT');
+                const isConnected = isDirect || isDownstreamFromCenter;
 
                 let strokeColor = '#475569';
                 let markerId = 'arrow-kuning';
@@ -866,18 +898,18 @@ export default function ObsidianLegalGraph({
                       d={pathD}
                       fill="none"
                       stroke={strokeColor}
-                      strokeWidth={isConnected ? '5' : '2'}
-                      strokeOpacity={isConnected ? 0.35 : 0.15}
+                      strokeWidth={isConnected ? '7' : '2'}
+                      strokeOpacity={isConnected ? 0.45 : 0.1}
                     />
                     {/* Main Edge Line */}
                     <path
                       d={pathD}
                       fill="none"
                       stroke={strokeColor}
-                      strokeWidth={isConnected ? '2.5' : '1.5'}
-                      strokeDasharray={edge.type === 'MENCABUT' ? '6 4' : 'none'}
+                      strokeWidth={isConnected ? '3.2' : '1.5'}
+                      strokeDasharray={edge.type === 'MENCABUT' ? '6 4' : isConnected ? '8 4' : 'none'}
                       markerEnd={`url(#${markerId})`}
-                      opacity={isConnected ? 1 : 0.6}
+                      opacity={isConnected ? 1 : 0.25}
                     />
                     {/* Edge Label Pill */}
                     <text
@@ -1038,10 +1070,10 @@ export default function ObsidianLegalGraph({
                 {selectedNode.description}
               </div>
 
-              {/* Dampak Pasal */}
-              {selectedNode.pasalImpact && (
+              {/* Lokasi & Alasan Perubahan (Padat & Jelas) */}
+              {(selectedNode.changedLocation || selectedNode.pasalImpact || selectedNode.causalReason) && (
                 <div
-                  className={`p-3 rounded-xl border text-xs leading-relaxed mt-2.5 ${
+                  className={`p-3 rounded-xl border text-xs leading-relaxed mt-2.5 space-y-2 ${
                     selectedNode.type === 'MERAH'
                       ? isDarkTheme
                         ? 'bg-red-950/20 border-red-800/50 text-red-300'
@@ -1059,11 +1091,32 @@ export default function ObsidianLegalGraph({
                       : 'bg-amber-50 border-amber-200 text-amber-900'
                   }`}
                 >
-                  <div className="font-bold text-[10px] uppercase tracking-wider font-mono mb-1 flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5" />
-                    Materi Muatan &amp; Dampak Pasal
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="font-bold text-[10px] uppercase tracking-wider font-mono flex items-center gap-1.5">
+                      <Sparkles className="w-3.5 h-3.5" />
+                      Perubahan &amp; Dampak Pasal
+                    </div>
+                    {selectedNode.changeAction && (
+                      <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-black/20 border border-current/20">
+                        {selectedNode.changeAction}
+                      </span>
+                    )}
                   </div>
-                  {selectedNode.pasalImpact}
+                  {selectedNode.changedLocation && (
+                    <div className="font-mono text-[11px] font-semibold">
+                      Lokasi: {selectedNode.changedLocation}
+                    </div>
+                  )}
+                  <div>{selectedNode.causalReason || selectedNode.pasalImpact}</div>
+                  {selectedNode.slug && selectedNode.targetFocusPath && (
+                    <Link
+                      href={`/uu/${selectedNode.slug}?focus=${encodeURIComponent(selectedNode.targetFocusPath)}`}
+                      className="inline-flex items-center gap-1 text-[11px] font-bold underline underline-offset-2 hover:opacity-80 pt-0.5"
+                    >
+                      <span>Buka Pasal Perubahan</span>
+                      <ArrowRight className="w-3 h-3" />
+                    </Link>
+                  )}
                 </div>
               )}
 
