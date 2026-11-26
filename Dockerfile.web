@@ -12,13 +12,19 @@ ENV NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-}
 ARG INTERNAL_API_URL
 ENV INTERNAL_API_URL=${INTERNAL_API_URL:-http://api:4000/api/:path*}
 
-# Salin berkas konfigurasi monorepo
+# Salin manifest monorepo lebih dulu agar layer pnpm install ter-cache penuh
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml turbo.json ./
+COPY packages/types/package.json ./packages/types/package.json
+COPY packages/legal-engine/package.json ./packages/legal-engine/package.json
+COPY packages/database/package.json ./packages/database/package.json
+COPY apps/web/package.json ./apps/web/package.json
+
+# Install seluruh dependensi (ter-cache selama lockfile/package.json tidak berubah)
+RUN pnpm install --frozen-lockfile
+
+# Salin source code setelah install
 COPY packages/ ./packages/
 COPY apps/web/ ./apps/web/
-
-# Install seluruh dependensi
-RUN pnpm install --frozen-lockfile
 
 # Build dependensi workspace internal
 RUN pnpm --filter @sipaka/types build
