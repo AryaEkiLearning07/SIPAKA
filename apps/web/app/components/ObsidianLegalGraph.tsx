@@ -516,7 +516,7 @@ export default function ObsidianLegalGraph({
   const [pan, setPan] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [isPanning, setIsPanning] = useState<boolean>(false);
   const [dragNodeId, setDragNodeId] = useState<string | null>(null);
-  const [isDarkTheme, setIsDarkTheme] = useState<boolean>(true);
+  const isDarkTheme = false;
   const [searchFilter, setSearchFilter] = useState<string>('');
   const [showInspector, setShowInspector] = useState<boolean>(false);
 
@@ -620,10 +620,10 @@ export default function ObsidianLegalGraph({
 
   return (
     <div
-      className={`relative w-full rounded-3xl overflow-hidden border transition-all ${
-        isDarkTheme
-          ? 'bg-[#090D16] border-slate-800 text-slate-100 shadow-2xl'
-          : 'bg-slate-50 border-slate-200 text-slate-900 shadow-xl'
+      className={`relative w-full overflow-hidden transition-all ${
+        fullHeight
+          ? 'flex-1 flex flex-col bg-slate-50 text-slate-900'
+          : 'rounded-3xl border bg-slate-50 border-slate-200 text-slate-900 shadow-xl'
       }`}
     >
       {/* ── Top Bar: Kontrol Preset, Pencarian Simpul, & Tooling ── */}
@@ -718,20 +718,6 @@ export default function ObsidianLegalGraph({
               <RotateCcw className="w-3.5 h-3.5" />
             </button>
           </div>
-
-          {/* Theme Toggle */}
-          <button
-            type="button"
-            onClick={() => setIsDarkTheme(!isDarkTheme)}
-            className={`p-2 rounded-xl border transition-colors cursor-pointer ${
-              isDarkTheme
-                ? 'bg-black/30 hover:bg-white/10 border-white/10 text-slate-300 hover:text-white'
-                : 'bg-slate-100 hover:bg-slate-200 border-slate-200 text-slate-700'
-            }`}
-            title={isDarkTheme ? 'Ganti ke Mode Terang' : 'Ganti ke Mode Gelap Obsidian'}
-          >
-            {isDarkTheme ? <Sun className="w-4 h-4 text-amber-300" /> : <Moon className="w-4 h-4 text-slate-700" />}
-          </button>
 
           {/* Toggle Panel Detail */}
           <button
