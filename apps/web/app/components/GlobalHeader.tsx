@@ -16,6 +16,7 @@ interface NavItem {
 
 const NAV_ITEMS: NavItem[] = [
   { label: 'Beranda', href: '/', exact: true },
+  { label: 'Asisten AI', href: '/asisten-ai' },
   { label: 'Forum Kasus', href: '/forum' },
   { label: 'Repositori', href: '/repositori' },
   { label: 'Glosarium Kasus', href: '/glosarium' },
