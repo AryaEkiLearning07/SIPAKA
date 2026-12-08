@@ -216,8 +216,22 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
     try {
       const family = await loadFamily(slug);
       const inst = family.instrument;
+      // Provenance jujur: hash hanya dilaporkan bila ada baris source_documents nyata.
+      let sourceDoc: { originalUrl: string; fileHashSha256: string; isVerified: boolean; sourceInstitution: string } | null = null;
+      try {
+        sourceDoc = await prisma.sourceDocument.findFirst({
+          where: { legalInstrument: { slug: inst.slug ?? undefined } },
+          orderBy: { downloadedAt: 'desc' },
+          select: { originalUrl: true, fileHashSha256: true, isVerified: true, sourceInstitution: true },
+        });
+      } catch {
+        sourceDoc = null;
+      }
       return {
         source: family.source,
+        fileHashSha256: sourceDoc?.fileHashSha256 ?? null,
+        hashVerified: sourceDoc?.isVerified ?? false,
+        sourceInstitution: sourceDoc?.sourceInstitution ?? null,
         id: `uu-${inst.number}-${inst.year}`,
         slug: inst.slug,
         type: inst.type,
@@ -230,7 +244,7 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
         penutup: inst.penutupTeks ?? null,
         lnNumber: inst.lnNumber,
         tlnNumber: inst.tlnNumber,
-        pdfUrl: getPdfUrl(inst.slug, inst.number, inst.year),
+        pdfUrl: sourceDoc?.originalUrl ?? getPdfUrl(inst.slug, inst.number, inst.year),
         promulgatedAt: inst.promulgatedAt.toISOString(),
         availableTimelines: timelineYears(family),
         amendments: family.changeSets.map((cs) => ({

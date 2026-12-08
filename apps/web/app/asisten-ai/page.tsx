@@ -1,328 +1,363 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import {
-  Sparkles,
-  Scale,
-  BookOpen,
-  FolderPlus,
-  CheckCircle2,
-  AlertTriangle,
-  Send,
-  HelpCircle,
-  FileText,
-  ShieldAlert,
-  ArrowRight,
-  BookmarkCheck,
-} from 'lucide-react';
-import { LatinTermBadge } from '@/app/components/LatinTermPopup';
+import { Sparkles, MessageSquare, Gavel, LifeBuoy, Send, FolderPlus, BookmarkCheck, AlertTriangle, RotateCcw, ExternalLink } from 'lucide-react';
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || '';
 
-const MODES = [
-  { id: 'DEKOMPOSISI', label: 'Dekomposisi Unsur Delik', desc: 'Bedah unsur subjektif, objektif, dan pembuktian di muka sidang.' },
-  { id: 'LEGAL_OPINION', label: 'Legal Memorandum', desc: 'Draf legal opinion komprehensif atas duduk perkara.' },
-  { id: 'LEX_FAVOR_REO', label: 'Simulasi Lex Favor Reo', desc: 'Komparasi retroaktif meringankan KUHP Baru (UU 1/2023) vs KUHP Lama.' },
-  { id: 'MOOT_COURT', label: 'Strategi Peradilan Semu', desc: 'Garis pertahanan eksepsi, nota pembelaan (pledoi), dan celah dakwaan.' },
-  { id: 'JELASKAN_PASAL', label: 'Makna & Ratio Legis', desc: 'Penjelasan tujuan pembentukan norma dan normadressaat.' },
-  { id: 'RINGKAS_AMANDEMEN', label: 'Ringkas Silsilah Amandemen', desc: 'Rangkuman linimasa perubahan pasal dari masa ke masa.' },
-  { id: 'KASUS_SERUPA', label: 'Temukan Kasus Serupa', desc: 'Pencarian preseden peradilan dan putusan Mahkamah Konstitusi.' },
+type Mode = 'DISKUSI' | 'ANALISIS' | 'KONSULTASI';
+
+interface Source {
+  id: string;
+  label: string;
+  instrument: string;
+  slug: string | null;
+  status: string;
+  excerpt: string;
+  href: string | null;
+}
+interface Answer {
+  jawaban: string;
+  poin: { judul: string; isi: string }[];
+  sumberDipakai: string[];
+  tindakLanjut: string[];
+  tingkatKeyakinan: 'TINGGI' | 'SEDANG' | 'RENDAH';
+}
+interface Msg {
+  role: 'user' | 'assistant';
+  text: string;
+  answer?: Answer;
+  sources?: Source[];
+  provider?: string;
+  error?: boolean;
+}
+
+const MODES: { id: Mode; label: string; icon: React.ReactNode; desc: string; placeholder: string; starters: string[] }[] = [
+  {
+    id: 'DISKUSI',
+    label: 'Diskusi',
+    icon: <MessageSquare className="w-4 h-4" />,
+    desc: 'Berdiskusi tentang makna pasal, asas, dan perubahan norma.',
+    placeholder: 'Contoh: Apa beda delik aduan dan delik biasa pada UU ITE?',
+    starters: ['Jelaskan Pasal 27A UU ITE dan unsur-unsurnya', 'Apa tujuan pencabutan UU lama oleh UU Tipikor?', 'Bagaimana asas lex posterior bekerja pada amandemen?'],
+  },
+  {
+    id: 'ANALISIS',
+    label: 'Analisis Kasus',
+    icon: <Gavel className="w-4 h-4" />,
+    desc: 'Bedah kasus: isu hukum, unsur pasal, pro-kontra, kesimpulan sementara.',
+    placeholder: 'Uraikan fakta kasus selengkap mungkin (siapa, apa, kapan, di mana, akibatnya).',
+    starters: ['Seorang jurnalis warga mengunggah dugaan pencemaran limbah perusahaan dan dilaporkan atas dasar pencemaran nama baik. Analisis unsur Pasal 27A UU ITE.'],
+  },
+  {
+    id: 'KONSULTASI',
+    label: 'Konsultasi',
+    icon: <LifeBuoy className="w-4 h-4" />,
+    desc: 'Penjelasan sederhana untuk masalah hukum pribadi: hak, jalur, dan langkah umum.',
+    placeholder: 'Ceritakan masalah Anda dengan bahasa sehari-hari.',
+    starters: ['Data pribadi saya dipakai pinjol ilegal untuk menagih teman-teman saya. Apa yang bisa saya lakukan?'],
+  },
 ];
 
+/** Render ringan: **tebal** dan penanda [S#] menjadi chip yang bisa diklik. */
+function renderText(text: string, sources: Source[] | undefined, onCite: (id: string) => void) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\[S\d+\])/g);
+  return parts.map((p, i) => {
+    if (/^\*\*[^*]+\*\*$/.test(p)) return <strong key={i}>{p.slice(2, -2)}</strong>;
+    const m = p.match(/^\[(S\d+)\]$/);
+    if (m && sources?.some((s) => s.id === m[1])) {
+      return (
+        <button
+          key={i}
+          type="button"
+          onClick={() => onCite(m[1])}
+          className="inline-flex items-center align-baseline mx-0.5 px-1.5 rounded bg-red-50 text-[#94191C] border border-red-200 font-mono text-[10px] font-bold hover:bg-red-100 cursor-pointer"
+        >
+          {m[1]}
+        </button>
+      );
+    }
+    return <React.Fragment key={i}>{p}</React.Fragment>;
+  });
+}
+
 export default function AsistenAiPage() {
-  const [mode, setMode] = useState<string>('DEKOMPOSISI');
-  const [pasalLabel, setPasalLabel] = useState('Pasal 27A UU ITE (UU 1/2024)');
-  const [content, setContent] = useState('');
-  const [question, setQuestion] = useState(
-    'Seorang jurnalis warga mengunggah investigasi dugaan pencemaran limbah perusahaan di media sosial. Pihak direksi melaporkan atas dasar menyerang kehormatan. Bagaimana telaah pembuktiannya?'
-  );
-
+  const [mode, setMode] = useState<Mode>('DISKUSI');
+  const [messages, setMessages] = useState<Msg[]>([]);
+  const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState<any>(null);
-  const [savedToRepo, setSavedToRepo] = useState(false);
-  const [savingRepo, setSavingRepo] = useState(false);
+  const [activeSource, setActiveSource] = useState<string | null>(null);
+  const [saved, setSaved] = useState<Record<number, 'saving' | 'done' | 'login'>>({});
+  const endRef = useRef<HTMLDivElement>(null);
+  const modeDef = MODES.find((m) => m.id === mode)!;
 
-  const handleConsult = async (e: React.FormEvent) => {
-    e.preventDefault();
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
+  }, [messages, loading]);
+
+  const lastAssistant = [...messages].reverse().find((m) => m.role === 'assistant' && m.sources);
+  const panelSources = lastAssistant?.sources ?? [];
+
+  async function send(text: string) {
+    const q = text.trim();
+    if (!q || loading) return;
+    const history = messages.filter((m) => !m.error).map((m) => ({ role: m.role, text: m.text }));
+    setMessages((prev) => [...prev, { role: 'user', text: q }]);
+    setInput('');
     setLoading(true);
-    setResult(null);
-    setSavedToRepo(false);
-
+    setActiveSource(null);
     try {
-      const res = await fetch(`${API_BASE}/api/v1/ai/consult`, {
+      const res = await fetch(`${API_BASE}/api/v1/ai/chat`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',
-        body: JSON.stringify({
-          mode,
-          pasalLabel,
-          content,
-          question,
-        }),
+        body: JSON.stringify({ mode, message: q, history }),
       });
-
-      if (res.ok) {
-        const json = await res.json();
-        setResult(json.data);
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setMessages((prev) => [...prev, { role: 'assistant', text: json.message || `Terjadi kesalahan (HTTP ${res.status}).`, error: true }]);
+      } else {
+        setMessages((prev) => [
+          ...prev,
+          { role: 'assistant', text: json.answer.jawaban, answer: json.answer, sources: json.sources, provider: json.provider },
+        ]);
       }
-    } catch (err) {
-      console.error('Failed to run AI consultation:', err);
+    } catch {
+      setMessages((prev) => [...prev, { role: 'assistant', text: 'Layanan tidak terjangkau. Periksa koneksi lalu coba lagi.', error: true }]);
     } finally {
       setLoading(false);
     }
-  };
+  }
 
-  const handleSaveToRepository = async () => {
-    if (!result) return;
-    setSavingRepo(true);
+  async function saveToRepo(index: number) {
+    const m = messages[index];
+    if (!m?.answer) return;
+    const question = [...messages.slice(0, index)].reverse().find((x) => x.role === 'user')?.text ?? '';
+    setSaved((s) => ({ ...s, [index]: 'saving' }));
     try {
       const res = await fetch(`${API_BASE}/api/v1/ai/save-to-repository`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         credentials: 'include',
         body: JSON.stringify({
-          title: `Telaah AI: ${pasalLabel}`,
-          category: mode === 'LEGAL_OPINION' ? 'MEMORANDUM_HUKUM' : 'STUDI_KASUS',
+          title: `Telaah AI: ${question.slice(0, 80)}`,
+          category: mode === 'ANALISIS' ? 'STUDI_KASUS' : 'ANALISIS_DOKTRIN',
           caseFact: question,
-          analysisData: result,
-          pasalLabel,
+          analysisData: m.answer,
         }),
       });
-
-      if (res.ok) {
-        setSavedToRepo(true);
-      }
-    } catch (err) {
-      console.error('Failed to save to repository:', err);
-    } finally {
-      setSavingRepo(false);
+      setSaved((s) => ({ ...s, [index]: res.status === 401 ? 'login' : res.ok ? 'done' : undefined! }));
+    } catch {
+      setSaved((s) => ({ ...s, [index]: undefined! }));
     }
-  };
+  }
+
+  function focusSource(id: string) {
+    setActiveSource(id);
+    document.getElementById(`src-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 pb-20">
-      {/* ── Banner Atas ── */}
-      <section className="bg-gradient-to-b from-[#861619] via-[#94191C] to-[#6A2225] text-white pt-10 pb-12 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-xs border border-white/20 text-amber-300 text-xs font-mono font-bold tracking-wide mb-3">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>ASISTEN RISET &amp; REASONING HUKUM AI</span>
+    <div className="min-h-screen bg-slate-50 text-slate-900">
+      <section className="bg-gradient-to-b from-[#861619] to-[#6A2225] text-white pt-8 pb-14 px-4 sm:px-6">
+        <div className="max-w-6xl mx-auto">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-amber-300 text-xs font-mono font-bold mb-3">
+            <Sparkles className="w-3.5 h-3.5" /> ASISTEN HUKUM SIPAKA
           </div>
-          <h1 className="text-2xl sm:text-4xl font-black font-serif tracking-tight text-white">
-            Asisten Analisis Perundang-Undangan
-          </h1>
-          <p className="text-white/80 text-sm sm:text-base mt-2 max-w-2xl leading-relaxed">
-            Mesin penalaran yuridis berbasis doktrin perundang-undangan Indonesia, kodifikasi KUHP 2023, yurisprudensi
-            Mahkamah Konstitusi, dan naskah konsolidasi deterministik SIPAKA.
+          <h1 className="text-2xl sm:text-3xl font-black font-serif">Diskusi, Analisis &amp; Konsultasi Kasus</h1>
+          <p className="text-white/80 text-sm mt-2 max-w-2xl">
+            Setiap jawaban bersumber dari pasal di basis data SIPAKA dan menyertakan sitasi yang bisa diklik. Bila basis data belum memuat norma, asisten akan mengatakannya.
           </p>
         </div>
       </section>
 
-      {/* ── Main Workspace ── */}
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 -mt-6">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-          {/* Kolom Kiri: Form Konsultasi (5 kolom) */}
-          <div className="lg:col-span-5 bg-white rounded-3xl p-6 border border-slate-200 shadow-sm sticky top-24">
-            <h2 className="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
-              <Scale className="w-4 h-4 text-[#94191C]" />
-              <span>Parameter Penalaran AI</span>
-            </h2>
-
-            <form onSubmit={handleConsult} className="space-y-4">
-              <div>
-                <label className="block text-xs font-bold text-slate-700 mb-1">Mode Analisis Yuridis</label>
-                <select
-                  value={mode}
-                  onChange={(e) => setMode(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#94191C]"
-                >
-                  {MODES.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.label}
-                    </option>
-                  ))}
-                </select>
-                <p className="text-[11px] text-slate-500 mt-1">
-                  {MODES.find((m) => m.id === mode)?.desc}
-                </p>
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-slate-700 mb-1">Pasal / Norma Hukum</label>
-                <input
-                  type="text"
-                  required
-                  placeholder="Contoh: Pasal 27A UU ITE atau Pasal 613 KUHP"
-                  value={pasalLabel}
-                  onChange={(e) => setPasalLabel(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#94191C]"
-                />
-              </div>
-
-              <div>
-                <label className="block text-xs font-bold text-slate-700 mb-1">
-                  Kasus Posisi / Perkara yang Dihadapi
-                </label>
-                <textarea
-                  rows={4}
-                  required
-                  placeholder="Uraikan duduk perkara, fakta perbuatan, atau pertanyaan hukum spesifik..."
-                  value={question}
-                  onChange={(e) => setQuestion(e.target.value)}
-                  className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-xs text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#94191C]"
-                />
-              </div>
-
+      <main className="max-w-6xl mx-auto px-4 sm:px-6 -mt-8 pb-16 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        {/* Chat */}
+        <div className="lg:col-span-8 bg-white rounded-3xl border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
+          <div className="p-3 border-b border-slate-100 flex flex-wrap items-center gap-2">
+            {MODES.map((m) => (
               <button
-                type="submit"
-                disabled={loading}
-                className="w-full py-3 rounded-2xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-md hover:shadow-lg disabled:opacity-50 cursor-pointer flex items-center justify-center gap-2"
+                key={m.id}
+                onClick={() => setMode(m.id)}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold cursor-pointer border transition-colors ${
+                  mode === m.id ? 'bg-[#94191C] text-white border-[#94191C]' : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
+                }`}
               >
-                {loading ? (
-                  <>
-                    <div className="w-4 h-4 border-2 border-white border-t-transparent rounded-full animate-spin" />
-                    <span>Menganalisis Doktrin &amp; Norma...</span>
-                  </>
-                ) : (
-                  <>
-                    <Sparkles className="w-4 h-4" />
-                    <span>Jalankan Penalaran Yuridis</span>
-                  </>
-                )}
+                {m.icon} {m.label}
               </button>
-            </form>
+            ))}
+            {messages.length > 0 && (
+              <button
+                onClick={() => { setMessages([]); setSaved({}); }}
+                className="ml-auto inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500 hover:text-slate-800 cursor-pointer"
+              >
+                <RotateCcw className="w-3.5 h-3.5" /> Percakapan baru
+              </button>
+            )}
           </div>
+          <p className="px-4 pt-2 text-[11px] text-slate-500">{modeDef.desc}</p>
 
-          {/* Kolom Kanan: Hasil Analisis AI (7 kolom) */}
-          <div className="lg:col-span-7 space-y-4">
-            {!result && !loading && (
-              <div className="bg-white rounded-3xl p-8 border border-slate-200 text-center shadow-xs">
-                <Sparkles className="w-12 h-12 text-amber-500 mx-auto mb-3" />
-                <h3 className="text-base font-bold text-slate-800">Asisten Riset AI Siap Digunakan</h3>
-                <p className="text-xs text-slate-500 mt-1 max-w-md mx-auto leading-relaxed">
-                  Pilih mode penalaran yuridis di sebelah kiri dan masukkan kasus posisi. Asisten AI akan membedah unsur
-                  delik, menyusun memo, atau mensimulasikan penerapan asas hukum secara instan.
-                </p>
+          <div className="flex-1 overflow-y-auto p-4 space-y-4 max-h-[62vh]">
+            {messages.length === 0 && (
+              <div className="py-8 text-center">
+                <p className="text-sm font-semibold text-slate-700 mb-3">Mulai dengan salah satu contoh:</p>
+                <div className="flex flex-col gap-2 max-w-xl mx-auto">
+                  {modeDef.starters.map((s) => (
+                    <button
+                      key={s}
+                      onClick={() => send(s)}
+                      className="text-left text-xs p-3 rounded-xl bg-slate-50 border border-slate-200 hover:border-[#94191C] hover:bg-red-50/40 cursor-pointer"
+                    >
+                      {s}
+                    </button>
+                  ))}
+                </div>
               </div>
             )}
 
-            {result && (
-              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6 animate-in fade-in duration-200">
-                {/* Header Hasil */}
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-100">
-                  <div>
-                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-red-50 text-[#94191C]">
-                      Hasil Analisis AI · {mode}
-                    </span>
-                    <h3 className="text-lg font-bold font-serif text-slate-900 mt-1">{result.summary}</h3>
-                  </div>
-
-                  {/* Tombol Simpan ke Repositori */}
-                  <button
-                    onClick={handleSaveToRepository}
-                    disabled={savingRepo || savedToRepo}
-                    className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold transition-all shrink-0 cursor-pointer border ${
-                      savedToRepo
-                        ? 'bg-emerald-50 text-emerald-800 border-emerald-300'
-                        : 'bg-amber-400 hover:bg-amber-300 text-slate-950 border-amber-500 shadow-xs'
-                    }`}
-                  >
-                    {savedToRepo ? (
-                      <>
-                        <BookmarkCheck className="w-3.5 h-3.5 text-emerald-700" />
-                        <span>Tersimpan di Repositori</span>
-                      </>
-                    ) : (
-                      <>
-                        <FolderPlus className="w-3.5 h-3.5" />
-                        <span>{savingRepo ? 'Menyimpan...' : 'Simpan ke Repositori'}</span>
-                      </>
-                    )}
-                  </button>
+            {messages.map((m, i) =>
+              m.role === 'user' ? (
+                <div key={i} className="flex justify-end">
+                  <div className="max-w-[85%] rounded-2xl rounded-tr-sm bg-[#94191C] text-white text-sm px-4 py-2.5 whitespace-pre-wrap">{m.text}</div>
                 </div>
+              ) : (
+                <div key={i} className="flex">
+                  <div className={`max-w-[92%] rounded-2xl rounded-tl-sm border text-sm px-4 py-3 space-y-3 ${m.error ? 'bg-amber-50 border-amber-200' : 'bg-slate-50 border-slate-200'}`}>
+                    <div className="leading-relaxed whitespace-pre-wrap">{renderText(m.text, m.sources, focusSource)}</div>
 
-                {/* Dekomposisi Unsur */}
-                {result.unsurDelik && Array.isArray(result.unsurDelik) && (
-                  <div className="space-y-3">
-                    <h4 className="text-xs font-mono font-bold uppercase text-slate-400 tracking-wider">
-                      Dekomposisi Unsur &amp; Pertimbangan Pokok
-                    </h4>
-                    <div className="space-y-2">
-                      {result.unsurDelik.map((u: any, idx: number) => (
-                        <div
-                          key={idx}
-                          className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 text-xs text-slate-800"
+                    {m.answer?.poin?.length ? (
+                      <ul className="space-y-2">
+                        {m.answer.poin.map((p, k) => (
+                          <li key={k} className="bg-white border border-slate-200 rounded-xl p-3 text-xs">
+                            <strong className="block text-slate-900 mb-0.5">{p.judul}</strong>
+                            <span className="leading-relaxed">{renderText(p.isi, m.sources, focusSource)}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+
+                    {m.answer?.tindakLanjut?.length ? (
+                      <div className="flex flex-wrap gap-1.5">
+                        {m.answer.tindakLanjut.map((t, k) => (
+                          <button key={k} onClick={() => send(t)} className="text-[11px] px-2.5 py-1 rounded-full bg-white border border-slate-300 hover:border-[#94191C] cursor-pointer text-left">
+                            {t}
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+
+                    {m.answer && (
+                      <div className="flex flex-wrap items-center gap-2 text-[10px] font-mono">
+                        <span
+                          className={`px-2 py-0.5 rounded border font-bold ${
+                            m.answer.tingkatKeyakinan === 'TINGGI'
+                              ? 'bg-emerald-50 text-emerald-800 border-emerald-300'
+                              : m.answer.tingkatKeyakinan === 'SEDANG'
+                                ? 'bg-amber-50 text-amber-800 border-amber-300'
+                                : 'bg-red-50 text-red-800 border-red-300'
+                          }`}
                         >
-                          <strong className="block font-bold text-slate-950 mb-0.5">{u.unsur}</strong>
-                          <p className="leading-relaxed">{u.penjelasan}</p>
-                          {u.terpenuhi && (
-                            <span className="inline-block mt-2 font-mono text-[10px] px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-semibold border border-blue-200">
-                              Status: {u.terpenuhi}
-                            </span>
-                          )}
-                        </div>
-                      ))}
-                    </div>
+                          Keyakinan: {m.answer.tingkatKeyakinan}
+                        </span>
+                        {m.provider === 'fallback' && <span className="px-2 py-0.5 rounded bg-slate-200 text-slate-700">AI tidak tersedia</span>}
+                        {m.provider === 'gemini' && (
+                          <button
+                            onClick={() => saveToRepo(i)}
+                            disabled={saved[i] === 'saving' || saved[i] === 'done'}
+                            className="ml-auto inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold border border-amber-500 cursor-pointer disabled:opacity-60"
+                          >
+                            {saved[i] === 'done' ? <BookmarkCheck className="w-3 h-3" /> : <FolderPlus className="w-3 h-3" />}
+                            {saved[i] === 'done' ? 'Tersimpan' : saved[i] === 'saving' ? 'Menyimpan…' : 'Simpan ke Repositori'}
+                          </button>
+                        )}
+                        {saved[i] === 'login' && (
+                          <Link href="/masuk" className="text-[#94191C] underline font-bold">
+                            Masuk dulu untuk menyimpan
+                          </Link>
+                        )}
+                      </div>
+                    )}
                   </div>
-                )}
-
-                {/* Deteksi Istilah Latin dalam Hasil AI */}
-                <LatinTermBadge text={JSON.stringify(result)} />
-
-                {/* Pertimbangan Doktrin */}
-                {result.pertimbanganYuridis && (
-                  <div>
-                    <h4 className="text-xs font-mono font-bold uppercase text-slate-400 tracking-wider mb-2">
-                      Pertimbangan Doktrinal &amp; Asas Hukum
-                    </h4>
-                    <ul className="space-y-2 text-xs text-slate-700">
-                      {result.pertimbanganYuridis.map((p: string, idx: number) => (
-                        <li key={idx} className="flex items-start gap-2 bg-amber-50/50 p-2.5 rounded-xl border border-amber-100">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-amber-700 shrink-0 mt-0.5" />
-                          <span>{p}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {/* Rekomendasi Advokasi */}
-                {result.rekomendasiAdvokasi && (
-                  <div className="p-4 rounded-2xl bg-blue-50 border border-blue-200 text-xs text-blue-950">
-                    <strong className="block font-bold mb-1">Rekomendasi Advokasi &amp; Strategi Sidang:</strong>
-                    <p className="leading-relaxed">{result.rekomendasiAdvokasi}</p>
-                  </div>
-                )}
-
-                {/* Sitasi Resmi */}
-                {result.sitasiResmi && (
-                  <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center gap-1.5 text-[11px]">
-                    <span className="font-semibold text-slate-500">Sitasi Rujukan:</span>
-                    {result.sitasiResmi.map((s: string, idx: number) => (
-                      <span
-                        key={idx}
-                        className="px-2 py-0.5 rounded-md bg-slate-100 font-mono text-slate-700 border border-slate-200"
-                      >
-                        {s}
-                      </span>
-                    ))}
-                  </div>
-                )}
-
-                {/* Disclaimer Hukum Resmi */}
-                <div className="p-3 rounded-xl bg-slate-100 text-[10px] text-slate-500 leading-snug flex items-start gap-2 border border-slate-200">
-                  <AlertTriangle className="w-3.5 h-3.5 text-amber-600 shrink-0 mt-0.5" />
-                  <span>
-                    <strong>Pemberitahuan Resmi:</strong> Hasil analisis penalaran hukum ini dihasilkan oleh Asisten AI
-                    SIPAKA sebagai alat bantu riset akademis dan perbandingan norma hukum. Analisis ini bukan merupakan
-                    nasihat hukum formal atau pendapat hukum mengikat dari penasihat hukum resmi.
-                  </span>
                 </div>
+              )
+            )}
+
+            {loading && (
+              <div className="flex items-center gap-2 text-xs text-slate-500">
+                <div className="w-4 h-4 border-2 border-[#94191C] border-t-transparent rounded-full animate-spin" />
+                Mencari pasal relevan dan menyusun jawaban…
               </div>
             )}
+            <div ref={endRef} />
           </div>
+
+          <form
+            onSubmit={(e) => { e.preventDefault(); send(input); }}
+            className="p-3 border-t border-slate-100 flex items-end gap-2"
+          >
+            <textarea
+              rows={mode === 'ANALISIS' || mode === 'KONSULTASI' ? 3 : 2}
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(input); }
+              }}
+              placeholder={modeDef.placeholder}
+              maxLength={4000}
+              className="flex-1 bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#94191C] resize-none"
+            />
+            <button
+              type="submit"
+              disabled={loading || !input.trim()}
+              aria-label="Kirim"
+              className="h-11 w-11 shrink-0 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white flex items-center justify-center disabled:opacity-40 cursor-pointer"
+            >
+              <Send className="w-4 h-4" />
+            </button>
+          </form>
         </div>
+
+        {/* Panel sumber */}
+        <aside className="lg:col-span-4 space-y-3 lg:sticky lg:top-24">
+          <div className="bg-white rounded-3xl border border-slate-200 shadow-sm p-4">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Sumber dari basis data</h2>
+            {panelSources.length === 0 ? (
+              <p className="text-xs text-slate-500 leading-relaxed">
+                Pasal yang dipakai untuk menjawab akan muncul di sini. Klik penanda <code className="font-mono">[S1]</code> pada jawaban untuk menyorotnya.
+              </p>
+            ) : (
+              <ul className="space-y-2 max-h-[60vh] overflow-y-auto">
+                {panelSources.map((s) => (
+                  <li
+                    id={`src-${s.id}`}
+                    key={s.id}
+                    className={`rounded-xl border p-3 text-xs transition-colors ${activeSource === s.id ? 'border-[#94191C] bg-red-50/50' : 'border-slate-200 bg-slate-50'}`}
+                  >
+                    <div className="flex items-center justify-between gap-2 mb-1">
+                      <span className="font-mono font-bold text-[#94191C]">{s.id}</span>
+                      <span className="text-[10px] font-mono px-1.5 rounded bg-white border border-slate-200">{s.status}</span>
+                    </div>
+                    <div className="font-bold text-slate-900">{s.label}</div>
+                    {s.instrument && <div className="text-slate-500 mb-1">{s.instrument}</div>}
+                    <p className="text-slate-700 leading-relaxed line-clamp-5">{s.excerpt}</p>
+                    {s.href && (
+                      <Link href={s.href} target="_blank" className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-[#94191C] hover:underline">
+                        Buka di naskah <ExternalLink className="w-3 h-3" />
+                      </Link>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <div className="p-3 rounded-2xl bg-amber-50 border border-amber-200 text-[11px] text-amber-900 leading-relaxed flex gap-2">
+            <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+            <span>
+              Informasi AI bersifat edukatif, bukan nasihat hukum. Verifikasi pasal pada naskah resmi, dan temui advokat atau LBH untuk perkara nyata.
+            </span>
+          </div>
+        </aside>
       </main>
     </div>
   );

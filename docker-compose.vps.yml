@@ -46,7 +46,7 @@ services:
       NODE_ENV: production
       DEMO_FALLBACK: "false"
       GEMINI_API_KEY: ${GEMINI_API_KEY:-}
-      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-flash-lite-latest}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
     # Port API menggunakan 4080 (tidak tabrakan dengan port 4000/8080/3000 milik perusahaan)
     ports:
       - "${SIPAKA_API_PORT:-4080}:4000"

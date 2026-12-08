@@ -8,7 +8,9 @@ import {
   CheckCircle2, ShieldAlert, FileText, Scale
 } from 'lucide-react';
 import { ProvisionNode } from '@sipaka/types';
-import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, API_BASE } from '../../reader-types';
+import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, InstrumentMeta, API_BASE } from '../../reader-types';
+import WordDiff from './WordDiff';
+import CopilotTab from './CopilotTab';
 import { getInternationalBenchmarksFor, getOriginalIntentFor } from '../../legal-intelligence-data';
 import { LatinTermBadge } from '@/app/components/LatinTermPopup';
 
@@ -26,6 +28,7 @@ export interface InspectorTabsProps {
   setShowLoginPrompt: (v: boolean) => void;
   setShowAiModal: (v: boolean) => void;
   setShowSplitDiffModal?: (v: boolean) => void;
+  meta?: InstrumentMeta | null;
 }
 
 interface NoteItem {
@@ -120,12 +123,29 @@ export default function InspectorTabs(p: InspectorTabsProps) {
       {/* Tab 1: Komparasi Teks (Before vs After) */}
       {p.inspectorTab === 'diff' && (
         <div className="space-y-3 pt-1">
+          {/* Penjelasan pembanding: versi dipilih dibanding versi sebelumnya */}
+          <div className="text-[11.5px] text-slate-600 leading-relaxed bg-slate-50 border border-slate-200 rounded-xl p-2.5">
+            {node.fromYear ? (
+              <>
+                Membandingkan <strong className="text-slate-900">versi {node.toYear}</strong> dengan{' '}
+                <strong className="text-slate-900">versi sebelumnya ({node.fromYear})</strong>.
+                {node.diff?.isContentIdentical ? ' Bunyi pasal ini tidak berubah.' : ''}
+              </>
+            ) : (
+              <>Ini <strong className="text-slate-900">naskah awal</strong> (versi tertua), sehingga belum ada versi pembanding.</>
+            )}
+          </div>
+
+          {node.fromYear && !node.diff?.isContentIdentical && node.diff?.tokens?.length > 0 && (
+            <WordDiff tokens={node.diff.tokens} added={node.diff.addedCount} removed={node.diff.removedCount} />
+          )}
+
           {/* Teks Sebelum */}
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-1">
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-rose-600 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-rose-500" />
-                Sebelumnya (Naskah Asli/Lama):
+                Sebelumnya{node.fromYear ? ` (${node.fromYear})` : ''}:
               </span>
             </div>
             <p className="text-xs font-serif text-slate-700 italic leading-relaxed pt-1 text-justify">
@@ -138,7 +158,7 @@ export default function InspectorTabs(p: InspectorTabsProps) {
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-emerald-700 flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                Setelahnya (Hukum Positif Terkini):
+                Versi {node.toYear ?? 'dipilih'}:
               </span>
             </div>
             <p className="text-xs font-sans text-slate-900 font-medium leading-relaxed pt-1 text-justify">
@@ -497,6 +517,9 @@ export default function InspectorTabs(p: InspectorTabsProps) {
           })()}
         </div>
       )}
+
+      {/* Tab: Tanya AI (copilot kontekstual) */}
+      {p.inspectorTab === 'tanya' && <CopilotTab node={node} meta={p.meta ?? null} />}
 
       {/* Tab 4: Catatan & Anotasi Pribadi */}
       {p.inspectorTab === 'catatan' && (

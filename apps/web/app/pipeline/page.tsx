@@ -120,6 +120,7 @@ export default function HierarchyPipelinePage() {
     try {
       const res = await fetch(`${api}/api/v1/monitoring/crawler/start`, {
         method: 'POST',
+        credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ continuous: true, limit: 10, delay: 1.5, jenis: 'UU' }),
       });
@@ -141,6 +142,7 @@ export default function HierarchyPipelinePage() {
     try {
       const res = await fetch(`${api}/api/v1/monitoring/crawler/stop`, {
         method: 'POST',
+        credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
       });
       const data = await res.json();

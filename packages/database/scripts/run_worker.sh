@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+PYBIN="${SIPAKA_PYTHON:-$( [ -x /home/tpa/sipaka-venv/bin/python3 ] && echo /home/tpa/sipaka-venv/bin/python3 || echo python3 )}"
 # ==============================================================================
 # SIPAKA Legal Harvester — VPS Worker Daemon Launcher
 # Menjalankan worker crawler & ingestion di background dengan proteksi PID lock.
@@ -20,7 +21,7 @@ case "$1" in
       exit 0
     fi
     echo "[SIPAKA] Memulai Crawler Worker di latar belakang (continuous mode)..."
-    nohup python3 "$SCRIPT_DIR/crawler_worker.py" --continuous --batch 10 --delay 1.5 > "$LOG_FILE" 2>&1 &
+    nohup "$PYBIN" "$SCRIPT_DIR/crawler_worker.py" --continuous --batch 10 --delay 1.5 > "$LOG_FILE" 2>&1 &
     echo $! > "$PID_FILE"
     echo "[SIPAKA] Worker berhasil dijalankan dengan PID $(cat "$PID_FILE")."
     echo "[SIPAKA] Pantau log: tail -f $LOG_FILE"
@@ -40,7 +41,7 @@ case "$1" in
     ;;
 
   status)
-    python3 "$SCRIPT_DIR/crawler_worker.py" --status
+    "$PYBIN" "$SCRIPT_DIR/crawler_worker.py" --status
     if [ -f "$PID_FILE" ] && kill -0 "$(cat "$PID_FILE")" 2>/dev/null; then
       echo "Status Proses OS : AKTIF (PID: $(cat "$PID_FILE"))"
     else
@@ -51,7 +52,7 @@ case "$1" in
   batch)
     LIMIT=${2:-5}
     echo "[SIPAKA] Menjalankan worker untuk satu batch ($LIMIT dokumen)..."
-    python3 "$SCRIPT_DIR/crawler_worker.py" --batch "$LIMIT" --delay 1.5
+    "$PYBIN" "$SCRIPT_DIR/crawler_worker.py" --batch "$LIMIT" --delay 1.5
     ;;
 
   logs)

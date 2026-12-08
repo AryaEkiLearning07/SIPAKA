@@ -7,7 +7,7 @@ import {
   Bookmark, BookmarkCheck, MessageSquare
 } from 'lucide-react';
 import { ProvisionNode } from '@sipaka/types';
-import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, API_BASE } from '../../reader-types';
+import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, InstrumentMeta, API_BASE } from '../../reader-types';
 import InspectorTabs from './InspectorTabs';
 
 interface InspectorPanelProps {
@@ -26,6 +26,7 @@ interface InspectorPanelProps {
   setShowLoginPrompt: (v: boolean) => void;
   setShowAiModal: (v: boolean) => void;
   setShowSplitDiffModal: (v: boolean) => void;
+  meta?: InstrumentMeta | null;
 }
 
 /** Strip status ringkas atas node (taksonomi UU 12/2011). */
@@ -240,7 +241,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
           )}
 
           {/* 3. Tab Switcher (3 Tab Utama Clean) */}
-          <div className="grid grid-cols-3 gap-1 bg-slate-100 p-1 rounded-xl text-[11px] font-medium">
+          <div className="grid grid-cols-4 gap-1 bg-slate-100 p-1 rounded-xl text-[11px] font-medium">
             <button
               onClick={() => p.setInspectorTab('diff')}
               className={`py-1.5 px-1.5 rounded-lg text-center transition-all cursor-pointer ${
@@ -265,6 +266,16 @@ export default function InspectorPanel(p: InspectorPanelProps) {
                   {p.operations.length + (p.relations?.incoming.length ?? 0) + (p.relations?.outgoing.length ?? 0)}
                 </span>
               )}
+            </button>
+            <button
+              onClick={() => p.setInspectorTab('tanya')}
+              className={`py-1.5 px-1.5 rounded-lg text-center transition-all cursor-pointer flex items-center justify-center gap-1 ${
+                p.inspectorTab === 'tanya'
+                  ? 'bg-white text-[#94191C] font-bold shadow-2xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <span>Tanya AI</span>
             </button>
             <button
               onClick={() => p.setInspectorTab('catatan')}
@@ -294,6 +305,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
             setShowLoginPrompt={p.setShowLoginPrompt}
             setShowAiModal={p.setShowAiModal}
             setShowSplitDiffModal={p.setShowSplitDiffModal}
+            meta={p.meta}
           />
         </div>
       </div>

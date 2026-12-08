@@ -16,7 +16,9 @@ export interface InstrumentMeta {
   lnNumber?: number | null;
   tlnNumber?: number | null;
   pdfUrl?: string;
-  fileHashSha256?: string;
+  fileHashSha256?: string | null;
+  hashVerified?: boolean;
+  sourceInstitution?: string | null;
   availableTimelines: string[];
   amendments: { title: string; amendingInstrument: string; effectiveFrom: string }[];
 }
@@ -56,6 +58,8 @@ export interface InspectorState {
   fromText: string;
   toText: string;
   diff: ProvisionDiffResult;
+  fromYear?: string | null;
+  toYear?: string | null;
   riwayat?: RiwayatVersi[];
   ops?: OpsRow[];
   loading?: boolean;
@@ -82,7 +86,7 @@ export interface OpsRow {
   amenderPreamble?: { menimbang?: string[]; mengingat?: string[] } | null;
 }
 
-export type InspectorTab = 'diff' | 'affected_list' | 'relasi' | 'internasional' | 'risalah' | 'catatan';
+export type InspectorTab = 'diff' | 'affected_list' | 'relasi' | 'internasional' | 'risalah' | 'catatan' | 'tanya';
 
 export interface InstrumentRelationItem {
   id: string;

@@ -36,16 +36,27 @@ export default function NaskahKop({ meta, fontType }: { meta: InstrumentMeta | n
         <span>SALINAN KONSOLIDASI RESMI DETERMINISTIK · SIPAKA</span>
       </div>
 
-      {/* Baris Integritas Kriptografis SHA-256 & Provenance Naskah Asli */}
+      {/* Provenance jujur: lencana "Terverifikasi" HANYA bila hash tercatat & diverifikasi di database */}
       <div className="mb-8 p-3 rounded-xl bg-slate-50 border border-slate-200/90 text-xs text-slate-700 space-y-2">
         <div className="flex items-center justify-between gap-2 flex-wrap">
           <div className="flex items-center gap-2">
-            <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 border border-emerald-300 font-mono text-[10px] font-bold uppercase tracking-wider flex items-center gap-1">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 inline-block animate-pulse" />
-              <span>SHA-256 Terverifikasi</span>
-            </span>
+            {meta?.fileHashSha256 && meta?.hashVerified ? (
+              <span className="px-2 py-0.5 rounded bg-emerald-100 text-emerald-900 border border-emerald-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                SHA-256 Terverifikasi
+              </span>
+            ) : meta?.fileHashSha256 ? (
+              <span className="px-2 py-0.5 rounded bg-sky-100 text-sky-900 border border-sky-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                SHA-256 Tercatat
+              </span>
+            ) : (
+              <span className="px-2 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300 font-mono text-[10px] font-bold uppercase tracking-wider">
+                Belum Diverifikasi
+              </span>
+            )}
             <span className="font-mono text-[10.5px] text-slate-500">
-              Integritas Naskah Lembaran Negara BPK / Setneg RI
+              {meta?.fileHashSha256
+                ? `Sumber: ${meta.sourceInstitution ?? 'dokumen resmi'}`
+                : 'Hash dokumen sumber belum tercatat. Bandingkan dengan PDF resmi sebelum dikutip.'}
             </span>
           </div>
           {meta?.pdfUrl && (
@@ -55,21 +66,21 @@ export default function NaskahKop({ meta, fontType }: { meta: InstrumentMeta | n
               rel="noreferrer"
               className="text-[#94191C] hover:underline font-bold text-[11px] flex items-center gap-1"
             >
-              <span>Unduh PDF Resmi Sumber</span>
+              <span>Buka Sumber Resmi</span>
               <span aria-hidden>↗</span>
             </a>
           )}
         </div>
 
-        <div className="bg-white p-2 rounded-lg border border-slate-200 font-mono text-[10px] text-slate-800 break-all select-all flex items-center justify-between gap-2">
-          <span>
-            <strong className="text-slate-500 select-none">SHA256: </strong>
-            {meta?.fileHashSha256 || '3c174f55b4a7982af268a24316e3353c8e712fc8a57e87a9fdf0502da4ea0af3'}
-          </span>
-          <span className="text-[9px] text-slate-400 shrink-0 select-none">
-            certutil / sha256sum
-          </span>
-        </div>
+        {meta?.fileHashSha256 && (
+          <div className="bg-white p-2 rounded-lg border border-slate-200 font-mono text-[10px] text-slate-800 break-all select-all flex items-center justify-between gap-2">
+            <span>
+              <strong className="text-slate-500 select-none">SHA256: </strong>
+              {meta.fileHashSha256}
+            </span>
+            <span className="text-[9px] text-slate-400 shrink-0 select-none">certutil / sha256sum</span>
+          </div>
+        )}
       </div>
 
       {/* Kop Naskah Republik Indonesia (100% Sesuai Naskah PDF Lembaran Negara Asli) */}

@@ -31,7 +31,6 @@ function getFallbackIteMeta(): InstrumentMeta {
     lnNumber: 58,
     tlnNumber: 4843,
     pdfUrl: 'https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf',
-    fileHashSha256: '3c174f55b4a7982af268a24316e3353c8e712fc8a57e87a9fdf0502da4ea0af3',
     availableTimelines: ['2008', '2016', '2024'],
     amendments: [
       {

@@ -541,6 +541,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
             setShowLoginPrompt={setShowLoginPrompt}
             setShowAiModal={setShowAiModal}
             setShowSplitDiffModal={setShowSplitDiffModal}
+            meta={meta}
           />
         )}
       </div>

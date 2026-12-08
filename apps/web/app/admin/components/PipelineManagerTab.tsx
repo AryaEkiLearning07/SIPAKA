@@ -227,6 +227,7 @@ export default function PipelineManagerTab({ onNavigateToApproval }: PipelineMan
     try {
       const res = await fetch(`${API_BASE}/api/v1/monitoring/crawler/stop`, {
         method: 'POST',
+        credentials: 'include',
       });
       const json = await res.json();
       setTriggerMsg(json.message || 'Sinyal henti dikirim ke worker.');

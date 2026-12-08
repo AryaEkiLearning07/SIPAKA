@@ -25,6 +25,8 @@ def cek_urutan(nums: list[float], jenis: str, issues: list[str]) -> None:
     dups = sorted({n for n in int_only if int_only.count(n) > 1})
     if dups:
         issues.append(f"{jenis} DUPLIKAT: {dups[:8]}{'…' if len(dups) > 8 else ''}")
+    if not int_only:  # semua nomor bersufiks huruf/pecahan -> tidak ada urutan bulat untuk dicek
+        return
     maks = int(max(int_only))
     hilang = [n for n in range(1, maks + 1) if n not in int_only]
     if hilang:

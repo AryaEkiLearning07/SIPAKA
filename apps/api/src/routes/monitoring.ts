@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { requireAdmin } from './admin';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -191,6 +192,7 @@ export function registerMonitoringRoutes(server: FastifyInstance): void {
 
   // Picu / Mulai Worker Harvester (ON)
   server.post('/api/v1/monitoring/crawler/start', async (request, reply) => {
+    if (!(await requireAdmin(request, reply))) return;
     const body = request.body as { continuous?: boolean; limit?: number; delay?: number; jenis?: string } | undefined;
     const continuous = body?.continuous !== false; // Default true (ON mode)
     const limit = Math.min(Math.max(body?.limit || 10, 1), 100);
@@ -260,11 +262,13 @@ export function registerMonitoringRoutes(server: FastifyInstance): void {
 
   // Alias trigger untuk kompatibilitas
   server.post('/api/v1/monitoring/crawler/trigger', async (request, reply) => {
+    if (!(await requireAdmin(request, reply))) return;
     return (server as any).inject ? null : reply.redirect('/api/v1/monitoring/crawler/start');
   });
 
   // Matikan Worker Harvester secara Graceful (OFF)
-  server.post('/api/v1/monitoring/crawler/stop', async () => {
+  server.post('/api/v1/monitoring/crawler/stop', async (request, reply) => {
+    if (!(await requireAdmin(request, reply))) return;
     const stopFlag = path.join(DB_PKG, 'crawler_stop_requested.flag');
     const statusFile = path.join(DB_PKG, 'crawler_status.json');
 

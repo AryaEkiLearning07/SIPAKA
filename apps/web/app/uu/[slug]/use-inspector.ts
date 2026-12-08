@@ -95,7 +95,11 @@ export function useInspector(
     });
 
     try {
-      const baseYear = years[0] ?? '2008';
+      // Bandingkan dengan versi SEBELUM tahun yang dipilih (2011 -> dari 2008, 2008 -> dari 2000).
+      // Versi tertua tidak punya pembanding: tampilkan sebagai naskah awal.
+      const sortedYears = [...years].sort();
+      const idx = sortedYears.indexOf(selectedTimeline);
+      const baseYear = idx > 0 ? sortedYears[idx - 1] : selectedTimeline;
       const [diffRes, histRes] = await Promise.all([
         fetch(
           `${API_BASE}/api/v1/provisions/diff?slug=${slug}&path=${encodeURIComponent(node.canonicalPath)}&fromYear=${baseYear}&toYear=${selectedTimeline}`
@@ -123,6 +127,8 @@ export function useInspector(
           fromText: json?.textFrom ?? prev.fromText,
           toText: json?.textTo ?? prev.toText,
           diff: json?.diff ?? prev.diff,
+          fromYear: idx > 0 ? baseYear : null,
+          toYear: selectedTimeline,
           riwayat: (hist?.versi ?? []) as RiwayatVersi[],
           loading: false,
         };

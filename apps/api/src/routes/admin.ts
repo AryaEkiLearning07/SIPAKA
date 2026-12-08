@@ -32,7 +32,7 @@ function isProcessRunning(pid: number | null | undefined): boolean {
 /**
  * Middleware Proteksi Otoritas Administrator Utama (Terisolasi dari Sesi Pengguna Reguler)
  */
-async function requireAdmin(request: FastifyRequest, reply: FastifyReply) {
+export async function requireAdmin(request: FastifyRequest, reply: FastifyReply) {
   const admin = await getCurrentAdmin(request);
   if (!admin) {
     reply.code(401).send({
