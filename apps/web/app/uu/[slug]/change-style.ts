@@ -110,6 +110,22 @@ export function partLabel(op: OpsRow): string {
   return op.targetLabel || op.targetCanonicalPath.split('/').slice(-1)[0];
 }
 
+/** Label lengkap dari path kanonik: "uu-11-2008/pasal-45/ayat-1" -> "Pasal 45 ayat (1)". */
+export function fullPartLabel(op: OpsRow): string {
+  const segs = op.targetCanonicalPath.split('/').slice(1);
+  const out = segs.map((seg, i) => {
+    const m = seg.match(/^(bab|pasal|ayat|huruf|angka)-(.+)$/i);
+    if (!m) return seg;
+    const kind = m[1].toLowerCase();
+    const val = m[2].toUpperCase().replace(/-/g, ' ');
+    if (kind === 'ayat') return `ayat (${val})`;
+    if (kind === 'huruf') return `huruf ${m[2].toLowerCase()}`;
+    if (kind === 'angka') return `angka ${val}`;
+    return `${kind === 'bab' ? 'BAB' : 'Pasal'} ${val}`;
+  });
+  return out.length ? out.join(' ') : partLabel(op);
+}
+
 export const OPERATION_VERB: Record<string, string> = {
   ADD_PROVISION: 'disisipkan',
   REPLACE_PROVISION: 'diubah',

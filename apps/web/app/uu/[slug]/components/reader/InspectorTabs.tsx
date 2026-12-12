@@ -10,7 +10,7 @@ import {
 import { ProvisionNode } from '@sipaka/types';
 import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, InstrumentMeta, API_BASE } from '../../reader-types';
 import WordDiff from './WordDiff';
-import { CHANGE_STYLE, describeNodeChange, kindOfOperation, partLabel, OPERATION_VERB } from '../../change-style';
+import { CHANGE_STYLE, describeNodeChange, kindOfOperation, partLabel, fullPartLabel, OPERATION_VERB } from '../../change-style';
 import CopilotTab from './CopilotTab';
 import ImpactRefs, { RisetDalamPengembangan } from './ImpactRefs';
 import { LatinTermBadge } from '@/app/components/LatinTermPopup';
@@ -124,6 +124,22 @@ export default function InspectorTabs(p: InspectorTabsProps) {
   const innerOnly = nodeChange.direct.length === 0 && nodeChange.inner.length > 0;
   const innerSorted = [...nodeChange.inner].sort((x, y) => x.targetCanonicalPath.localeCompare(y.targetCanonicalPath, undefined, { numeric: true }) || new Date(x.effectiveFrom).getTime() - new Date(y.effectiveFrom).getTime());
 
+  // Paket perubahan: operasi lain dari peraturan pengubah yang sama (bukan bagian dari node yang sedang dibuka).
+  const myOps = [...nodeChange.direct, ...nodeChange.inner];
+  const insideNode = (path: string) => path === node.canonicalPath || path.startsWith(node.canonicalPath + '/');
+  const packages = Array.from(
+    myOps.reduce((acc, op) => {
+      const key = `${op.amender}|${op.effectiveFrom}`;
+      if (!acc.has(key)) acc.set(key, { key, amender: op.amender, effectiveFrom: op.effectiveFrom, clauses: new Set<string>(), others: [] as OpsRow[] });
+      acc.get(key)!.clauses.add(op.sourceReference);
+      return acc;
+    }, new Map<string, { key: string; amender: string; effectiveFrom: string; clauses: Set<string>; others: OpsRow[] }>()).values()
+  ).map((pk) => ({
+    ...pk,
+    clauses: Array.from(pk.clauses),
+    others: p.operations.filter((o) => `${o.amender}|${o.effectiveFrom}` === pk.key && !insideNode(o.targetCanonicalPath)),
+  })).filter((pk) => pk.others.length > 0);
+
   return (
     <>
       {/* Tab 1: Komparasi Teks (Before vs After) */}
@@ -179,6 +195,41 @@ export default function InspectorTabs(p: InspectorTabsProps) {
                   </div>
                 );
               })}
+            </div>
+          )}
+
+          {/* Satu paket perubahan: bagian lain yang diubah oleh peraturan pengubah yang sama */}
+          {hasChange && packages.length > 0 && (
+            <div className="space-y-2">
+              <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
+                Satu paket perubahan
+              </span>
+              {packages.map((pk) => (
+                <div key={pk.key} className="rounded-xl border border-slate-200 bg-white p-3 space-y-2">
+                  <p className="text-[11.5px] text-slate-700 leading-relaxed">
+                    Perubahan ini bagian dari <strong className="text-slate-900">{pk.amender}</strong>
+                    {pk.effectiveFrom ? <> (berlaku {new Date(pk.effectiveFrom).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })})</> : null}
+                    , yang pada paket yang sama juga mengatur:
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {pk.others.map((o) => {
+                      const k = CHANGE_STYLE[kindOfOperation(o.operationType)];
+                      return (
+                        <button
+                          key={o.id}
+                          type="button"
+                          onClick={() => p.scrollToNode(o.targetCanonicalPath)}
+                          title={`${o.sourceReference} — ${k.label}`}
+                          className={`text-[10.5px] font-semibold px-2 py-1 rounded-lg border cursor-pointer hover:brightness-95 ${k.badge}`}
+                        >
+                          {fullPartLabel(o)}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <p className="text-[10px] text-slate-500">Sumber: {pk.clauses.join('; ')}</p>
+                </div>
+              ))}
             </div>
           )}
 
