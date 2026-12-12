@@ -16,7 +16,7 @@ const sections = [
     body: (
       <>
         <p>
-          Naskah konsolidasi yang disajikan SIPAKA adalah <strong>alat bantu riset dan kodifikasi akademik non-resmi</strong>.
+          Naskah konsolidasi yang disajikan SIPAKA adalah <strong>alat bantu riset dan konsolidasi akademik non-resmi</strong>.
           Naskah yang mengikat secara yuridis hanyalah naskah resmi yang diundangkan dalam{' '}
           <strong>Lembaran Negara Republik Indonesia</strong> (LNRI) dan Tambahan Lembaran Negara (TLNRI) oleh instansi penerbit resmi negara.
         </p>
@@ -155,7 +155,7 @@ export default function TentangPage() {
       {/* Footer */}
       <footer className="border-t border-slate-200 bg-white py-6">
         <div className="max-w-5xl mx-auto px-6 text-center text-xs text-slate-500">
-          SIPAKA · Sistem Informasi Pelacakan Amandemen, Kodifikasi, dan Advokasi — Rujuk Lembaran Negara RI untuk naskah primer resmi.
+          SIPAKA · Sistem Informasi Pelacakan Amandemen, Konsolidasi, dan Advokasi — Rujuk Lembaran Negara RI untuk naskah primer resmi.
         </div>
       </footer>
     </div>

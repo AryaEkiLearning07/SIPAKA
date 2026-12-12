@@ -57,7 +57,7 @@ export const NODES_DATA: LegalNode[] = [
     id: 'uu-11-2008',
     label: 'UU No. 11 Tahun 2008',
     type: 'UU_INDUK',
-    level: 'Tingkat II: Undang-Undang Pokok (Induk Kodifikasi)',
+    level: 'Tingkat II: Undang-Undang Pokok (Induk Konsolidasi)',
     year: 2008,
     status: 'STABIL',
     statusLabel: 'Naskah Pokok (Telah Diubah 2x)',

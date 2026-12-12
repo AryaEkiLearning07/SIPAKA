@@ -15,6 +15,7 @@ import { registerForumRoutes } from './routes/forum';
 import { registerProfileRoutes } from './routes/profile';
 import { registerRepositoryRoutes } from './routes/repository';
 import { registerGlossaryRoutes } from './routes/glossary';
+import { registerImpactRoutes } from './routes/impact';
 
 export async function buildServer(): Promise<FastifyInstance> {
   const server = Fastify({
@@ -35,6 +36,7 @@ export async function buildServer(): Promise<FastifyInstance> {
   await server.register(cookie);
 
   registerAuthRoutes(server);
+  registerImpactRoutes(server);
   registerInstrumentRoutes(server);
   registerAnalysisRoutes(server);
   registerMonitoringRoutes(server);

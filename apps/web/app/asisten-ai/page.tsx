@@ -92,6 +92,15 @@ export default function AsistenAiPage() {
   const endRef = useRef<HTMLDivElement>(null);
   const modeDef = MODES.find((m) => m.id === mode)!;
 
+  // Dari halaman /cari: ?q= langsung dijalankan sebagai pesan pertama.
+  const autoRan = useRef(false);
+  useEffect(() => {
+    if (autoRan.current) return;
+    const q0 = new URLSearchParams(window.location.search).get('q');
+    if (q0 && q0.trim()) { autoRan.current = true; void send(q0); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' });
   }, [messages, loading]);

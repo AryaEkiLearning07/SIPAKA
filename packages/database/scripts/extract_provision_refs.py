@@ -122,6 +122,9 @@ def main():
             continue
         base = path.split("/")[0]
         for m in RE_PASAL.finditer(content):
+            # Catchword cetak PDF ("Pasal 20 . . .") = penanda halaman, BUKAN rujukan norma -> abaikan.
+            if re.match(r"\s*(?:\.\s*){2,}", content[m.end():m.end() + 12]):
+                continue
             a, ayat, b, uu_n, uu_y = m.group(1), m.group(2), m.group(3), m.group(4), m.group(5)
             target_inst = iid
             target_base = base

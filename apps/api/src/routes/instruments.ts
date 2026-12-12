@@ -44,18 +44,8 @@ function demoListEntry(family: Family) {
   };
 }
 
-const KNOWN_PDFS: Record<string, string> = {
-  'ite': 'https://peraturan.bpk.go.id/Download/26683/UU%20Nomor%2011%20Tahun%202008.pdf',
-  'uu-1-2023': 'https://peraturan.bpk.go.id/Download/287456/UU%20Nomor%201%20Tahun%202023.pdf',
-  'uu-27-2022': 'https://peraturan.bpk.go.id/Download/224884/UU%20Nomor%2027%20Tahun%202022.pdf',
-  'uu-40-2007': 'https://peraturan.bpk.go.id/Download/29563/UU%20Nomor%2040%20Tahun%202007.pdf',
-  'uu-8-1999': 'https://peraturan.bpk.go.id/Download/32577/UU%20Nomor%208%20Tahun%201999.pdf',
-  'uu-1-2024': 'https://peraturan.bpk.go.id/Download/340058/UU%20Nomor%201%20Tahun%202024.pdf',
-  'uu-19-2016': 'https://peraturan.bpk.go.id/Download/26673/UU%20Nomor%2019%20Tahun%202016.pdf',
-};
-
+// URL PDF resmi HANYA dari tabel source_documents (terverifikasi judulnya saat ingest). Tanpa itu: tautan pencarian BPK.
 function getPdfUrl(slug: string | null | undefined, number: number, year: number): string {
-  if (slug && KNOWN_PDFS[slug]) return KNOWN_PDFS[slug];
   return `https://peraturan.bpk.go.id/Search?keywords=Undang-Undang+Nomor+${number}+Tahun+${year}`;
 }
 
@@ -148,6 +138,7 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
           include: {
             modificationsReceived: { include: { amendingInstrument: true } },
             _count: { select: { provisions: true } },
+            sourceDocuments: { take: 1, orderBy: { downloadedAt: 'desc' }, select: { originalUrl: true } },
           },
           orderBy: [{ year: 'desc' }, { number: 'asc' }],
           skip,
@@ -184,7 +175,7 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
             tlnNumber: inst.tlnNumber,
             confidenceScore: inst.confidenceScore,
             publishMode: inst.publishMode,
-            pdfUrl: getPdfUrl(inst.slug, inst.number, inst.year),
+            pdfUrl: (inst as any).sourceDocuments?.[0]?.originalUrl ?? getPdfUrl(inst.slug, inst.number, inst.year),
             availableTimelines: years.map((y) => ({ year: y })),
             amendingInstruments: inst.modificationsReceived.map((cs) => labelOf(cs.amendingInstrument)),
             totalArticles: (inst as any)._count?.provisions ?? 0,

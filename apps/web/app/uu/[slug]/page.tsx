@@ -80,7 +80,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   const description = meta
     ? `Naskah konsolidasi resmi deterministik ${cleanTopic} (${meta.type} ${meta.number}/${meta.year}). Uji integritas kriptografis SHA-256, pelacakan amandemen point-in-time, dan risalah pembentukan hukum.`
-    : `Sistem Informasi Pelacakan Amandemen dan Kodifikasi Hukum Indonesia.`;
+    : `Sistem Informasi Pelacakan Amandemen dan Konsolidasi Hukum Indonesia.`;
 
   return {
     title,
@@ -94,7 +94,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: `https://sipaka.my.id/uu/${slug}`,
       type: 'article',
       locale: 'id_ID',
-      siteName: 'SIPAKA - Platform Kodifikasi Hukum Indonesia',
+      siteName: 'SIPAKA - Platform Konsolidasi Hukum Indonesia',
     },
   };
 }

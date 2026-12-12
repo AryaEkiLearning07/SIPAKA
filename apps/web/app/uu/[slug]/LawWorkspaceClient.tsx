@@ -338,7 +338,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
 
                         <div className="space-y-2">
                           <h3 className="font-sans font-bold text-lg text-slate-900 leading-snug">
-                            Naskah Telah Dikodifikasikan ke Dalam Undang-Undang Pokok (Induk)
+                            Naskah Telah Dikonsolidasikan ke Dalam Undang-Undang Pokok (Induk)
                           </h3>
                           <p className="text-xs text-slate-700 leading-relaxed text-justify">
                             {meta?.type} Nomor {meta?.number} Tahun {meta?.year} merupakan regulasi perubahan materiil yang mengubah, menambah, atau mencabut norma-norma tertentu. Berdasarkan tata perundang-undangan Republik Indonesia, naskah hukum positif yang berlaku dibaca secara utuh pada naskah konsolidasi Undang-Undang Pokok:
@@ -427,7 +427,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                             </div>
                           ) : (
                             <p className="text-slate-600 leading-relaxed">
-                              Peraturan ini mengubah ketentuan pada {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year}. Klik tombol <strong>Buka Naskah Konsolidasi</strong> di atas untuk melihat pasal yang telah dikodifikasikan.
+                              Peraturan ini mengubah ketentuan pada {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year}. Klik tombol <strong>Buka Naskah Konsolidasi</strong> di atas untuk melihat pasal yang telah dikonsolidasikan.
                             </p>
                           )}
                         </div>

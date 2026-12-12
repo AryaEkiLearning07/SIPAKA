@@ -84,7 +84,7 @@ function DaftarContent() {
                 SIPAKA<span className="text-amber-300">.</span>
               </span>
               <span className="text-[10px] font-mono uppercase tracking-wider text-amber-200 block font-semibold">
-                Legal-Tech Intelligence &amp; Kodifikasi
+                Legal-Tech Intelligence &amp; Konsolidasi
               </span>
             </div>
           </Link>
@@ -103,7 +103,7 @@ function DaftarContent() {
 
       <footer className="border-t border-[#3A0F08] bg-[#1E0507] text-white py-6">
         <div className="max-w-5xl mx-auto px-4 text-center text-xs text-white/60">
-          SIPAKA · Sistem Informasi Pelacakan Amandemen, Kodifikasi, dan Advokasi Hukum
+          SIPAKA · Sistem Informasi Pelacakan Amandemen, Konsolidasi, dan Advokasi Hukum
         </div>
       </footer>
     </div>

@@ -86,7 +86,7 @@ export interface OpsRow {
   amenderPreamble?: { menimbang?: string[]; mengingat?: string[] } | null;
 }
 
-export type InspectorTab = 'diff' | 'affected_list' | 'relasi' | 'internasional' | 'risalah' | 'catatan' | 'tanya';
+export type InspectorTab = 'diff' | 'affected_list' | 'relasi' | 'catatan' | 'tanya';
 
 export interface InstrumentRelationItem {
   id: string;

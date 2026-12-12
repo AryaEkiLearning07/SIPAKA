@@ -1,5 +1,6 @@
 'use client';
 
+import ChangeLegend from './ChangeLegend';
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -186,10 +187,15 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
             <div className="text-[11px] font-mono text-slate-500 flex items-center gap-1.5 shrink-0 sm:ml-auto">
               <span>Status Naskah:</span>
               <strong className="text-slate-700">
-                {p.meta.amendments.length} Amandemen Telah Dikodifikasi
+                {p.meta.amendments.length} Amandemen Telah Dikonsolidasi
               </strong>
             </div>
           )}
+        </div>
+      )}
+      {!p.showRiwayat && !p.isCompareMode && p.meta?.amendments && p.meta.amendments.length > 0 && (
+        <div className="bg-white border-t border-slate-200/60 px-4 sm:px-6 py-1.5 overflow-x-auto no-scrollbar">
+          <ChangeLegend className="whitespace-nowrap" />
         </div>
       )}
     </div>

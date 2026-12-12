@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { describeNodeChange } from './change-style';
 import { ProvisionNode, ProvisionDiffResult } from '@sipaka/types';
 import { API_BASE, InspectorState, InspectorTab, OpsRow, RiwayatVersi } from './reader-types';
 
@@ -29,7 +30,7 @@ export function useInspector(
       relOps.length > 0 || node.isRepealed === true || (node.versionTag ?? '').startsWith('AMEND');
 
     if (!hasAmendment) {
-      setInspectorTab('risalah');
+      setInspectorTab('diff');
       setInspectorNode({
         canonicalPath: node.canonicalPath,
         label: node.label,
@@ -60,11 +61,8 @@ export function useInspector(
 
     setInspectorTab('diff');
 
-    const jenis = relOps.some((o) => o.operationType === 'REPEAL_PROVISION')
-      ? 'DICABUT / DIHAPUS'
-      : relOps.some((o) => o.operationType === 'ADD_PROVISION')
-        ? 'SISIPAN BARU'
-        : 'DIUBAH';
+    const nc = describeNodeChange(node.canonicalPath, relOps);
+    const jenis = nc.kind === 'DICABUT' ? 'DICABUT / DIHAPUS' : nc.kind === 'SISIPAN' ? 'SISIPAN BARU' : nc.kind === 'SEBAGIAN' ? 'SEBAGIAN DIUBAH' : 'DIUBAH';
     const amenderNames = [...new Set(relOps.map((o) => o.amender))].join(' jo. ');
     const opLama = relOps.find((o) => o.previousContent);
 
@@ -115,7 +113,7 @@ export function useInspector(
       setInspectorNode((prev) => {
         if (!prev) return null;
         const baselineMissing = json ? !json.nodeFrom : true;
-        const status = prev.status.startsWith('DICABUT')
+        const status = prev.status.startsWith('DICABUT') || prev.status.startsWith('SEBAGIAN')
           ? prev.status
           : baselineMissing && relOps.some((o) => o.operationType === 'ADD_PROVISION')
             ? 'SISIPAN BARU'

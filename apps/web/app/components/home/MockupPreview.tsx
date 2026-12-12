@@ -27,11 +27,17 @@ export default function LivePreview() {
     let cancelled = false;
     (async () => {
       try {
-        const res = await fetch(`${API_BASE}/api/v1/instruments`);
+        const res = await fetch(`${API_BASE}/api/v1/instruments?all=true`);
         if (!res.ok) return;
         const json = await res.json();
         if (!cancelled && Array.isArray(json?.data)) {
-          setItems(json.data.slice(0, 3) as PreviewItem[]);
+          // Utamakan UU yang punya riwayat perubahan (paling informatif); sisanya diisi urutan API.
+          const all = json.data as PreviewItem[];
+          const withHistory = all
+            .filter((x) => (x.amendingInstruments?.length ?? 0) > 0)
+            .sort((a, b) => b.amendingInstruments.length - a.amendingInstruments.length);
+          const rest = all.filter((x) => !withHistory.includes(x));
+          setItems([...withHistory, ...rest].slice(0, 3));
           setLoaded(true);
         }
       } catch { /* API belum hidup — sembunyikan section */ }

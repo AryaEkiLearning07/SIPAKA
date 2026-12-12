@@ -9,6 +9,7 @@ import {
 import { ProvisionNode } from '@sipaka/types';
 import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, InstrumentMeta, API_BASE } from '../../reader-types';
 import InspectorTabs from './InspectorTabs';
+import { CHANGE_STYLE, describeNodeChange } from '../../change-style';
 
 interface InspectorPanelProps {
   inspectorNode: InspectorState;
@@ -29,34 +30,14 @@ interface InspectorPanelProps {
   meta?: InstrumentMeta | null;
 }
 
-/** Strip status ringkas atas node (taksonomi UU 12/2011). */
-function StatusBadge({ ops }: { ops: OpsRow[] }) {
-  if (!ops || ops.length === 0) {
-    return (
-      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">
-        Utuh / Berlaku
-      </span>
-    );
-  }
-  const dicabut = ops.some((o) => o.operationType === 'REPEAL_PROVISION');
-  const disisipkan = ops.some((o) => o.operationType === 'ADD_PROVISION') && !dicabut;
-  if (dicabut) {
-    return (
-      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-800 border border-rose-200">
-        🔴 Dicabut / Dihapus
-      </span>
-    );
-  }
-  if (disisipkan) {
-    return (
-      <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
-        🟢 Sisipan Baru
-      </span>
-    );
-  }
+/** Lencana status node: diturunkan dari operasi pada node DAN anak-anaknya (standar warna: change-style.ts). */
+function StatusBadge({ ops, nodePath }: { ops: OpsRow[]; nodePath: string }) {
+  const { kind } = describeNodeChange(nodePath, ops ?? []);
+  const st = CHANGE_STYLE[kind];
   return (
-    <span className="inline-flex items-center gap-1 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200">
-      🟡 Diubah
+    <span className={`inline-flex items-center gap-1.5 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border ${st.badge}`}>
+      <span className={`w-1.5 h-1.5 rounded-full ${st.dot}`} />
+      {st.label}
     </span>
   );
 }
@@ -166,7 +147,7 @@ export default function InspectorPanel(p: InspectorPanelProps) {
                 <h3 className="font-sans font-extrabold text-base text-slate-900 leading-snug">
                   {node.label}
                 </h3>
-                <StatusBadge ops={ops} />
+                <StatusBadge ops={ops} nodePath={node.canonicalPath} />
               </div>
               {node.parentLabel && (
                 <p className="text-[11px] text-slate-500 font-medium">{node.parentLabel}</p>
@@ -224,7 +205,9 @@ export default function InspectorPanel(p: InspectorPanelProps) {
                     {opUtama.amenderTlnNumber ? `, TLN No. ${opUtama.amenderTlnNumber}` : ''}
                   </div>
                 )}
-                <div><span className="text-slate-400">Disahkan oleh:</span> Presiden RI &amp; DPR RI</div>
+                {opUtama.amenderPromulgatedAt && (
+                  <div><span className="text-slate-400">Diundangkan:</span> {new Date(opUtama.amenderPromulgatedAt).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</div>
+                )}
                 {amenderSlug && (
                   <div className="pt-0.5">
                     <Link
@@ -261,11 +244,6 @@ export default function InspectorPanel(p: InspectorPanelProps) {
               }`}
             >
               <span>Dampak</span>
-              {(p.operations.length + (p.relations?.incoming.length ?? 0) + (p.relations?.outgoing.length ?? 0)) > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full bg-red-100 text-[#94191C] text-[9px] font-bold">
-                  {p.operations.length + (p.relations?.incoming.length ?? 0) + (p.relations?.outgoing.length ?? 0)}
-                </span>
-              )}
             </button>
             <button
               onClick={() => p.setInspectorTab('tanya')}

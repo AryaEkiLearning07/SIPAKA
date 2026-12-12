@@ -263,7 +263,8 @@ export function registerMonitoringRoutes(server: FastifyInstance): void {
   // Alias trigger untuk kompatibilitas
   server.post('/api/v1/monitoring/crawler/trigger', async (request, reply) => {
     if (!(await requireAdmin(request, reply))) return;
-    return (server as any).inject ? null : reply.redirect('/api/v1/monitoring/crawler/start');
+    // 307 mempertahankan metode POST & body; cookie sesi admin ikut dikirim ulang oleh klien.
+    return reply.redirect('/api/v1/monitoring/crawler/start', 307);
   });
 
   // Matikan Worker Harvester secara Graceful (OFF)

@@ -43,7 +43,7 @@ export default function HomePage() {
   const handleHeroSearch = (e: React.FormEvent) => {
     e.preventDefault();
     if (searchKeyword.trim()) {
-      router.push(`/katalog?q=${encodeURIComponent(searchKeyword.trim())}`);
+      router.push(`/cari?q=${encodeURIComponent(searchKeyword.trim())}`);
     } else {
       router.push('/katalog');
     }
@@ -64,7 +64,7 @@ export default function HomePage() {
             <h1 className="font-sans text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15]">
               Sistem Informasi Pelacakan{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-amber-100 drop-shadow-sm">
-                Amandemen, Kodifikasi &amp; Advokasi
+                Amandemen, Konsolidasi &amp; Advokasi
               </span>
             </h1>
 
@@ -157,7 +157,7 @@ export default function HomePage() {
               className="rounded-md object-contain ring-1 ring-white/20 shrink-0"
               unoptimized
             />
-            <span className="font-medium tracking-tight">SIPAKA · Sistem Informasi Pelacakan Amandemen, Kodifikasi, dan Advokasi</span>
+            <span className="font-medium tracking-tight">SIPAKA · Sistem Informasi Pelacakan Amandemen, Konsolidasi, dan Advokasi</span>
           </div>
           <div className="flex items-center gap-4 text-white/80">
             <Link href="/katalog" className="hover:text-amber-300 transition-colors">Pencarian UU</Link>

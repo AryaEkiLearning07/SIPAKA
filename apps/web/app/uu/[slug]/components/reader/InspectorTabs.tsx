@@ -10,8 +10,9 @@ import {
 import { ProvisionNode } from '@sipaka/types';
 import { InspectorState, InspectorTab, OpsRow, InstrumentRelationsData, InstrumentMeta, API_BASE } from '../../reader-types';
 import WordDiff from './WordDiff';
+import { CHANGE_STYLE, describeNodeChange, kindOfOperation, partLabel, OPERATION_VERB } from '../../change-style';
 import CopilotTab from './CopilotTab';
-import { getInternationalBenchmarksFor, getOriginalIntentFor } from '../../legal-intelligence-data';
+import ImpactRefs, { RisetDalamPengembangan } from './ImpactRefs';
 import { LatinTermBadge } from '@/app/components/LatinTermPopup';
 
 export interface InspectorTabsProps {
@@ -118,6 +119,11 @@ export default function InspectorTabs(p: InspectorTabsProps) {
       // Abaikan
     }
   };
+  const nodeChange = describeNodeChange(node.canonicalPath, node.ops ?? []);
+  const hasChange = nodeChange.direct.length + nodeChange.inner.length > 0;
+  const innerOnly = nodeChange.direct.length === 0 && nodeChange.inner.length > 0;
+  const innerSorted = [...nodeChange.inner].sort((x, y) => x.targetCanonicalPath.localeCompare(y.targetCanonicalPath, undefined, { numeric: true }) || new Date(x.effectiveFrom).getTime() - new Date(y.effectiveFrom).getTime());
+
   return (
     <>
       {/* Tab 1: Komparasi Teks (Before vs After) */}
@@ -129,7 +135,7 @@ export default function InspectorTabs(p: InspectorTabsProps) {
               <>
                 Membandingkan <strong className="text-slate-900">versi {node.toYear}</strong> dengan{' '}
                 <strong className="text-slate-900">versi sebelumnya ({node.fromYear})</strong>.
-                {node.diff?.isContentIdentical ? ' Bunyi pasal ini tidak berubah.' : ''}
+                {node.diff?.isContentIdentical && !hasChange ? ' Bunyi pasal ini tidak berubah.' : ''}
               </>
             ) : (
               <>Ini <strong className="text-slate-900">naskah awal</strong> (versi tertua), sehingga belum ada versi pembanding.</>
@@ -140,7 +146,44 @@ export default function InspectorTabs(p: InspectorTabsProps) {
             <WordDiff tokens={node.diff.tokens} added={node.diff.addedCount} removed={node.diff.removedCount} />
           )}
 
+          {/* Rincian perubahan pada bagian di dalam pasal (ayat/huruf) */}
+          {innerSorted.length > 0 && (
+            <div className="space-y-2">
+              <span className="text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500 block">
+                Rincian perubahan di dalam {node.label} ({innerSorted.length})
+              </span>
+              {innerSorted.map((op) => {
+                const k = CHANGE_STYLE[kindOfOperation(op.operationType)];
+                return (
+                  <div key={op.id} className="rounded-xl border border-slate-200 bg-white overflow-hidden">
+                    <div className={`px-3 py-2 flex items-center justify-between gap-2 border-b border-slate-100 ${k.tint}`}>
+                      <span className="text-[11px] font-bold text-slate-900">
+                        {partLabel(op)} <span className="font-normal text-slate-600">{OPERATION_VERB[op.operationType] ?? ''}</span>
+                      </span>
+                      <span className={`text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded border ${k.badge}`}>{k.label}</span>
+                    </div>
+                    <div className="p-3 space-y-2 text-[11.5px] leading-relaxed">
+                      {op.previousContent && (
+                        <p className="text-slate-600 line-through decoration-rose-400/70"><span className="no-underline font-mono text-[9.5px] uppercase text-rose-600 mr-1">Sebelumnya</span>{op.previousContent}</p>
+                      )}
+                      {op.newContent && (
+                        <p className="text-slate-900"><span className="font-mono text-[9.5px] uppercase text-emerald-700 mr-1">Sesudah</span>{op.newContent}</p>
+                      )}
+                      {!op.newContent && op.operationType === 'REPEAL_PROVISION' && (
+                        <p className="text-rose-700 italic">Dihapus; tidak ada bunyi pengganti.</p>
+                      )}
+                      <p className="text-[10.5px] text-slate-500 pt-1 border-t border-slate-100">
+                        <span className="font-semibold text-slate-600">Sumber:</span> {op.sourceReference} · {new Date(op.effectiveFrom).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          )}
+
           {/* Teks Sebelum */}
+          {!innerOnly && (<>
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-1">
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-rose-600 flex items-center gap-1.5">
@@ -171,6 +214,8 @@ export default function InspectorTabs(p: InspectorTabsProps) {
             )}
           </div>
 
+          </>)}
+
           {p.setShowSplitDiffModal && (
             <button
               type="button"
@@ -186,6 +231,8 @@ export default function InspectorTabs(p: InspectorTabsProps) {
       {/* Tab 2: Gabungan Dampak Pasal & Peraturan Terkait */}
       {(p.inspectorTab === 'affected_list' || p.inspectorTab === 'relasi') && (
         <div className="space-y-4 pt-1 max-h-[450px] overflow-y-auto pr-1">
+          <ImpactRefs path={node.canonicalPath} label={node.label} />
+          <RisetDalamPengembangan />
           {/* Peraturan Terkait / Terdampak (Klik langsung buka UU) */}
           {p.relations && (p.relations.incoming.length > 0 || p.relations.outgoing.length > 0) && (
             <div className="space-y-2">
@@ -246,7 +293,7 @@ export default function InspectorTabs(p: InspectorTabsProps) {
           {/* Pasal Terdampak di UU Ini */}
           <div className="space-y-2">
             <div className="flex items-center justify-between text-[10px] font-mono uppercase font-bold tracking-wider text-slate-500">
-              <span>Pasal Terdampak ({p.operations.length})</span>
+              <span>Seluruh perubahan pada UU ini ({p.operations.length})</span>
             </div>
 
             {p.operations.length === 0 ? (
@@ -337,186 +384,7 @@ export default function InspectorTabs(p: InspectorTabsProps) {
         </div>
       )}
 
-      {/* Tab: Instrumen Internasional & Bilateral (Inovasi A) */}
-      {p.inspectorTab === 'internasional' && (
-        <div className="space-y-3 pt-1">
-          <div className="p-3 rounded-xl bg-blue-50/70 border border-blue-200/80 space-y-1">
-            <div className="flex items-center gap-1.5 text-blue-900 font-bold text-xs">
-              <Globe className="w-3.5 h-3.5 text-blue-700" />
-              <span>Hukum Internasional &amp; Treaty Room Kemlu</span>
-            </div>
-            <p className="text-[11px] text-blue-800 leading-relaxed">
-              Pelacakan basis ratifikasi traktat internasional dan benchmark komparatif global yang relevan dengan regulasi ini.
-            </p>
-          </div>
-
-          <div className="space-y-3 max-h-[420px] overflow-y-auto pr-1">
-            {getInternationalBenchmarksFor(node.canonicalPath).map((b) => (
-              <div key={b.id} className="p-3 rounded-xl border border-slate-200 bg-white shadow-2xs space-y-2">
-                <div className="flex items-center justify-between gap-1 flex-wrap">
-                  <span className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded border ${
-                    b.scope === 'BILATERAL'
-                      ? 'bg-blue-50 text-blue-800 border-blue-300'
-                      : b.scope === 'MULTILATERAL'
-                        ? 'bg-purple-50 text-purple-800 border-purple-300'
-                        : b.scope === 'MODEL_LAW'
-                          ? 'bg-amber-50 text-amber-900 border-amber-300'
-                          : 'bg-emerald-50 text-emerald-800 border-emerald-300'
-                  }`}>
-                    {b.scope} · {b.year}
-                  </span>
-                  <span className={`text-[9.5px] font-mono font-bold px-2 py-0.5 rounded flex items-center gap-1 ${
-                    b.treatyStatusRI === 'DIRATIFIKASI'
-                      ? 'bg-emerald-100 text-emerald-900 border border-emerald-300'
-                      : 'bg-amber-100 text-amber-900 border border-amber-300'
-                  }`}>
-                    <CheckCircle2 className="w-3 h-3 text-emerald-700" />
-                    <span>{b.treatyStatusRI.replace('_', ' ')}</span>
-                  </span>
-                </div>
-
-                <div>
-                  <h5 className="font-sans font-bold text-xs text-slate-900 leading-snug">
-                    {b.title}
-                  </h5>
-                  <p className="text-[10px] text-slate-500 font-mono mt-0.5">{b.sourceOrg}</p>
-                </div>
-
-                {b.ratificationLegalBasis && (
-                  <div className="p-2 rounded-lg bg-slate-50 border border-slate-200/80 text-[10.5px] text-slate-700 space-y-0.5">
-                    <span className="font-semibold text-slate-900 block font-mono text-[9.5px] uppercase">
-                      Dasar Ratifikasi / Harmonisasi RI:
-                    </span>
-                    <p className="italic">{b.ratificationLegalBasis}</p>
-                  </div>
-                )}
-
-                <div className="p-2.5 rounded-lg bg-amber-50/50 border border-amber-200/60 text-[11px] space-y-1.5">
-                  <span className="font-bold text-amber-900 block font-mono text-[9.5px] uppercase">
-                    Matriks Komparasi Norma:
-                  </span>
-                  <div className="space-y-1 text-slate-700 text-[10.5px] leading-relaxed">
-                    <p><strong className="text-slate-900">Norma Nasional:</strong> {b.nationalComparison.nationalProvision}</p>
-                    <p><strong className="text-slate-900">Standar Global:</strong> {b.nationalComparison.internationalNorm}</p>
-                    <p className="pt-1 text-amber-950 italic border-t border-amber-200/50"><strong className="not-italic">Gap Analysis:</strong> {b.nationalComparison.gapAnalysis}</p>
-                  </div>
-                </div>
-
-                {b.officialDocUrl && (
-                  <a
-                    href={b.officialDocUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#94191C] hover:underline pt-1"
-                  >
-                    <span>Akses Naskah Traktat Asli</span>
-                    <ExternalLink className="w-3 h-3" />
-                  </a>
-                )}
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* Tab: Risalah Pembentukan & Original Intent (Inovasi B) */}
-      {p.inspectorTab === 'risalah' && (
-        <div className="space-y-3 pt-1">
-          <div className="p-3 rounded-xl bg-purple-50/70 border border-purple-200/80 space-y-1">
-            <div className="flex items-center gap-1.5 text-purple-900 font-bold text-xs">
-              <Landmark className="w-3.5 h-3.5 text-purple-700" />
-              <span>Risalah Pembentukan &amp; Original Intent (DPR/MK)</span>
-            </div>
-            <p className="text-[11px] text-purple-800 leading-relaxed">
-              Penelusuran kehendak asli pembentuk undang-undang melalui Naskah Akademik, DIM DPR RI, dan Risalah Sidang Terbuka Mahkamah Konstitusi.
-            </p>
-          </div>
-
-          {(() => {
-            const oi = getOriginalIntentFor(node.canonicalPath);
-            if (!oi) {
-              return (
-                <div className="p-4 rounded-xl bg-white border border-slate-200 text-[11px] text-slate-600 space-y-2 text-center">
-                  <BookOpen className="w-8 h-8 text-slate-300 mx-auto" />
-                  <p className="font-semibold text-slate-800">
-                    Anotasi Risalah Spesifik Berada pada Pasal-Pasal Pidana &amp; Tata Kelola Utama
-                  </p>
-                  <p className="text-slate-500 text-[10.5px] leading-relaxed">
-                    Naskah Akademik dan transkrip sidang MKRI berfokus pada pasal materiil (mis. Pasal 26 Perlindungan Data, Pasal 27 &amp; 27A Pencemaran Nama Baik, Pasal 28 Hoaks/SARA, Pasal 45 Sanksi Pidana). Silakan klik pasal terkait pada naskah untuk membaca telaah lengkapnya.
-                  </p>
-                </div>
-              );
-            }
-
-            return (
-              <div className="space-y-3 max-h-[420px] overflow-y-auto pr-1">
-                {/* 1. Naskah Akademik */}
-                <div className="p-3 rounded-xl bg-white border border-slate-200 space-y-2 shadow-2xs">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900 pb-1 border-b border-slate-100">
-                    <FileText className="w-3.5 h-3.5 text-[#94191C]" />
-                    <span>Naskah Akademik RUU ({oi.provisionLabel})</span>
-                  </div>
-                  <div className="space-y-2 text-[11px] text-slate-700 leading-relaxed text-justify">
-                    <div>
-                      <span className="font-mono font-bold text-[9.5px] uppercase text-slate-500 block">Latar Belakang Sosiologis:</span>
-                      <p>{oi.naskahAkademik.latarBelakang}</p>
-                    </div>
-                    <div>
-                      <span className="font-mono font-bold text-[9.5px] uppercase text-slate-500 block">Landasan Filosofis:</span>
-                      <p className="italic text-slate-800">{oi.naskahAkademik.landasanFilosofis}</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* 2. Daftar Inventarisasi Masalah (DIM) Fraksi DPR */}
-                <div className="p-3 rounded-xl bg-white border border-slate-200 space-y-2 shadow-2xs">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900 pb-1 border-b border-slate-100">
-                    <Scale className="w-3.5 h-3.5 text-amber-700" />
-                    <span>DIM Pembahasan DPR RI &amp; Pemerintah</span>
-                  </div>
-                  <div className="p-2 rounded-lg bg-amber-50/60 border border-amber-200/70 text-[10.5px] space-y-1">
-                    <span className="font-mono font-bold text-[9.5px] uppercase text-amber-900 block">{oi.dimDpr.nomorDim}</span>
-                    <p><strong className="text-slate-900">Sikap Fraksi DPR:</strong> {oi.dimDpr.sikapFraksiDpr}</p>
-                    <p><strong className="text-slate-900">Sikap Pemerintah:</strong> {oi.dimDpr.sikapPemerintah}</p>
-                    <p className="pt-1 border-t border-amber-200/50 text-amber-950 font-medium"><strong className="text-slate-900 font-semibold">Kompromi Akhir:</strong> {oi.dimDpr.catatanKompromi}</p>
-                  </div>
-                </div>
-
-                {/* 3. Transkrip Sidang Terbuka Mahkamah Konstitusi */}
-                <div className="p-3 rounded-xl bg-white border border-slate-200 space-y-2 shadow-2xs">
-                  <div className="flex items-center justify-between gap-1 pb-1 border-b border-slate-100">
-                    <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900">
-                      <Landmark className="w-3.5 h-3.5 text-purple-700" />
-                      <span>Risalah Uji Materiil MKRI</span>
-                    </div>
-                    <span className="text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded bg-purple-50 text-purple-800 border border-purple-200">
-                      {oi.risalahMk.nomorPerkara}
-                    </span>
-                  </div>
-                  <div className="space-y-1.5 text-[11px] text-slate-700 leading-relaxed text-justify">
-                    <div>
-                      <span className="font-mono font-bold text-[9.5px] uppercase text-slate-500 block">Keterangan Resmi Pembentuk UU di Sidang:</span>
-                      <p className="italic text-slate-600">{oi.risalahMk.keteranganDprPresiden}</p>
-                    </div>
-                    <div className="p-2 rounded-lg bg-purple-50/50 border border-purple-200/50">
-                      <span className="font-mono font-bold text-[9.5px] uppercase text-purple-900 block">Ratio Decidendi Mahkamah:</span>
-                      <p className="text-purple-950 font-medium text-[10.5px]">{oi.risalahMk.ratioDecidendi}</p>
-                    </div>
-                  </div>
-                </div>
-
-                {/* 4. Penjelasan Resmi Lembaran Negara */}
-                {oi.penjelasanResmi && (
-                  <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-[11px] space-y-1">
-                    <span className="font-mono font-bold text-[9.5px] uppercase text-slate-500 block">Penjelasan Resmi Naskah UU:</span>
-                    <p className="italic text-slate-700 text-justify">{oi.penjelasanResmi}</p>
-                  </div>
-                )}
-              </div>
-            );
-          })()}
-        </div>
-      )}
+      {/* Tab Internasional & Risalah dinonaktifkan: konten tulis-tangan tanpa sumber terverifikasi. */}
 
       {/* Tab: Tanya AI (copilot kontekstual) */}
       {p.inspectorTab === 'tanya' && <CopilotTab node={node} meta={p.meta ?? null} />}

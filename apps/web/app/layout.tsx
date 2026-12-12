@@ -5,11 +5,11 @@ import GlobalHeader from './components/GlobalHeader';
 export const metadata: Metadata = {
   metadataBase: new URL('https://sipaka.my.id'),
   title: {
-    default: 'SIPAKA — Sistem Informasi Pelacakan Amandemen & Kodifikasi Hukum',
+    default: 'SIPAKA — Sistem Informasi Pelacakan Amandemen & Konsolidasi Hukum',
     template: '%s | SIPAKA',
   },
   description:
-    'Sistem Informasi Pelacakan Amandemen & Kodifikasi Peraturan Perundang-undangan Republik Indonesia. Naskah konsolidasi deterministik berbasis Lembaran Negara RI.',
+    'Sistem Informasi Pelacakan Amandemen & Konsolidasi Peraturan Perundang-undangan Republik Indonesia. Naskah konsolidasi deterministik berbasis Lembaran Negara RI.',
   keywords: [
     'SIPAKA',
     'undang-undang indonesia',

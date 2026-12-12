@@ -623,7 +623,7 @@ export default function AdminDashboardPage() {
                   <span className="text-2xl font-black text-slate-900 mt-1 block">
                     {stats.totalInstruments}
                   </span>
-                  <span className="text-[11px] text-emerald-700 font-semibold mt-0.5 block">Terkodifikasi di MariaDB</span>
+                  <span className="text-[11px] text-emerald-700 font-semibold mt-0.5 block">Tersimpan di MariaDB</span>
                 </div>
                 <div className="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
                   <Database className="w-6 h-6" />
