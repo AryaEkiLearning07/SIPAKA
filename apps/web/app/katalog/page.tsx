@@ -25,7 +25,7 @@ interface LawItem {
   year: number;
   title: string;
   shortTitle?: string;
-  status: 'BERLAKU' | 'DIUBAH' | 'DICABUT';
+  status: 'BERLAKU' | 'DIUBAH' | 'DICABUT' | 'TIDAK_BERLAKU_SEBAGIAN';
   promulgatedAt: string;
   lnNumber?: string;
   tlnNumber?: string;
@@ -87,7 +87,7 @@ function normaliseLaws(data: Record<string, unknown>[]): LawItem[] {
     year: item.year as number,
     title: cleanLegalText(String(item.title ?? '')),
     shortTitle: item.shortTitle ? cleanLegalText(String(item.shortTitle)) : undefined,
-    status: (['BERLAKU', 'DIUBAH', 'DICABUT'].includes(String(item.status))
+    status: (['BERLAKU', 'DIUBAH', 'DICABUT', 'TIDAK_BERLAKU_SEBAGIAN'].includes(String(item.status))
       ? item.status : 'BERLAKU') as LawItem['status'],
     promulgatedAt: item.promulgatedAt
       ? new Date(String(item.promulgatedAt)).toLocaleDateString('id-ID', {
@@ -292,7 +292,7 @@ function CatalogContent() {
   }, [laws]);
 
   const countByStatus = useMemo(() => {
-    const map: Record<string, number> = { SEMUA: laws.length, BERLAKU: 0, DIUBAH: 0, DICABUT: 0 };
+    const map: Record<string, number> = { SEMUA: laws.length, BERLAKU: 0, DIUBAH: 0, DICABUT: 0, TIDAK_BERLAKU_SEBAGIAN: 0 };
     for (const l of laws) {
       if (map[l.status] !== undefined) map[l.status]++;
     }
@@ -721,6 +721,7 @@ function CatalogContent() {
                     { value: 'SEMUA', label: 'Semua Status', count: countByStatus.SEMUA },
                     { value: 'BERLAKU', label: '🟢 Masih Berlaku', count: countByStatus.BERLAKU },
                     { value: 'DIUBAH', label: '🟡 Telah Diubah', count: countByStatus.DIUBAH },
+                    { value: 'TIDAK_BERLAKU_SEBAGIAN', label: '🟠 Dicabut Sebagian', count: countByStatus.TIDAK_BERLAKU_SEBAGIAN },
                     { value: 'DICABUT', label: '🔴 Dicabut', count: countByStatus.DICABUT },
                   ].map((opt) => (
                     <button
@@ -1112,6 +1113,12 @@ function CatalogContent() {
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-300">
                           <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
                           Telah Diubah
+                        </span>
+                      )}
+                      {law.status === 'TIDAK_BERLAKU_SEBAGIAN' && (
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-50 text-orange-800 border border-orange-300">
+                          <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
+                          Dicabut Sebagian
                         </span>
                       )}
                       {law.status === 'DICABUT' && (

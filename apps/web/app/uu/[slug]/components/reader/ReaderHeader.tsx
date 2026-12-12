@@ -1,6 +1,7 @@
 'use client';
 
 import ChangeLegend from './ChangeLegend';
+import VersionMenu from './VersionMenu';
 import React from 'react';
 import Link from 'next/link';
 import {
@@ -26,6 +27,11 @@ interface ReaderHeaderProps {
   setShowAnnotations: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
+const TYPE_SHORT: Record<string, string> = {
+  UU: 'UU', PERPPU: 'Perppu', PP: 'PP', PERPRES: 'Perpres', PERMEN: 'Permen',
+  PERDA_PROV: 'Perda Prov.', PERDA_KABKOT: 'Perda', PERGUB: 'Pergub', PERBUP: 'Perbup', PERWALI: 'Perwali',
+};
+
 export default function ReaderHeader(p: ReaderHeaderProps) {
   return (
     <div className="z-20 shrink-0 flex flex-col bg-white border-b border-slate-200/90 shadow-2xs">
@@ -43,12 +49,13 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
           </Link>
           <div className="min-w-0">
             <h1 className="font-sans font-bold text-sm text-slate-900 leading-tight truncate flex items-center gap-2">
-              {p.meta ? `UU No. ${p.meta.number} Tahun ${p.meta.year}` : 'Memuat Peraturan…'}
+              {p.meta ? `${TYPE_SHORT[p.meta.type] ?? p.meta.type} No. ${p.meta.number} Tahun ${p.meta.year}` : 'Memuat Peraturan…'}
               {p.meta?.shortTitle && (
                 <span className="text-slate-500 font-normal">({p.meta.shortTitle})</span>
               )}
             </h1>
-            <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 truncate">
+            <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 min-w-0">
+              <VersionMenu meta={p.meta} years={p.years} selected={p.selectedTimeline} onSelect={p.setSelectedTimeline} />
               <span className={`inline-block w-2 h-2 rounded-full shrink-0 ${p.meta?.status === 'BERLAKU' ? 'bg-emerald-500' : 'bg-amber-500'}`} />
               <span className="font-medium text-slate-600 truncate">
                 {p.selectedTimeline ? timelineTitle(p.meta, p.selectedTimeline) : 'Menghubungkan ke API…'}

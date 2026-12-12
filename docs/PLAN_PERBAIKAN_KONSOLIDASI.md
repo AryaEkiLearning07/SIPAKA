@@ -15,6 +15,19 @@ Disusun 2026-12-12 dari audit empiris dan diskusi dengan pemilik. Dokumen hidup:
 - `source_documents` kosong (lokal kini terisi 3.470; **server belum**), `provision_references` lokal 29.009 (**server belum**).
 - Server punya DB berbeda (707 instrumen, data hidup: pengguna & forum, 5 change set) — JANGAN ditimpa dari lokal.
 
+
+## Kesiapan pipeline perolehan data (dinilai 2026-12-12)
+| Tahap | Alat | Status | Catatan jujur |
+|---|---|---|---|
+| Katalog & metadata | `catalog_crawler.py`, `scrape_details.py` (BPK) | **Siap** | 3.585 peraturan; PDF resmi + hash SHA-256 tercatat (3.470 lokal, 660 server) |
+| Relasi resmi (diubah/mencabut/dicabut sebagian + pasal) | `harvest_relations.py` → `load_relations.py` | **Siap, baru dijalankan** | Sumber: blok "Status Peraturan" JDIH BPK. Scraper lama melewatkannya (hanya 222 berkas terisi, semua kosong). Panen UU berjalan, lalu PP/Perpres |
+| Teks pasal dari PDF | `parse_uu.py`, `parallel_pipeline.py` | **Belum layak otomatis** | 54% karantina (skor rata-rata 29). Hanya tampil dengan label "belum terverifikasi" |
+| Kualitas teks | `validate.py`, `revalidate.py` | Sebagian | Perlu pemeriksa penomoran & rekonstruksi pohon (T4) |
+| Instruksi amandemen -> operasi | `seed_changesets.py` (manual) | **Belum ada parser** | Baru 2 UU (ITE); butuh T4 |
+| Putusan MK | `crawl_putusan_mk.py`, `seed_judicial_annotations.py` | Sebagian | 3 putusan; BPK memuat "Uji Materi" -> sumber tambahan |
+
+Kesimpulan: **metadata & relasi siap berjalan**; **teks pasal dan operasi perubahan belum siap otomatis** — jalurnya tetap kurasi (tingkat A) + label verifikasi (T4).
+
 ## Jenis perubahan yang harus didukung
 | # | Jenis | Warna | Status sistem |
 |---|---|---|---|
