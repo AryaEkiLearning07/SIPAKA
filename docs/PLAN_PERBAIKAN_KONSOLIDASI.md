@@ -1,48 +1,80 @@
-# Rencana Perbaikan SIPAKA — Fokus Konsolidasi & Keterlacakan Sumber
+# Rencana Pengerjaan SIPAKA — Konsolidasi, Pelacakan Versi, & Pencarian AI
 
-Dibuat 2026-12-12 dari audit empiris (DB `sipaka_db`, API :4000, web :3000, tangkapan layar desktop 1440px & mobile 390px).
+Disusun 2026-12-12 dari audit empiris dan diskusi dengan pemilik. Dokumen hidup: centang tiap tahap saat selesai & terverifikasi.
 
-## Prinsip
-1. **Setiap informasi yang tampil harus punya sumber yang bisa dilacak** (baris DB / klausul UU pengubah / PDF resmi). Bila tidak ada sumber: tidak ditampilkan, atau diberi label jelas "belum tersedia".
-2. Tidak ada teks hukum, nomor putusan, atau nomor DIM yang ditulis tangan tanpa sumber.
-3. Perbaiki bertahap, tiap tahap diverifikasi (tsc, tes, build, uji layar) sebelum lanjut.
+## Prinsip (tidak boleh dilanggar)
+1. **Setiap informasi yang tampil harus bersumber** (baris DB, klausul UU pengubah, PDF resmi + hash). Tanpa sumber = tidak tampil / diberi label "dalam pengembangan".
+2. **Tidak ada klaim "nol salah baca".** Yang dijamin: teks tidak tampil sebagai naskah sebelum lolos pemeriksaan berlapis, dan status verifikasinya selalu terlihat.
+3. **Terdampak ≠ berubah.** Peraturan di bawah hierarki tidak otomatis berubah ketika induknya berubah; dampak dibagi 3 tingkat (lihat T6).
+4. Tidak mengklaim naskah resmi. Rujukan resmi = Lembaran Negara / PDF sumber.
+5. Perubahan ke database produksi dan rilis dilakukan eksplisit, dengan backup lebih dulu.
 
-## Hasil audit (angka dari DB)
-- 3.565 instrumen; UU 1.163 (876 punya pasal, **287 kosong**); 231.885 pasal.
-- Change set konsolidasi: **2** (hanya UU ITE, 6 operasi). UU berjudul "Perubahan…": 118, terhubung sebagai pengubah: 12.
-- Relasi: MERUJUK 1.802, MENCABUT 148, MENGUBAH 18, DASAR_HUKUM 1. Status: 3.564 BERLAKU, 1 DIUBAH (status tidak dihitung dari relasi).
-- Tampilan: tanpa scroll horizontal di 7 halaman (desktop & mobile). Katalog: urutan awal menampilkan PERBUP; filter Perda "(0)"; galat React key ganda.
+## Status data saat ini (audit)
+- 3.565 instrumen; 1.639 AUTO_PUBLISH (skor ~99), **1.923 KARANTINA (skor ~29)**; 287 UU tanpa pasal.
+- Change set: 2 (hanya UU ITE; 6 operasi). UU "Perubahan…" 118, terhubung 12.
+- `source_documents` kosong (lokal kini terisi 3.470; **server belum**), `provision_references` lokal 29.009 (**server belum**).
+- Server punya DB berbeda (707 instrumen, data hidup: pengguna & forum, 5 change set) — JANGAN ditimpa dari lokal.
 
-## Temuan sumber informasi (pelanggaran prinsip 1)
-| Lokasi | Masalah |
-|---|---|
-| `InspectorPanel.tsx:227` | "Disahkan oleh: Presiden RI & DPR RI" ditulis langsung, bukan dari data |
-| `uu/[slug]/impact-data/*` (tab Dampak) | Narasi dampak ditulis tangan, hanya untuk ~27 jalur pasal ITE; tidak bersumber DB |
-| `legal-intelligence-data.ts` | Naskah Akademik, "nomor DIM", ringkasan risalah MK, dan benchmark internasional ditulis tangan; nomor DIM dan kutipan tidak punya sumber terverifikasi |
-| Sidebar pasal | Lencana level pasal diambil dari operasi ayat ("Dicabut" padahal hanya ayat 3), teks "tidak berubah" bertentangan dengan lencana |
+## Jenis perubahan yang harus didukung
+| # | Jenis | Warna | Status sistem |
+|---|---|---|---|
+| 1 | Sisipan baru (pasal/ayat/huruf/bab) | Hijau | ada |
+| 2 | Diubah — bunyi diganti | Kuning | ada |
+| 3 | Diubah sebagian frasa | Kuning + tanda frasa | **belum** (`REPLACE_PHRASE`) |
+| 4 | Dihapus/dicabut ketentuan | Merah | ada |
+| 5 | Penomoran ulang | Abu | skema ada, belum dipakai |
+| 6 | Pencabutan seluruh peraturan | Merah (level instrumen) | relasi saja; **belum memengaruhi status** |
+| 7 | Penggantian seluruh peraturan | Merah + tautan pengganti | **belum** |
+| 8 | Putusan MK (batal / inkonstitusional bersyarat / konstitusional bersyarat) | Ungu | sebagian (3 putusan) |
+| 9 | Putusan MA (uji materi di bawah UU) | Ungu | **belum** |
+Perubahan implisit (lex posterior, bertentangan tanpa dicabut) tidak ditampilkan sebagai fakta; paling jauh "perlu ditinjau".
 
-## Tahap
-**T1 — Fondasi sumber (hari ini)**
-- Hapus/nonaktifkan konten tulis-tangan tanpa sumber dari tab Dampak & Original Intent; ganti dengan data turunan DB (operasi, klausul, UU pengubah, LN/TLN dari `publications`).
-- Ganti "Disahkan oleh" dengan data nyata dari DB atau sembunyikan.
-- Setiap blok sidebar memuat baris "Sumber:" (klausul + tautan UU pengubah / PDF).
+## Tahap kerja (bertahap; tiap tahap: tsc + tes + uji layar desktop & mobile)
 
-**T2 — Logika sidebar kanan**
-- Status pasal diturunkan dari operasi pada pasal dan ayat/huruf anaknya: "Sebagian diubah (ayat 3 dicabut)".
-- Perbandingan sebelum/sesudah dari `previousContent`/`newContent`; kasus "ditambah/dicabut" diberi teks yang tepat.
-- Tata letak bersih, sama di desktop dan mobile.
+### T0 — Fondasi AI & rilis (SEDANG)
+- [x] Kunci AI Studio dimuat lewat `apps/api/.env`; model `gemini-3.5-flash-lite` (cadangan `gemini-flash-lite-latest`); log kegagalan AI; terbukti aktif.
+- [ ] Set kunci di server (`.env` server) + restart `api`. Isi data produksi (3 skrip) setelah backup — butuh persetujuan eksplisit.
+- [ ] Rotasi kunci bila pernah terlihat di luar pemilik.
 
-**T3 — Data konsolidasi**
-- Hitung ulang status keberlakuan dari relasi MENCABUT/MENGUBAH.
-- Bangun change set untuk 5–8 UU rantai kuat dengan parsing teks UU pengubah (Pasal I angka …), tiap operasi menyimpan `sourceReference`. Kandidat: UU 2/2002 (dg UU 5/2026), UU 23/2014 (dg 2/2015, 9/2015), UU 16/2004, UU 21/2001, UU 4/2009, UU 31/2004, UU 18/2009.
-- Verifikasi tiap hasil terhadap PDF/naskah resmi; golden test tambahan.
-- UU tanpa pasal diberi label "naskah belum tersedia".
+### T1 — Keamanan tampilan data
+- [ ] Peraturan KARANTINA: lencana "Teks belum terverifikasi", tidak tampil sebagai naskah konsolidasi; di katalog bisa difilter/ditandai.
+- [ ] Katalog: urutan awal UU populer/inti dulu, hitungan Perda benar, perbaiki key ganda.
+- [ ] Status keberlakuan dihitung dari relasi MENCABUT/MENGUBAH (bukan default BERLAKU).
 
-**T4 — Peta & katalog**
-- Garis waktu per UU terhubung ke pengubah/yang diubah/dicabut; perbaikan urutan katalog, hitungan Perda, key ganda.
+### T2 — Versi & pembaca
+- [ ] Header: dropdown versi di belakang nama UU (default = berlaku sekarang, label "berlaku sejak …"); tiap versi membuka bacaan tahun itu.
+- [ ] Konsistensi warna di seluruh halaman (naskah, sidebar, katalog, peta); mobile diuji penuh.
 
-**T5 — AI (dua jenis)**
-- Muat `.env`, indikator "AI aktif / fallback", jawaban wajib mengutip pasal DB.
-- Mode 1: jelaskan kasus (halaman `/asisten-ai`). Mode 2: copilot di reader dengan konteks pasal yang dibuka.
+### T3 — Model perubahan & skema
+- [ ] Tambah jenis operasi 3, 6, 7, 9; kolom alasan perubahan (hanya dari Penjelasan/NA bersumber); tabel sumber pendukung (NA/DIM/risalah, wajib URL).
+- [ ] Relasi resmi dari BPK (mengubah/diubah oleh/mencabut/dicabut oleh) untuk 118 UU "Perubahan" sebagai kerangka rantai amandemen.
 
-**T6 — Uji akhir** desktop & mobile, build produksi, catat ke memory.md.
+### T4 — Parser amandemen + verifikasi (UU tingkat A dulu, 5–8 UU)
+- [ ] Parser perintah ("Pasal I angka N … diubah sehingga berbunyi / disisipkan / dihapus") → operasi.
+- [ ] Pemeriksaan wajib: urutan pasal tanpa bolong; rekonstruksi pohon = teks PDF; deteksi rusak OCR; bandingkan sumber kedua; terapkan operasi ke naskah asal lalu validasi hasil.
+- [ ] Kurator membaca 100% UU pengubah terhadap PDF resmi → lencana "Terverifikasi kurator". Tingkat B otomatis ("Hasil mesin"); tingkat C katalog + tautan PDF.
+
+### T5 — Sidebar kanan: paket perubahan
+- [ ] Klik bagian → tampil khusus bagian itu: jenis, bagian (bab/pasal/ayat), UU pengubah + klausul, tanggal, alasan (bila bersumber).
+- [ ] "Perubahan satu paket" (mis. Pasal I angka 2–3 → Pasal 27, 27A, 27B) ditampilkan bersama.
+- [ ] Bila satu bagian dipengaruhi >1 perubahan: urutan kronologis per bagian.
+
+### T6 — Dampak 3 tingkat (semua bersumber)
+1. **Perubahan pasti** — tertulis di UU pengubah.
+2. **Terkait langsung** — rujukan antar-pasal (sudah ada), peraturan pelaksana (dari "Mengingat" & delegasi "diatur dengan PP").
+3. **Perlu ditinjau** — turunan yang mungkin terpengaruh; peringatan, bukan klaim.
+
+### T7 — Pencarian & AI (search engine hukum)
+- [ ] `/cari`: jawaban singkat di atas dengan nama UU sebagai tautan ("Diatur dalam [UU …] Pasal X ayat Y tentang …"); referensi & katalog di bawah.
+- [ ] Mode kasus: narasi kasus → peraturan relevan + analisis (IRAC) bersitasi.
+- [ ] Retrieval lebih baik (full-text → embedding), versi-sadar-waktu ("pada tanggal X").
+- [ ] Mode pengguna (mahasiswa / dosen-peneliti / praktisi); copilot di reader dengan konteks pasal.
+- [ ] Set uji 30–50 pertanyaan berjawaban diketahui, dijalankan tiap perubahan.
+
+### T8 — Pembersihan & jalur resmi
+- [ ] `/neuron` & ObsidianLegalGraph: buang narasi tulis-tangan tanpa sumber.
+- [ ] Surat resmi ke BPHN/BPK soal API/kerja sama data (panduan: `PANDUAN_PENGAJUAN_RESMI_KAMPUS.md`).
+- [ ] Update `memory.md` tiap tahap.
+
+## Urutan eksekusi
+T0 → T1 → T2 → T3 → T5 → T4 (paralel kurasi) → T6 → T7 → T8. Demo besok memakai UU ITE sebagai contoh lengkap.

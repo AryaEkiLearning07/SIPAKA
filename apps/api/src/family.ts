@@ -22,7 +22,7 @@ type FamilySource = 'database' | 'engine-demo';
 
 export interface Family {
   source: FamilySource;
-  instrument: Pick<LegalInstrument, 'type' | 'number' | 'year' | 'title' | 'shortTitle' | 'status' | 'slug' | 'description' | 'effectiveFrom' | 'promulgatedAt' | 'preambleJson' | 'penutupTeks' | 'lnNumber' | 'tlnNumber'>;
+  instrument: Pick<LegalInstrument, 'type' | 'number' | 'year' | 'title' | 'shortTitle' | 'status' | 'slug' | 'description' | 'effectiveFrom' | 'promulgatedAt' | 'preambleJson' | 'penutupTeks' | 'lnNumber' | 'tlnNumber'> & { publishMode?: string | null; confidenceScore?: number | null };
   baseDocument: ConsolidatedLawDocument;
   changeSets: ChangeSetPayload[];
 }

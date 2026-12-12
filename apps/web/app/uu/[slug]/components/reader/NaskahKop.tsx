@@ -33,8 +33,18 @@ export default function NaskahKop({ meta, fontType }: { meta: InstrumentMeta | n
       {/* Header Atas Dokumen Lembaran Negara */}
       <div className="text-[11px] font-mono text-slate-400 uppercase tracking-widest pb-4 mb-6 border-b border-slate-200/80 flex items-center justify-between">
         <span>LEMBARAN NEGARA REPUBLIK INDONESIA</span>
-        <span>SALINAN KONSOLIDASI RESMI DETERMINISTIK · SIPAKA</span>
+        <span>NASKAH KONSOLIDASI NON-RESMI · SIPAKA</span>
       </div>
+
+      {meta?.publishMode === 'QUARANTINE' && (
+        <div role="alert" className="mb-4 p-3.5 rounded-xl bg-orange-50 border border-orange-300 text-xs text-orange-950 space-y-1">
+          <div className="font-bold flex items-center gap-1.5">⚠ Teks belum terverifikasi</div>
+          <p className="leading-relaxed">
+            Naskah ini dibaca otomatis dari PDF (skor keyakinan {meta.confidenceScore ?? '–'}/100) dan <strong>belum lolos pemeriksaan</strong>.
+            Nomor pasal, ayat, atau kata dapat salah baca atau hilang. Jangan dikutip sebelum dibandingkan dengan PDF resmi.
+          </p>
+        </div>
+      )}
 
       {/* Provenance jujur: lencana "Terverifikasi" HANYA bila hash tercatat & diverifikasi di database */}
       <div className="mb-8 p-3 rounded-xl bg-slate-50 border border-slate-200/90 text-xs text-slate-700 space-y-2">

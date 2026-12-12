@@ -222,6 +222,8 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
         source: family.source,
         fileHashSha256: sourceDoc?.fileHashSha256 ?? null,
         hashVerified: sourceDoc?.isVerified ?? false,
+        publishMode: inst.publishMode ?? null,
+        confidenceScore: inst.confidenceScore ?? null,
         sourceInstitution: sourceDoc?.sourceInstitution ?? null,
         id: `uu-${inst.number}-${inst.year}`,
         slug: inst.slug,

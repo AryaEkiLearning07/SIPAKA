@@ -85,8 +85,9 @@ async function callGemini(
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) return null;
 
-  const model = process.env.GEMINI_MODEL?.trim() || 'gemini-2.5-flash';
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  // Model utama dari env; bila ditarik Google (404) otomatis dicoba alias "-latest".
+  const models = Array.from(new Set([process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest']));
+  const urlFor = (m: string) => `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`;
 
   const contents = [
     ...history.slice(-8).map((t) => ({
@@ -100,27 +101,36 @@ async function callGemini(
   ];
 
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 30_000);
+  const timer = setTimeout(() => controller.abort(), 45_000);
   try {
-    const res = await fetch(url, {
-      method: 'POST',
-      // API key lewat header, bukan query string, agar tidak bocor ke log URL.
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
-      signal: controller.signal,
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: buildSystemPrompt(mode) }] },
-        contents,
-        generationConfig: {
-          temperature: mode === 'ANALISIS' ? 0.25 : 0.35,
-          maxOutputTokens: 2048,
-          responseMimeType: 'application/json',
-        },
-      }),
+    const reqBody = JSON.stringify({
+      systemInstruction: { parts: [{ text: buildSystemPrompt(mode) }] },
+      contents,
+      generationConfig: {
+        temperature: mode === 'ANALISIS' ? 0.25 : 0.35,
+        maxOutputTokens: 4096,
+        responseMimeType: 'application/json',
+      },
     });
-    if (!res.ok) return null;
+    let res: Response | null = null;
+    for (const m of models) {
+      res = await fetch(urlFor(m), {
+        method: 'POST',
+        // API key lewat header, bukan query string, agar tidak bocor ke log URL.
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+        signal: controller.signal,
+        body: reqBody,
+      });
+      if (res.ok || res.status !== 404) break;
+    }
+    if (!res) return null;
+    if (!res.ok) {
+      console.warn(`[AI] Gemini HTTP ${res.status}: ${(await res.text().catch(() => '')).slice(0, 300)}`);
+      return null;
+    }
     const json = (await res.json()) as { candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }> };
     const raw = json.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
-    if (!raw) return null;
+    if (!raw) { console.warn('[AI] Gemini mengembalikan teks kosong'); return null; }
     const parsed = JSON.parse(raw.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim()) as Partial<AiAnswer>;
     if (typeof parsed.jawaban !== 'string' || !parsed.jawaban.trim()) return null;
 
@@ -149,7 +159,8 @@ async function callGemini(
     // Tanpa sumber sama sekali -> keyakinan tidak boleh tinggi.
     if (sources.length === 0) answer.tingkatKeyakinan = 'RENDAH';
     return answer;
-  } catch {
+  } catch (err) {
+    console.warn('[AI] Gemini gagal diproses:', err instanceof Error ? err.message : String(err));
     return null;
   } finally {
     clearTimeout(timer);

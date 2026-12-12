@@ -36,6 +36,9 @@ interface LawItem {
   amends?: string[];
   mkRulings?: string[];
   totalArticles?: number;
+  /** AUTO_PUBLISH | QUARANTINE | AUDITED — QUARANTINE = teks hasil mesin belum lolos verifikasi */
+  publishMode?: string | null;
+  confidenceScore?: number | null;
 }
 
 /** Pembersih teks hukum dari entitas XML/HTML, newline, dan sufiks portal pihak ketiga */
@@ -60,14 +63,26 @@ function cleanLegalText(str: string | null | undefined): string {
     .trim();
 }
 
+const TYPE_LABEL: Record<string, string> = {
+  UU: 'Undang-Undang', PERPPU: 'Perppu', PP: 'Peraturan Pemerintah', PERPRES: 'Peraturan Presiden',
+  PERMEN: 'Peraturan Menteri', PERDA_PROV: 'Peraturan Daerah Provinsi', PERDA_KABKOT: 'Peraturan Daerah Kabupaten/Kota',
+  PERGUB: 'Peraturan Gubernur', PERBUP: 'Peraturan Bupati', PERWALI: 'Peraturan Wali Kota',
+};
+const isRegional = (t: string) => /daerah|bupati|wali kota|gubernur/i.test(t);
+/** Urutan awal (tanpa kata kunci): UU/PP inti & terverifikasi & berriwayat perubahan lebih dulu, bukan sekadar tahun terbaru. */
+function defaultRank(l: LawItem): number {
+  const t = l.type.toLowerCase();
+  const typeW = t === 'undang-undang' ? 6 : t === 'perppu' ? 5 : t.includes('pemerintah') ? 4 : t.includes('presiden') ? 3 : t.includes('menteri') ? 2 : isRegional(t) ? 0 : 1;
+  return typeW * 10 + (l.publishMode === 'QUARANTINE' ? 0 : 8) + ((l.amendedBy?.length ?? 0) > 0 ? 6 : 0) + ((l.totalArticles ?? 0) > 0 ? 2 : 0);
+}
+
 /** Normalise respons /api/v1/instruments ke LawItem[] */
 function normaliseLaws(data: Record<string, unknown>[]): LawItem[] {
   return data.map((item) => ({
-    id: String(item.id ?? `${item.type}-${item.number}-${item.year}`),
+    // ID API (uu-nomor-tahun) tidak unik lintas jenis (UU 1/2026 vs PP 1/2026) -> pakai slug bila ada.
+    id: String(item.slug ?? item.id ?? `${item.type}-${item.number}-${item.year}`),
     slug: String(item.slug ?? ''),
-    type: item.type === 'UU' ? 'Undang-Undang'
-        : item.type === 'PP' ? 'Peraturan Pemerintah'
-        : String(item.type ?? 'UU'),
+    type: TYPE_LABEL[String(item.type)] ?? String(item.type ?? 'UU'),
     number: item.number as number,
     year: item.year as number,
     title: cleanLegalText(String(item.title ?? '')),
@@ -86,6 +101,8 @@ function normaliseLaws(data: Record<string, unknown>[]): LawItem[] {
     pdfUrl: item.pdfUrl ? String(item.pdfUrl) : undefined,
     amendedBy: Array.isArray(item.amendingInstruments) ? (item.amendingInstruments as string[]) : [],
     totalArticles: item.totalArticles as number | undefined,
+    publishMode: (item.publishMode as string | null | undefined) ?? null,
+    confidenceScore: (item.confidenceScore as number | null | undefined) ?? null,
   }));
 }
 
@@ -149,7 +166,7 @@ function getLegalIdentity(law: LawItem): {
   // 3. Fallback
   return {
     officialTitle,
-    tentang: pop || 'Naskah Regulasi Lembaran Negara RI',
+    tentang: pop || '(judul lengkap belum tersedia di basis data)',
     popularName: pop,
   };
 }
@@ -269,7 +286,7 @@ function CatalogContent() {
     for (const l of laws) {
       if (l.type.toLowerCase().includes('undang')) map['UU'] = (map['UU'] || 0) + 1;
       else if (l.type.toLowerCase().includes('pemerintah')) map['PP'] = (map['PP'] || 0) + 1;
-      else if (l.type.toLowerCase().includes('daerah')) map['PERDA'] = (map['PERDA'] || 0) + 1;
+      else if (isRegional(l.type)) map['PERDA'] = (map['PERDA'] || 0) + 1;
     }
     return map;
   }, [laws]);
@@ -350,7 +367,7 @@ function CatalogContent() {
       const matchType = selectedType === 'SEMUA'
         || (selectedType === 'UU' && item.type.toLowerCase().includes('undang'))
         || (selectedType === 'PP' && item.type.toLowerCase().includes('pemerintah'))
-        || (selectedType === 'PERDA' && item.type.toLowerCase().includes('daerah'))
+        || (selectedType === 'PERDA' && isRegional(item.type))
         || item.type.toLowerCase() === selectedType.toLowerCase();
 
       // 3. Status
@@ -395,7 +412,7 @@ function CatalogContent() {
     if (sortBy === 'terlama') return [...result].sort((a, b) => a.item.year - b.item.year || Number(a.item.number) - Number(b.item.number)).map(({ item }) => item);
     if (sortBy === 'pasal_terbanyak') return [...result].sort((a, b) => (b.item.totalArticles || 0) - (a.item.totalArticles || 0)).map(({ item }) => item);
     
-    return [...result].sort((a, b) => b.item.year - a.item.year || Number(b.item.number) - Number(a.item.number)).map(({ item }) => item);
+    return [...result].sort((a, b) => defaultRank(b.item) - defaultRank(a.item) || b.item.year - a.item.year || Number(b.item.number) - Number(a.item.number)).map(({ item }) => item);
   }, [laws, query, matchedAlias, searchMode, provisionsBySlug, selectedType, selectedStatus, selectedFormat, selectedConsolidation, selectedField, selectedEra, customYearMin, customYearMax, sortBy]);
 
   useEffect(() => {
@@ -1079,7 +1096,12 @@ function CatalogContent() {
                         </span>
                       )}
                     </div>
-                    <div>
+                    <div className="flex flex-col items-end gap-1">
+                      {law.publishMode === 'QUARANTINE' && (
+                        <span title={`Teks hasil pembacaan mesin (skor ${law.confidenceScore ?? '–'}) belum diverifikasi. Rujuk PDF resmi.`} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-300">
+                          ⚠ Teks belum terverifikasi
+                        </span>
+                      )}
                       {law.status === 'BERLAKU' && (
                         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
                           <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
@@ -1118,20 +1140,18 @@ function CatalogContent() {
                     </span>
                   </div>
 
-                  {/* Preview Singkat: Menjelaskan Ini Aturan Tentang Apa */}
-                  <div className="bg-slate-50/80 rounded-xl p-3.5 border border-slate-200/80 mb-3.5 text-xs leading-relaxed">
-                    <div className="flex items-center gap-1.5 font-semibold text-slate-800 text-[11px] mb-1 uppercase tracking-wider">
-                      <FileText className="w-3.5 h-3.5 text-[#94191C]" />
-                      <span>Ringkasan &amp; Ruang Lingkup:</span>
+                  {/* Ringkasan HANYA bila ada sumbernya (kolom description di database); tidak ada teks pengisi. */}
+                  {(law.description || isAmended) && (
+                    <div className="bg-slate-50/80 rounded-xl p-3.5 border border-slate-200/80 mb-3.5 text-xs leading-relaxed">
+                      <div className="flex items-center gap-1.5 font-semibold text-slate-800 text-[11px] mb-1 uppercase tracking-wider">
+                        <FileText className="w-3.5 h-3.5 text-[#94191C]" />
+                        <span>{law.description ? 'Ringkasan & Ruang Lingkup:' : 'Riwayat Perubahan:'}</span>
+                      </div>
+                      <p className="line-clamp-2 text-slate-600">
+                        {law.description || `Peraturan ini pernah diubah oleh ${law.amendedBy?.length ?? 0} peraturan. Buka naskah untuk menelusuri bunyi sebelum dan sesudah perubahan.`}
+                      </p>
                     </div>
-                    <p className="line-clamp-2 text-slate-600">
-                      {law.description || (
-                        isAmended
-                          ? `Regulasi pokok ini telah mengalami amandemen hukum. Buka naskah konsolidasi untuk menelusuri rumusan norma sebelum dan sesudah perubahan secara deterministik.`
-                          : `Mengatur asas, ketentuan umum, hak serta kewajiban hukum, dan tata tertib regulasi nasional dalam bidang ${fieldName.toLowerCase()}.`
-                      )}
-                    </p>
-                  </div>
+                  )}
 
                   {/* Metadata Baris: Tanggal Pengundangan, LN/TLN, dan Jumlah Ketentuan */}
                   <div className="flex flex-wrap items-center gap-y-1 gap-x-4 text-[11px] text-slate-500 font-medium mb-3">

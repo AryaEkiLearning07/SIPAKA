@@ -18,6 +18,8 @@ export interface InstrumentMeta {
   pdfUrl?: string;
   fileHashSha256?: string | null;
   hashVerified?: boolean;
+  publishMode?: string | null;
+  confidenceScore?: number | null;
   sourceInstitution?: string | null;
   availableTimelines: string[];
   amendments: { title: string; amendingInstrument: string; effectiveFrom: string }[];
