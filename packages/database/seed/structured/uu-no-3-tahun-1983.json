@@ -4,7 +4,7 @@
   "menimbang": [],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 28 Juni 1983 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1983 NOMOR 33 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 1983 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1982/1983 I. UMUM Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 adalah Anggaran Pendapatan dan Belanja Negara tahun keempat dalam rangka pelaksanaan REPELITA III. Didasarkan atas perkembangan keadaan terutama perkembangan ekonomi dalam dan luar negeri yang mengiringi pelaksanaannya, maka Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 masih menghadapi hal- hal yang mengharuskan adanya beberapa tambahan dan perubahan. Dalam Tahun Anggaran 1982/1983 ini realisasi penerimaan dalam negeri diperkirakan lebih rendah daripada jumlah yang direncanakan. Tidak tercapainya penerimaan dalam negeri ini disebabkan lebih rendahnya penerimaan pajak langsung dan pajak tidak langsung, sedangkan realisasi penerimaan bukan pajak dapat jumlah yang dianggarkan dalam Anggaran Pendapatan dan Belanja melampaui Negara. Dala",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-3-tahun-1983",
@@ -22,10 +22,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
+  "bab": 5,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -41,11 +43,57 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "huruf a dan huruf b Pasal ini masing-masing dimuat dalam",
+     "content": "huruf a dan huruf b Pasal ini masing-masing dimuat dalam Lampiran I dan Lampiran II Undang-udang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1983/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Anggaran Belanja Negara Tahun Anggaran 1982/1983 diiperkirakan berkurang dengan Rp. 1.251.371.000.000,00; yang terdiri dari: a. b. Belanja Rutin berkurang dengan Rp. 5.204.000.000,00; Belanja Pembangunan berkurang dengan Rp. 1.246.167.000.000,00. Perincian pengeluaran tambahan dan perubahan sebagaimana dimaksud dalam ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-3-tahun-1983/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "huruf a dan huruf b Pasal ini masing-masing dimuat dalam Lampiran III dan Lampiran IV Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1983/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Kredit anggaran proyek-proyek pada Anggaran Pembangunan Tahun ANggaran 1982/1983 yang telah disahkan dalam Undang-undang Nomor 5 Tahun 1982 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 yang pada akhir Tahun Anggaran 1982/1983 menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan ke Tahun Anggaran 1983/1984 dengan menambahkannya kepada kredit anggaran Tahun Anggaran 1983/1984. (2) Saldo anggaran lebih tahun Anggaran 1982/1983 ditambahan kepada anggaran Tahun Anggaran 1983/1984 dan dipergunakan untuk mebiayai anggaran Pembangunan Tahun 1983/1984",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1983/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan-ketentuan dalam Indische Comtabiliteitswet (Undang-unadng Perbendaharaan) yang bertentangan dengan bentuk, susunan, dan isi undang-undang ini dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1983/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 April 1982. Agar … Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 28 Juni 1983 TTD SOEHARTO Diundangkan di Jakarta pada tanggal 28 Juni 1983 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1983 NOMOR 33",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

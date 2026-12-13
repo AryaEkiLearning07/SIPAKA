@@ -24,12 +24,23 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 3,
   "pasal": 7,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-32-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaksud dalam Undang-undang Darurat Nomor 23 tahun 1951 tentang perubahan dan penambahan ordonansi pajak peralihan tahun 1944 (Lembaran Negara Nomor 103 tahun 1951) ditetapkan sebagai Undang-undang yang berbunyi sebagai berikut : Pasal tunggal Ordonansi pajak peralihan tahun 1944 seperti telah diubah dan ditambah, terakhir dengan Undang-undang No. 15 tahun 1951 (Lembaran Negara 1951 No. 91), diubah dan ditambah lagi sebagai berikut: I. Setelah Pasal 10 disisipkan:",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "uu-no-32-tahun-1953/pasal-10a",
    "type": "PASAL",
@@ -97,11 +108,28 @@
      "type": "AYAT",
      "orderIndex": 7,
      "label": "Ayat (7)",
-     "content": "Pembukuan itu dan surat-surat yang menjadi dasarnya harus disimpan selama sepuluh tahun. II. Dalam Pasal 11 ayat 3 antara perkataan-perkataan \"Indien\" dan \"de\" disisipkan: \"niet of niet volledig is voldaan aan een in artikel 10a omschreven verplichting of indien\". Pasal II Undang-undang ini mulai berlaku pada hari diundangkan. Agar … Agar supaya setiap orang,dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Djakarta pada tanggal 18 Desember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI KEUANGAN, ttd ONG ENG DIE Diundangkan pada tanggal 28 Desember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 82 TAHUN 1953. MEMORI",
+     "content": "Pembukuan itu dan surat-surat yang menjadi dasarnya harus disimpan selama sepuluh tahun. II. Dalam Pasal 11 ayat 3 antara perkataan-perkataan \"Indien\" dan \"de\" disisipkan: \"niet of niet volledig is voldaan aan een in artikel 10a omschreven verplichting of indien\".",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1953/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar … Agar supaya setiap orang,dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Djakarta pada tanggal 18 Desember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI KEUANGAN, ttd ONG ENG DIE Diundangkan pada tanggal 28 Desember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 82 TAHUN 1953. MEMORI PENJELASAN MENGENAI RANCANGAN UNDANG UNDANG TENTANG PENETAPAN \"UNDANG-UNDANG DARURAT NOMOR 23 TAHUN 1951, TENTANG PENGUBAHAN DAN PENAMBAHAN ORDONANASI PAJAK PERALIHAN 1944\" (LEMBARAN-NEGARA NOMOR 103 TAHUN 1951) SEBAGAI UNDANG-UNDANG. Penjelasan atas Undang-undang ini sesuai bunyinya dengan apa yang dimuat dalam Tambahan Lembaran Negara No. 162 tahun 1951. Termasuk Lembaran Negara No. 82 tahun 1953. Diketahui: Menteri Kehakiman, DJODY GONDOKUSUMO. TAMBAHAN LEMBARAN NEGARA NOMOR 486 TAHUN 1953",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
- ]
+ ],
+ "validation": {
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
+  ],
+  "publishMode": "QUARANTINE"
+ }
 }

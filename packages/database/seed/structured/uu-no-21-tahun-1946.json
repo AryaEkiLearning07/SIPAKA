@@ -1,9 +1,7 @@
 {
  "slug": "uu-no-21-tahun-1946",
  "preamble": {
-  "menimbang": [
-   "Osamu Seirei No. 27 tahun 1944; Mengingat : akan Undang-undang cukai tembakau (Staatsblad 1932 No. 517) dengan perubahan-perubahannya;"
-  ],
+  "menimbang": [],
   "mengingat": []
  },
  "penutup": "",
@@ -24,12 +22,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-21-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dengan berlakunya Undang-undang ini Osamu Seirei No. 3 tahun 1943 dan Osamu Seirei No. 27 tahun 1944 menjadi batal.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Diantara ayat (1) dan (2) dari pasal 5 Undang-undang Cukai Tembakau (Staatsblad 1932 No. 517) disisipkan ayat yang bunyinya sebagai berikut : 1 a. Harga eceran yang dimaksudkan pada ayat (1) ditetapkan oleh pegawai yang ditunjuk oleh Kepala Pejabatan Bea dan Cukai menurut aturan-aturan yang dikeluarkan oleh pembesar tersebut. 1 b. Untuk penetapan tersebut pengusaha paberik harus memasukkan keterangan tentang angka-angka yang diperlukan. 1 c. Dalam hal-hal yang ditetapkan oleh Kepala Pejabatan Bea dan Cukai pegawai yang tersebut pada ayat (1a) harus memperhatikan nasehat dari satu panitya ahli-ahli yang ditetapkan oleh Kepala Pejabatan tersebut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku untuk Jawa dan Madura pada hari diumumkannya, dan untuk daerah lain pada hari yang akan ditetapkan oleh Menteri Keuangan. Ditetapkan di Yogyakarta pada tanggal 9 Nopember 1946. PRESIDEN REPUBLIK INDONESIA. SOEKARNO. Menteri Keuangan SAFROEDIN PRAWIRANEGARA. Diumumkan pada tanggal 9 Nopember 1946. Sekretaris Negara, A.G. PRINGGODIGDO. © Legal Agency",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

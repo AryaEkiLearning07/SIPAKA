@@ -24,18 +24,551 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 15,
+  "pasal": 40,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 15,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Daerah yang meliputi: a. sebagian dari Kabupaten Kota, Kasunanan dan sebagian dari Kabupaten Kota Mangkunegaran, yang batasnya ditetapkan dengan surat ketetapan Pemerintah Hindia Belanda termuat di dalam Bijblad No. 13318.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-16-tahun-1947/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Kalurahan Nusukan yang dimaksudkan dalam surat Ketetapan Pemerintah Mangkunegaran tanggal 25 Nopember 1942 No. 186.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-1947/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Kalurahan-kalurahan Karangasem, Kerten, Jajar, Sumber dan Banyuanyar, semua dari onderdistrik Colomadu, Kabupaten Karanganyar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-1947/pasal-1/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Kalurahan-kalurahan Kadipiro dan Mojomengo dari onderdistrik Gondangrejo, Kabupaten Karanganyar, ditunjuk sebagai daerah yang berhak mengatur dan mengurus rumah tangganya sendiri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Daerah itu dinamakan \"Haminte-Kota Surakarta\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pemerintah Haminte-Kota terdiri dari :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dewan Perwakilan Rakyat Haminte-Kota atau disingkat : Dewan Kota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dewan Executief Haminte-Kota atau disingkat Dewan Pemerintah Kota, dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Wali Kota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dewan Kota terdiri dari:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Wali kota sebagai Ketua,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Seorang Wakil Ketua merangkap Wakil Wali Kota yang dipilih oleh dan dari anggauta-anggauta Dewan Kota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "50 (lima puluh) anggauta yang dipilih oleh penduduk Haminte-Kota menurut Undang-undang pemilihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dewan Pemerintah Kota yang menjalankan pemerintahan Haminte-Kota sehari-hari terdiri dari:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Wali Kota sebagai Ketua merangkap anggauta,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Wakil Ketua (anggauta) merangkap Wakil Ketua Dewan Kota, dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-4/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "5 (lima) anggauta yang dipilih oleh dan dari anggauta Dewan Kota. Wali Kota diangkat oleh Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk menyelenggarakan kewajibannya, maka tiap-tiap tahun Haminte-Kota Surakarta tunjangan dari Kementerian Dalam Negeri Untuk menutup kekurangan diberi keuangannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah uang tunjangan ditetapkan dalam anggaran belanja Kementerian Dalam Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Urusan-urusan seperti yang tersebut di bawah ini yang ada di dalam daerah Haminte-Kota Surakarta yang hingga waktu yang mulai berlakunya Undang-undang ini masih diselenggarakan oleh daerah Keresidenan Surakarta, diserahkan kepada Haminte-Kota Surakarta:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Urusan tanah dan rumah-rumah,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pendaftaran-pendaftaran tanah,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Urusan Kuburan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Pencatatan jiwa,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Urusan Rukun Tetangga,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Urusan Kesehatan Kota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Pemeliharaan orang terlantar,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Perumahan dan makanan pengungsi,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Pembagian barang-barang,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Pemotongan hewan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Perusahaan air minum,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Urusan penerangan (lampu-lampu),",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Pasar-pasar Kota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Pajak-pajak lokaal,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Urusan jalan-jalan dan jembatan-jembatan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Urusan bangun-bangunan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Urusan pembersihan Kota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Urusan \"rooiwezen\",",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Urusan pembuangan air (assaineering),",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Penolong kebakaran,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Urusan yayasan purbakala, Radyo-Pustoko,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Urusan perbaikan dan pengeluaran Kota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Gedung-gedung dan alat-alat inventaris, anggaran belanja dan pegawai dari pada urusan-urusan yang dimaksudkan dalam ayat (1) pasal ini turut diserahkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Perobahan atau tambahan dari penyerahan urusan-urusan yang ditetapkan dengan putusan Menteri Dalam Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Semua peraturan yang mengenai urusan-urusan yang diserahkan oleh Pemerintah Karesidenan Surakarta kepada Haminte-Kota Surakarta masih tetap berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1947/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam lingkungan kekuasannya maka Dewan Kota berhak mencabut, mengganti, merobah atau menambah peraturanperaturan yang dimaksudkan dalam ayat (1) pasal ini. Dengan tidak mengurangi peraturan-peraturan tentang hak tanah yang berlaku di daerah Balowarti (kraton), maka segala peraturan ataupun ketetapan dari Haminte-Kota Surakarta berlaku buat semua penduduk dalam daerah Haminte-Kota Surakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Undang-undang dan peraturan-peraturan Negara Republik Indonesia berlaku juga buat Haminte-Kota Surakarta, kecuali jika di dalam Undang-undang atau peraturan-peraturan itu atau di dalam Undang-undang atau peraturan-peraturan lain dengan tegas ditentukan sebaliknya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan-peraturan Pemerintah yang hingga waktu mulai berlakunya Undang-undang ini berlaku buat stadsgemeente dan desa (kelurahan) berlaku juga buat Haminte-Kota Surakarta dan desa (kelurahan) yang ada di dalam daerahnya, kecuali jikalau ada peraturan yang istimewa.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Perkataan-perkataan dalam \"stadsgemeente-ordonnantie\": a. b. c. d. e. \"den raad\" atau \"stadsgemeenteraad\" harus dibaca \"Dewan Kota\". \"het college van Burgemeester en Wethourders\" harus dibaca \"Dewan Pemerintah Kota\". \"Burgemeester\" harus dibaca \"Wali Kota\" \"Loco Burgemeester\" harus dibaca \"Wakil Wali Kota\". \"Gouverneur Generaal\" atau \"Gouverneur Generaal\", den Raad van Indie gehoord\" harus dibaca \"Menteri Dalam Negeri\". \"Resident\" atau \"College van gedeputeerden\" harus dibaca \"Menteri Dalam Negeri\". \"Stadsgemeente\" harus dibaca \"Haminte-Kota\". f. g. ATURAN PERALIHAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Mereka yang pada waktu mulai berlakunya undang-undang ini menjadi Dewan Kota Surakarta tetap menjadi anggauta sampai diadakan pemilihan menurut undang-undang seperti yang dimaksud dalam pasal 3. Buat pertama kali anggaran belanja Dalam Kota Surakarta ditetapkan seperti termuat dalam lampiran undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Undang-undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1947/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 5 Juni 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Dalam Negeri, MOH. ROEM. Diumumkan pada tanggal 5 Juni 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 2 (['uu-no-16-tahun-1947/pasal-5', 'uu-no-16-tahun-1947/pasal-9'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

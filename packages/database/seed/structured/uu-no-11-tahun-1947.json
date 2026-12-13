@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-11-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ordonansi pajak potong 1936 Stbl. 1936 No. 671, diubah sebagai berikut : Besarnya pajak yang ditentukan dalam pasal 4 ayat 1, ialah \"f 4,-, f 3,-, f 4.50,-, f 1.50,-, f 3,-, f 1,50, f 4,-, f 4.50, f 3,-, f 1,-, f 1,-, f 1,-, f 0,50,-, f 2,-, f 0.40, f 0.50,-\" diubah berturut-turut menjadi : \"R 20,-, R 15,-, R 22.50,-, R 7.50,-, R 15,-, R 7.50,-, R 20,-, R 22.50,-, R 15,-, R 5,-, R 5,-, R 10,-, R 5,-, R 20,-, R 4,-, R 5,-\". Undang-undang ini mulai berlaku buat pulau Jawa dan Madura pada tanggal 15 Mei 1947 dan buat daerah lain pada hari yang akan ditetapkan oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-11-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 5 Mei 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, SAFROEDIN PRAWIRANEGARA. Diumumkan pada tanggal 5 Mei 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

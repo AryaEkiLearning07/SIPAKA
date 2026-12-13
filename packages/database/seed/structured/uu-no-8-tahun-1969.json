@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 5 Juli 1969. Sekretaris Negara Republik Indonesia ALAMSJAH. Major Jenderal T.N.I. PRESIDEN REPUBLIK INDONESIA - 4 - PENJELASAN ATAS UNDANG-UNDANG NOMOR 8 TAHUN 1969 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN 1968. PENJELASAN UMUM: Anggaran Pendapatan dan Belanja Negara tahun 1968 disusun dengan suatu assumsi atas kondisi ekonomi keuangan Indonesia pada pertengahan tahun 1967 serta prognosa untuk tahun 1968. Kenyataan menunjukkan bahwa assumsi-assumsi yang dibuat pada waktu itu tidak sepenuhnya terjadi, dan perkembangan keadaan ekonomi keuangan pada periode tahun dinas anggaran 1968 dalam beberapa hal tidak sesuai dengan prognosa yang dimaksud. Tahun 1968 merupakan tahun kedua bagi Pemerintah untuk melaksanakan stabilisasi politik dan ekonomi, khususnya tugas-tugas stabilisasi dan rehabilitasi ekonomi, yang juga dimaksudkan sebagai tahun pengukuh bagi usaha-usaha guna lebih memantapkan landasan pelaksanaan pembangunan. Memperhatikan perkembangan keadaan ekonomi keuangan yang berlangsung pada periode tahun 1968, khususnya yang menyangkut kenaikan harga beras dan kurs BE dalam kwartal I tahun 1968, serta menging",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-8-tahun-1969",
@@ -26,12 +26,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-8-tahun-1969/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1). Pendapatan Negara tahun 1968 diperkirakan bertambah dengan Rp. 55.335.000.000,- yang terdiri dari: a. Pendapatan Routine sebesar Rp. 52.510.000.000,-. b. Pendapatan Pembangunan sebesar Rp. 2.825.000.000,-. (2). Perincian Pendapatan Tambahan dimaksud pada ayat (1) sub a dan sub b masing-masing dimuat dalam Lampiran I dan II Undang- undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1969/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(1). Anggaran Belanja Negara tahun 1968 ditambah dengan Rp. 55.375.711.800,- yang terdiri dari: a. Anggaran Belanja Routine sebesar Rp. 52.510.463.800,- b. Anggaran Belanja Pembangunan sebesar Rp. 2.865.248.000,- (2). Perincian pengeluaran tambahan dimaksud pada ayat (1) sub a dan sub b, masing-masing dimuat dalam Lampiran III dan IV Undang- undang.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1969/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketetuan dalam Undang-undang Perbendaharaan (I.C.W.) yang bertentangan dengan Undang-undang ini, dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1969/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai dengan tanggal 1 Januari 1968. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Disahkan ... Disahkan di Jakarta pada tanggal 5 Juli 1969. Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 5 Juli 1969. Sekretaris Negara Republik Indonesia ALAMSJAH. Major Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

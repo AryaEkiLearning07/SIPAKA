@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-34-tahun-1956/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 15 tahun 1955 tentang memberhentikan berlakunya Undang-undang Darurat No. 5 tahun 1955 tentang mengadakan opsenten atas cukai bensin ditetapkan sebagai undang-undang yang berbunyi sebagai berikut: Pasal tunggal. Kenaikan tambahan opsenten sejumlah 140 (seratus empat- puluh) atau gasolin bensin dan segala sulingan minyak bumi yang mempunyai sifat sama dengan yang tersebut dahuluan, seperti termaksud dalam Undang- undang Darurat No. 5 tahun 1955 (Lembaran Negara tahun 1955 No. 24) diberhentikan berlakunya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-34-tahun-1956/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 September 1955. Agar... Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara, Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 1956. Presiden Republik Indonesia, ttd. SOEKARNO. Menteri Keuangan, ttd. JUSUF WIBISONO Diundangkan pada tanggal 31 Desember 1956. Menteri Kehakiman, ttd. MULJATNO LEMBARAN NEGARA NOMOR 79 TAHUN 1956",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

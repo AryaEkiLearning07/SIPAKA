@@ -32,17 +32,113 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 6,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.4
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-2015/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ketentuan dalam Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 137, Tambahan Lembaran Negara Republik Indonesia Nomor 4250), diubah dengan menambahkan 2 (dua) pasal di antara Pasal 33 dan Pasal 34 yakni Pasal 33A dan Pasal 33B, yang berbunyi sebagai berikut: Pasal 33A",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam hal terjadi kekosongan keanggotaan Pimpinan Komisi Pemberantasan Korupsi yang menyebabkan Pimpinan Komisi Pemberantasan Korupsi berjumlah kurang dari 3 (tiga) orang, Presiden mengangkat anggota sementara Pimpinan Komisi Pemberantasan Korupsi sejumlah jabatan yang kosong.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggota sementara Pimpinan Komisi Pemberantasan Korupsi sebagaimana dimaksud pada ayat (1) mempunyai tugas, wewenang, kewajiban, dan hak yang sama dengan Pimpinan Komisi Pemberantasan Korupsi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Calon anggota sementara Pimpinan Komisi Pemberantasan Korupsi harus memenuhi persyaratan sebagaimana dimaksud dalam Pasal kecuali huruf e yang berkaitan dengan syarat usia setinggi-tingginya 65 (enam puluh lima) tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pengangkatan . . . Pengangkatan dan pemberhentian anggota sementara Pimpinan Komisi Pemberantasan Korupsi ditetapkan oleh Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dalam hal kekosongan keanggotaan Pimpinan Komisi Pemberantasan Korupsi menyangkut Ketua, Ketua sementara dipilih dan ditetapkan oleh Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Sebelum memangku jabatan, Ketua sementara dan Wakil Ketua sementara Komisi Pemberantasan Korupsi wajib mengucapkan sumpah/janji sebagaimana dimaksud dalam Pasal 35. Pasal 33B Masa jabatan anggota sementara Pimpinan Komisi Pemberantasan Korupsi sebagaimana dimaksud dalam Pasal 33A ayat (1) berakhir pada saat:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-6/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "anggota Pimpinan Komisi Pemberantasan Korupsi yang digantikan karena diberhentikan sementara sebagaimana dimaksud dalam Pasal 32 ayat (2) diaktifkan kembali; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-2015/pasal-1/ayat-6/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pengucapan sumpah/janji anggota Pimpinan Komisi Pemberantasan Korupsi yang baru setelah dipilih melalui proses sebagaimana dimaksud dalam Pasal 33 ayat (2).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-2015/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang- Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 18 Februari 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 18 Februari 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 31",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 40% judul pasal di PDF yang terbaca (5 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 8,
+  "pasal": 9,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -66,12 +68,22 @@
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
-       "content": "Kabupaten/Kota adalah kabupaten/kota yang ada di wilayah Provinsi Jawa Barat. Pasal2",
+       "content": "Kabupaten/Kota adalah kabupaten/kota yang ada di wilayah Provinsi Jawa Barat.",
        "versionTag": "ORIGINAL",
        "children": []
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-2023/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "uu-no-10-tahun-2023/pasal-1/ayat-1",
+       "canonicalPath": "uu-no-10-tahun-2023/pasal-2/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -170,11 +182,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..9): [2]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

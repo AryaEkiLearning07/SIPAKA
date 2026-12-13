@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-11-tahun-1949/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengesahkan dan menerima baik Konstitusi Republik Indonesia Serikat, yang padanya termaktub mukadimmah, 197 Pasal bersama-sama Lampiran pokok-pokok penyelenggaraan Pemerintahan menurut pasal 51 Konstitusi itu. Undang-Undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-11-tahun-1949/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 14 Desember 1949. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Perdana Menteri Republik Indonesia, MOHAMMAD HATTA. Diumumkan pada tanggal 14 Desember 1949. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

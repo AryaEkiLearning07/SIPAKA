@@ -25,18 +25,102 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 1,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-9-tahun-1970/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ordonansi Pajak Pendapatan 1944, sebagaimana telah diubah dan ditambah dan ditambah terakhir dengan Undang-Undang No. 8 tahun 1967 (Lembaran Negara tahun 1967 No. 18) diubah dan ditambah sebagai berikut : I. II. Pasal 2 ayat (2) huruf a dan b dihapuskan. Pasal 2e ayat (2) dihapuskan. III. Pasal 5a ayat (1) seluruhnya diubah sehingga berbunyi sebagai berikut : \"Jika dalam melakukan peraturan-peraturan untuk menetapkan pendapatan bersih dalam sesuatu tahun dihitung kerugian, maka kerugian ini dikurangkan dari pendapatan bersih dalam 4 (empat) tahun berikutnya, dimulai dengan tahun pertama dari tahun-tahun itu\". IV. A. Pasal 8 ayat (2) seluruhnya sehingga berbunyi sebagai berikut: \"Pendapatan bersih yang melebihi batas pendapatan bebas pajak, seperti yang dimaksud pada ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "pasal ini, disebut pendapatan sisa kena pajak, atas dasar mana pajak dihitung menurut tarip progresip antara 10% (sepuluh perseratus) dan 50% (lima puluh perseratus)\". B. Pasal 8ayat (5) diubah seluruhnya sehingga berbunyi sebagai berikut : 'Lapisan-lapisan pendapatan sisa kena pajak dan 'tarip-tarip yang bersangkutan seperti dimaksud pada ayat (2) pasal ini ditetapkan oleh Menteri Keuangan\". V. A. Pasal 8b ayat (1) diubah dan ditambah sebagai berikut: A.Titik pada akhir ketentuan ke-6 diubah menjadi titik-koma. B. Sesudah ketentuan ke-6 ditambahkan ketentuan baru \"ke-7\" yang berbunyi sebagai berikut: ”ke-7 ... \"ke-7, Keuntungan yang diperoleh berupa pemberian saham-saham baru atau penambahan nilai nominal saham-saham tanpa pemegang saham menyetor sesuatu, sepanjang pemberian saham-saham baru atau penambahan nilai nominal saham-saham itu dilakukan oleh badan usaha, dimana si penerima keuntungan memiliki saham- sahamnya, dalam rangka memperbesar jumlah modal sehubungan dengan penilaian kembali aktivita tetap yang dimaksud dalam pasal 3a Ordonansi Pajak Perseroan 1925. VI. Kata-kata :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "\"Menteri luran Negara\". \"Menteri Keuangan\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "\"Pembantu Menteri Direktur Jenderal Pajak\", \"Direktur Jenderal Pajak\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "\"Kepala Jawatan Pajak\" \"Direktur Jenderal Pajak\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "\"Kepala Direktorat Pajak Langsung\", \"Direktur Jenderal Pajak\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "\"Kepala Inspeksi Keuangan\", \"Kepala Inspeksi Pajak\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-9-tahun-1970/pasal-1/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "\"batas pendapatan minimum kena pajak\", yang terdapat dalam Ordonansi, masing-masing diubah menjadi: \"batas pendapatan bebas pajak\",",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-1970/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan untuk pertama kali diberlakukan terhadap pengenaan pajak pendapatan tahun pajak 1970. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta. pada tanggal 7 Agustus 1970. PRESIDEN REPUBLIK INDONESIA, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 7 Agustus 1970. SEKRETARIS NEGARA REPUBLIK INDONESIA, ALAMSJAH Mayor Jenderal T.N.I",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

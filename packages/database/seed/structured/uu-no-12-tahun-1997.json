@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 36,
+  "pasal": 37,
   "ayat_angka": 27,
-  "huruf": 9
+  "huruf": 9,
+  "pasal_di_pdf": 25,
+  "cakupan": 0.52
  },
  "nodes": [
   {
@@ -37,9 +39,18 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "1. 2. 3. 4. 5. 6. 7. 8. 9. atau seorang orang secara Pencipta adalah suatu ciptaan bersama-sama yang atas kecekatan, kemampuan berdasarkan keterampilan atau keahlian yang dituangkan dalam bentuk yang khas dan bersifat pribadi. beberapa lahir imajinasi, inspirasinya pikiran, Ciptaan adalah hasil setiap karya Pencipta dalam bentuk khas dan menunjukkan keasliannya dalam lapangan ilmu pengetahuan, seni dan sastra. Pemegang Hak Cipta adalah Pencipta sebagai Pemilik Hak Cipta, atau orang yang menerima hak tersebut dari Pencipta, atau orang lain yang menerima lebih lanjut hak dari orang tersebut di atas. Pengumuman adalah pembacaan, penyuaraan, penyiaran atau penyebaran sesuatu ciptaan, dengan menggunakan alat apapun dan dengan cara sedemikian rupa sehingga suatu ciptaan dapat dibaca, didengar atau dilihat oleh orang lain. Perbanyakan adalah menambah jumlah sesuatu ciptaan, dengan pembuatan yang sama, hampir sama atau menyerupai ciptaan tersebut dengan mempergunakan bahan-bahan yang sama maupun tidak sama, termasuk mengalihwujudkan sesuatu ciptaan. Potret adalah gambaran dengan cara dan alat apapun dari wajah orang yang digambarkan baik bersama bagian tubuh lainnya maupun tidak. Program Komputer adalah program yang diciptakan secara khusus sehingga memungkinkan komputer melakukan fungsi tertentu. Pelaku adalah aktor, penyanyi, pemusik, penari atau mereka yang menampilkan, memperagakan, mempertunjukkan, menyanyikan, menyampaikan, mendeklamasikan, atau memainkan suatu karya musik, drama, tari, sastra dan karya seni lainnya. Produser rekaman suara adalah orang atau badan hukum yang pertama kali merekam atau memiliki prakarsa untuk membiayai kegiatan perekaman suara atau bunyi baik dari suatu pertunjukan maupun suara atau bunyi lainnya.",
+   "content": "Beberapa ketentuan dalam Undang-undang Nomor 6 Tahun 1982 tentang Hak Cipta sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1987, diubah sebagai berikut: 1. 2. 3. 4. 5. 6. 7. 8. 9. atau seorang orang secara Pencipta adalah suatu ciptaan bersama-sama yang atas kecekatan, kemampuan berdasarkan keterampilan atau keahlian yang dituangkan dalam bentuk yang khas dan bersifat pribadi. beberapa lahir imajinasi, inspirasinya pikiran, Ciptaan adalah hasil setiap karya Pencipta dalam bentuk khas dan menunjukkan keasliannya dalam lapangan ilmu pengetahuan, seni dan sastra. Pemegang Hak Cipta adalah Pencipta sebagai Pemilik Hak Cipta, atau orang yang menerima hak tersebut dari Pencipta, atau orang lain yang menerima lebih lanjut hak dari orang tersebut di atas. Pengumuman adalah pembacaan, penyuaraan, penyiaran atau penyebaran sesuatu ciptaan, dengan menggunakan alat apapun dan dengan cara sedemikian rupa sehingga suatu ciptaan dapat dibaca, didengar atau dilihat oleh orang lain. Perbanyakan adalah menambah jumlah sesuatu ciptaan, dengan pembuatan yang sama, hampir sama atau menyerupai ciptaan tersebut dengan mempergunakan bahan-bahan yang sama maupun tidak sama, termasuk mengalihwujudkan sesuatu ciptaan. Potret adalah gambaran dengan cara dan alat apapun dari wajah orang yang digambarkan baik bersama bagian tubuh lainnya maupun tidak. Program Komputer adalah program yang diciptakan secara khusus sehingga memungkinkan komputer melakukan fungsi tertentu. Pelaku adalah aktor, penyanyi, pemusik, penari atau mereka yang menampilkan, memperagakan, mempertunjukkan, menyanyikan, menyampaikan, mendeklamasikan, atau memainkan suatu karya musik, drama, tari, sastra dan karya seni lainnya. Produser rekaman suara adalah orang atau badan hukum yang pertama kali merekam atau memiliki prakarsa untuk membiayai kegiatan perekaman suara atau bunyi baik dari suatu pertunjukan maupun suara atau bunyi lainnya.",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1997/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 huruf c diubah dan ditambah empat ketentuan baru yang dijadikan angka 8, 9, 10 dan 11, sehingga keseluruhan Pasal 1 berbunyi sebagai berikut: Pasal 1… - -",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "uu-no-12-tahun-1997/pasal-1/angka-10",
      "type": "ANGKA",
@@ -175,7 +186,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar… Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara - - Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -764,7 +775,7 @@
      "type": "PASAL",
      "orderIndex": 48,
      "label": "Pasal 48",
-     "content": "Undang-undang ini berlaku terhadap semua ciptaan dan Hak-hak Yang Berkaitan dengan Hak Cipta: a. Warga negara, penduduk, dan badan hukum Indonesia; b. Bukan warga negara Indonesia, bukan penduduk Indonesia dan bukan badan hukum Indonesia yang untuk pertama kali diumumkan di Indonesia atau diumumkan di Indonesia dalam jangka waktu 30 (tiga puluh) hari sejak ciptaan itu diumumkan untuk pertama kali di luar Indonesia; c. Bukan warga negara Indonesia, bukan penduduk Indonesia dan bukan badan hukum Indonesia, dengan ketentuan: 1) Negaranya mempunyai bilateral mengenai perlindungan Hak Cipta dan Hak-hak Yang Berkaitan dengan Hak Cipta dengan Negara Republik Indonesia; perjanjian 2) Negaranya dan Negara Republik Indonesia merupakan pihak atau peserta dalam suatu perjanjian multilateral yang sama mengenai perlindungan Hak Cipta dan Hak-hak Yang Berkaitan degan Hak Cipta. Pasal II Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar… Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara - - Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO",
+     "content": "Undang-undang ini berlaku terhadap semua ciptaan dan Hak-hak Yang Berkaitan dengan Hak Cipta: a. Warga negara, penduduk, dan badan hukum Indonesia; b. Bukan warga negara Indonesia, bukan penduduk Indonesia dan bukan badan hukum Indonesia yang untuk pertama kali diumumkan di Indonesia atau diumumkan di Indonesia dalam jangka waktu 30 (tiga puluh) hari sejak ciptaan itu diumumkan untuk pertama kali di luar Indonesia; c. Bukan warga negara Indonesia, bukan penduduk Indonesia dan bukan badan hukum Indonesia, dengan ketentuan: 1) Negaranya mempunyai bilateral mengenai perlindungan Hak Cipta dan Hak-hak Yang Berkaitan dengan Hak Cipta dengan Negara Republik Indonesia; perjanjian 2) Negaranya dan Negara Republik Indonesia merupakan pihak atau peserta dalam suatu perjanjian multilateral yang sama mengenai perlindungan Hak Cipta dan Hak-hak Yang Berkaitan degan Hak Cipta.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -772,9 +783,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 52% judul pasal di PDF yang terbaca (25 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..48): [3, 4, 5, 6, 7, 9, 10, 12, 13, 15]…"
   ],
   "publishMode": "QUARANTINE"

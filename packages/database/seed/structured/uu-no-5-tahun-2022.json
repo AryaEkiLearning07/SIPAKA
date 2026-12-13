@@ -31,7 +31,9 @@
   "bab": 3,
   "pasal": 7,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 0.875
  },
  "nodes": [
   {
@@ -161,9 +163,11 @@
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 60,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "CAKUPAN RENDAH: hanya 87% judul pasal di PDF yang terbaca (8 di PDF) — kemungkinan terpotong"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

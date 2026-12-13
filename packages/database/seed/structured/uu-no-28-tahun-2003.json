@@ -27,10 +27,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 21,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 18,
+  "pasal": 69,
+  "ayat_angka": 17,
+  "huruf": 0,
+  "pasal_di_pdf": 18,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -236,11 +238,761 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Rencana ... Rencana Pembangunan Tahunan Tahun 2004 sebagaimana dimaksud dalam ayat (1) menjadi",
+     "content": "Rencana ... Rencana Pembangunan Tahunan Tahun 2004 sebagaimana dimaksud dalam ayat (1) menjadi Lampiran Undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2004 diperoleh dari sumber-sumber : huruf c direncanakan sebesar Rp634.200.000.000,00 (enam ratus tiga puluh empat miliar dua ratus juta rupiah). (5) Jumlah anggaran pendapatan Negara dan hibah Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2), ayat (3), dan ayat (4) direncanakan sebesar Rp349.933.735.800.000,00 (tiga ratus empat puluh sembilan triliun sembilan ratus tiga puluh tiga miliar tujuh ratus tiga puluh lima juta delapan ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Penerimaan perpajakan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Penerimaan Negara bukan pajak;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Penerimaan hibah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penerimaan perpajakan sebagaimana dimaksud dalam ayat (1) huruf a direncanakan sebesar Rp272.175.100.000.000,00 (dua ratus tujuh puluh dua triliun seratus tujuh puluh lima miliar seratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penerimaan Negara bukan pajak sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp77.124.435.800.000,00 (tujuh puluh tujuh triliun seratus dua puluh empat miliar empat ratus tiga puluh lima juta delapan ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penerimaan hibah sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penerimaan perpajakan sebagaimana dimaksud dalam Pasal 3 ayat (2) terdiri dari :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pajak dalam negeri;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pajak perdagangan internasional.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penerimaan pajak dalam negeri sebagaimana dimaksud dalam ayat (1) huruf a direncanakan sebesar Rp260.223.900.000.000,00 (dua ratus enam puluh triliun dua ratus dua puluh tiga miliar sembilan ratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penerimaan ... Penerimaan pajak perdagangan internasional sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp11.951.200.000.000,00 (sebelas triliun sembilan ratus lima puluh satu miliar dua ratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Rincian penerimaan perpajakan Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2) dan ayat (3) dicantumkan dalam penjelasan ayat ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penerimaan Negara bukan pajak sebagaimana dimaksud dalam Pasal 3 ayat (3) terdiri dari :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Penerimaan sumber daya alam;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Bagian pemerintah atas laba badan usaha milik Negara;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Penerimaan Negara bukan pajak lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penerimaan sumber daya alam sebagaimana dimaksud dalam ayat (1) huruf a direncanakan sebesar Rp47.240.470.800.000,00 (empat puluh tujuh triliun dua ratus empat puluh miliar empat ratus tujuh puluh juta delapan ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Bagian pemerintah atas laba badan usaha milik Negara sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp11.454.165.000.000,00 (sebelas triliun empat ratus lima puluh empat miliar seratus enam puluh lima juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penerimaan Negara bukan pajak lainnya sebagaimana dimaksud dalam ayat (1) huruf c direncanakan sebesar Rp18.429.800.000.000,00 (delapan belas triliun empat ratus dua puluh sembilan miliar delapan ratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-5/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Rincian penerimaan Negara bukan pajak Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2), ayat (3), dan ayat (4) dicantumkan dalam penjelasan ayat ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Negara Tahun Anggaran 2004 terdiri dari :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-6/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran belanja pemerintah pusat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-6/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "anggaran ... Anggaran belanja untuk daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran belanja pemerintah pusat sebagaimana dimaksud dalam ayat (1) huruf a direncanakan sebesar Rp255.308.989.000.000,00 (dua ratus lima puluh lima triliun tiga ratus delapan miliar sembilan ratus delapan puluh sembilan juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggaran belanja untuk daerah sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp119.042.274.087.000,00 (seratus sembilan belas triliun empat puluh dua miliar dua ratus tujuh puluh empat juta delapan puluh tujuh ribu rupiah). (4) Jumlah anggaran belanja Negara Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2) dan ayat (3) direncanakan sebesar Rp374.351.263.087.000,00 (tiga ratus tujuh puluh empat triliun tiga ratus lima puluh satu miliar dua ratus enam puluh tiga juta delapan puluh tujuh ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran belanja pemerintah pusat sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a terdiri dari : huruf a direncanakan sebesar Rp184.437.789.000.000,00 (seratus delapan puluh empat triliun empat ratus tiga puluh tujuh miliar tujuh ratus delapan puluh sembilan juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pengeluaran rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pengeluaran pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengeluaran rutin sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pengeluaran pembangunan sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp70.871.200.000.000,00 (tujuh puluh triliun delapan ratus tujuh puluh satu miliar dua ratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-7/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Rincian pengeluaran rutin dan pengeluaran pembangunan Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2) dan ayat (3) ke dalam sektor dan subsektor dicantumkan dalam penjelasan ayat ini. Pasal 8 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Rincian lebih lanjut dari sektor dan subsektor sebagaimana dimaksud dalam Pasal 7 ayat (4) ke dalam program dan kegiatan untuk pengeluaran rutin, serta program dan proyek untuk pengeluaran pembangunan dibahas oleh Dewan Perwakilan Rakyat dengan Pemerintah. Anggaran belanja untuk daerah sebagaimana dimaksud dalam Pasal 6 ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Rincian pengeluaran rutin dan pengeluaran pembangunan sebagaimana dimaksud dalam ayat (1) menjadi lampiran yang tidak terpisahkan dari Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian lebih lanjut dari sektor dan subsektor sebagaimana dimaksud dalam Pasal 7 ayat (4) ke dalam program dan kegiatan untuk pengeluaran rutin, serta program dan proyek untuk pengeluaran pembangunan ditetapkan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "huruf b dan ayat (3) terdiri dari : huruf a direncanakan sebesar Rp112.186.896.144.000,00 (seratus dua belas triliun seratus delapan puluh enam miliar delapan ratus sembilan puluh enam juta seratus empat puluh empat ribu rupiah). Dana perimbangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-9/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Dana perimbangan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-9/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dana otonomi khusus dan dana penyesuaian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dana perimbangan sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-9/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dana otonomi khusus dan dana penyesuaian sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp6.855.377.943.000,00 (enam triliun delapan ratus lima puluh lima miliar tiga ratus tujuh puluh tujuh juta sembilan ratus empat puluh tiga ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "dan ayat (2) terdiri dari : a. Dana bagi hasil; b. Dana alokasi umum; c. Dana ... c. Dana alokasi khusus.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dana bagi hasil sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "huruf a direncanakan sebesar Rp26.927.870.000.000,00 (dua puluh enam triliun sembilan ratus dua puluh tujuh miliar delapan ratus tujuh puluh juta rupiah). Dana otonomi khusus dan dana penyesuaian sebagaimana dimaksud dalam",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dana alokasi umum sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp82.130.926.144.000,00 (delapan puluh dua triliun seratus tiga puluh miliar sembilan ratus dua puluh enam juta seratus empat puluh empat ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-10/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dana alokasi khusus sebagaimana dimaksud dalam ayat (1) huruf c direncanakan sebesar Rp3.128.100.000.000,00 (tiga triliun seratus dua puluh delapan miliar seratus juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-10/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Pembagian lebih lanjut dana perimbangan dilakukan sesuai dengan ketentuan dalam Undang-undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Pasal 9 ayat (1) huruf b terdiri dari : a. Dana otonomi khusus; b. Dana penyesuaian.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dana otonomi khusus sebagaimana dimaksud dalam ayat (1) huruf a direncanakan sebesar Rp1.642.617.943.000,00 (satu triliun enam ratus empat puluh dua miliar enam ratus tujuh belas juta sembilan ratus empat puluh tiga ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dana penyesuaian sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "huruf b direncanakan sebesar Rp5.212.760.000.000,00 (lima triliun dua ratus dua belas miliar tujuh ratus enam puluh juta rupiah). Pasal 12 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan jumlah Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2004 sebesar Rp349.933.735.800.000,00 (tiga ratus empat puluh sembilan triliun sembilan ratus tiga puluh tiga miliar tujuh ratus tiga puluh lima juta delapan ratus ribu rupiah), sebagaimana dimaksud dalam Pasal 3 ayat (5), yang berarti lebih kecil dari jumlah anggaran belanja Negara sebesar Rp374.351.263.087.000,00 (tiga ratus tujuh puluh empat triliun tiga ratus lima puluh satu miliar dua ratus enam puluh tiga juta delapan puluh tujuh ribu rupiah), sebagaimana dimaksud dalam Pasal 6 ayat (4), sehingga dalam Tahun Anggaran 2004 terdapat defisit anggaran sebesar Rp24.417.527.287.000,00 (dua puluh empat triliun empat ratus tujuh belas miliar lima ratus dua puluh tujuh juta dua ratus delapan puluh tujuh ribu rupiah), yang akan dibiayai dari pembiayaan defisit anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembiayaan Defisit Anggaran Tahun Anggaran 2004 sebagai-mana dimaksud dalam ayat (1) diperoleh dari sumber-sumber : a. Perbankan dalam negeri sebesar Rp19.198.567.287.000,00 (sembilan belas triliun seratus sembilan puluh delapan miliar lima ratus enam puluh tujuh juta dua ratus delapan puluh tujuh ribu rupiah); Privatisasi sebesar Rp5.000.000.000.000,00 (lima triliun rupiah); Penjualan aset program restrukturisasi perbankan sebesar b. c. Rp5.000.000.000.000,00 (lima triliun rupiah); d. Surat utang Negara (neto) sebesar Rp11.357.700.000.000,00 (sebelas triliun tiga ratus lima puluh tujuh miliar tujuh ratus juta rupiah); e. Pembiayaan luar negeri (neto) sebesar negatif Rp16.138.740.000.000,00 (enam belas triliun seratus tiga puluh delapan miliar tujuh ratus empat puluh juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-12/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian Pembiayaan Defisit Anggaran Tahun Anggaran 2004 sebagaimana dimaksud dalam ayat (2) dicantumkan dalam penjelasan ayat ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada pertengahan Tahun Anggaran 2004, Pemerintah menyusun laporan semester I mengenai : Pemerintah menyusun prognosa untuk 6 (enam) bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "realisasi ... Realisasi pendapatan Negara dan hibah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Realisasi belanja Negara;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Realisasi pembiayaan defisit anggaran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam laporan sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Laporan sebagaimana dimaksud dalam ayat (1) dan ayat (2) disampaikan kepada Dewan Perwakilan Rakyat paling lambat pada akhir bulan Juli 2004, untuk dibahas bersama antara Dewan Perwakilan Rakyat dengan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-13/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam keadaan darurat Pemerintah dapat melakukan pengeluaran yang belum tersedia anggarannya, yang selanjutnya diusulkan dalam Rancangan Undang-undang tentang Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 dan/atau disampaikan dalam Laporan Realisasi Anggaran Tahun Anggaran 2004.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-14/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sisa kredit anggaran proyek-proyek pada pengeluaran pembangunan Tahun Anggaran 2004 yang masih diperlukan untuk penyelesaian proyek, dipindahkan ke Tahun Anggaran 2005 menjadi kredit anggaran Tahun Anggaran 2005.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-14/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemindahan sisa kredit anggaran proyek-proyek sebagaimana dimaksud dalam ayat (1) ditetapkan dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-14/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Realisasi dari pemindahan sisa kredit anggaran proyek-proyek yang ditetapkan dengan Peraturan Pemerintah sebagaimana dimaksud dalam ayat (2) disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan paling lambat pada akhir triwulan I Tahun Anggaran 2005.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Dalam hal terdapat sisa lebih pembiayaan anggaran Tahun Anggaran 2004 ditampung pada pembiayaan perbankan dalam negeri, dan dapat digunakan sebagai dana talangan pelaksanaan anggaran pendapatan dan belanja Negara tahun-tahun anggaran berikutnya. Pasal 16 ...",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penyesuaian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 dengan perkembangan dan/atau perubahan keadaan dibahas bersama Dewan Perwakilan Rakyat dengan Pemerintah dalam rangka penyusunan perkiraan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004, apabila terjadi : a. Perkembangan ekonomi makro yang tidak sesuai dengan asumsi yang digunakan dalam Anggaran Pendapatan dan Belanja Negara b. c. Tahun Anggaran 2004; Perubahan pokok-pokok kebijakan fiskal; Keadaan yang menyebabkan harus dilakukan pergeseran anggaran antarunit organisasi, antarkegiatan, dan antarjenis belanja; d. Keadaan yang menyebabkan saldo anggaran lebih tahun-tahun anggaran sebelumnya harus digunakan untuk pembiayaan anggaran Tahun Anggaran 2004.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah mengajukan Rancangan Undang-undang tentang Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 berdasarkan perubahan sebagaimana dimaksud dalam ayat (1) untuk mendapatkan persetujuan Dewan Perwakilan Rakyat sebelum Tahun Anggaran 2004 berakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran berakhir, Pemerintah menyusun Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 berupa Laporan Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2003/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah mengajukan Rancangan Undang-undang tentang Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004, setelah Laporan Keuangan sebagaimana dimaksud dalam ayat (1) diperiksa oleh Badan Pemeriksa Keuangan, paling lambat 9 (sembilan) bulan setelah Tahun Anggaran 2004 berakhir untuk mendapatkan persetujuan Dewan Perwakilan Rakyat. Pasal 18 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2003/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 Januari 2004. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang- undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 9 Desember 2003 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2003 NOMOR 139",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

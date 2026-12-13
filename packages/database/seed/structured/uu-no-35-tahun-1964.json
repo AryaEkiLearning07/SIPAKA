@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 31 Desember 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1964 NOMOR 140",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-35-tahun-1964",
@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-35-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pendapatan Negara untuk tahun 1963 dikurangi menurut perkiraan dengan jumlah Rp. 116.727.452.000,- terdiri atas: a. Pendapatan Negara Routine dikurangi dengan Rp. 61.804.452.000,- b. Pendapatan Negara Pembangunan dikurangi dengan Rp. 56.923.000.000,- yang perinciannya dimuat dalam Lampiran I dan Lampiran II Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Belanja Negara untuk 1963 diubah/ditambah dengan jumlah Rp. 28.841.508.400,- terdiri atas : a. Belanja Negara Tambahan Routine sebesar Rp. 14.700.031.700,- yang perinciannya dimuat dalam Lampiran III Undang-undang ini, dan b. Belanja Negara Tambahan Pembangunan sebesar Rp. 14.141.476.700,- yang perinciannya dimuat dalam Lampiran IV Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketentuan tersebut dalam Undang-undang Perbendaharaan Indonesia yang bertentangan dengan bentuk dan susunan Undang-undang ini tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1963. Agar … Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 1964 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 31 Desember 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1964 NOMOR 140",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

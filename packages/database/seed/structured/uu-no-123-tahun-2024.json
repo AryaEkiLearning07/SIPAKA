@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 8,
-  "ayat_angka": 2,
-  "huruf": 6
+  "pasal": 10,
+  "ayat_angka": 5,
+  "huruf": 6,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -41,6 +43,43 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-123-tahun-2024/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-123-tahun-2024/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Daerah Istimewa Yograkarta adalah daerah provinsi yang mempunyai keistimewaan dalam urusan pemerintahan dalam kerangka Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Nomor 13 Tahun 2Ol2 tentang Keistimewaan Daerah Istimewa Yoryakarta.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-123-tahun-2024/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Kabupaten . . . SK No207605A REPUBLII( ENDONESIJT Kabupaten adalah daerah kabupaten yang berada di wilayah Daerah Istimewa Yoryakarta yang dibentuk berdasarkan Undang-Undang Nomor l5 Tahun 1950 tentang Pembentukan Daerah-Daerah Kabupaten dalam lingkungan Daerah Istimewa Jogjakarta sebagaimana telah diubah dengan Undang- Undang Nomor 18 Tahun 1951 tentang Perubahan Undang-Undang No. 15 Tahun 1950 Republik Indonesia untuk Penggabungan Daerah-Daerah Kabupaten Kulon-Progo dan Adikarto dalam Lingkungan Daerah Istimewa Yoryakarta Menjadi Satu Kabupaten dengan Nama Kabupaten Kulon-Progo.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-123-tahun-2024/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Kecamatan atau yang disebut dengan nama lain adalah kecamatan yang ada di wilayah Kabupaten Gunungkidul.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "uu-no-123-tahun-2024/pasal-2",
      "type": "PASAL",
@@ -206,7 +245,16 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kabupaten Gunungkidul dalam Undang- Undang Nomor 15 Tahun 1950 tentang pembentukan Daerah-Daerah Kabupaten dalam lingkungan Daerah Istimewa Jogjakarta (Berita Negara RI No. 44 Tahun 195O) sebagaimana telah diubah dengan Undang-Undang Nomor 18 Tahun 1951 tentang Perubahan Undang-Undang No. 15 Tahun 1950 Republik Indonesia untuk Penggabungan Daerah-Daerah Kabupaten Kulon-Progo dan Adikarto dalam Lingkungan Daerah Istimewa Yoryakarta Menjadi Satu Kabupaten dengan Nama Kabupaten Kulon-Progo (LN 1951/101), dicabut dan dinyatakan tidak berlaku. Undang-Undang diundangkan. Pasal 1O ini mulai berlaku pada tanggal Agar SK No 2076(DA EtrEIEtrN tN Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan dengan dalam Lembaran Negara Republik Undang-Undang ini Disahkan di Jakarta pada tanggal 28 Oktober 2024 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 28 Oktober 2024 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 3O9 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Bidang Perundang-undangan dan Huku14, s Djaman SK No208610A FEPUIUK INDONESIA",
+     "content": "Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kabupaten Gunungkidul dalam Undang- Undang Nomor 15 Tahun 1950 tentang pembentukan Daerah-Daerah Kabupaten dalam lingkungan Daerah Istimewa Jogjakarta (Berita Negara RI No. 44 Tahun 195O) sebagaimana telah diubah dengan Undang-Undang Nomor 18 Tahun 1951 tentang Perubahan Undang-Undang No. 15 Tahun 1950 Republik Indonesia untuk Penggabungan Daerah-Daerah Kabupaten Kulon-Progo dan Adikarto dalam Lingkungan Daerah Istimewa Yoryakarta Menjadi Satu Kabupaten dengan Nama Kabupaten Kulon-Progo (LN 1951/101), dicabut dan dinyatakan tidak berlaku. Undang-Undang diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-123-tahun-2024/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "ini mulai berlaku pada tanggal Agar SK No 2076(DA EtrEIEtrN tN Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan dengan dalam Lembaran Negara Republik Undang-Undang ini Disahkan di Jakarta pada tanggal 28 Oktober 2024 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 28 Oktober 2024 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2024 NOMOR 3O9 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Bidang Perundang-undangan dan Huku14, s Djaman SK No208610A FEPUIUK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -214,11 +262,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..9): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

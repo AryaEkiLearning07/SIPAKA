@@ -26,12 +26,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-25-tahun-1968/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua Penetapan Presiden dan Peraturan Presiden yang dikeluarkan sejak tanggal 5 Juli 1959 tidak berlaku lagi dengan ketentuan-ketentuan 1. Penetapan Presiden dan Peraturan Presiden yang sudah pernah dicabut /diatur kembali sebagaimana termaksud dalam lampiran I, terhitung sejak mulai berlakunya 2. pencabutan /pengaturan kembali Penetapan Presiden dan Peraturan Presiden yang belum pernah dicabut/diatur kembali sebagaimana termaksud dalam lampiran II, terhitung sejak disahkannnya Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-25-tahun-1968/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Semua akibat hukum yang timbul dari pernyataan tidak berlakunya Penetapan-penetapan Presiden dan Peraturan-peraturan Presiden ini, diatur lebih lanjut dengan Peraturan Pemerintah dan/atau peraturan perundang-undangan lainnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-25-tahun-1968/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkannya Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 31 Desember 1968. PREISDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta, pada tanggal 31 Desember 1968. Sekretaris Negara R.I., ALAMSYAH Mayor Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -26,18 +26,194 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 7,
+  "pasal": 12,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tiap pembayaran uang yang melebihi jumlah R. 25.000,- harus dilakukan dengan perantaraan Bank Negara Indonesia, Bank Rakyat dan Bank yang ditunjuk oleh Menteri Keuangan, menurut peraturan-peraturan yang berlaku bagi bank-bank tersebut. Bank yang ditunjuk oleh Menteri Keuangan harus memenuhi syarat-syarat yang dipandang perlu oleh Menteri tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika diantara dua pihak yang sama dilakukan beberapa pembayaran uang, hingga dalam waktu 4 hari berturut-turut jumlahnya melebihi R. 25.000,- maka pembayaran yang mengakibatkan kelebihan jumlah itu, harus dilakukan menurut ayat (1) diatas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika dipandang perlu, Menteri Keuangan boleh mengurangi jumlah yang dimaksud pada ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Barang siapa mempunyai atau mengawasi simpanan uang, yang selama 7 hari berturut-turut tidak kurang jumlahnya dari pada R. 100.000,- harus menyerahkan bagian yang melebihi R. 100.000,- itu kepada bank termaksud dalam pasal 1, supaya disimpan untuknya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemindahan uang yang jumlahnya melebihi R. 25.000,- kedaerah karesidenan lain harus dilakukan dengan perantaraan bank termaksud dalam pasal 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk menjalankan ketetapan dalam ayat (1), maka daerah istimewa Yogyakarta dipandang sebagai suatu karesidenan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Sampai saat yang ditetapkan oleh Menteri Keuangan, maka peraturan tersebut pada pasal 1 dan pasal 2 tidak berlaku untuk daerah karesidenan Malang dan pasal 3 ayat (1) tidak berlaku untuk pemindahan uang ke atau dari daerah karesidenan tersebut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barang siapa melanggar peraturan-peraturan tersebut dalam pasal 1 sampai dengan pasal 3, dihukum dengan hukuman denda sebesar-besarnya R. 1.000.000,- atau hukuman penjara, selama-lamanya 1 tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang siapa menerima pembayaran dari fihak yang melanggar pasal 1 dihukum dengan hukuman denda sebesar-besarnya R. 1.000.000,- atau hukuman penjara selama-pamanya 1 tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Perbuatan termaksud dalam ayat (1) dan (2) dianggap sebagai kejahatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Uang yang digunakan untuk melakukan kejahatan tersebut ditetapkan menjadi milik Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-5/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Uang yang digunakan untuk melakukan kejahatan tersebut ditetapkan menjadi milik Negara. Disamping pegawai-pegawai yang pada umumnya berhak mengusut kejahatan, maka yang juga berhak mngusut kejahatan dalam pasal ini, ialah pegawai-pegawai Badan Pemeriksa Keuangan Negara dan Pegawai-pegawai Jawatan Pajak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Undang-undang ini tidak berlaku bagi Kas-kas Negeri, Kantor-kantor Pos dan Bank-bank yang termaksud dalam pasal 1.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Undang-undang ini mulai berlaku bagi Jawa dan Madura pada hari diumumkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-32-tahun-1948/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Hari berlakunya buat daerah lainnya ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-32-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 30 Oktober 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan A.I., MOHAMMAD HATTA. Diumumkan pada tanggal 30 Oktober 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

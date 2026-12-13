@@ -43,10 +43,15 @@ def main():
     ap.add_argument("--csv", default=str(SEED / "reports" / "verifikasi_uu.csv"))
     ap.add_argument("--below", type=int, default=95)
     ap.add_argument("--workers", type=int, default=3)
+    ap.add_argument("--slugs-dari-csv-kosong", action="store_true", help="pilih yang cakupannya kosong (judul pasal tidak terdeteksi)")
     ap.add_argument("--min-pdf", type=int, default=3, help="abaikan dokumen dengan judul pasal PDF < ini")
     a = ap.parse_args()
     target = []
     for r in csv.DictReader(open(a.csv, encoding="utf-8")):
+        if a.slugs_dari_csv_kosong:
+            if r["cakupan_persen"] == "":
+                target.append(r["slug"])
+            continue
         try:
             pct, pdfn = int(r["cakupan_persen"]), int(r["pdf"])
         except ValueError:

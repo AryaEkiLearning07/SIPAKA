@@ -24,18 +24,94 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1) Anggaran Belanja Routine ditambah dengan 12.310.000.000 Rupiah baru dan diperinci sebagai berikut: a.Belanja Pegawai dan Pensiun ditambah dengan 6.450.000.000 rupiah baru dan b.Belanja Routine lainnya ditambah dengan 5.860.000.000 rupiah baru. (2) Anggaran Belanja untuk membiayai proyek-proyek pembangunan dari Departemen-departemen dan Lembaga-lembaga Negara ditambah dengan 2.200.000.000 Rupiah baru. (3) (4) Anggaran Pendapatan dan Belanja Khusus ditambah dengan 2.260.000.000 Rupiah baru. Jumlah kenaikan kredit atas beban Anggaran Kredit pada akhir tahun anggaran 1966 ditambah dengan 250.000.000 Rupiah baru.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Target penerimaan Negara untuk 318.000.000 Rupiah baru. tahun 1966 diperkirakan bertambah dengan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-13-tahun-1966/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Ketentuan dimaksud dalam pasal 1 ayat (2) dan ayat (3),pasal 4 ayat (3) dan ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-1966/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "serta pasal 6 Undang-undang No. 22 Tahun 1965 tentang Anggaran Moneter tahun Anggaran 1966 ditiadakan. (2) Anggaran Pendapatan dan Belanja Khusus selama tahun Anggaran 1966 masih dapat digunakan secara administratif dengan pengertian, bahwa baik dan perencanaan pertanggunganjawabnya dilakukan menurut aturan-aturan yang berlaku bagi Anggaran Pendapatan dan Belanja Routine atau Anggaran Pendapatan dan Belanja Pembangunan. pelaksanaannya, pelaporan maupun serta",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Kata-kata \"Presidium Kabinet Dwikora Republik Indonesia\" diganti dengan kata-kata \"Presidium Kabinet Ampera Republik Indonesia\". Ketentuan-ketentuan dalam Undang-undang Perbendaharaan Negara (I.C.W.) yang bertentangan dengan bentuk dan susunan Undang-undang ini tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1966/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut, sepanjang pasal 3 dan pasal 4 sampai dengan tanggal 28 Juli 1966 dan sepanjang pasal-pasal lainnya sampai dengan tanggal 1 Januari 1966. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang- undang ini dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Desember 1966. PRESIDEN REPUBLIK INDONESIA, SUKARNO. Diundangkan di Jakarta pada tanggal 31 Desember 1966. SEKRETARIS NEGARA, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['uu-no-13-tahun-1966/pasal-5'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

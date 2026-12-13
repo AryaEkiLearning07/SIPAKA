@@ -24,18 +24,130 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Selain dari pada hukuman pokok tersebut dalam pasal 10 huruf a Kitab undang-undang hukum pidana dan pasal 6 huruf a Kitab undang-undang hukum pidana tentera adalah hukuman pokok baru, yaitu hukuman tutupan, yang menggantikan hukuman penjara dalam hal tersebut dalam pasal 2.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam mengadili orang yang melakukan kejahatan, yang diancam dengan hukuman penjara, karena terdorong oleh maksud yang patut dihormati, hakim boleh menjatuhkan hukuman tutupan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan dalam ayat 1 tidak berlaku jika perbuatan yang merupakan kejahatan atau cara melakukan perbuatan itu atau akibat dari perbuatan tadi adalah demikian sehingga hakim berpendapat, bahwa hukuman penjara lebih pada tempatnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barang siapa dihukum dengan hukuman tutupan wajib menjalankan pekerjaan yang diperintahkan kepadanya menurut peraturan-peraturan yang ditetapkan berdasarkan pasal 5.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Menteri yang bersangkutan atau pegawai yang ditunjuknya berhak atas permintaan terhukum membebaskannya dari kewajiban yang dimaksudkan dalam ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Semua peraturan yang mengenai hukuman penjara berlaku juga terhadap hukuman tutupan, jika peraturan-peraturan itu tidak bertentangan dengan sifat atau peraturan khusus tentang hukuman tutupan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tempat untuk menjalani hukuman tutupan, cara melakukan hukuman itu dan segala sesuatu yang perlu untuk menjalankan undang-undang ini diatur dalam peraturan pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1946/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan tata-usaha atau tata-tertib guna rumah buat menjalankan hukuman tutupan diatur oleh Menteri Kehakiman dengan persetujuan Menteri Pertahanan. Undang-undang ini mulai berlaku pada hari pengumumannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 31 Oktober 1946. PRESIDEN REPUBLIK INDONESIA. SOEKARNO. Menteri Kehakiman SOESANTO TIRTOPRODJO. Menteri Pertahanan AMIR SJARIFOEDIN. Diumumkan pada tanggal 1 Nopember 1946. Sekretaris Negara, A.G. PRINGGODIGDO. © Legal Agency",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

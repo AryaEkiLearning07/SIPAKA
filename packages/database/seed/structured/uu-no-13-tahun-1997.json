@@ -26,9 +26,11 @@
  },
  "stats": {
   "bab": 38,
-  "pasal": 124,
-  "ayat_angka": 32,
-  "huruf": 11
+  "pasal": 126,
+  "ayat_angka": 35,
+  "huruf": 11,
+  "pasal_di_pdf": 45,
+  "cakupan": 0.933
  },
  "nodes": [
   {
@@ -36,7 +38,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Undang-undang Nomor 6 Tahun 1989 tentang Paten diubah sebagai berikut:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -44,7 +46,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Paten adalah hak khusus yang diberikan Negara kepada penemu atas hasil penemuannya di bidang teknologi, untuk selama waktu atau tertentu melaksanakan untuk memberikan melaksanakannya. penemuannya orang tersebut lain persetujuannya kepada sendiri",
+     "content": "Ketentuan Pasal 1 angka 3 dan angka 5 diubah, sehingga keseluruhan Pasal 1 berbunyi sebagai berikut: Paten adalah hak khusus yang diberikan Negara kepada penemu atas hasil penemuannya di bidang teknologi, untuk selama waktu atau tertentu melaksanakan untuk memberikan melaksanakannya. penemuannya orang tersebut lain persetujuannya kepada sendiri",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1839,7 +1841,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Selain Penyidik Pejabat Negara Republik Indonesia, juga Pejabat Pegawai Negeri Sipil tertentu di lingkungan departemen yang lingkup tugas dan tanggung jawabnya meliputi pembinaan paten, diberi wewenang sebagaimana dimaksud dalam Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana, untuk melakukan penyidikan tindak pidana di bidang paten. penyidik sebagai khusus memberitahukan dimulainya penyidikan dan dalam ayat melaporkan hasil penyidikannya kepada Penyidik Pejabat Polisi Negara Republik Indonesia. Terhitung mulai tanggal berlakunya Undang-undang ini, paten yang telah diberikan berdasarkan dan Paten Sederhana Undang-undang Nomor 6 Tahun 1989 tentang Paten dinyatakan berlaku untuk jangka waktu 20 (dua puluh) tahun dan terhitung sejak tanggal penerimaan permintaan paten dan 10 (sepuluh) tahun terhitung sejak tanggal pemberian Paten Sederhana tersebut.",
+       "content": "Selain Penyidik Pejabat Negara Republik Indonesia, juga Pejabat Pegawai Negeri Sipil tertentu di lingkungan departemen yang lingkup tugas dan tanggung jawabnya meliputi pembinaan paten, diberi wewenang sebagaimana dimaksud dalam Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana, untuk melakukan penyidikan tindak pidana di bidang paten. penyidik sebagai khusus memberitahukan dimulainya penyidikan dan dalam ayat melaporkan hasil penyidikannya kepada Penyidik Pejabat Polisi Negara Republik Indonesia.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1848,7 +1850,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1) berwenang: Terhadap permintaan paten dan Paten Sederhana yang telah diajukan berdasarkan Undang-undang Nomor 6 Tahun 1989 tentang Paten yang belum memperoleh keputusan Kantor Paten, apabila diberikan paten, maka jangka waktu perlindungan diberikan selama 20 (dua puluh) tahun terhitung sejak tanggal penerimaan permintaan paten dan 10 (sepuluh) tahun terhitung - - sejak tanggal pemberian Paten Sederhana tersebut.",
+       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1) berwenang:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -1912,7 +1914,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud Pelaksanaan penyesuaian jangka waktu 20 (dua puluh) tahun bagi paten sebagaimana dimaksud dalam ayat (1) diberikan pada saat pembayaran biaya tahunan untuk paten yang bersangkutan dengan bentuk yang ditetapkan oleh Menteri. Pasal III Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar… Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1997 NOMOR 30",
+       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1921,20 +1923,67 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1) menyampaikan hasil penyidikan kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana. mengingat ketentuan dengan Pasal Pasal II",
+       "content": "Penyidik Pejabat Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1) menyampaikan hasil penyidikan kepada Penuntut Umum melalui Penyidik Pejabat Polisi Negara Republik Indonesia Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana. mengingat ketentuan dengan Pasal",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-1997/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-13-tahun-1997/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Terhitung mulai tanggal berlakunya Undang-undang ini, paten yang telah diberikan berdasarkan dan Paten Sederhana Undang-undang Nomor 6 Tahun 1989 tentang Paten dinyatakan berlaku untuk jangka waktu 20 (dua puluh) tahun dan terhitung sejak tanggal penerimaan permintaan paten dan 10 (sepuluh) tahun terhitung sejak tanggal pemberian Paten Sederhana tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-13-tahun-1997/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Terhadap permintaan paten dan Paten Sederhana yang telah diajukan berdasarkan Undang-undang Nomor 6 Tahun 1989 tentang Paten yang belum memperoleh keputusan Kantor Paten, apabila diberikan paten, maka jangka waktu perlindungan diberikan selama 20 (dua puluh) tahun terhitung sejak tanggal penerimaan permintaan paten dan 10 (sepuluh) tahun terhitung - - sejak tanggal pemberian Paten Sederhana tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-13-tahun-1997/pasal-11/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pelaksanaan penyesuaian jangka waktu 20 (dua puluh) tahun bagi paten sebagaimana dimaksud dalam ayat (1) diberikan pada saat pembayaran biaya tahunan untuk paten yang bersangkutan dengan bentuk yang ditetapkan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-1997/pasal-111",
+     "type": "PASAL",
+     "orderIndex": 111,
+     "label": "Pasal 111",
+     "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar… Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1997 NOMOR 30",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..130): [2, 5, 8, 11, 12, 13, 14, 15, 16, 19]…"
+   "CAKUPAN RENDAH: hanya 93% judul pasal di PDF yang terbaca (45 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..130): [2, 5, 8, 12, 13, 14, 15, 16, 19, 20]…"
   ],
   "publishMode": "QUARANTINE"
  }

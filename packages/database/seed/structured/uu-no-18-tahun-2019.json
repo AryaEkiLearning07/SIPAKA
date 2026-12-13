@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 9,
-  "pasal": 50,
-  "ayat_angka": 91,
-  "huruf": 54
+  "pasal": 55,
+  "ayat_angka": 98,
+  "huruf": 54,
+  "pasal_di_pdf": 55,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -494,7 +496,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Dalam penyelenggaraan Pesantren, Santri yang bermukim di Pesantren sebagaimana dimaksud dalam Pasal 5 ayat (2) huruf b menetap di dalam pondok atau asrama Pesantren. Dalam penyelenggaraan Pesantren, pondok atau asrama sebagaimana dimaksud dalam Pasal 5 ayat",
+       "content": "Dalam penyelenggaraan Pesantren, Santri yang bermukim di Pesantren sebagaimana dimaksud dalam Pasal 5 ayat (2) huruf b menetap di dalam pondok atau asrama Pesantren.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -503,7 +505,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Selain SK No 006351 A Selain Santri yang bermukim sebagaimana dimaksud pada ayat (1), Pesantren dapat memiliki Santri lain yang tidak menetap di dalam pondok atau asrama Pesantren. diarahkan untuk pendalaman dan peningkatan kajian Kitab Kuning atau Dirasah Islamiah dengan Pola Pendidikan Muallimin, pengamalan ibadah, pembentukan perilaku akhlak mulia, dan penguasaan bahasa. dididik untuk menanamkan keimanan dan ketakwaan kepada Allah Swt., menyemaikan akhlak mulia, memegang teguh toleransi, keseimbangan, moderat, rendah hati, dan cinta tanah air berdasarkan ajaran Islam, nilai luhur bangsa Indonesia, serta berdasarkan Pancasila dan Undang- Undang Dasar Negara Republik Indonesia Tahun 1945. Pasal 1 1 huruf c merupakan tempat tinggal Santri yang bermukim selama masa proses pendidikan di Pesantren. Pondok atau asrama sebagaimana dimaksud pada ayat (1) harus memperhatikan aspek daya tampung, kenyamanan, kebersihan, kesehatan, dan keamanan.",
+       "content": "Selain SK No 006351 A Selain Santri yang bermukim sebagaimana dimaksud pada ayat (1), Pesantren dapat memiliki Santri lain yang tidak menetap di dalam pondok atau asrama Pesantren. diarahkan untuk pendalaman dan peningkatan kajian Kitab Kuning atau Dirasah Islamiah dengan Pola Pendidikan Muallimin, pengamalan ibadah, pembentukan perilaku akhlak mulia, dan penguasaan bahasa. dididik untuk menanamkan keimanan dan ketakwaan kepada Allah Swt., menyemaikan akhlak mulia, memegang teguh toleransi, keseimbangan, moderat, rendah hati, dan cinta tanah air berdasarkan ajaran Islam, nilai luhur bangsa Indonesia, serta berdasarkan Pancasila dan Undang- Undang Dasar Negara Republik Indonesia Tahun 1945.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -512,7 +514,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Santri sebagaimana dimaksud pada ayat (1) dan ayat Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya dapat memfasilitasi pondok atau asrama Pesantren untuk memenuhi aspek daya tampung, kenyamanan, kebersihan, kesehatan, dan keamanan. Pasal12... SK No 006352 A",
+       "content": "Santri sebagaimana dimaksud pada ayat (1) dan ayat",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -522,6 +524,43 @@
        "orderIndex": 4,
        "label": "Ayat (4)",
        "content": "Santri sebagaimana dimaksud pada ayat (1) dan ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-2019/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam penyelenggaraan Pesantren, pondok atau asrama sebagaimana dimaksud dalam Pasal 5 ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "huruf c merupakan tempat tinggal Santri yang bermukim selama masa proses pendidikan di Pesantren. Pondok atau asrama sebagaimana dimaksud pada ayat (1) harus memperhatikan aspek daya tampung, kenyamanan, kebersihan, kesehatan, dan keamanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-11/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya dapat memfasilitasi pondok atau asrama Pesantren untuk memenuhi aspek daya tampung, kenyamanan, kebersihan, kesehatan, dan keamanan. Pasal12... SK No 006352 A",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -846,7 +885,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Santri satuan Pendidikan Diniyah Formal yang telah menyelesaikan pendidikan dinyatakan lulus melalui penilaian oleh pendidik, satuan pendidikan formal, dan penilaian oleh Menteri. (21 Santri yang dinyatakan lulus sebagaimana dimaksud pada ayat (1) berhak: Ma'had Aly menyelenggarakan pendidikan akademik pada program sarjana, magister, dan doktor.",
+       "content": "Santri satuan Pendidikan Diniyah Formal yang telah menyelesaikan pendidikan dinyatakan lulus melalui penilaian oleh pendidik, satuan pendidikan formal, dan penilaian oleh Menteri. (21 Santri yang dinyatakan lulus sebagaimana dimaksud pada ayat (1) berhak:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -863,14 +902,33 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "mendapatkan kesempatan kerja. Pasal22",
+         "content": "mendapatkan kesempatan kerja.",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-2019/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Ma'had Aly menyelenggarakan pendidikan akademik pada program sarjana, magister, dan doktor.",
+       "versionTag": "ORIGINAL",
+       "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-2",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -879,7 +937,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-3",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -888,7 +946,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-4",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -897,7 +955,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-5",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -906,7 +964,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-6",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
@@ -915,7 +973,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-18-tahun-2019/pasal-21/ayat-7",
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-22/ayat-7",
        "type": "AYAT",
        "orderIndex": 7,
        "label": "Ayat (7)",
@@ -956,11 +1014,20 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Lulusan Pendidikan Pesantren jalur pendidikan nonformal yang dinyatakan lulus ujian sebagaimana dimaksud pada ayat (3) dapat melanjutkan ke jenjang pendidikan formal yang lebih tinggi, baik yang sejenis maupun tidak sejenis, dan/atau kesempatan kerja. Pasal24 Ketentuan lebih lanjut mengenai penyelenggaraan Pendidikan Pesantren diatur dengan Peraturan Menteri. Paragraf 2 Sistem Penjaminan Mutu Pendidikan Pesantren",
+       "content": "Lulusan Pendidikan Pesantren jalur pendidikan nonformal yang dinyatakan lulus ujian sebagaimana dimaksud pada ayat (3) dapat melanjutkan ke jenjang pendidikan formal yang lebih tinggi, baik yang sejenis maupun tidak sejenis, dan/atau kesempatan kerja.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-2019/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Ketentuan lebih lanjut mengenai penyelenggaraan Pendidikan Pesantren diatur dengan Peraturan Menteri. Paragraf 2 Sistem Penjaminan Mutu Pendidikan Pesantren",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-18-tahun-2019/pasal-25",
@@ -1410,7 +1477,16 @@
      "type": "PASAL",
      "orderIndex": 40,
      "label": "Pasal 40",
-     "content": "Dakwah yang dilaksanakan oleh Pesantren harus: a. menanamkan nilai ajaran agama dan menjaga moralitas umat; b. memperhatikan tradisi dan kebudayaan masyarakat; c. mengikuti perkembangan yang ada di masyarakat; d. menjaga kerukunan hidup umat beragama; e. selaras dengan nilai kebangsaan dan cinta tanah air; dan f. menjadikan umat Islam di Indonesia sebagai rujukan dunia dalam praktik keberagamaan yang moderat. Pasal 4l . . SK No 006363 A Pasal 4 1 Dakwah yang dilaksanakan oleh Pesantren dilakukan dengan menggunakan pendekatan: a. pengajaran dan pembelaj aran; b. ceramah, kajian, dan diskusi; c. media dan teknologi informasi; d. seni dan budaya; e. bimbingan dan konseling; f. g. pendampingan;dan/atau h. pendekatan lain. keteladanan;",
+     "content": "Dakwah yang dilaksanakan oleh Pesantren harus: a. menanamkan nilai ajaran agama dan menjaga moralitas umat; b. memperhatikan tradisi dan kebudayaan masyarakat; c. mengikuti perkembangan yang ada di masyarakat; d. menjaga kerukunan hidup umat beragama; e. selaras dengan nilai kebangsaan dan cinta tanah air; dan f. menjadikan umat Islam di Indonesia sebagai rujukan dunia dalam praktik keberagamaan yang moderat. Pasal 4l . . SK No 006363 A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-2019/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "Dakwah yang dilaksanakan oleh Pesantren dilakukan dengan menggunakan pendekatan: a. pengajaran dan pembelaj aran; b. ceramah, kajian, dan diskusi; c. media dan teknologi informasi; d. seni dan budaya; e. bimbingan dan konseling; f. g. pendampingan;dan/atau h. pendekatan lain. keteladanan;",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1534,7 +1610,45 @@
    "title": "REPUBLIK INDONESTA",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-18-tahun-2019/pasal-47",
+     "type": "PASAL",
+     "orderIndex": 47,
+     "label": "Pasal 47",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-47/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Menteri mengembangkan sistem informasi dan manajemen untuk mengelola data dan informasi Pesantren.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-47/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Sistem informasi dan manajemen sebagaimana dimaksud pada ayat (1) diselenggarakan secara terpadu dengan pengelolaan data dan informasi oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-18-tahun-2019/pasal-47/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Data dan informasi hasil pengelolaan digunakan untuk pengembangan Pesantren.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-18-tahun-2019/bab-v",
@@ -1934,11 +2048,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..55): [11, 22, 24, 41, 47]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

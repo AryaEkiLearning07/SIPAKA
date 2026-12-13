@@ -24,18 +24,74 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-8-tahun-1950/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menteri Keuangan diberi kuasa mengadakan pinjaman kepada Export-Import Bank of Washington atas tanggungan Republik Indonesia guna membelanjai pembelian barang-barang di Amerika Serikat dan untuk ekspor barang-barang itu ke Indonesia, sampai jumlah setinggi- tingginya $ 100 juta (seratus juta dollar Amerika Serikat).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1950/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-8-tahun-1950/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk menyelenggarakan yang ditentukan dalam Pasal 1 Menteri Keuangan diberi kuasa untuk mengambil segala tindakan dalam hal menyiapkan dan mengadakan pinjaman- pinjaman yang jumlahnya semua tidak boleh melebihi jumlah yang disebut dalam Pasal 1, membuat perjanjian-perjanjian berhubungan dengan hal itu atas tanggungan Republik Indonesia dan dapat memberikan kuasa kepada seorang penjabat Pemerintah untuk membuat perjanjian-perjanjian ini, mengatur syarat-syarat mengenai bunga dan pelunasan, dan mengambil segala tindakan yang perlu untuk penglaksanaan perjanjian pinjaman itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-8-tahun-1950/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sebelum perjanjian-perjanjian pinjaman yang dibuat oleh atau atas kuasa Menteri Keuangan, seperti yang dimaksud dalam ayat (1) dapat berlaku, perjanjian-perjanjian pinjaman itu harus disahkan lebih dahulu oleh Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1950/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Menteri Keuangan diwajibkan memberi perhitungan dan pertanggungan jawab kepada Dewan Pengawas Keuangan dan Dewan Perwakilan Rakyat dari perjanjian atau perjanjian-perjanjian yang telah dibuat untuk melaksanakan kuasa yang diberikan dalam Pasal 1. Hutang ini berbunga setinggi-tingginya 31/2 perseratus dan akan dibayar dalam selama- lamanya lima belas tahun mulai pada tanggal 1 Maret 1956. REPUBLIK INDONESIA SERIKAT",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1950/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari pengundangannya dan berlaku surut sampai tanggal 10 Pebruari 1950. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang- undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 4 Nopember 1950. WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA. PERDANA MENTERI, MOHAMMAD NATSIR. MENTERI KEUANGAN, SJAFRUDDIN PRAWIRANEGARA.. Diundangkan pada tanggal 4 Nopember 1950. MENTERI KEHAKIMAN, WONGSONEGORO Kutipan: LEMBARAN NEGARA TAHUN 1950 YANG TELAH DICETAK ULANG CATATAN",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

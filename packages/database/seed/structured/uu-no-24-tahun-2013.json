@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 26,
+  "bab": 27,
   "pasal": 103,
   "ayat_angka": 58,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 34,
+  "cakupan": 0.794
  },
  "nodes": [
   {
@@ -37,7 +39,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4674) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -45,7 +47,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Administrasi Kependudukan adalah rangkaian kegiatan penataan dan penertiban dalam penerbitan dokumen dan Data Kependudukan melalui Pendaftaran Penduduk, Pencatatan Sipil, pengelolaan informasi Administrasi Kependudukan serta pendayagunaan hasilnya untuk pelayanan publik dan pembangunan sektor lain.",
+     "content": "Ketentuan . . . Ketentuan angka 14, angka 20, dan angka 24 Pasal 1 diubah, sehingga Pasal 1 berbunyi sebagai berikut: Administrasi Kependudukan adalah rangkaian kegiatan penataan dan penertiban dalam penerbitan dokumen dan Data Kependudukan melalui Pendaftaran Penduduk, Pencatatan Sipil, pengelolaan informasi Administrasi Kependudukan serta pendayagunaan hasilnya untuk pelayanan publik dan pembangunan sektor lain.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1742,18 +1744,28 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Semua peraturan pelaksanaan dari Undang- Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan harus disesuaikan dengan Undang-Undang ini paling lambat 1 (satu) tahun sejak Undang-Undang ini diundangkan. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 24 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 24 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 232",
+     "content": "Semua peraturan pelaksanaan dari Undang- Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan harus disesuaikan dengan Undang-Undang ini paling lambat 1 (satu) tahun sejak Undang-Undang ini diundangkan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 24 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 24 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 232",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..103): [2, 3, 4, 9, 10, 11, 13, 14, 15, 16]…"
+   "CAKUPAN RENDAH: hanya 79% judul pasal di PDF yang terbaca (34 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..103): [2, 3, 4, 9, 10, 13, 14, 15, 16, 17]…"
   ],
   "publishMode": "QUARANTINE"
  }

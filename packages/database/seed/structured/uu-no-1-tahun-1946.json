@@ -24,17 +24,957 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 17,
+  "pasal": 72,
+  "ayat_angka": 14,
+  "huruf": 0,
+  "pasal_di_pdf": 18,
+  "cakupan": 0.944
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dengan menyimpang seperlunya dari Peraturan Presiden Republik Indonesia tertanggal 10 Oktober 1945 No. 2, menetapkan, bahwa peraturan-peraturan hukum pidana yang sekarang berlaku, ialah peraturan-peraturan hukum pidana yang ada pada tanggal 8 Maret 1942.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Semua peraturan hukum pidana yang dikeluarkan oleh panglima tertinggi balatentara Hindia-Belanda dulu (Verordeningen van het Militair Gezag) dicabut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Jikalau di dalam sesuatu peraturan hukum pidana ditulis dengan perkataan \"Nederlandsch-Indie\" atau \"NederlandschIndisch(e) (en)\", maka perkataan-perkataan itu harus dibaca \"Indonesie\" atau \"Indonesishc(e) (en)\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Jikalau di dalam sesuatu peraturan hukum pidana suatu hak, kewajiban, kekuasaan atau perlindungan diberikan atau suatu larangan ditujukan kepada sesuatu pegawai, badan, jawatan dan sebagainya, yang sekarang tidak ada lagi, maka hak, kewajiban, kekuasaan atau perlindungan itu harus dianggap diberikan dan larangan tersebut ditujukan kepada pegawai, badan, jawatan dan sebagainya, yang harus dianggap menggantinya. Peraturan hukum pidana, yang seluruhnya atau sebagian sekarang tidak dapat dijalankan, atau bertentangan dengan kedudukan Republik Indonesia sebagai negara merdeka, atau tidak mempunyai arti lagi, harus dianggap seluruh atau sebagian sementara tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Nama Undang-undang hukum pidana \"Wetboek van Strafrecht voor Nederlandsh-Indie\" dirobah menjadi \"Wetboek van Strafrecht\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Undang-undang tersebut dapat disebut : Kitab Undang-undang hukum pidana\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Dengan tidak mengurangi apa yang ditetapkan dalam pasal 3, maka semua perkataan \"Nederlandsch-onderdaan\" dalam Kitan Undang-undang hukum pidana diganti dengan \"Warga Negara Indonesia\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Kitab Undang-undang hukum pidana dirobah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam pasal 4, ayat 1, ke 1e angka-angka \"104-108\" harus dibaca \"104, 106, 107 en 108\" dan angka-angka \"130-133\" dibaca \"131\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Perkataan \"Directeur van Justitie\" dalam pasal 15b diganti dengan \"Minister van Justitie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Pasal 16 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perkataan \"Directeur van Justitie\" harus dibaca \"Minister van Justitie\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "bagian kalimat : \"voorzopver betreft de Gouvern- ementslanden van Java en Madoera, van den assitent- resident en elders van het hoofd van plaatselijk bestuur\" diganti dengan \"van den jaksa\" dan perkataan \"Gouverneur-Generaal\" diganti dengan \"Minister van Justitie\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "bagian kalimat : \"in de Gouvernementslanden van Java en Madoera ob bevel van den assitent-resident en elders van het hoofd van plaatselijk bestuur\" dalam ayat 3 diganti dengan \"op bevel van den Jaksa\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Dalam pasal 20 perkataan \"het hoofd van plaatselijk bestuur (den assistent-resident) diganti dengan \"den jaksa\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Dalam pasal 21, perkataan \"Directeur van Justitie\" diganti dengan \"Minister van Justitie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Dalam Pasal 29, ayat (2)m perkataan \"Directeur van Justitie\" diganti dengan Minister van Justitie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Dalam pasal 33a, perkataan \"Gouverneur-Generaal\", diganti dengan \"President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Dalam pasal 44, ayat 3, perkataan \"de Europeesche rechtbanken\", diganti dengan \"Mahkamah Agung, Pengadilan Tinggi\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Pasal 76 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-9/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bagian kalimat \"of van den rechter in Nederland of in Suriname of in Curacao\", dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-9/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perkataan \"inheemsche\" dan \"Inlandsche\" dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Dalam pasal 92, bagian kalimat \"den Volksraad, van den provinciale raden en van de 121, tweede lid en artikel 124, tweede lid der raden ingesteld ingevolge artikel Indische Staatsregeling\" diganti dengan \"een door of namens de regering ingesteld wetgeven, besturend of volksvertegenwooedigend lichaam\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Pasal 94 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Dalam pasal 104 perkataan-perkataan \"den Koning, de regeerende koningin of den Regent\" diganti dengan \"den Presiden of den Vice-President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Pasal 105 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Dalam pasal 110 ayat (1) dan ayat (2) angka-angka \"104-108\" harus dibaca \"104,106, 107 en 108\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Dalam pasal 111 perkataan \"hetzij\" dan bagian kalimat \"hetzij met een Indische vorst of volk\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Dalam pasal 112 dan 121 bagian kalimat \"een Indishce vorst of volk\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Dalam pasal 117 no. 3 perkataan \"Gouverneur-General van Nederlandsch-Indie harus dibaca \"President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Dalam pasal 122 dan 123 perkataan \"Nederland\" harus dibaca \"Indonesie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Dalam pasal 128 bagian kalimat : \"een der in de artikelen 104 en 105 omschreven misdreijven\" diganti dengan \"het in artikel 104 omshcreven misdrijf\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Kepala Bab II diganti sebagai berikut : \"Misdrijven tegen de waardigheid van den President en van den Vice-President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Pasal 130 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Dalam pasal 131 perkataan \"des konings of der Koningin\" diganti dengan \"van den President of van den Vice President\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Pasal 135 dan 136 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-24",
+     "type": "ANGKA",
+     "orderIndex": 24,
+     "label": "Angka 24",
+     "content": "Dalam pasal 134 perkataan-perkataan \"Koning of der Koningin\" diganti dengan \"President of den Vice-President\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-25",
+     "type": "ANGKA",
+     "orderIndex": 25,
+     "label": "Angka 25",
+     "content": "Pasal-pasal 135 dan 136 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-26",
+     "type": "ANGKA",
+     "orderIndex": 26,
+     "label": "Angka 26",
+     "content": "Dalam pasal 136 bis bagian kalimat : \"de artikelen 134, 135 en 136\" harus dibaca \"artikel 134\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-27",
+     "type": "ANGKA",
+     "orderIndex": 27,
+     "label": "Angka 27",
+     "content": "Dalam pasal 137 bagian kalimat \"de Koning, de Koningin, den gemaal der regeerende Koningin, den troonopvolger, een lid van het Konniklijke Huis of den Regent\" harus dibaca \"den President of den Vice-President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-28",
+     "type": "ANGKA",
+     "orderIndex": 28,
+     "label": "Angka 28",
+     "content": "Pasal 138 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-29",
+     "type": "ANGKA",
+     "orderIndex": 29,
+     "label": "Angka 29",
+     "content": "Pasal 239 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-29/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "ayat (1) dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-29/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dalam ayat (2) bagian kalimat \"een der in artikelen 131-133 omschreven misdrijven\" harus dibaca \"het in artikel 131 omschreven misdrifjf\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-29/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "dalam ayat (3) bagian kalimat \"een der artikelen 134-136 omschreven misdrijf\" harus dibaca \"de artikel 134 omscht ven misdrijf\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-30",
+     "type": "ANGKA",
+     "orderIndex": 30,
+     "label": "Angka 30",
+     "content": "Perkataan \"Nederlandsche\" dalam pasal 143 dan 144 harus dibaca \"Indonesische\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-31",
+     "type": "ANGKA",
+     "orderIndex": 31,
+     "label": "Angka 31",
+     "content": "Dalam pasal 146 dan 147 bagian-bagian kalimat : \"den Volksraad, van een provincialen raad of van een raad ingesteld ingevolge artikel 121 tweede lid, dan wel ingevolge artikel 124 tweede lid der Indische Staatsregeling\" harus dibaca \"een door or namens de Regeering ingesteld wetgevend, besturend of volksvertegenwoordigend lichaam\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-32",
+     "type": "ANGKA",
+     "orderIndex": 32,
+     "label": "Angka 32",
+     "content": "Pasal 153 bis dan pasal 153 ter hapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-33",
+     "type": "ANGKA",
+     "orderIndex": 33,
+     "label": "Angka 33",
+     "content": "Dalam pasal 154 dan 155 bagian kalimat \"Nederland of van Nederlandsch-Indie\" harus dibaca \"Indonesie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-34",
+     "type": "ANGKA",
+     "orderIndex": 34,
+     "label": "Angka 34",
+     "content": "Pasal 161 bis dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-35",
+     "type": "ANGKA",
+     "orderIndex": 35,
+     "label": "Angka 35",
+     "content": "Dalam pasal 164 angka-angka \"104-108\" harus dibaca \"104, 106, 107 en 108\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-36",
+     "type": "ANGKA",
+     "orderIndex": 36,
+     "label": "Angka 36",
+     "content": "Dalam pasal 165 angka-angka \"104-108\" dan 115-133\" masing-masing harus dibaca \"104, 106, 107 en 108\" dan 115-129 en 131\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-37",
+     "type": "ANGKA",
+     "orderIndex": 37,
+     "label": "Angka 37",
+     "content": "Pasal 171 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-38",
+     "type": "ANGKA",
+     "orderIndex": 38,
+     "label": "Angka 38",
+     "content": "Dalam pasal 207 dan 208 bagian kalimat : \"Nederlan of in Nederlandch-Indie\" harus dibaca \"Indonesie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-39",
+     "type": "ANGKA",
+     "orderIndex": 39,
+     "label": "Angka 39",
+     "content": "Dalam pasal 210 ayat (1) ke-2 bagian kalimat \"dan wel'aan een inlandschen officier van Justitie\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-40",
+     "type": "ANGKA",
+     "orderIndex": 40,
+     "label": "Angka 40",
+     "content": "Dalam pasal 228 bagian kalimat \"vier maanden en twee weken\" diganti dengan \"twee jaren\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-41",
+     "type": "ANGKA",
+     "orderIndex": 41,
+     "label": "Angka 41",
+     "content": "Pasal 230, dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-42",
+     "type": "ANGKA",
+     "orderIndex": 42,
+     "label": "Angka 42",
+     "content": "Dalam pasal 234 dibelakang perkataan-perkataan \"in een postbus gestoken\" ditambah dengan perkataan \"dan wel aan een koerier toevertrouwd\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-43",
+     "type": "ANGKA",
+     "orderIndex": 43,
+     "label": "Angka 43",
+     "content": "Dalam pasal 238 perkataan \"Gouverneur-General\" harus dibaca \"President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-44",
+     "type": "ANGKA",
+     "orderIndex": 44,
+     "label": "Angka 44",
+     "content": "Pasal 239 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-44/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bagian kalimat \"buiten de gevallen waarin het krachtens algemeence verordening veroorloofds is, zonder toestemming van den Vouverneur-Generaal\" dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-44/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perkataan \"Inlander\" diganti dengan \"Warga Negara Indonesia\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-45",
+     "type": "ANGKA",
+     "orderIndex": 45,
+     "label": "Angka 45",
+     "content": "Dalam pasal 240 ayat (1) No. 1 bagian kalimat \"167 der Indische Staatsregeling\" harus dibaca \"30 der Undangundang Dasar\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-46",
+     "type": "ANGKA",
+     "orderIndex": 46,
+     "label": "Angka 46",
+     "content": "Dalam pasal-pasal 253 dan 260 perkataan-perkataan \"van rijkswege of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-47",
+     "type": "ANGKA",
+     "orderIndex": 47,
+     "label": "Angka 47",
+     "content": "Dalam pasal 260 bis bagian-bagian kalimat \"hetzij van Suriname of Curacao\" dan \"hetzij voorzoover merken betreft, van Nederland\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-48",
+     "type": "ANGKA",
+     "orderIndex": 48,
+     "label": "Angka 48",
+     "content": "Dalam pasal 274 perkataan \"Inlandsch\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-49",
+     "type": "ANGKA",
+     "orderIndex": 49,
+     "label": "Angka 49",
+     "content": "Dalam pasal 420 ayat (1) No. 2 bagian kalimat \"dan wel de Inlandsch Officier van Justitie die\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-50",
+     "type": "ANGKA",
+     "orderIndex": 50,
+     "label": "Angka 50",
+     "content": "Dalam pasal 447, 448 dan 449 perkataan \"Nederlansch of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-51",
+     "type": "ANGKA",
+     "orderIndex": 51,
+     "label": "Angka 51",
+     "content": "Dalam pasal 450 dan 451 perkataan \"Nederlandsche Regeering\" diganti dengan \"Indonesische Regeering\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-52",
+     "type": "ANGKA",
+     "orderIndex": 52,
+     "label": "Angka 52",
+     "content": "Dalam pasal-pasal 453, 454, 455 dan 458 ayat (1) perkataan \"Nederlandsch of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-53",
+     "type": "ANGKA",
+     "orderIndex": 53,
+     "label": "Angka 53",
+     "content": "Dalam pasal 458 ayat (2) perkataan \"Nederlandschen\" diganti dengan \"Indonesischen\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-54",
+     "type": "ANGKA",
+     "orderIndex": 54,
+     "label": "Angka 54",
+     "content": "Dalam pasal 459 ayat (1), 461, 464 ayat (1), 466, 467, 468, 469 ayat (1), 470 dan 471 perkataan \"Nederlandschen of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-55",
+     "type": "ANGKA",
+     "orderIndex": 55,
+     "label": "Angka 55",
+     "content": "Dalam pasal 173 dan 474 perkataa perkataan-perkataan \"Nederlandsch (e)\" diganti dengan \"Indonesisch (e)\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-56",
+     "type": "ANGKA",
+     "orderIndex": 56,
+     "label": "Angka 56",
+     "content": "Dalam pasal-pasal 475, 476 dan 477 perkataan-perkataan \"Nederlandsch of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-57",
+     "type": "ANGKA",
+     "orderIndex": 57,
+     "label": "Angka 57",
+     "content": "Pasal 587 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-57/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "angka-angka dan perkataan-perkataan \"130, eerste lid\" dan \"105\" dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-57/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "angka-angka \"131-133\" harus dibaca \"131\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-58",
+     "type": "ANGKA",
+     "orderIndex": 58,
+     "label": "Angka 58",
+     "content": "Dalam pasal 490 No. 4 bagian kalimat \"aan het hoofd van plaatselijk bestuur\" den assistent-resident diganti dengan \"een het Hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-59",
+     "type": "ANGKA",
+     "orderIndex": 59,
+     "label": "Angka 59",
+     "content": "Dalam pasal 495, ayat (1) bagian kalimat \"het hoofd van plaatselijk bestuur\" (den regent) diganti dengan \"het hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-60",
+     "type": "ANGKA",
+     "orderIndex": 60,
+     "label": "Angka 60",
+     "content": "Dalam pasal 496 bagian kalimat \"het hoofd van plaatselijk, bestuur\" (den assitent-resident), diganti dengan \"het hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-61",
+     "type": "ANGKA",
+     "orderIndex": 61,
+     "label": "Angka 61",
+     "content": "Dalam pasal 500 bagian kalimat \"het hoofd plaatselijk bestuur\" (de resident), diganti dengan \"het hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-62",
+     "type": "ANGKA",
+     "orderIndex": 62,
+     "label": "Angka 62",
+     "content": "Dalam pasal 501 ayat (1) no. 2 bagian kalimat : \"het hoofd van plaatselijk bestuur (de assistent-resident) diganti dengan \"het hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-63",
+     "type": "ANGKA",
+     "orderIndex": 63,
+     "label": "Angka 63",
+     "content": "Pasal 507 dirobah sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-63/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bagian \"le\" dibaca demikian : hij, die zonder daartoe gerechtigd te zijn, een Indonesischen adelijken titel voert, of een Indonesischen ordeteeken draagt\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-63/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perkataan-perkataan \"s'Konings verlof\" harus dibaca \"verlof van den President\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-64",
+     "type": "ANGKA",
+     "orderIndex": 64,
+     "label": "Angka 64",
+     "content": "Dalam pasal 508 bis bagian kalimat : \"van een zelfstandige gemeenschap als bedoeld in artikel 121 eerste lid of artikel 123 tweede lid der Indische Staatsregeling dan wel van een waterschap\" harus dibaca \"van een bij de wet ingetstelde of eerkende zelfstandige gemeenschap\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-65",
+     "type": "ANGKA",
+     "orderIndex": 65,
+     "label": "Angka 65",
+     "content": "Dalam pasal 510 bagian kalimat : \"het hoofd van plaatselijk bestuur\" (den resident) harus dibaca \"het hoofd van de politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-66",
+     "type": "ANGKA",
+     "orderIndex": 66,
+     "label": "Angka 66",
+     "content": "Dalam pasal 516 bagian kalimat : \"het hoofd van plaatselijk bestuur of aan den door dezen aangewezen\" harus dibaca \"het hoofd van de politie of aan den door dezen aangewezen\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-67",
+     "type": "ANGKA",
+     "orderIndex": 67,
+     "label": "Angka 67",
+     "content": "Dalam pasal 524 bagian kalimat \"het hoofd van plaatselijk bestuur\" (den assistent-resident) harus dibaca \"den daartoe aangewezen ambtenaar\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-8/angka-68",
+     "type": "ANGKA",
+     "orderIndex": 68,
+     "label": "Angka 68",
+     "content": "Dalam pasal 544 ayat (1) bagian kalimat \"het hoofd van plaatselijk bestuur\" (den regent) harus dibaca \"het hoofd van den politie\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Barang siapa membikin benda semacam mata uang atau uang kertas dengan maksud untuk menjalankannya atau menyuruh menjalankannya sebagai alat pembayaran yang sah, dihukum dengan hukuman penjara setinggi-tingginya lima belas tahun.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Barang siapa dengan sengaja menjalankan sebagai alat pembayaran yang sah mata uang kertas, sedang ia sewaktu menerimanya mengetahui atau setidak-tidaknya patut dapat menduga bahwa benda-benda itu oleh pihak Pemerintah tidak diakui sebagai alat pembayaran yang sah, atau, dengan maksud untuk menjalankannya atau menyuruh menjalankannya sebagai alat pembayaran yang sah, menyediakannya atau memasukkannya ke dalam Indonesia, dihukum dengan hukuman penjara setinggitingginya lima belas tahun.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Barang siapa dengan sengaja menjalankan sebagai alat pembayaran yang sah mata uang atau uang kertas yang dari pihak Pemerintah tidak diakui sebagai alat pembayaran yang sah, dalam hal di luar keadaan sebagai yang tersebut dalam pasal yang baru lalu, dihukum dengan hukuman penjara setinggitingginya lima belas tahun.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Barang siapa menerima sebagai alat pembayaran atau penukaran atau sebagai hadiah atau penyimpan atau mengangkut mata uang atau uang kertas, sedangkan ia mengetahui, bahwa benda-benda itu oleh pihak Pemerintah tidak diakui sebagai alat pembayaran yang sah, dihukum dengan hukuman penjara setinggi-tingginya lima tahun.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Kalau orang dihukum karena melakukan salah satu kejahatan seperti tersebut dalam pasal-pasal 9, 10, 11 dan 12 maka mata uang atau uang kertas serta benda lain yang dipergunakan untuk melakukan salah satu kejahatan itu dirampas, juga kalau benda-benda itu bukan kepunyaan terhukum.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-14/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barang siapa, dengan menyiarkan berita atau pemberitahuan bohong, dengan sengaja menerbitkan keonaran dikalangan rakyat, dihukum dengan hukuman penjara setinggitingginya sepuluh tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1946/pasal-14/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang siapa menyiarkan suatu berita atau mengeluarkan pemberitahuan, yang dapat menerbitkan keonaran dikalangan rakyat, sedangkan ia patut dapat menyangka bahwa berita atau pemberitahuan itu adalah bohong, dihukum dengan penjara setinggi-tingginya tiga tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Barang siapa menyiarkan kabar yang tidak pasti atau kabar yang berkelebihan atau yang tidak lengkap, sedangkan ia mengerti setidak-tidaknya patut dapat menduga, bahwa kabar demikian akan atau mudah dapat menerbitkan keonaran dikalangan rakyat, dihukum dengan hukuman penjara setinggitingginya dua tahun.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Barang siapa terhadap bendera kebangsaan Indonesia dengan sengaja menjalankan suatu perbuatan yang dapat menimbulkan perasaan penghinaan kebangsaan, dihukum dengan hukuman penjara setinggi-tingginya satu tahun enam bulan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1946/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "Undang-undang ini mulai berlaku buat pulau Jawa dan Madura pada hari diumumkannya dan buat daerah lain pada hari yang akan ditetapkan oleh Presiden. Agar Undang-undang ini diketahui oleh umum, maka diperintahkan supaya diumumkan sebagai biasa. Menteri Kehakiman Ttd SOEWANDI Ditetapkan di Yogyakarta pada tanggal 26 Pebruari 1946. ttd SOEKARNO Diumumkan pada tanggal 26 Pebruari 1946 Sekretaris Negara ttd A.G. PRINGGODIGDO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 55,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 94% judul pasal di PDF yang terbaca (18 di PDF) — kemungkinan terpotong",
+   "PASAL KOSONG: 1 (['uu-no-1-tahun-1946/pasal-5'])"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -34,9 +34,11 @@
  },
  "stats": {
   "bab": 6,
-  "pasal": 32,
+  "pasal": 33,
   "ayat_angka": 61,
-  "huruf": 39
+  "huruf": 39,
+  "pasal_di_pdf": 44,
+  "cakupan": 0.545
  },
  "nodes": [
   {
@@ -44,24 +46,24 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 67 , Tambahan Lembaran Negara Republik Indonesia Nomor 44oll, diubah sebagai berikut: Frasa Bagian Pertama Pengertian pada BAB I KETENTUAN UMUM dihapus. Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-2021/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Jaksa SK No 112785 A REPUBLIK INDONESIA Jaksa adalah pegawai negeri sipil dengan jabatan fungsional yang memiliki kekhususan dan melaksanakan tugas, fungsi, dan kewenangannya berdasarkan Undang-Undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "uu-no-11-tahun-2021/pasal-1/angka-1",
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
      "content": "Kejaksaan Republik Indonesia yang selanjutnya disebut Kejaksaan adalah lembaga pemerintahan yang fungsinya berkaitan dengan kekuasaan kehakiman yang melaksanakan kekuasaan negara di bidang penuntutan serta kewenangan lain berdasarkan Undang-Undang.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "uu-no-11-tahun-2021/pasal-1/angka-2",
-     "type": "ANGKA",
-     "orderIndex": 2,
-     "label": "Angka 2",
-     "content": "Jaksa SK No 112785 A REPUBLIK INDONESIA Jaksa adalah pegawai negeri sipil dengan jabatan fungsional yang memiliki kekhususan dan melaksanakan tugas, fungsi, dan kewenangannya berdasarkan Undang-Undang.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1304,20 +1306,30 @@
        "type": "ANGKA",
        "orderIndex": 38,
        "label": "Angka 38",
-       "content": "Di antara . . . REPUBLIK INDONESIA Di antara Pasal 39 dan Pasal 40 disisipkan 1 (satu) pasal, yakni Pasal 39A sehingga berbunyi sebagai berikut: Pasal 39A Peraturan pelaksanaan dari Undang-Undang ini harus ditetapkan paling lama 2 (dua) tahun terhitung sejak Undang-Undang ini diundangkan. 39.Di antara Pasal 40 dan Pasal 41 disisipkan 1 (satu) pasal, yakni Pasal 40A sehingga berbunyi sebagai berikut: Pasal 40A Pada saat Undang-Undang ini mulai berlaku, pemberhentian Jaksa yang berusia 60 (enam puluh) tahun atau lebih tetap mengikuti ketentuan batas usia pensiun sebagaimana diatur dalam Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 67, Tambahan Lernbaran Negara Republik Indonesia Nomor 44oll. Pasal II ini mulai berlaku pada tanggal Undang-Undang diundangkan. Agar SK No 112802 A REPUBLIK INOONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam l,embaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 2O2l PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 298 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARTAT NEGARA REPUBLIK INDONESIA ang Perundang-undangan Hukum, vanna Djaman SK No 112962 A REPUBLIK INOONESIA",
+       "content": "Di antara . . . REPUBLIK INDONESIA Di antara Pasal 39 dan Pasal 40 disisipkan 1 (satu) pasal, yakni Pasal 39A sehingga berbunyi sebagai berikut: Pasal 39A Peraturan pelaksanaan dari Undang-Undang ini harus ditetapkan paling lama 2 (dua) tahun terhitung sejak Undang-Undang ini diundangkan. 39.Di antara Pasal 40 dan Pasal 41 disisipkan 1 (satu) pasal, yakni Pasal 40A sehingga berbunyi sebagai berikut: Pasal 40A Pada saat Undang-Undang ini mulai berlaku, pemberhentian Jaksa yang berusia 60 (enam puluh) tahun atau lebih tetap mengikuti ketentuan batas usia pensiun sebagaimana diatur dalam Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 67, Tambahan Lernbaran Negara Republik Indonesia Nomor 44oll.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-2021/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "ini mulai berlaku pada tanggal Undang-Undang diundangkan. Agar SK No 112802 A REPUBLIK INOONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam l,embaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 2O2l PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 298 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARTAT NEGARA REPUBLIK INDONESIA ang Perundang-undangan Hukum, vanna Djaman SK No 112962 A REPUBLIK INOONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..98): [5, 9, 11, 14, 15, 16, 19, 21, 25, 26]…"
+   "CAKUPAN RENDAH: hanya 54% judul pasal di PDF yang terbaca (44 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..98): [5, 9, 14, 15, 16, 19, 21, 25, 26, 27]…"
   ],
   "publishMode": "QUARANTINE"
  }

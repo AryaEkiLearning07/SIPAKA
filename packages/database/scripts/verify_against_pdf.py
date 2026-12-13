@@ -46,7 +46,7 @@ def fetch(url, dest, delay):
     open(dest, "wb").write(data)
     return True
 
-HEAD = re.compile(r"^\s*Pasal\s+(\d+)\s*([A-Z]?)\s*$")
+HEAD = re.compile(r"^\s*Pasal\s+(\d+)\s*([A-Z]?)\s*\.?\s*$")
 
 def pdf_pasal(path):
     import fitz

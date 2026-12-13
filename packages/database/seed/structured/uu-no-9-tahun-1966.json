@@ -26,12 +26,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-9-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menyetujui keanggotaan kembali Republik Indonesia dalam Dana Moneter Internasional (International Monetary Fund) dan Bank Internasional untuk Rekonstruksi dan Pembangunan (International Bank for Reconstruction and Development) yang telah diputuskan dalam sidang tahunan Dana Moneter Internasional dan Bank Internasional untuk Rekonstruksi dan Pembangunan pada tanggal 30 (tiga puluh) September 1966 (seribu sembilan ratus enam puluh enam) yang salinan keputusan dalam bentuk resolusi dilampirkan pada Undang-undang ini. Pasal 2… - -",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pelaksanaan daripada penyetujuan tersebut pada pasal 1 diatur sesuai dengan ketentuan-ketentuan dan Articles of Agreement dari International Monetary Fund dan dari International bank for Reconstruction and Development dan ketentuan-ketentuan dari Resolution International Monetary Fund No. 9 dan Resolution International Bank for Reconstruction and Development No. 7 kedua-duanya yang mengatur \"membership of Indonesia.\"",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Segala sesuatu yang belum diatur dalam Undang-undang ini akan diatur lebih lanjut dengan Peraturan Perundangan Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar… - - Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 8 Nopember 1966. PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 8 Nopember 1966 SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1966 NOMOR 36",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

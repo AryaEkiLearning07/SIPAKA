@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-34-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang ditetapkan dalam \"Undang-undang Kecelakaan 1947\" dan semua peraturan-peraturan bagi kecelakaan-kecelakaan karena perang yang menimpa buruh berhubung dengan hubungan kerja. Undang-undang berdasarkan berlaku yang itu",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-34-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Apabila kecelakaan karena perang yang menimpa buruh berhubung dengan hubungan kerja di perusahaan untuk kepentingan Negara, maka Menteri Perburuhan dapat membebaskan majikan dari kewajiban memberi tunjangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-34-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Apabila majikan dibebaskan dari kewajibannya memberi tunjangan seperti tersebut dalam pasal 2, Negara membayar tunjangan yang dimaksudkan dalam Undang-undang Kecelakaan 1947. Undang-undang ini disebut \"Undang-undang Kecelakaan Perang\" dan mulai berlaku pada tanggal 21 Juli 1947.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-34-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 18 Oktober 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Perburuhan, S.K. TRIMURTI. Diumumkan pada tanggal 18 Oktober 1947. Sekretaris Negara,",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

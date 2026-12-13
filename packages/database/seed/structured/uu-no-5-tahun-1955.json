@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-5-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Undang-undang tentang pemberian tunjangan yang bersifat pensiun kepada bekas Ketua dan bekas Anggota Dewan Perwakilan Rakyat Republik Indonesia (Lembaran Negara tahun 1953 No. 36) diubah sebagai berikut : I. Dalam katimat dari pasal 2 ayat 1 alinea kedua, di antara kata-kata \"masa-jabatan\" dan \"1/2%\" disisipkan kata-kata \"atau sebagian dari satu bulan.\" II. Pasal 2 ayat 1 huruf a dan b diubah sehingga berbunyi: \"Dasar-pensiun ialah jumlah yang sama dengan gaji tertinggi atas tunjangan-tetap tertinggi sebulan yang pernah ditetapkan semasa ia menjabat Ketua atau Anggota Dewan Perwakilan Rakyat Republik Indonesia.\" III. Pasal 2 ayat 2 huruf b diubah sehingga berbunyi: \"b. Masa dalam mana seorang Anggota Dewan Perwakilan Rakyat Republik Indonesia tidak mendapat penghasilan sebagaimana dimaksudkan dalam pasal 3 ayat 1 huruf c Undang- undang No. 2 tahun 1954, tidak dianggap sebagai masa jabatan.\" IV. Pasal 2 ayat 2 huruf d dihapuskan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dengan mempunyai daya surut sampai tanggal 17 Agustus 1950. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 14 Maret 1955. Wakil Presiden Republik Indonesia, ttd. MOHAMMAD HATTA. Perdana Menteri, ttd. ALI SASTROAMIDJOJO. Menteri Keuangan, ttd. ONG ENG DIE. Diundangkan pada tanggal 7 April 1955. Menteri Kehakiman, ttd. DJODY GONDOKUSUMO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

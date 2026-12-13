@@ -34,17 +34,868 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 54,
+  "ayat_angka": 37,
+  "huruf": 0,
+  "pasal_di_pdf": 40,
+  "cakupan": 0.05
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-1998/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengubah beberapa ketentuan dalam Undang-undang Nomor 7 Tahun 1992 tentang Perbankan sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 diubah, sehingga Pasal 1 seluruhnya berbunyi sebagai berikut: \"Pasal 1 Dalam Undang-undang ini yang dimaksud dengan: Perbankan adalah segala sesuatu yang menyangkut tentang bank, mencakup kelembagaan, kegiatan usaha, serta cara dan proses dalam melaksanakan kegiatan usahanya;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit dan atau bentuk-bentuk lainnya dalam rangka meningkatkan taraf hidup rakyat banyak; Ketentuan Pasal 6 huruf k dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Bank Umum adalah bank yang melaksanakan kegiatan usaha secara konvensional dan atau berdasarkan Prinsip Syariah yang dalam kegiatannya memberikan jasa dalam lalu lintas pembayaran; Ketentuan pasal 6 huruf m diubah, sehingga Pasal 6 huruf m menjadi berbunyi sebagai berikut : \"Pasal 6",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-3/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "menyediakan pembiayaan dan atau melakukan kegiatan lain berdasarkan Prinsip Syariah, sesuai dengan ketentuan yang ditetapkan oleh Bank Indonesia.\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Bank Perkreditan Rakyat adalah bank yang melaksanakan kegiatan usaha secara konvensional atau berdasarkan Prinsip Syariah yang dalam kegiatannya tidak memberikan jasa dalam lalu lintas pembayaran; Ketentuan Pasal 7 huruf c, sehingga Pasal 7 huruf c menjadi berbunyi sebagai berikut : \"Pasal 7",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "melakukan kegiatan penyertaan modal sementara untuk mengatasi akibat kegagalan kredit atau kegagalan pembiayaan berdasarkan Prinsip Syariah, dengan syarat harus menarik kembali penyertaannya, dengan memenuhi ketentuan yang ditetapkan oleh Bank Indonesia; dan\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Simpanan adalah dana yang dipercayakan oleh masyarakat kepada bank berdasarkan perjanjian penyimpanan dana dalam bentuk giro, deposito, sertifikat deposito, tabungan dan atau bentuk lainnya yang dipersamakan dengan itu; Ketentuan Pasal 8 diubah, sehingga Pasal 8 seluruhnya berbunyi sebagai berikut: \"Pasal 8",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Giro adalah simpanan yang penarikannya dapat dilakukan setiap saat dengan menggunakan cek, bilyet giro, sarana perintah pembayaran lainnya, atau dengan pemindahbukuan; Ketentuan Pasal 11 ayat (1) dan ayat (3) diubah, serta menambah ayat baru di antara ayat (4) dan ayat (5) yang dijadikan ayat (4A), sehingga Pasal 11 ayat (1), ayat (3), dan ayat (4A) menjadi berbunyi sebagai berikut: \"Pasal 11",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Deposito adalah simpanan yang penarikannya hanya dapat dilakukan pada waktu tertentu berdasarkan perjanjian Nasabah Penyimpan dengan bank; Ketentuan Pasal 12 diubah, sehingga Pasal 12 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 12 (1)Untuk menunjang pelaksanaan program peningkatan taraf hidup rakyat banyak melalui pemberdayaan koperasi, usaha kecil dan menengah, Pemerintah bersama Bank Indonesia dapat melakukan kerjasama dengan Bank Umum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Sertifikat Deposito adalah simpanan dalam bentuk deposito yang sertifikat bukti penyimpanannya dapat dipindahtangankan; Menambah ketentuan baru di antara Pasal 12 dan Pasal 13 yang dijadikan Pasal 12A, yang berbunyi sebagai berikut: \"Pasal 12",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Tabungan adalah simpanan yang penarikannya hanya dapat dilakukan menurut syarat tertentu yang disepakati, tetapi tidak dapat ditarik dengan cek, bilyet giro, dan atau alat lainnya yang dipersamakan dengan itu; Ketentuan Pasal 13 huruf c diubah, sehingga Pasal 13 huruf c menjadi berbunyi sebagai berikut: \"Pasal 13",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-9/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "menyediakan pembiayaan dan penempatan dana berdasarkan Prinsip Syariah, sesuai dengan ketentuan yang ditetapkan oleh Bank Indonesia.\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Surat Berharga adalah surat pengakuan utang, wesel, saham obligasi, sekuritas kredit, atau setiap derivatifnya, atau kepentingan lain, atau suatu kewajiban dari penerbit, dalam bentuk yang lazim diperdagangkan dalam pasar modal dan pasar uang; Ketentuan Pasal 16 diubah, sehingga Pasal 16 seluruhnya berbunyi sebagai berikut: \"Pasal 16",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Kredit adalah penyediaan uang atau tagihan yang dapat dipersamakan dengan itu, berdasarkan persetujuan atau kesepakatan pinjam-meminjam antara bank dengan pihak lain yang mewajibkan pihak peminjam untuk melunasi utangnya setelah jangka waktu tertentu dengan pemberian bunga; Ketentuan Pasal 17 dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Pembiayaan berdasarkan Prinsip Syariah adalah penyediaan uang atau tagihan yang dipersamakan dengan itu berdasarkan persetujuan atau kesepakatan antara bank dengan pihak lain yang mewajibkan pihak yang dibiayai untuk mengembalikan uang atau tagihan tersebut setelah jangka waktu tertentu dengan imbalan atau bagi hasil; Ketentuan Pasal 18 diubah, sehingga Pasal 18 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 18",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Prinsip Syariah adalah aturan perjanjian berdasarkan hukum Islam antara bank dengan pihak lain untuk menyimpan dana dan atau pembiayaan kegiatan usaha, atau kegiatan lainnya yang dinyatakan sesuai dengan syariah, antara lain pembiayaan berdasarkan prinsip bagi hasil (mudharabah), pembiayaan berdasarkan prinsip penyertaan modal (musharakah), prinsip jual beli barang dengan memperoleh keuntungan (murabahah), atau pembiayaan barang modal berdasarkan prinsip sewa murni tanpa pilihan (ijarah), atau dengan adanya pilihan pemindahan kepemilikan atas barang yang disewa dari pihak bank oleh pihak lain (ijarah wa iqtina); Ketentuan pasal 19 diubah, sehingga pasal 19 seluruhnya berbunyi sebagai berikut: \"Pasal 19",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Penitipan adalah penyimpanan harta berdasarkan perjanjian atau kontrak antara Bank Umum dengan penitip, dengan ketentuan Bank Umum yang bersangkutan tidak mempunyai hak kepemilikan atas harta tersebut; Ketentuan Pasal 20 ayat (1) diubah, sehingga Pasal 20 ayat (1) menjadi berbunyi sebagai berikut: \"Pasal 20",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Wali Amanat adalah kegiatan usaha yang dapat dilakukan oleh Bank Umum untuk mewakili kepentingan pemegang surat berharga berdasarkan perjanjian antara Bank Umum dengan emiten surat berharga yang bersangkutan; Ketentuan Pasal 21 ayat (1) diubah, sehingga Pasal 21 ayat (1) menjadi berbunyi sebagai berikut: \"Pasal 21",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Nasabah adalah pihak yang menggunakan jasa bank; Ketentuan Pasal 22 diubah, sehingga Pasal 22 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 22",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Nasabah Penyimpan adalah nasabah yang menempatkan dananya di bank dalam bentuk simpanan berdasarkan perjanjian bank dengan nasabah yang bersangkutan; Ketentuan Pasal 26 diubah, sehingga Pasal 26 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 26",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Nasabah Debitur adalah nasabah yang memperoleh fasilitas kredit atau pembiayaan berdasarkan Prinsip Syariah atau yang dipersamakan dengan itu berdasarkan perjanjian bank dengan nasabah yang bersangkutan; Ketentuan Pasal 27 diubah, sehingga Pasal 27 seluruhnya berbunyi sebagai berikut: \"Pasal 27 Perubahan kepemilikan bank wajib:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-18/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "memenuhi ketentuan sebagaimana dimaksud dalam Pasal 16 ayat (3), Pasal 22, Pasal 23, Pasal 24, Pasal 25, dan Pasal 26; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-18/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dilaporkan kepada Bank Indonesia.\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Kantor Cabang adalah kantor bank yang secara langsung bertanggung jawab kepada kantor pusat bank yang bersangkutan, dengan alamat tempat usaha yang jelas dimana kantor cabang tersebut melakukan usahanya; Ketentuan Pasal 28 ayat (1) diubah, sehingga Pasal 28 ayat (1) menjadi berbunyi sebagai berikut: \"Pasal 28",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Bank Indonesia adalah Bank Sentral Republik Indonesia sebagaimana dimaksud dalam Undang-undang yang berlaku; Ketentuan Pasal 29 diubah, sehingga Pasal 29 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 29",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Pimpinan Bank Indonesia adalah pimpinan sebagaimana dimaksud dalam Undang-undang yang berlaku; Ketentuan Pasal 31 diubah, sehingga Pasal 31 seluruhnya sebagai berikut: \"Pasal 31 Bank Indonesia melakukan pemeriksaan terhadap Bank, baik secara berkala maupun setiap waktu apabila diperlukan.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Pihak Terafiliasi adalah: Menambah ketentuan baru di antara Pasal 31 dan Pasal 32 yang dijadikan Pasal 31A, yang berbunyi sebagai berikut: \"Pasal 31 Bank Indonesia dapat menugaskan Akuntan Publik untuk dan atas nama Bank Indonesia melaksanakan pemeriksaan terhadap bank sebagaimana dimaksud dalam Pasal 31.\"",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-22/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "anggota Dewan Komisaris, pengawas, Direksi atau kuasanya, pejabat, atau karyawan bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-22/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "anggota pengurus, pengawas, pengelola atau kuasanya, pejabat, atau karyawan bank, khusus bagi bank yang berbentuk hukum koperasi sesuai dengan peraturan perundang-undangan yang berlaku;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-22/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pihak yang memberikan jasanya kepada bank, antara lain akuntan publik, penilai, konsultan hukum dan konsultan lainnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-22/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pihak yang menurut penilaian Bank Indonesia turut serta mempengaruhi pengelolaan bank, antara lain pemegang saham dan keluarganya, keluarga Komisaris, keluarga pengawas, keluarga Direksi, keluarga pengurus;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Agunan adalah jaminan tambahan yang diserahkan Nasabah Debitur kepada bank dalam rangka pemberian fasilitas kredit atau pembiayaan berdasarkan Prinsip Syariah; Ketentuan Pasal 32 dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-24",
+     "type": "ANGKA",
+     "orderIndex": 24,
+     "label": "Angka 24",
+     "content": "Lembaga Penjamin Simpanan adalah badan hukum yang menyelenggarakan kegiatan penjaminan atas simpanan Nasabah Penyimpan melalui skim asuransi, dana penyangga, atau skim lainnya; Ketentuan Pasal 33 diubah, sehingga Pasal 33 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 33",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-25",
+     "type": "ANGKA",
+     "orderIndex": 25,
+     "label": "Angka 25",
+     "content": "Merger adalah penggabungan dari dua bank atau lebih, dengan cara tetap mempertahankan berdirinya salah satu bank dan membubarkan bank-bank lainnya dengan atau tanpa melikuidasi; Ketentuan Pasal 37 diubah, sehingga Pasal 37 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 37",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-26",
+     "type": "ANGKA",
+     "orderIndex": 26,
+     "label": "Angka 26",
+     "content": "Konsolidasi adalah penggabungan dari dua bank atau lebih, dengan cara tetap mempertahankan berdirinya salah satu bank dan membubarkan bank-bank lainnya dengan atau tanpa melikuidasi; Menambah 2 (dua) ketentuan baru di antara Pasal 37 dan Pasal 38 yang dijadikan Pasal 37A dan Pasal 37B, yang masing-masing berbunyi sebagai berikut: \"Pasal 37A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-27",
+     "type": "ANGKA",
+     "orderIndex": 27,
+     "label": "Angka 27",
+     "content": "Akuisisi adalah pengambilalihan kepemilikan suatu bank; Ketentuan Pasal 40 diubah, sehingga Pasal 40 seluruhnya berbunyi sebagai berikut : \"Pasal 40",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-28",
+     "type": "ANGKA",
+     "orderIndex": 28,
+     "label": "Angka 28",
+     "content": "Rahasia Bank adalah segala sesuatu yang berhubungan dengan keterangan mengenai nasabah penyimpanan dan simpanannya.\" Ketentuan Pasal 41 ayat (1) diubah, sehingga Pasal 41 ayat (1) menjadi berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam memberikan kredit atau pembiayaan berasarkan Prinsip Syariah, Bank Umum wajib mempunyai keyakinan berdasarkan analisis yang mendalam atau itikad dan kemampuan serta kesanggupan Nasabah Debitur untuk melunasi utangnya atau mengembalikan pembiayaan dimaksud sesuai dengan yang diperjanjikan. Bank Indonesia menetapkan ketentuan mengenai batas maksimum pemberian kredit atau pembiayaan berdasarkan Prinsip Syariah, pemberian jaminan, penempatan investasi surat berharga atau hal lain yang serupa, yang dapat dilakukan oleh Bank kepada peminjam atau sekelompok peminjam yang terkait, termasuk kepada perusahaan-perusahaan dalam kelompok yang sama dengan bank yang bersangkutan. Bank Umum dapat membeli sebagian atau seluruh agunan, baik melalui pelelangan maupun di luar pelelangan berdasarkan penyerahan secara sukarela oleh pemilik agunan atau berdasarkan kuasa untuk menjual di luar lelang dari pemilik agunan dalam hal Nasabah Debitur tidak memenuhi kewajibannya kepada bank, dengan ketentuan agunan yang dibeli tersebut wajib dicairkan secepatnya. Setiap pihak yang melakukan kegiatan menghimpun dana dari masyarakat dalam bentuk simpanan wajib terlebih dahulu memperoleh izin usaha sebagai Bank Umum atau Bank Perkreditan Rakyat dari Pimpinan Bank Indonesia, kecuali apabila kegiatan menghimpun dana dari masyarakat dimaksud diatur dengan Undang-undang tersendiri. Pembukaan kantor cabang Bank Umum hanya dapat dilakukan dengan izin Pimpinan Bank Indonesia. Pembukaan kantor cabang Bank Perkreditan Rakyat hanya dapat dilakukan dengan izin Pimpinan Bank Indonesia. Pembukaan kantor cabang, kantor cabang pembantu, dan kantor perwakilan dari suatu bank yang berkedudukan di luar negeri, hanya dapat dilakukan dengan izin Pimpinan Bank Indonesia.\" Bentuk hukum suatu Bank Umum dapat berupa: Bank Umum hanya dapat didirikan oleh: Bank Umum dapat melakukan emisi saham melalui bursa efek. Merger, konsolidasi, dan akuisisi wajib terlebih dahulu mendapat izin Pimpinan Bank Indonesia.\" Pembinaan dan pengawasan bank dilakukan oleh Bank Indonesia. Laporan pemeriksaan bank sebagaimana dimaksud dalam Pasal 31 dan Pasal 31A bersifat rahasia. Dalam hal suatu bank mengalami kesulitan yang membahayakan kelangsungan usahanya, Bank Indonesia dapat melakukan tindakan agar: Apabila menurut penilaian Bank Indonesia terjadi kesulitan Perbankan yang membahayakan perekonomian nasional, atas permintaan Bank Indonesia, Pemerintah setelah berkonsultasi kepada Dewan Perwakilan Rakyat Republik Indonesia dapat membentuk badan khusus yang bersifat sementara dalam rangka penyehatan Perbankan. Setiap bank wajib menjamin dana masyarakat yang disimpan pada bank yang bersangkutan. Bank Wajib merahasiakan keterangan mengenai Nasabah Penyimpan dan simpanannya, kecuali dalam hal sebagaimana dimaksud dalam Pasal 41, Pasal 41A, Pasal 42, Pasal 44, dan Pasal 44A. Untuk kepentingan perpajakan, Pimpinan Bank Indonesia atas permintaan Menteri Keuangan berwenang mengeluarkan perintah tertulis kepada bank agar memberikan keterangan dan memperlihatkan bukti-bukti tertulis serta surat-surat mengenai keadaan keuangan Nasabah Penyimpan tertentu kepada pejabat pajak.\" Untuk penyelesaian piutang bank yang sudah diserahkan kepada Badan Urusan Piutang dan Lelang Negara/Panitia Urusan Piutang Negara, Pimpinan Bank Indonesia memberikan izin kepada pejabat Badan Urusan Piutang dan Lelang Negara/Panitia Urusan Piutang Negara untuk memperoleh keterangan dari bank mengenai simpanan Nasabah Debitur. Untuk kepentingan peradilan dalam perkara pidana, Pimpinan Bank Indonesia dapat memberikan izin kepada polisi, jaksa, atau hakim untuk memperoleh keterangan dari bank mengenai simpanan tersangka atau terdakwa pada bank. Atas permintaan, persetujuan atau kuasa dari Nasabah Penyimpan yang dibuat secara tertulis, bank wajib memberikan keterangan mengenai simpan Nasabah Penyimpan pada bank yang bersangkutan kepada pihak yang ditunjuk oleh Nasabah Penyimpan tersebut. Barang siapa menghimpun dana dari masyarakat dalam bentuk simpanan tanpa izin usaha dari Pimpinan Bank Indonesia sebagaimana dimaksud dalam Pasal 16, diancam dengan pidana penjara sekurang-kurangnya 5 (lima) tahun dan paling lama 15 (lima belas) tahun serta denda sekurang-kurangnya Rp 10.000.000.000,00 (sepuluh miliar rupiah) dan paling banyak Rp 20.000.000.000,00 (dua puluh miliar rupiah).\" Barang siapa tanpa membawa perintah tertulis atau izin dari Pimpinan Bank Indonesia sebagaimana dimaksud dalam Pasal 41, Pasal 41A, dan Pasal 42, dengan sengaja memaksa bank atau Pihak Terafiliasi untuk memberikan keterangan sebagaimana dimaksud dalam Pasal 40, diancam dengan pidana penjara sekurang-kurangnya 2 (dua) tahun dan paling lama 4 (empat) tahun serta denda sekurang-kurangnya Rp 10.000.000.000,00 (sepuluh miliar rupiah) dan paling banyak Rp 200.000.000.000,00 (dua ratus miliar rupiah). Anggota Dewan Komisaris, Direksi, atau pegawai bank yang dengan sengaja tidak memberikan keterangan yang wajib dipenuhi sebagaimana dimaksud dalam Pasal 30 ayat (1) dan ayat Anggota Dewan Komisaris, Direksi, atau pegawai bank yang dengan sengaja: Tindak pidana sebagaimana dimaksud dalam Pasal 46, Pasal 47, Pasal 47A, Pasal 48 ayat (1), Pasal 49, Pasal 50, dan Pasal 50A adalah kejahatan.\" Dengan tidak mengurangi ketentuan pidana sebagaimana dimaksud dalam Pasal 47, Pasal 47A, Pasal 48, Pasal 49, dan Pasal 50A, Bank Indonesia dapat menetapkan sanksi administratif kepada bank yang tidak memenuhi kewajibannya sebagaimana dimaksud dalam Undang-Undang ini, atau Pimpinan Bank Indonesia dapat mencabut izin usaha bank yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Perseroan Terbatas; Warga negara Indonesia dan atau badan hukum Indonesia; atau pemegang saham menambah modal; membuat atau menyebabkan adanya pencatatan palsu dalam pembukuan atau dalam proses laporan, maupun dalam dokumen atau laporan kegiatan usaha, laporan transaksi atau rekening suatu bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Koperasi; atau Warga negara Indonesia dan atau badan hukum Indonesia dengan warga negara asing dan atau badan hukum asing secara kemitraan. pemegang saham mengganti Dewan Komisaris dan atau Direksi bank; menghilangkan atau tidak memasukkan atau menyebabkan tidak dilakukannya pencatatan dalam pembukuan atau dalam laporan, maupun dalam dokumen atau laporan kegiatan usaha, laporan transaksi atau rekening suatu bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Perusahaan Daerah.\" bank menghapusbukukan kredit atau pembiayaan berdasarkan Prinsip Syariah yang macet dan memperhitungkan kerugian bank dengan modalnya; mengubah, mengaburkan, menyembunyikan, menghapus, atau menghilangkan adanya suatu pencatatan dalam pembukuan atau dalam laporan, maupun dalam dokumen atau laporan kegiatan usaha, laporan transaksi atau rekening suatu bank, atau dengan sengaja mengubah, mengaburkan, menghilangkan, menyembunyikan atau merusak catatan pembukuan tersebut, diancam dengan pidana penjara sekurang-kurangnya 5 (lima) tahun dan paling lama 15 (lima belas) tahun serta denda sekurang-kurangnya Rp10.000.000.000,00 (sepuluh miliar rupiah) dan paling banyak Rp200.000.000.000,00 (dua ratus miliar rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "bank melakukan merger atau konsolidasi dengan bank lain;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "bank dijual kepada pembeli yang bersedia mengambil alih seluruh kewajiban;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "bank menyerahkan pengelolaan seluruh atau sebagian kegiatan bank kepada pihak lain;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "bank menjual sebagian atau seluruh harta dan atau kewajiban bank kepada bank atau pihak lain.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bank Umum wajib memiliki dan menerapkan pedoman perkreditan dan pembiayaan berdasarkan Prinsip Syariah, sesuai dengan ketentuan yang ditetapkan oleh Bank Indonesia.\" Ketentuan mengenai kerjasama dengan Bank Umum sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah.\" Ketentuan mengenai tata cara pembelian agunan dan pencairannya sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah.\" Untuk memperoleh izin usaha Bank Umum dan Bank Perkreditan Rakyat sebagaimana dimaksud dalam ayat (1), wajib dipenuhi persyaratan sekurang-kurangnya tentang: Pembukaan kantor cabang, kantor perwakilan, dan jenis-jenis kantor lainnya di luar negeri dari Bank Umum hanya dapat dilakukan dengan izin Pimpinan Bank Indonesia. Persyaratan dan tata cara pembukaan kantor Bank Perkreditan Rakyat sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Bank Indonesia.\" Ketentuan mengenai persyaratan pendirian yang wajib dipenuhi pihak-pihak sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Bank Indonesia.\" Warga negara Indonesia, warga negara asing, badan hukum Indonesia dan atau badan hukum asing dapat membeli saham Bank Umum, baik secara langsung dan atau melalui bursa efek. Bank wajib memelihara tingkat kesehatan bank sesuai dengan ketentuan kecukupan modal, kualitas aset, kualitas manajemen, likuiditas, rentabilitas, solvabilitas, dan aspek lain yang berhubungan dengan usaha bank, dan wajib melakukan kegiatan usaha sesuai dengan prinsip kehati-hatian. Persyaratan dan tata cara pemeriksaan sebagaimana dimaksud dalam Pasal 31 dan Pasal 31A ditetapkan oleh Bank Indonesia.\" Apabila: a. tindakan sebagaimana dimaksud dalam ayat (1) belum cukup untuk mengatasi kesulitan yang dihadapi bank; dan Badan khusus sebagaimana dimaksud dalam ayat (1) melakukan program penyehatan terhadap bank-bank yang ditetapkan dan diserahkan kepada badan dimaksud. Untuk menjamin simpan masyarakat pada bank sebagaimana dimaksud dalam ayat (1) dibentuk Lembaga Penjamin Simpanan. berbentuk badan hukum Indonesia. Ketentuan sebagaimana dimaksud dalam ayat (1) berlaku pula bagi Pihak Terafiliasi.\" Izin sebagaimana dimaksud dalam ayat (1) diberikan secara tertulis atas permintaan tertulis dari Kepala Badan Urusan Piutang dan Lelang Negara/Ketua Panitia Urusan Piutang Negara. harus menyebutkan nama dan jabatan pejabat Badan Urusan Piutang dan Lelang Negara/Panitia Urusan Piutang Negara, nama Nasabah Debitur yang bersangkutan dan Izin sebagaimana dimaksud dalam ayat (1) diberikan secara tertulis atas permintaan tertulis dari Kepala Kepolisisan Republik Indonesia, Jaksa Agung, atau Ketua Mahkamah Agung. harus menyebutkan nama dan jabatan polisi, jaksa, atau hakim, nama tersangka atau terdakwa, alasan diperlukannya keterangan dan hubungan perkara pidana yang bersangkutan dengan keterangan yang diperlukan.\" Dalam hal Nasabah Penyimpan telah meninggal dunia, ahli waris yang sah dari Nasabah Penyimpan yang bersangkutan berhak memperoleh keterangan mengenai simpanan Nasabah Penyimpan tersebut.\" Anggota Dewan Komisaris, Direksi, pegawai bank atau Pihak Terafiliasi lainnya yang sengaja memberikan keterangan yang wajib dirahasiakan menurut Pasal 40, diancam dengan pidana penjara sekurang-kurangnya (dua) tahun serta denda sekurang-kurangnya Rp 4.000.000.000,00 (empat miliar rupiah) dan paling banyak Rp 8.000.000.000,00 (delapan miliar rupiah).\" dan Pasal 34 ayat (1) dan ayat (2), diancam dengan pidana penjara sekurang-kurangnya 2 (dua) tahun dan paling lama 10 (sepuluh) tahun serta denda sekurang-kurangnya Rp5.000.000.000,00 (lima miliar rupiah) dan paling banyak Rp100.000.000,000,00 (seratus miliar rupiah).\" Anggota Dewan Komisaris, Direksi, atau pegawai bank yang dengan lalai memberikan keterangan yang wajib dipenuhi sebagaimana dimaksud dalam Pasal 30 ayat (1) dan ayat (2) dan Pasal 34 ayat (1) dan ayat (2), diancam dengan pidana kurungan sekurang-kurangnya 1 (satu) tahun dan paling lama 2 (dua) tahun dan atau denda sekurang-kurangnya Rp 1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp 2.000.000.000,00 (dua miliar rupiah).\" Anggota Dewan Komisaris, Direksi, atau pegawai bank yang dengan sengaja: Sanksi administratif sebagaimana dimaksud dalam ayat (1), antara lain adalah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "susunan organisasi dan kepengurusan; meminta atau menerima, mengizinkan atau menyetujui untuk menerima suatu imbalan, komisi, uang tambahan, pelayanan, uang atau barang berharga, untuk keuntungan pribadinya atau untuk keuntungan keluarganya, dalam rangka mendapatkan atau berusaha mendapatkan bagi orang lain dalam memperoleh uang muka, bank garansi, atau fasilitas kredit dari bank, atau dalam rangka pembelian atau pendiskontoan oleh bank atas surat-surat wesel, surat promes, cek, dan kertas dagang atau bukti kewajiban lainnya, ataupun dalam rangka memberikan persetujuan bagi orang lain untuk melaksanakan penarikan dana yang melebihi batas kreditnya pada bank; b. tidak melaksanakan langkah-langkah yang diperlukan untuk memastikan ketaatan bank terhadap ketentuan dalam Undang-undang ini dan ketentuan peraturan perundang-undangan lainnya yang berlaku bagi bank, diancam dengan pidana penjara sekurang-kurangnya 3 (tiga) tahun dan paling lama 8 (delapan) tahun serta denda sekurang-kurangnya Rp5.000.000.000,00 (lima miliar rupiah) dan paling banyak Rp100.000.000.000,00 (seratus miliar rupiah).\" denda uang; b. teguran tertulis;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "permodalan; menurut penilaian Bank Indonesia keadaan suatu bank dapat membahayakan sistem Perbankan, Pimpinan Bank Indonesia dapat mencabut izin usaha bank dan memerintahkan Direksi bank untuk segera menyelenggarakan Rapat Umum Pemegang Saham guna membubarkan badan hukum bank dan membentuk tim likuidasi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "kepemilikan; penurunan tingkat kesehatan bank; d. larangan untuk turut serta dalam kegiatan kliring;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "keahlian di bidang Perbankan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "kelayakan rencana kerja. pembekuan kegiatan usaha tertentu, baik untuk kantor cabang tertentu maupun untuk bank secara keseluruhan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "pemberhentian pengurus bank dan selanjutnya menunjuk dan mengangkat pengganti sementara sampai Rapat Umum Pemegang Saham atau Rapat Anggota Koperasi mengangkat pengganti yang tetap dengan persetujuan Bank Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-2/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "pencantuman anggota, pengurus, pegawai bank, pemegang saham dalam daftar orang tercela di bidang Perbankan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Bank Indonesia menetapkan ketentuan mengenai batas maksimum pemberian kredit atau pembiayaan berdasarkan Prinsip Syariah, pemberian jaminan, penempatan investasi surat berharga, atau hal lain yang serupa yang dapat dilakukan oleh bank kepada: Persyaratan dan tata cara perizinan bank sebagaimana dimaksud dalam ayat (2) ditetapkan oleh Bank Indonesia.\" Pembukaan kantor di bawah kantor cabang Bank Umum wajib dilaporkan terlebih dahulu kepada Bank Indonesia. Pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah.\" Dalam memberikan kredit atau pembiayaan berdasarkan Prinsip Syariah dan melakukan kegiatan usaha lainnya, bank wajib menempuh cara-cara yang tidak merugikan bank dan kepentingan nasabah yang mempercayakan dananya kepada bank. Dalam hal Direksi bank tidak menyelenggarakan Rapat Umum Pemegang Saham sebagaimana dimaksud dalam ayat (2), Pimpinan Bank Indonesia meminta kepada pengadilan untuk mengeluarkan penetapan yang berisi pembubaran badan hukum bank, penunjukan tim likuidasi, dan perintah pelaksanaan likuidasi sesuai dengan peraturan perundang-undangan yang berlaku.\" Dalam melaksanakan program penyehatan terhadap bank-bank, badan khusus sebagaimana dimaksud dalam ayat (1) mempunyai wewenang sebagaimana dimaksud dalam Pasal 37 ayat (1) serta wewenang lain yaitu: Lembaga Penjamin Simpanan sebagaimana dimaksud dalam ayat Permintaan sebagaimana dimaksud dalam ayat Permintaan sebagaimana dimaksud dalam ayat Pelaksanaan lebih lanjut mengenai sanksi administratif ditetapkan oleh Bank Indonesia.\"",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pemegang saham yang memiliki 10% (sepuluh perseratus) atau lebih dari modal disetor bank; mengambil alih dan menjalankan segala hak dan wewenang pemegang saham termasuk hak dan wewenang Rapat Umum Pemegang Saham;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "anggota Dewan Komisaris; mengambil alih dan melaksanakan segala hak dan wewenang Direksi dan Komisaris bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "anggota Direksi; menguasai, mengelola dan melakukan tindakan kepemilikan atas c kekayaan milik atau yang menjadi hak-hak bank, termasuk kekayaan bank yang berada pada pihak manapun, baik di dalam maupun di luar negeri;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "keluarga dari pihak sebagaimana dimaksud dalam huhruf a, huruf b, dan huruf c; meninjau ulang, membatalkan, mengakhiri, dan atau mengubah kontrak yang mengikat bank dengan pihak ketiga, yang menurut pertimbangan badan khusus merugikan bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "pejabat bank lainnya; dan menjual atau mengalihkan kekayaan bank, Direksi, Komisaris, dan pemegang saham tertentu di dalam negeri ataupun di luar negeri, baik secara langsung maupun melalui penawaran umum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "perusahaan-perusahaan yang di dalamnya terdapat kepentingan dari pihak-pihak sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, dan huruf e. (4A)Dalam memberikan kredit atau pembiayaan berdasarkan Prinsip Syariah, bank dilarang melampaui batas maksimum pemberian kredit atau pembiayaan berdasarkan Prinsip Syariah sebagaimana diatur dalam ayat (1), ayat (2), ayat (3), dan ayat (4).\" menjual atau mengalihkan tagihan bank dan atau menyerahkan pengelolaannya kepada pihak lain, tanpa memerlukan persetujuan Nasabah Debitur;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "mengalihkan pengelolaan kekayaan dan atau menajemen bank kepada pihak lain;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "melakukan penyertaan modal sementara pada bank, secara langsung atau melalui pengonversian tagihan badan khusus menjadi penyertaan modal pada bank;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-i",
+       "type": "HURUF",
+       "orderIndex": 9,
+       "label": "Huruf i",
+       "content": "melakukan panagihan piutang bank yang sudah pasti dengan penerbitan Surat Paksa;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-j",
+       "type": "HURUF",
+       "orderIndex": 10,
+       "label": "Huruf j",
+       "content": "melakukan pengosongan atas tanah dan atau bangunan milik atau yang menjadi hak bank yang dikuasai oleh pihak lain, baik sendiri maupun dengan bantuan alat negara penegak hukum yang berwenang;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-k",
+       "type": "HURUF",
+       "orderIndex": 11,
+       "label": "Huruf k",
+       "content": "melakukan penelitian dan pemeriksaan untuk memperoleh segala keterangan yang diperlukan dari dan mengenai bank dalam program penyehatan, dan pihak manapun yang terlibat atau patut terlibat, atau mengetahui kegiatan yang merugikan bank dalam program penyehatan tersebut;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-l",
+       "type": "HURUF",
+       "orderIndex": 12,
+       "label": "Huruf l",
+       "content": "menghitung dan menetapkan kerugian yang dialami bank dalam program penyehatan dan membebankan kerugian tersebut kepada modal bank yang bersangkutan, dan bilamana kerugian tersebut terjadi karena kesalahan atau kelalian Direksi, Komisaris, dan atau pemegang saham, maka kerugian tersebut akan dibebankan kepada yang bersangkutan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "menetapkan jumlah tambahan modal yang wajib disetor oleh pemegang saham bank dalam program penyehatan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-3/huruf-n",
+       "type": "HURUF",
+       "orderIndex": 14,
+       "label": "Huruf n",
+       "content": "melakukan tindakan lain yang diperlukan untuk menunjang pelaksanaan wewenang sebagaimana dimaksud dalam huruf a sampai dengan huruf m.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Persyaratan dan tata cara pembukaan kantor Bank Umum sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) ditetapkan oleh Bank Indonesia.\" Untuk kepentingan nasabah, bank wajib menyediakan informasi mengenai kemungkinan timbulnya risiko kerugian sehubungan dengan transaksi nasabah yang dilakukan melalui bank. Tindakan penyehatan Perbankan oleh badan khusus sebagaimana dimaksud dalam ayat (3) adalah sah berdasarkan Undang-undang ini. Ketentuan mengenai penjamin dana masyarakat dan Lembaga Penjamin Simpanan, diatur lebih lanjut dengan Peraturan Pemerintah.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Ketentuan yang wajib dipenuhi oleh bank sebagaimana dimaksud dalam ayat (2), ayat (3), dan ayat (4) ditetapkan oleh Bank Indonesia.\" Atas permintaan badan khusus sebagaimana dimaksud dalam ayat (1), bank dalam program penyehatan wajib memberikan segala keterangan dan penjelasan mengenai usahanya termasuk memberikan kesempatan bagi pemeriksaan buku-buku dan berkas yang ada padanya, dan wajib memberikan bantuan yang diperlukan dalam rangka memperoleh keterangan, dokumen, dan penjelasan yang diperoleh bank dimaksud.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Pihak-pihak sebagaimana dimaksud dalam ayat (3) huruf k wajib memberikan keterangan dan penjelasan yang diminta oleh badan khusus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Badan khusus sebagaimana dimaksud dalam ayat (1) wajib menyampaikan laporan kegiatan kepada Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "Apabila menurut penilaian Pemerintah, badan khusus telah menyelesaikan tugasnya, Pemerintah menyatakan berakhirnya badan khusus tersebut;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/ayat-9",
+     "type": "AYAT",
+     "orderIndex": 9,
+     "label": "Ayat (9)",
+     "content": "Ketentuan yang diperlukan bagi pelaksanaan Pasal ini diatur lebih lanjut dengan Peraturan Pemerintah. Pasal 37B",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-29",
+     "type": "ANGKA",
+     "orderIndex": 29,
+     "label": "Angka 29",
+     "content": "Menambah ketentuan baru di antara Pasal 41 dan Pasal 42 yang dijadikan Pasal 41A, yang berbunyi sebagai berikut: \"Pasal 41A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-30",
+     "type": "ANGKA",
+     "orderIndex": 30,
+     "label": "Angka 30",
+     "content": "Ketentuan Pasal 42 diubah, sehingga Pasal 42 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 42",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-31",
+     "type": "ANGKA",
+     "orderIndex": 31,
+     "label": "Angka 31",
+     "content": "Menambah ketentuan baru di antara Pasal 42 dan Pasal 43 yang dijadikan Pasal 42A, yang berbunyi sebagai berikut: \"Pasal 42 Bank wajib memberikan keterangan sebagaimana dimaksud dalam Pasal 41, Pasal 41A, dan Pasal 42.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-32",
+     "type": "ANGKA",
+     "orderIndex": 32,
+     "label": "Angka 32",
+     "content": "Menambah ketentuan baru di antara Pasal 44 dan Pasal 45 yang dijadikan Pasal 44A, yang berbunyi sebagai berikut: \"Pasal 44A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-33",
+     "type": "ANGKA",
+     "orderIndex": 33,
+     "label": "Angka 33",
+     "content": "Keterangan Pasal 46 ayat (1) diubah, sehingga Pasal 46 ayat (1) menjadi berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-34",
+     "type": "ANGKA",
+     "orderIndex": 34,
+     "label": "Angka 34",
+     "content": "Ketentuan Pasal 47 diubah, sehingga Pasal 47 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 47",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-35",
+     "type": "ANGKA",
+     "orderIndex": 35,
+     "label": "Angka 35",
+     "content": "Menambah ketentuan baru di antara Pasal 47 dan Pasal 48 yang dijadikan Pasal 47A, yang berbunyi sebagai berikut: \"Pasal 47A Anggota Dewan Komisaris, Direksi, atau pegawai bank yang dengan sengaja tidak memberikan keterangan yang wajib dipenuhi sebagaimana dimaksud dalam Pasal 42A dan Pasal 44a, diancam dengan pidana penjara sekurang-kurangnya 2 (dua) tahun dan paling lama (tujuh) tahun serta denda sekurang-kurangnya Rp4.000.000.000.00 (empat miliar rupiah) dan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-36",
+     "type": "ANGKA",
+     "orderIndex": 36,
+     "label": "Angka 36",
+     "content": "Ketentuan Pasal 48 diubah, sehingga Pasal 48 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 48",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-37",
+     "type": "ANGKA",
+     "orderIndex": 37,
+     "label": "Angka 37",
+     "content": "Ketentuan Pasal 49 diubah, sehingga Pasal 49 seluruhnya berbunyi sebagai berikut: \"Pasal 49",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-38",
+     "type": "ANGKA",
+     "orderIndex": 38,
+     "label": "Angka 38",
+     "content": "Ketentuan Pasal 50 diubah, sehingga Pasal 50 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 50 Pihak Terafiliasi yang dengan sengaja tidak melaksanakan langkah-langkah yang diperlukan untuk memastikan ketaatan bank terhadap ketentuan dalam Undang-undang ini dan peraturan perundang-undangan lainnya yang berlaku bagi bank, diancam dengan pidana penjara sekurang-kurang 3 (tiga) tahun dan paling lama (delapan) tahun serta denda sekurang-kurangnya Rp5.000.000.000,00 (lima miliar rupiah) dan paling banyak Rp100.000.000.000,00 (seratus miliar rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-39",
+     "type": "ANGKA",
+     "orderIndex": 39,
+     "label": "Angka 39",
+     "content": "Menambah ketentuan Pasal 50 dan Pasal 51 yang dijadikan Pasal 50A, yang berbunyi sebagai berikut: \"Pasal 50A Pemegang saham yang dengan sengaja menyuruh Dewan Komisaris, Direksi, atau pegawai bank untuk melakukan atau tidak melakukan tindakan yang mengakibatkan bank tidak melaksanakan langkah-langkah yang diperlukan untuk memastikan ketaatan bank terhadap ketentuan dalam Undang-undang ini dan ketentuan peraturan perundang-undangan lainnya yang berlaku bagi bank, diancam dengan pidana penjara sekurang-kurangnya 7 (tujuh) tahun dan paling lama (lima belas) tahun serta denda sekurang-kurangnya Rp10.000.000.000,00 (sepuluh miliar rupiah) dan paling banyak Rp200.000.000.000,00 (dua ratus miliar rupiah).\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-40",
+     "type": "ANGKA",
+     "orderIndex": 40,
+     "label": "Angka 40",
+     "content": "Ketentuan Pasal 51 ayat (1) diubah, sehingga Pasal 51 ayat (1) menjadi berbunyi sebagai berikut: \"Pasal 51",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-41",
+     "type": "ANGKA",
+     "orderIndex": 41,
+     "label": "Angka 41",
+     "content": "Ketentuan Pasal 52 diubah, sehingga Pasal 52 seluruhnya berbunyi sebagai berikut: \"Pasal 52",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-42",
+     "type": "ANGKA",
+     "orderIndex": 42,
+     "label": "Angka 42",
+     "content": "Ketentuan Pasal 55 diubah, sehingga Pasal 55 seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 55 Bank yang telah memiliki izin usaha pada saat Undang-undang ini mulai berlaku, dinyatakan telah memperoleh izin usaha berdasarkan Undang-undang ini.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-1/angka-43",
+     "type": "ANGKA",
+     "orderIndex": 43,
+     "label": "Angka 43",
+     "content": "Menambah ketentuan baru di antara Pasal 59 dan Pasal 60 yang dijadikan Pasal 59A, yang berbunyi sebagai berikut: \"Pasal 59A Badan khusus yang melakukan tugas penyehatan Perbankan yang telah ada sebelum berlakunya Undang-Undang ini dinyatakan tetap berlaku.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1998/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-11/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dengan berlakunya Undang-undang ini, Peraturan tentang Usaha Perkreditan Yang Diselenggarakan Oleh Kelurahan Di Daerah Kadipaten Paku Alaman (Rijksblaad Dari Daerah Paku Alaman Tahun 1937 Nomor 9), dinyatakan tidak berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1998/pasal-11/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 10 Nopember 1998 ttd. BACHARUDDIN JUSUF HABIBIE Diundangkan di Jakarta pada tanggal 10 Nopember 1998 MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. AKBAR TANDJUNG LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1998 NOMOR 182",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 5% judul pasal di PDF yang terbaca (40 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

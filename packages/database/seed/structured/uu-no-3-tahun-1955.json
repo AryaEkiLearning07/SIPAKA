@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-3-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ordonansi Bea-Keluar-Umum 1949 (Staatsblad 1949 No. 39) ditambah sebagai berikut : Pasal 4 huruf f. : barang-kenangan dan barang-tanda-mata, demikian pula hasil-hasil kerajinan Indonesia, semuanya itu sekedar tidak untuk diperdagangkan, yang dikeluarkan oleh kaum turis bangsa asing.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1955/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 5 Maret 1955. Presiden Republik Indonesia, ttd. SOEKARNO. Menteri Keuangan, ttd. ONG ENG DIE. Diundangkan pada tanggal 25 Maret 1955. Menteri Kehakiman, ttd. DJODY GONDOKUSUMO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

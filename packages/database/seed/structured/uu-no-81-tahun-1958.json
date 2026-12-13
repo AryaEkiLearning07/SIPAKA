@@ -27,18 +27,742 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 8,
+  "pasal": 34,
+  "ayat_angka": 36,
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tentang gaji dan tunjangan Ketua Gaji dan tunjangan jabatan Ketua ditetapkan dengan mengambil dasar perbandingan yang sewajarnya dengan gaji dan tunjangan pimpinan Dewan Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggota Dewan Perwakilan Rakyat yang menjadi Ketua bertempat tinggal di Jakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketua mendapat gaji sejumlah Rp. 3250,- (tiga ribu dua ratus lima puluh rupiah) sebulan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Disamping gaji tersebut dalam ayat 2 kepada Ketua diberikan tunjangan kemahalan dan tunjangan keluarga menurut peraturan- peraturan yang ditetapkan untuk pegawai Negeri Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Selama masa memangku jabatan untuk Ketua disediakan sebuah rumah kediaman kepunyaan Negara beserta perabot rumah dan sebuah mobil dengan pengemudinya, dengan ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Ongkos pemakaian untuk keperluan dinas dan pemeliharaan mobil itu ditanggung oleh Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Ongkos-ongkos pemakaian air, penerangan dan gas untuk rumah Ketua ditanggung oleh Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Untuk menutupi ongkos-ongkos perjalanan dan pemeliharaan rumah itu kepada Ketua diberikan tunjangan, yang banyaknya tergantung dari besarnya rumah serta pekarangan dan ditentukan oleh Menteri Keuangan dan Menteri Pekerjaan Umum dan Tenaga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Kepada Ketua diberikan tunjangan jabatan sejumlah Rp. 1250,- (seribu dua ratus lima puluh rupiah) sebulan. Jika Ketua terpaksa mengeluarkan ongkos representasi yang selayaknya tidak dapat dicukupi dari jumlah tunjangan jabatan yang diberikan kepadanya, dapatlah yang berkepentingan mengajukan pertelaan pengeluaran ongkos-ongkos itu kepada Panitia Rumah Tangga Dewan Perwakilan Rakyat untuk disetujui dan diberikan penggantiannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Ongkos … Ongkos perjalanan dan ongkos penginapan untuk dinas diganti menurut peraturan ongkos perjalanan yang berlaku untuk Anggota Dewan Perwakilan Rakyat, dengan ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-6/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Ketua tidak terbatas dalam memilih alat-alat perjalanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-1/ayat-6/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Jika dalam perjalanan dinas ternyata harus dikeluarkan lebih dari pada apa yang dapat diganti menurut peraturan ongkos perjalanan tersebut, maka kelebihannya itu dapat diajukan untuk mendapat ganti dengan pertelaan sendiri kepada Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Tentang gaji dan tunjangan Wakil Ketua.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggota Dewan Perwakilan Rakyat yang menjadi Wakil Ketua bertempat tinggal di Jakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Wakil Ketua Dewan Perwakilan Rakyat mendapat gaji sejumlah Rp. 2750,- (dua ribu tujuh ratus lima puluh rupiah) sebulan. Gaji dan tunjangan jabatan Wakil Ketua ditetapkan dengan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Disamping gaji tersebut dalam ayat 2 kepada Wakil Ketua diberikan tunjangan kemahalan dan tunjangan keluarga menurut peraturan- peraturan yang ditetapkan untuk pegawai Negeri Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Selama masa memangku jabatan untuk masing-masing Wakil Ketua disediakan sebuah rumah kediaman kepunyaan Negara dan sebuah mobil dengan pengemudinya, dengan ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Ongkos pemakaian untuk keperluan dinas dan pemeliharaan mobil itu ditangung oleh Negara;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Ongkos-ongkos pemakaian air, penerangan dan gas untuk Wakil Ketua ditanggung oleh Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Untuk … Untuk menutupi ongkos-ongkos pelayanan dan pemeliharaan rumah itu kepada Wakil Ketua diberikan tunjangan, yang banyaknya tergantung dari besarnya rumah serta pekarangan dan ditentukan oleh Menteri Keuangan dan Menteri Pekerjaan Umum dan Tenaga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Kepada Wakil Ketua Dewan Perwakilan Rakyat diberikan uang tunjangan jabatan sejumlah Rp. 750,- (tujuh ratus lima puluh rupiah) sebulan disamping tunjangan-tunjangan yang dimaksudkan pada ayat 3. Mengambil dasar perbandingan dengan gaji dan tunjangan Ketua.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-2/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Ongkos perjalanan dan ongkos penginapan untuk dinas diganti menurut peraturan ongkos perjalanan yang berlaku untuk Anggota Dewan Perwakilan Rakyat, dengan ketentuan bahwa peraturan penggantian ongkos perjalanan dan ongkos penginapan untuk dinas bagi Wakil Ketua, selama bertindak sebagai Ketua di luar lbukota, disamakan dengan peraturan penggantian ongkos perjalanan dan ongkos penginapan seperti tersebut pada pasal 1 ayat 6.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Tentang uang kehormatan dan tunjangan-tunjangan lain, uang duduk dan biaya-biaya perjalanan, penginapan serta pengangkutan lokal Anggota. Uang kehormatan ditambah dengan tunjangan jabatan anggota ditetapkan dengan mengambil dasar perbandingan dengan gaji Ketua dan Wakil Ketua.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan memperhatikan ketentuan dalam pasal 4 Undang-undang ini, Anggota Dewan Perwakilan Rakyat, kecuali Ketua dan Wakil Ketua, mendapat uang kehormatan sejumlah Rp. 2250,- (dua ribu dua ratus lima puluh rupiah), sebulan, ditambah dengan tunjangan kemahalanan tunjangan keluarga menurut peraturan-peraturan yang ditetapkan untuk pegawai Negeri Republik Indonesia, dengan ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggota … Anggota yang dalam satu bulan menghadiri 1/2 atau lebih dari jumlah semua rapat-rapat pleno Dewan Perwakilan Rakyat, rapat- rapat Bahagian dan rapat-rapat Seksi atau rapat-rapat Badan- badan yang menggantinya yang seharusnya dihadirinya, mendapat penghasilan penuh yang dimaksud pada permulaan ayat ini;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggota yang dalam satu bulan menghadiri kurang dari 1/2 dari jumlah semua rapat-rapat tersebut sub a yang seharusnya dihadirinya, mendapat separoh (50%) dari penghasilan yang dimaksud pada permulaan ayat ini;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Anggota yang dalam satu bulan tidak menghadiri sama sekali rapat-rapat tersebut sub a yang seharusnya dihadirinya, tidak mendapat penghasilan yang dimaksud pada permulaan ayat ini;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Ketentuan-ketentuan tersebut sub a, b dan c, itu tidak berlaku apabila tidak hadirnya itu disebabkan karena;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Sakit yang harus dibuktikan dengan surat keterangan dokter kalau lebih dari 2 (dua) hari; Untuk waktu sidang berlaku ketentuan-ketentuan sub a, b, dan c dengan pengertian, bahwa : Menurut kwitansi hotel, bagi yang menginap di hotel; Menurut kwitansi hotel, baik yang menginap dihotel;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Perkataan \"dalam satu bulan\" harus diartikan \"dalam waktu sebagian dari satu bulan, dalam mana diadakan sidang\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkataan … Perkataan \"penghasilan (penuh)\" yang dimaksud pada permulaan ayat ini harus diartikan sebagian dari penghasilan bulanan yang jumlahnya berbanding dengan lamanya waktu sidang dalam bulan yang bersangkutan .",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Melakukan tugas Negara; Untuk waktu reses dibayarkan sebagian dari penghasilan bulanan yang jumlahnya berbanding dengan lamanya waktu reses dalam bulan yang bersangkutan; Menurut kwitansi losmen ditambah dengan Rp. 45,- (empat puluh lima rupiah) sehari, bagi yang menginap di losmen dengan tidak mendapat makan; Menurut kwitansi losmen ditambah dengan Rp. 45,- (empat puluh lima rupiah) sehari, bagi yang menginap di losmen dengan tidak mendapat makan;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-2/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Kepada Anggota dibayarkan-penghasilan penuh selama reses, kecuali jika ia sebelum reses dalam waktu 30 hari berturut-turut dengan tiada alasan yang sah, tidak pernah menghadiri rapat- rapat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-2/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Tunjangan kemahalan bagi Anggota diperhitungkan menurut rayon tempat kediaman Anggota yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Melakukan tugas Dewan Perwakilan Rakyat; Sebanyak Rp. 75,- (tujuh puluh lima rupiah) sehari, jika menginap tidak di hotel/losmen; Sebanyak Rp. 75,- (tujuh puluh lima rupiah) sehari, jika menginap tidak di hotel/losmen;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Penggantian biaya kendaraan lokal sebanyak Rp. 45,- (empat puluh lima rupiah) sehari, apabila ia dalam tugas untuk meninjau atau mewakili tidak dapat mempergunakan kendaraan (mobil) Negara. Apabila ia sebelum sidang atau rapat-rapat Dewan Perwakilan Rakyat dimulai sudah tiba di Jakarta, kepadanya diberikan penggantian biaya penginapan sebanyak-banyaknya untuk hari, kecuali jika disebabkan oleh karena tidak ada perhubungan, ia terpaksa lebih dahulu tiba di Jakarta; dalam hal ini penggantian … penggantian biaya penginapan diberikan kepadanya untuk selama ia sudah ada di Jakarta sebelum sidang atau rapat-rapat itu dimulai;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Apabila ia selama sidang tidak hadir pada lebih dari 2 hari rapat berturut-turut, maka untuk hari-hari yang lebih dari 2 hari rapat ia tidak datang hadir itu, kepadanya tidak diberikan penggantian biaya penginapan dan penggantian biaya kendaraan-lokal;4",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Apabila ia selama sidang tidak sekalipun datang hadir pada hari-hari rapat, ia tidak mendapat penggantian biaya penginapan dan penggantian biaya kendaraan-lokal;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Apabila ia sesudah sidang ditutup atau rapat-rapat berakhir belum meninggalkan Jakarta, kepadanya diberikan penggantian biaya penginapan sebanyak- banyaknya untuk 2 hari, kecuali jika disebabkan oleh karena tidak ada perhubungan, ia terpaksa lebih lama tinggal di Jakarta; dalam hal ini penggantian biaya penginapan diberikan kepadanya untuk selama ia masih tinggal di Jakarta;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-3/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Apabila ia dalam waktu menghadiri sidang atau rapat- rapat jatuh sakit, selama berada di Jakarta ia mendapat penggantian biaya penginapan, kecuali jika ia dirawat di rumah sakit. Untuk mendapat penggantian biaya penginapan ini Anggota yang sakit lebih dari 2 hari harus memperlihatkan surat keterangan dokter.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Hal-hal lain yang disetujui oleh Panitia Rumah Tangga Dewan Perwakilan Rakyat;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/angka-4/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Apabila dalam satu bulan takwin terdapat waktu sidang dan waktu reses ataupun waktu reses dan waktu sidang, maka dengan tidak mengurangi ketentuan sub f dibawah ini penghasilan Anggota untuk bulan itu diatur sebagai berikut :",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Disamping penghasilan yang dimaksud dalam ayat 1 diatas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Kepada Anggota Dewan Perwakilan Rakyat, kecuali Ketua dan Wakil Ketua, yang menghadiri rapat-rapat pleno Dewan Perwakilan Rakyat, rapat-rapat Bahagian dan rapat-rapat Seksi atau rapat-rapat Badan-badan yang menggantinya yang seharusnya dihadirinya, diberikan tunjangan jabatan sebanyak Rp. 250,- (dua ratus lima puluh rupiah) sebulan dengan ketentuan- ketentuan yang sama sebagai yang berlaku terhadap pemberian uang kehormatan tersebut dalam ayat 1 sub a, b, c, d, e dan f ;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Kepada Anggota Dewan Perwakilan Rakyat, kecuali Ketua dan Wakil Ketua, yang duduk dalam Panitia Permusyawaratan, Panitia Rumah Tangga atau sesuatu Panitia Khusus (ad hoc) atau menjadi Pelapor diberikan uang duduk sebanyak Rp.30,- (tiga puluh rupiah) untuk tiap-tiap rapat yang dihadirinya, akan tetapi sebanyak-banyaknya Rp. 210,- (dua ratus sepuluh rupiah) sebulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggota … Anggota Dewan Perwakilan Rakyat yang diberi tugas oleh Dewan Perwakilan Rakyat atau Ketua untuk meninjau atau mewakili Dewan Perwakilan Rakyat atau Seksi, mendapat uang harian Rp. 30,- (tiga puluh rupiah) sehari dan penggantian biaya-biaya sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Penggantian biaya pengangkutan pulang pergi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Penggantian biaya penginapan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Untuk menghadiri Sidang Dewan Perwakilan Rakyat atau rapat-rapat di luar sidang, Anggota Dewan PerwakilanRakyat mempunyak hak atas penggantian biaya perjalanan pulang pergi dan biaya penginapan, dengan ketentuan, bahwa jika pada waktu seorang Anggota menerima panggilan untuk menghadiri sidang Dewan Perwakilan Rakyat atau rapat-rapat di luar sidang, ia berada di lain tempat dalam wilayah Republik Indonesia dari pada tempat tinggalnya, ia diperbolehkan langsung berangkat dari tempat di mana ia berada ketempat di mana sidang atau rapat- rapat itu akan diadakan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Anggota Dewan Perwakilan Rakyat untuk mengadakan hubungan dengan suatu tempat dalam wilayah Republik Indonesia, mendapat penggantian biaya pengangkutan pulang pergi sekali setahun, dengan ketentuan bahwa untuk suatu tahun kesempatan itu diberikan sampai dengan bulan Januari tahun berikutnya, sedang kesempatan yang tidak digunakan sampai akhir bulan tersebut, menjadi hilang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Anggota … Anggota Dewan Perwakilan Rakyat yang bertempat tinggal di luar Jakarta, selama tinggal di Jakarta untuk menghadiri sidang atau rapat- rapat Dewan Perwakilan Rakyat, mendapat penggantian biaya penginapan dan kendaraan lokal dengan ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-6/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Selama tinggal di Jakarta untuk menghadiri sidang atau rapat- rapat Dewan Perwakilan Rakyat, ia mendapat penggantian biaya kendaraan lokal sebanyak Rp. 45,- (empat puluh lima rupiah) sehari dan penggantian biaya penginapan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Anggota Dewan Perwakilan Rakyat yang bertempat tinggal di Jakarta kecuali Ketua dan Wakil Ketua, selama sidang atau rapat rapat Dewan Perwakilan Rakyat mendapat penggantian biaya pengangkutan menurut ketentuan-ketentuan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-7/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Selama waktu sidang atau rapat-rapat Dewan Perwakilan Rakyat ia mendapat penggantian biaya kendaraan-lokal sebanyak Rp. 45,- (empat puluh lima rupiah) sehari;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-7/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Apabila ia selama sidang tidak datang hadir pada lebih dari 2 hari rapat berturut-turut, maka untuk hari-hari yang lebih dari 2 hari rapat ia tidak datang hadir itu, kepadanya tidak diberikan penggantian biaya kendaraan-lokal;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-7/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Apabila ia selama sidang tidak sekalipun datang hadir pada hari- hari rapat, ia tidak mendapat penggantian biaya kendaraan-lokal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "a. Anggota … a. Anggota Dewan Perwakilan Rakyat yang menghadiri sidang atau rapat-rapat Dewan Perwakilan Rakyat, mendapat penggantian biaya pengangkutan untuk pulang ketempat tinggalnya dan kembali ke Jakarta untuk menghadiri sidang atau rapat-rapat Dewan Perwakilan Rakyat yang bersangkutan, apabila anak, isteri, suami atau orang tuanya meninggal dunia, dengan ketentuan bahwa yang dimaksud dengan anak, ialah anak kandung, anak tiri atau anak angkat, dengan isteri, ialah isteri yang sah,dengan orang tua, ialah ayah dan ibu dari Anggota Dewan Perwakilan Rakyat yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-8/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Selama Anggota yang bersangkutan dalam perjalanan pulang ketempat-tinggalnya dan kembali ke Jakarta untuk menghadiri sidang atau rapat-rapat Dewan Perwakilan Rakyat yang bersangkutan, ia dianggap memenuhi tugas-kewajibannya sebagai Anggota.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-9",
+     "type": "AYAT",
+     "orderIndex": 9,
+     "label": "Ayat (9)",
+     "content": "Dengan tidak mengurangi ketentuan dalam ayat 5 tersebut di atas, Anggota Dewan Perwakilan Rakyat yang bertempat tinggal di luar Jawa, yang sedang menghadiri sidang atau rapat-rapat Dewan Perwakilan Rakyat yang telah ditetapkan akan berlangsung dua bulan atau lebih, berhak selama sidang itu berlangsung, mengadakan perjalanan dari Jakarta ketempat tinggalnya pulang pergi, dengan mendapat penggantian ongkos pengangkutan, dengan ketentuan bahwa penggantian itu dalam waktu satu tahun diberikan untuk sebanyak-banyaknya dua kali perjalanan. (10)Anggota Dewan Perwakilan Rakyat yang melakukan perjalanan dinas yang dimaksudkan dalam ayat-ayat 3, 4, 5, 8 dan 9.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-9/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Dianggap termasuk golongan pertama dalam Peraturan Perjalanan yang berlaku bagi pegawai Negeri;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-9/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Diperbolehkan memakai kapal terbang apabila jarak yang akan ditempuh jauhnya lebih dari 6 jam perjalanan dengan kereta api cepat ;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-3/ayat-9/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Berhak … Berhak atas prioritet pertama apabila ia mempergunakan kapal terbang atau kapal laut-. (11)Anggota Dewan Perwakilan Rakyat yang melakukan perjalanan dinas berhak memakai alat pengangkutan umum Negara dan Daerah-daerah Otonom dengan percuma dan mendapat prioritet pertama untuk memakai segala alat-alat pengangkutan umum. (12)Jawatan Pemerintah Pusat dan Daerah berkewajiban memberi bantuan alat-alat pengangkutan Negara kepada Anggota Dewan Perwakilan Rakyat, apabila alat-alat pengangkutan umum yang tersebut pada ayat 11 tidak dapat dipergunakan. (13)Anggota Dewan Perwakilan Rakyat yang tidak mempergunakan alat pengangkutan tersebut pada ayat 11, akan tetapi memakai alat pengangkutansendiri. mendapat penggantian biaya pengangkutan sama dengan ongkos kendaraan umum tersebut pada ayat 11.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Tentang Uang Kehormatan Anggota Pegawai Negeri. Cukup jelas. Pasal 5. …",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggota Dewan Perwakilan Rakyat pegawai Negeri atau pegawai daerah Otonom yang menerima penghasilan kurang dari penghasilan Anggota Dewan Perwakilan Rakyat. menerima tiap-tiap bulan selisih antara penghasilannya dan penghasilan Anggota Dewan Perwakilan Rakyat dikurangi dengan potongan-potongan untuk rapat-rapat yang tidak dihadirinya dengan tiada alasan yang sah seperti dimaksud dalam pasal 3 ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan penghasilan yang disebut dalam ayat 1 dimaksudkan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-4/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Mengenai pegawai Negeri atau pegawai daerah otonom;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Yang tidak mempunyai tanggungan keluarga, yalah gaji pokok ditambah dengan tunjangan kemahalan; Yang tidak mempunyai tanggungan keluarga, ialah uang kehormatan ditambah dengan tunjangan kemahalan, dan tunjangan jabatan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Yang mempunyai tanggungan keluarga, yalah gaji pokok ditambah dengan tunjangan kemahalan dan tunjangan keluarga; Yang mempunyai tanggungan keluarga, ialah uang kehormatan ditambah dengan tunjangan kemahalan dan tunjangan keluarga dan tunjangan jabatan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-81-tahun-1958/pasal-4/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Mengenai … Mengenai Anggota Dewan Perwakilan Rakyat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggota pegawai Negeri non-aktif, yang tidak lagi menerima gaji dari jawatannya, dianggap sebagai Anggota bukan pegawai Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Tentang tunjangan kecelakaan. Ketua, Wakil Ketua dan Anggota Dewan Perwakilan Rakyat yang dalam atau oleh karena menjalankan kewajibannya mendapat kecelakaan menerima tunjangan menurut Undang-undang tentang tunjangan kecelakaan yang berlaku untuk pegawai Negeri. Cukup jelas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Tentang biaya pengangkutan jenazah dan tunjangan kematian. Biaya pengafanan (biaya kain putih, peti dan lain sebagainya) dan biaya pengangkutan adalah seuai dengan harga-harga barang dan tarif-tarif pengangkutan yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila Ketua, Wakil Ketua atau Anggota meninggal dunia pada waktu menghadiri sidang Dewan Perwakilan Rakyat atau pada waktu melakukan peninjauan atau pemeriksaan di dalam wilayah Republik Indonesia, yang telah diputuskan oleh Dewan Perwakilan Rakyat atau Ketua, maka biaya pengafanan dan pengangkutan untuk kepentingan jenazahnya dari tempat ia meninggal dunia ketempat kediamannya ditanggung oleh Negara. Biaya pengangkutan untuk kepentingan jenazah yang ditanggung oleh Negara adalah sebanyak-banyaknya Rp. 5000,- (lima ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila … Apabila Ketua, Wakil Ketua atau Anggota meninggal dunia pada waktu melakukan tugas di luar wilayah Republik Indonesia, yang telah diputuskan oleh atau dengan persetujuan Dewan Perwakilan Rakyat, maka biaya pengafanan dan pengangkutan untuk kepentingan jenazahnya dari tempat ia meninggal dunia ke tempat kediamannya, ditanggung oleh Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Apabila Ketua atau Wakil Ketua meninggal dunia, maka kepada ahli- warisnya dibayarkan gaji untuk bulan, dalam mana Ketua atau Wakil Ketua meninggal dunia, disampingnya tunjangan kematian sebesar 1 1/2 (satu setengah) kali jumlah gaji bulanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-81-tahun-1958/pasal-6/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Apabila anggota meninggal dunia, maka kepada ahli-warisnya diberikan penghasilan penuh untuk bulan, dalam mana Anggota itu meninggal dunia, disamping tunjangan kematian sebesar 1 1/2 (satu setengah) kali jumlah penghasilan penuh sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Tentang penggantian biaya pemeriksaan, pengobatan dan perawatan kedokteran. Peraturan tentang penggatian biaya pemeriksaan, pengobatan dan perawatan kedokteran yang berlaku bagi pegawai Negeri, berlaku juga bagi Ketua, Wakil Ketua dan Anggota. Cukup jelas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-81-tahun-1958/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 Oktober 1958. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 23 Oktober 1958. Presiden Republik Indonesia, ttd. SOEKARNO Wakil Perdana Menteri I, ttd. HARDI Menteri Keuangan, ttd. SOETIKNO SLAMET. Diundangkan pada tanggal 31 Oktober 1958 Menteri Kehakiman, ttd. G.A. MAENGKOM LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1958 NOMOR 145 MEMORI PENJELASAN MENGENAI USUL UNDANG-UNDANG TENTANG KEDUDUKAN KEUANGAN KETUA, WAKIL KETUA DAN ANGGOTA DEWAN PERWAKILAN RAKYAT Maksud Undang-undang ini adalah untuk mengetahui peraturan yang lama termuat dalam Undang-undang No.2 tahun 1954 yo. Undang-undang No.16 tahun 1958, ialah pertama-tama untuk menetapkan angka-angka baru tentang gaji/uang kehormatan dan tunjangan-tunjangan sesuai dengan perubahan keadaan perekonomian dan untuk menyempurnakan dasar-dasar peraturan menurut keadaan dan oleh karena beberapa ketentuan-ketentuan dalam pengalaman kita selama ini dirasakan tidak adil ataupun dianggap tidak diperlukan lagi. Disamping itu dianggap perlu untuk menghapuskan ketentuan- ketentuan yang tidak lagi sesuai bagi Dewan Perwakilan Rakyat pilihan rakyat sekarang ini, di mana anggota- anggotanya dengan bebas dapat menerima atau menolak haknya untuk menjadi anggota Dewan Perwakilan Rakyat dengan memperhitungkan segala akibat-akibatnya baik moril maupun materiil. Tunjangan tetap (uang kehormatan) bagi Wakil Ketua diganti menjadi gaji, karena Wakil Ketua nyatanya mempunyai kewajiban seperti Ketua, sebagai pimpinan Dewan Perwakilan Rakyat dan sehari-hari harus berkantor di gedung Dewan Perwakilan Rakyat. Gaji Ketua, dinaikkan agar seimbang dengan keadaan, sedangkan gaji Wakil Ketua ditetapkan dengan mengambil bandingan gaji Ketua. Begitu pula tunjangan jabatan bagi Ketua mendapat kenaikan dan selanjutnya diadakan perbaikan jaminan lain-lain bagi Wakil Ketua di dalam soal rumah dan sebagainya. Bagi anggota, disamping uang kehormatan, ditetapkan juga tunjangan jabatan dengan ketentuan-ketentuan pengurangannya yang sesuai dengan ketentuan-ketentuan pengurangan terhadap uang kehormatan. Apabila … Apabila menurut Undang-undang No.2 tahun 1954 untuk tiap- tiap rapat yang tidak dihadirinya, itu dikenakan, potongan 2 1/2% dan penghasilan, akan tetapi sebanyak- banyaknya 60%, maka dalam Undang-undang ini kepada anggota yang menghadiri 1/2 atau lebih dari jumlah semua rapat-rapat pleno, Bahagian dan Seksi atau Badan-badan yang menggantinya yang seharusnya dihadirinya, dibayarkan penghasilan penuh. Anggota yang menghadiri kurang dan 1/2 X jumlah rapat-rapat pleno. Bahagian dan Seksi atau Badan- badan yang menggantinya, dengan tiada alasan yang sah, mendapat separuh (50%) dari penghasilan bulannya, sedangkan anggota yang tidak menghadiri sama sekali rapat- rapat tersebut dengan tiada alasan yang sah, tidak mendapat penghasilannya sama sekali. Ketentuan-ketentuan yang dihapuskan ialah ketentuan-ketentuan mengenai penggantian kehilangan penghasilan yang diderita oleh seseorang disebabkan karena ia menerima pilihan rakyat untuk menjadi anggota Dewan Perwakilan Rakyat, baikpun ia seorang partikelir, maupun seorang pegawai negeri (pasal 5 dan 6 Undang-undang No.2 tahun 1954). PASAL DEMI PASAL Cukup jelas. Diketahui Menteri Kehakiman, ttd G.A. MAENGKOM",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

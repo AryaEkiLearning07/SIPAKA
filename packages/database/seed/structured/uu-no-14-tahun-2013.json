@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
+  "bab": 5,
   "pasal": 23,
   "ayat_angka": 19,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 0.556
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 56 Tahun 2008 tentang Pembentukan Kabupaten Tambrauw di Provinsi Papua Barat (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 193, Tambahan Lembaran Negara Republik Indonesia Nomor 4940), diubah sebagai berikut:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -43,7 +45,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Pemerintah . . . Pemerintah Pusat, selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "content": "Ketentuan Pasal 1 ditambah 1 (satu) angka, yaitu angka 5, sehingga Pasal 1 berbunyi sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan: Pemerintah . . . Pemerintah Pusat, selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -445,18 +447,28 @@
      "type": "ANGKA",
      "orderIndex": 8,
      "label": "Angka 8",
-     "content": "Di antara Pasal 20 dan Pasal 21 disisipkan 1 (satu) pasal, yaitu Pasal 20A yang berbunyi sebagai berikut: Pasal 20A Semua Peraturan Daerah Kabupaten Sorong dan Peraturan Bupati Sorong masih tetap berlaku di Distrik Moraid dan Peraturan Daerah Kabupaten Manokwari dan Peraturan Bupati Manokwari masih tetap berlaku di Distrik Amberbaken, Distrik Kebar, Distrik Senopi, dan Distrik Mubrani, sepanjang belum ditetapkan dengan yang baru oleh Pemerintahan Kabupaten Tambrauw dan tidak bertentangan dengan Undang-Undang ini. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 11 Mei 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 15 Mei 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 85 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA RI Asisten Deputi Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+     "content": "Di antara Pasal 20 dan Pasal 21 disisipkan 1 (satu) pasal, yaitu Pasal 20A yang berbunyi sebagai berikut: Pasal 20A Semua Peraturan Daerah Kabupaten Sorong dan Peraturan Bupati Sorong masih tetap berlaku di Distrik Moraid dan Peraturan Daerah Kabupaten Manokwari dan Peraturan Bupati Manokwari masih tetap berlaku di Distrik Amberbaken, Distrik Kebar, Distrik Senopi, dan Distrik Mubrani, sepanjang belum ditetapkan dengan yang baru oleh Pemerintahan Kabupaten Tambrauw dan tidak bertentangan dengan Undang-Undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 11 Mei 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 15 Mei 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 85 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA RI Asisten Deputi Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..5): [2]"
+   "CAKUPAN RENDAH: hanya 55% judul pasal di PDF yang terbaca (9 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

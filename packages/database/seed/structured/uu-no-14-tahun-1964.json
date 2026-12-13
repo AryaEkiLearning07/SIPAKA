@@ -27,18 +27,506 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 13,
+  "pasal": 30,
+  "ayat_angka": 10,
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Membentuk Daerah Tingkat I Lampung, yang meliputi wilayah Daerah Tingkat II Lampung Utara, Lampung Tengah, Lampung Selatan dan Kotapraja Tanjungkarang-Telukbetung yang dipisahkan dari Daerah Tingkat I Sumatera Selatan dimaksud dalam Undang- undang No.25 tahun 1959 (Lembaran-Negara tahun 1959 No. 70).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Daerah Tingkat I Sumatera Selatan dimaksud dalam Undang-undang No. 25 tahun 1959 (Lembaran-Negara tahun 1959 No. 70) diubah menjadi Daerah Tingkat I Sumatera Selatan baru, setelah sebagian wilayahnya dipisahkan seperti dimaksud pada ayat (1), sehingga wilayahnya meliputi:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Daerah Tingkat II Musi-Banyuasin,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Daerah Tingkat II Ogan-komering Ilir,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Daerah Tingkat II Ogan-Komering Ulu,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Daerah Tingkat II Muara Enim,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Daerah Tingkat II Lahat,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Daerah Tingkat II Musi-Rawas,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Daerah Tingkat II Bengkulu Utara,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Daerah Tingkat II Bengkulu Selatan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Daerah Tingkat II Rejang Lebong,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Daerah Tingkat II Bangka,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Daerah Tingkat II Belitung,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Kotapraja Palembang,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Kotapraja Bengkulu dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-1/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Kotapraja Pangkalpinang. Pasal 2…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah Daerah Tingkat I Sumatera Selatan berkedudukan di Palembang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah Daerah Tingkat I Lampung berkedudukan di Tanjungkarang-Telukbetung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dengan memperhatikan ketentuan pada Undang-undang No. 1 tahun 1957, pasal 7 ayat (1) juncto Undang-undang No. 73 tahun 1957 dan Penetapan Presiden No,. 5 tahun 1960 (disempurnakan), Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I Sumatera Selatan dan Daerah Tingkat I Lampung masing-masing terdiri atas 35 orang anggota.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Bagi masing-masing Daerah Tingkat I dimaksud pada pasal I berlaku ketentuan-ketentuan pada Undang-undang No.25 tahun 1959 sepanjang ketentuan-ketentuan itu tidak bertentangan dengan Undang-undang ini. BAB II. KETENTUAN PERALIHAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketentuan-ketentuan berdasarkan peraturan-perundangan Negara atau Daerah, yang berlaku bagi Daerah Tingkat I Sumatera Selatan lama, mutatis-mutandis berlaku bagi Daerah Tingkat I Lampung yang dibentuk berdasarkan pasal 1, sampai saat ketentuan-ketentuan itu ditambah, diganti atau dicabut. Pasal 6…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepala Daerah Tingkat I Sumatera Selatan lama pada saat Undang- undang ini berlaku tetap sebagai Kepala Daerah Tingkat I Sumatera Selatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sesuai dengan Penetapan Presiden No. 2 tahun 1960, Lembaran- Negara tahun 1960 No. 11, kemudian Presiden dapat mengangkat seorang Wakil Kepala Daerah baik bagi Daerah Tingkat I Sumatera Selatan maupun bagi Daerah Tingkat I Lampung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada saat Undang-undang ini berlaku, anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I Sumatera Selatan lama tetap sebagai anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I Sumatera Selatan, dengan ketentuan, bahwa:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-7/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I Sumatera Selatan lama, yang bertempat tinggal pokok di dalam Daerah Tingkat II Lampung, berhenti sebagai anggota,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-7/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I Sumatera Selatan lama yang tidak memenuhi syarat tersebut dalam Penetapan Presiden No. 5 tahun 1960 (disempurnakan), Lembaran-Negara tahun 1960 No. 6, atas usul Kepala Daerah Tingkat I Sumatera Selatan diberhentikan oleh Menteri Dalam Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Lowongan Keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1), huruf a dan b, diisi menurut ketentuan yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggota… Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada ayat (1), huruf a, oleh Menteri Dalam Negeri diangkat menjadi anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat I yang wilayahnya mencakup tempat tinggal pokok anggota yang bersangkutan, kecuali apabila ia tidak lagi memenuhi syarat dimaksud pada ayat (1), huruf b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Pada saat Undang-undang ini berlaku, bagi Daerah Tingkat I Lampung oleh Presiden ditunjuk Penguasa yang dimaksud pada-pasal 75 ayat (3), Undang-undang No. 1 tahun 1957.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada saat Undang-undang ini berlaku, anggota Badan Pemerintah Harian Daerah Tingkat I Sumatera Selatan lama tetap sebagai anggota Badan Pemerintah Harian Daerah Tingkat I Sumatera Selatan, dengan ketentuan, bahwa:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-9/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "anggota Badan Pemerintah Harian Daerah Tingkat I Sumatera Selatan lama, yang diangkat pada kedudukan itu semata-mata karena mengingat kepentingan wilayah yang kini telah diliputi oleh Daerah Tingkat I Lampung, atas usul Kepala Daerah Tingkat I Sumatera Selatan diberhentikan sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-9/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "anggota Badan Pemerintah Harian Daerah Tingkat I Sumatera Selatan lama, yang tidak memenuhi syarat dimaksud pada pasal 10 Penetapan Presiden No. 6 tahun 1959 (disempurnakan), Lembaran-Negara tahun 1959 No, 129, serta syarat sebagaimana berlaku bagi keanggotaan Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada pasal 7, atas usul Kepala Daerah Tingkat I Sumatera Selatan setelah mendengar pertimbangan Dewan Perwakilan Rakyat Daerah Gotong Royong yang bersangkutan, diberhentikan oleh Menteri Dalam Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Lowongan… Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1), huruf a dan b, diisi menurut ketentuan yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-9/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggota Badan Pemerintah Harian dimaksud pada ayat (1),huruf a, oleh Menteri Dalam Negeri diangkat menjadi anggota Badan Pemerintah Harian dari Daerah Tingkat I Lampung, kecuali apabila ia tidak lagi memenuhi syarat tersebut pada ayat (1), huruf b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan memperhatikan kepentingan masing-masing Daerah secara timbal-balik, Kepala Daerah Tingkat I Sumatera Selatan menyerahkan kepada Kepala Daerah Tingkat I Lampung:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pegawai-pegawai yang karena jabatannya diperlukan oleh Daerah Tingkat I Lampung sebagai tenaga pangkal pada saat pelaksanaan pembentukan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "tanah, bangunan, gedung dan barang-barang tidak bergerak lainnya, yang menjadi hak milik atau dikuasai oleh Daerah Tingkat I Sumatera Selatan lama, apabila barang-barang itu terdapat, terletak atau berfungsi dalam Daerah Tingkat I Lampung;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "alat pengangkutan di laut atau di sungai dan perlengkapannya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "alat pengangkutan di darat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "surat-surat berharga, uang, biaya untuk pengeluran modal dan pengeluaran rutine yang telah tersedia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "perkakas, perlengkapan kantor, arsip, dokumentasi, perpustakaan dan barang bergerak lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyelesaian penyerahan dimaksud pada ayat (1) seperlunya dilakukan dengan perantaraan penjabat yang ditunjuk oleh Menteri Dalam Negeri. Pasal 11…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Usaha menyiapkan perlengkapan pertama organisasi Daerah Tingkat I Lampung, dalam jangka waktu tiga tahun dalam anggaran belanja dan pendapatan Negara disediakan biaya yang diperlukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1964/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyediaan biaya seperti dimaksud pada ayat (1) juga diadakan untuk menyiapkan perlengkapan pertama jawatan-jawatan atau dinas-dinas Pemerintah Pusat, yang harus dibentuk di Daerah Tingkat I Lampung. BAB III. KETENTUAN PENUTUP.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Kesulitan yang timbul pada pelaksanaan Undang-undang ini diselesaikan oleh Menteri Dalam Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-14-tahun-1964/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1964. Agar… Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 23 September 1964 PD. PRESIDEN REPUBLIK INDONESIA, ttd Dr. SUBANDRIO. Diundangkan di Jakarta pada tanggal 23 September 1964 SEKRETARIS NEGARA, ttd MOHD. ICHSAN, LEMBARAN NEGARA TAHUN 1964 NOMOR 95",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,18 +24,656 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 18,
+  "pasal": 36,
+  "ayat_angka": 15,
+  "huruf": 0,
+  "pasal_di_pdf": 18,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Untuk menjalankan segala pekerjaan yang perlu guna mengatur dan mengawasi alat pembayaran luar Negeri maka diadakan Kantor alat pembayaran luar Negeri, disingkat K.A.P. dan suatu Fonds alat pembayaran luar Negeri, seterusnya disingkat Fonds K.A.P. adalah Badan Hukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "K.A.P. diawasi oleh Dewan Pengawas terdiri dari Menteri Kuangan, sebagai Ketua Dewan dan Menteri Kemakmuran dan Presiden-Direktur Bank Negara Indonesia sebagai anggauta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketua dan anggauta Dewan Pengawas duduk di dalam Dewan karena jabatannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "K.A.P. dipimpin oleh seorang Direktur yang dibantu oleh beberapa orang wakilnya. Direktur dan wakil Direktur diangkat dan diberhentikan oleh Dewan Pengawas; pegawai dan pekerja lain diangkat dan diberhentikan oleh Direktur dengan persetujuan Dewan Pengawas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Direktur K.A.P. bertanggung jawab kepada Dewan Pengawas. Dewan Pengawas memberikan petunjuk yang dipandang perlu olehnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Direktur K.A.P. mewakili Kantor ini di dalam dan di luar pengadilan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Dengan persetujuan Dewan Pengawas, Direktur dapat mendirikan cabang di beberapa tempat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Fonds diurus oleh Bank Negara dengan mengadakan administrasi tersendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Modal, dibutuhkan oleh K.A.P. untuk menjalankan kewajibannya diberikan oleh Fonds.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Besarnya modal Fonds dan besarnya modal yang digunakan oleh K.A.P. ditetapkan oleh Dewan Pengawas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-3/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Pengurusan dan administrasi modal termaksud dalam ayat 1 dan 2 diawasi oleh Badan Pemeriksa Keuangan. B. Penduduk dan kewajibannya memberitahukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dengan tidak mengurangi peraturan termuat dalam pasal 17 ayat 2, yang dipandang sebagai penduduk dalam Undang-undang ini ialah orang atau badan - termasuk pula badan dan jawatan Pemerintah - yang bertempat kedudukan atau berkantor di dalam daerah Republik.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Orang atau badan yang tidak bertempat kedudukan di dalam daerah Republik, akan tetapi yang lebih dari 90 hari di dalam waktu 1 tahun berada di dalam daerah tersebut, dipandang pula sebagai penduduk.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Dalam waktu satu bulan penduduk yang pada saat Undang-undang ini berlaku mempunyai dan/atau menguasai benda-benda tersebut di bawah ini, harus memberitahukannya kepada K.A.P. atau Kantor lain atau Bank yang ditunjuk oleh K.A.P. serta berkewajiban memberikan keterangan yang dipandang perlu oleh K.A.P., Kantor atau Bank tersebut. a. Emas dan logam mulia yang ditunjuk oleh Dewan Pengawas. b. Effecten, sebagai obligasi, aanndeel, surat tanda untung, dan sebagainya. c. Alat pembayaran sah luar Negeri, dan alat pembayaran sah dalam Negeri sebelum pendudukan Jepang. d. Surat berharga, sebagai cheque, surat wissel, promesse, dan sebagainya yang mengenai luar Negeri. e. Hak menagih di luar Negeri, termasuk saldo dalam rekening-courant, deposito, dan sebagainya. f. Harta benda lainnya yang ada di luar Negeri, baik yang berupa harta tetap dan harta bergerak, ampun yang berup lain. C. Kewajiban memberitahukan bagi golongan bukan-penduduk.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam waktu satu bulan orang atau badan bukan-penduduk yang pada saat Undang-undang ini berlaku berada dalam daerah Republik dan menguasai benda-benda tersebut di bawah ini, harus memberitahukannya kepada K.A.P. atau Kantor lain atau Bank keterangan yang dipandang yang ditunjuk oleh K.A.P. serta berkewajiban memberikan perlu oleh K.A.P., Kantor atau Bank tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Emas dan logam mulia yang ditunjuk oleh Dewan Pengawas.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Effecten.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Alat pembayaran sah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Surat berharga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Surat lain yang mengandung hak menagih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-6/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Orang atau badan tersebut dalam ayat 1 yang berada dalam daerah Republik dan menguasai benda-benda itu setelah Undang-undang ini berlaku, harus memberitahukannya dalam waktu satu bulan setelah mendapatnya. D. Hal memperoleh benda-benda yang berarti alat pembayaran luar Negeri, hal melepaskannya dsb. bagi penduduk.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Penduduk harus mendapat idzin dahulu dari K.A.P. sebelum memperoleh, menjual, lain, menggadaikan atau memberati menukarkan atau melepaskan dengan cara benda-benda tersebut dalam pasal 5.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Mereka harus pula mendapat idzin dahulu dari K.A.P. sebelum memperoleh, menjual, lain, menggadaikan atau memberati menukarkan atau melepaskan dengan cara benda-benda tersebut di bawah ini guna kepentingan orang atau badan bukan-penduduk.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Emas dan logam mulia lain yang ditunjuk oleh Dewan Pengawas.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Effecten.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Surat berharga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Hak menagih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-7/angka-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Harta benda lainnya, baik yang berupa harta tetap dan harta bergerak, maupun yang berupa lain. E. Hal memperoleh benda-benda termaksud, hal melepaskannya dan sebagainya bagi bukan-penduduk.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Orang atau badan bukan-penduduk harus mendapat idzin dahulu dari K.A.P. sebelum memperoleh, menjual, menukarkan atau melepaskan dengan cara lain, menggadaikan atau memberati benda-benda termaksud dalam pasal 7 ayat 2 huruf a sampai dengan e, jika benda-benda tersebut atau surat yang mengandung hak menagih berada di daerah Republik. F. Memasukkan benda-benda dalam daerah Republik.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Benda-benda yang tersebut di bawah ini tidak boleh dimasukkan dalam daerah Republik Indonesia, jika tidak ada idzin dari K.A.P.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Emas dan logam mulia lain yang ditunjuk oleh Dewan Pengawas.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Effecten.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Alat pembayaran sah, baik dalam maupun luar Negeri, kecuali jumlah R. 100,- seorang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Surat berharga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Surat lain yang mengandung hak menagih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-9/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Benda-benda lain hanya boleh dimasukkan dalam daerah Republik Indonesia jika dapat ditunjukkan, bahwa pembayaran benda-benda tersebut telah disetujui oleh K.A.P. dan syarat-syarat lain yang ditetapkan oleh K.A.P. telah dipenuhi pula. G. Mengeluarkan benda-benda dari daerah Republik.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-10/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Benda-benda tersebut dalam pasal 9 ayat 1 tidak boleh dikeluarkan dari daerah Republik Indonesia jika tidak ada idzin dahulu dari K.A.P.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-10/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Benda-benda lain hanya boleh dikeluarkan dari daerah Republik Indonesia jika dapat ditunjukkan, bahwa pembayaran benda-benda tersebut telah diidzinkan oleh K.A.P. dan syarat-syarat lain yang ditetapkan oleh K.A.P. telah dipenuhi pula. H. Hak istimewa K.A.P.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Berhubung dengan pengeluaran atau pemasukkan benda-benda K.A.P. dapat menetapkan harga penjualan, pembelian atau penukaran; kantor ini dapat juga menetapkan cara pembayaran atau cara penukaran. I. Perjanjian antara penduduk dan bukan-penduduk.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-12/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Penduduk tidak boleh mengadakan perjanjian yang menimbulkan kewajiban membayar kepada orang atau badan bukan-penduduk, jika tidak didapat idzin dahulu dari K.A.P.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-12/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Penduduk dalam mengadakan perjanjian yang baginya menimbulkan hak menagih dari bukan-pendudk berkewajiban minta pembayaran dengan alat pembayaran dan dalam waktu yang ditetapkan oleh K.A.P.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-12/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Penduduk tidak boleh melepaskan hak-haknya dengan menguntungkan bukan-penduduk, jika tidak mendapat idzin dahulu dari K.A.P. J. Kewajiban menyerahkan alat pembayaran luar Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-13/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Penduduk berwajib menyerahkan benda tersebut dalam pasal 5 kepada K.A.P. atau kepada Kantor lain atau Bank yang ditunjuk oleh K.A.P., yang akan membeli benda-benda itu guna Fonds dengan harga yang ditetapkan oleh K.A.P. dengan ersetujuan Dewan Pengawas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-13/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Benda-benda termaksud hanya boleh diserahkan oleh Fonds menurut petunjuk K.A.P., dengan harga yang ditetapkan oleh K.A.P. dengan persetujuan Dewan Pengawas. K. Hak istimewa Dewan Pengawas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-14/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dewan Pengawas dapat menetapkan pembebasan dari kewajiban atau larangan termaksud dalam pasal 1 sampai dengan pasal 9, pasal 12 dan 13.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-14/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Peraturan-peraturan selanjutnya, untuk menjalankan Undang-undang ini, ditetapkan oleh Dewan Pengawas. L. Peraturan hukuman dan pernyataan batalnya perjanjian.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-15/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Barang siapa tidak memenuhi kewajiban atau melanggar larangan, termaksud dlam pasal 5 sampai dengan pasal 10 dan dalam pasal 12 dan 13 atau menjalankan perbuatan yang bermaksud merintangi K.A.P. dalam pembelian, menurut pasal 13, dihukum dengan hukuman penjara setinggi-tingginya tiga tahun atau denda sebanyak-banyaknya sepuluh ribu rupiah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-15/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Harta benda yang bersangkutan dapat disita dan diserahkan kepada K.A.P. dengan tidak diberikan ganti rugi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-15/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Jika yang tidak memenuhi kewajiban atau yang melanggar larangan termaksud dalam ayat 1, suatu badan, maka yang dituntut dan yang dijatuhi hukuman ialah kepala atau pengurus yang bertanggung-jawab.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-15/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Hal-hal yang dapat dihukum menurut pasal ini dipandang sebagai kejahatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-15/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Perjanjian yang diadakan dengan melanggar pasal 12 dapat dibatalkan. M. Pegawai yang berhak mengusut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Selainnya mereka yang pada umumnya berwajib mengusut hal-hal yang dapat dihukum, maka yang berhak mengusut hal-hal yang dapat dihukum termaksud dalam pasal 15 adalah : Pegawai K.A.P. Pegawai Pejabatan Bea dan Cukai. Pegawai lain yang ditunjuk oleh Dewan Pengawas. N. Aturan tambahan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-17/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dewan Pengawas berhak menunda berlakunya beberapa pasal dari Undang-undang ini untuk seluruhnya atau sebagian sampai saat yang ditentukan olehnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-17/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam beberapa hal Dewan Pengawas dapat menetapkan penduduk daerah yang tidak dikuasai penuh oleh Republik sebagai bukan-penduduk.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-1948/pasal-17/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dalam beberap hal Dewan Pengawas dapat menetapkan, bahwa untuk menjalankan Undang-undang ini, daerah yang sementara tidak dikuasai penuh oleh Republik tidak dipandang sebagai daerah Republik. Dengan mengingat pasal 17 ayat 1, Undang-undang ini mulai berlaku pada hari diumumkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-1948/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "Ditetapkan di Yogyakarta, pada tanggal 2 September 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, a.i. MOHAMMDA HATTA. Menteri Kemakmuran, S. PRAWINEGARA. Diumumkan pada tanggal 2 September 1948. Wakil Sekretaris Negara, RATMOKO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

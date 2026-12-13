@@ -1,11 +1,7 @@
 {
  "slug": "uu-no-19-tahun-1965",
  "preamble": {
-  "menimbang": [
-   "bahwa Undang-undang Nasional termaksud harus menjamin tataperdesaan yang lebih dinamis dan penuh daya-guna dalam rangka menyelesaikan Revolusi Nasional yang Demokratis dan Pembangunan Nasional Semesta, sesuai dengan isi dan jiwa Manifesto Politik sebagai Garis-garis Besar Haluan Negara dan pedoman-pedoman pelaksanaannya yang telah diperkuat dengan Ketetapan Majelis Permusyawaratan Rakyat Sementara No. I/MPRS/1960 dan No. II/MPRS/1960 tentang Garis-garis Besar Pola Pembangunan Nasional Semesta Berencana Tahapan Pertama 1961-1969;",
-   "bahwa berpedoman pada pidato Presiden Republik Indonesia tanggal 17 Agustus 1964 (TAVIP) dan Undang-undang tentang Pokok-pokok Pemerintahan Daerah, maka Undang-undang Nasional termaksud dalam sub b haruslah menjamin bahwa semua kesatuan masyarakat hukum yang ada sekarang dapat selekas mungkin dijadikan atau ditingkatkan menjadi Daerah tingkat III, dengan atau tanpa melalui bentuk peralihan Desapraja. Menetapkan :… PRESIDEN REPUBLIK INDONESIA - 2 - Memperhatikan : a. Usul Panitia Negara yang dibentuk dengan Keputusan Presiden Republik Indonesia No. 514 tahun 1961 dan No. 547 tahun 1961;",
-   "Amanat Politik Presiden/Pemimpin Besar Revolusi Mandataris M.P.R.S. dimuka Sidang Umum ke III Majelis Permusyawarat- an Rakyat Sementara tanggal 11 April 1965."
-  ],
+  "menimbang": [],
   "mengingat": []
  },
  "penutup": "",
@@ -29,7 +25,9 @@
   "bab": 2,
   "pasal": 12,
   "ayat_angka": 13,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 0.667
  },
  "nodes": [
   {
@@ -283,9 +281,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 66% judul pasal di PDF yang terbaca (3 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..6): [1, 2, 4, 5]"
   ],
   "publishMode": "QUARANTINE"

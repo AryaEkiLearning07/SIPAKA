@@ -32,10 +32,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 9,
+  "bab": 11,
   "pasal": 16,
   "ayat_angka": 8,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -341,7 +343,25 @@
    "type": "PASAL",
    "orderIndex": 9,
    "label": "Pasal 9",
-   "content": "Ketentuan mengenai pemindahan personel, penyerahan aset dan dokumen, penyediaan sarana dan prasarana, serta anggaran untuk Pengadilan Tinggi Papua Barat, Pengadilan Tinggi Kepulauan Riau, Pengadilan Tinggi Sulawesi Barat, dan Pengadilan Tinggi Kalimantan Utara ditetapkan oleh Mahkamah Agung. Pasal 1O Mahkamah Agung harus melaporkan pelaksanaan Undang-Undang ini kepada Dewan Perwakilan Ralryat melalui alat kelengkapan yang menangani bidang legislasi paling lambat 4 (empat) tahun sejak Undang-Undang ini diundangkan. Pasal 1 1 Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 112920 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 2O2l PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2T NOMOR 296 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Bidang Penrndang-undangan Hukum, €rnna Djaman SK No 106781A REPUBLIK INDONESIA",
+   "content": "Ketentuan mengenai pemindahan personel, penyerahan aset dan dokumen, penyediaan sarana dan prasarana, serta anggaran untuk Pengadilan Tinggi Papua Barat, Pengadilan Tinggi Kepulauan Riau, Pengadilan Tinggi Sulawesi Barat, dan Pengadilan Tinggi Kalimantan Utara ditetapkan oleh Mahkamah Agung.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-2021/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Mahkamah Agung harus melaporkan pelaksanaan Undang-Undang ini kepada Dewan Perwakilan Ralryat melalui alat kelengkapan yang menangani bidang legislasi paling lambat 4 (empat) tahun sejak Undang-Undang ini diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-2021/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 112920 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 2O2l PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2T NOMOR 296 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Bidang Penrndang-undangan Hukum, €rnna Djaman SK No 106781A REPUBLIK INDONESIA",
    "versionTag": "ORIGINAL",
    "children": []
   }

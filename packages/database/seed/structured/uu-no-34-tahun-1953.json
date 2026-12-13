@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 3,
+  "bab": 3,
+  "pasal": 4,
   "ayat_angka": 4,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-34-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 15 tahun 1951 tentang penilaian dari bagian-bagian pendapatan dan kekayaan, baik yang diperoleh maupun yang berada dalam uang asing, untuk pemungutan pajak peralihan, pajak upah, pajak perseroan dan pajak kekayaan dan tentang perubahan ordonansi pajak peralihan 1944 (Lembaran Negara No. 87 tahun 1951) ditetapkan sebagai Undang- undang, dengan tambahannya sehingga berbunyi sebagai berikut: Pasal kesatu Untuk pemungutan Pajak Peralihan, Pajak Upah, Pajak Perseroan dan Pajak Kekayaan, oleh Menteri Keuangan dapat diadakan aturan tentang penilaian dalam satuan-hitung uang Indonesia dari bagian-bagian pendapatan, upah, laba maupun kekayaan, baik yang diperoleh, maupun yang berada dalam uang asing. Pasal … Pasal kedua Ordonansi Pajak Peralihan 1944, sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Darurat No. 5 tahun 1951 (Lembaran Negara No. 15), diubah lagi sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-34-tahun-1953/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pasal 8 dibubuhi ayat ketujuh, yang bunyinya: \"(7) Untuk mereka, yang tidak bertempat-kediaman di Indonesia, maka besarnya pajak yang terhutang, dengan memperhatikan apa yang ditentukan pada ayat 1 dan 1a, sedikitnya 3% dari pendapatan yang dibulatkan ke bawah hingga Rp.100,- penuh\". II. Sesudah pasal 8 disisipkan pasal baru, yang bunyinya:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-34-tahun-1953/pasal-8a",
    "type": "PASAL",
@@ -99,11 +120,28 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Untuk menjalankan yang ditentukan pada Pasal 8c maka pendapatan yang bersangkutan dianggap menerbitkan kewajiban pajak tersendiri\". III. Dalam Pasal 8c, ayat kelima, maka kata-kata. ' Pasal 8\" diganti dengan \"pasal-pasal 8 dan 8a\" Pasal II Undang-undang ini mulai berlaku pada hari diundangkan serta tambahannya berlaku surut hingga 1 Januari 1951. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Desember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI KEUANGAN, ttd ONG ENG DIE Diundangkan pada tanggal 28 Desember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 84 TAHUN 1953 MEMORI",
+     "content": "Untuk menjalankan yang ditentukan pada Pasal 8c maka pendapatan yang bersangkutan dianggap menerbitkan kewajiban pajak tersendiri\". III. Dalam Pasal 8c, ayat kelima, maka kata-kata. ' Pasal 8\" diganti dengan \"pasal-pasal 8 dan 8a\"",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-34-tahun-1953/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan serta tambahannya berlaku surut hingga 1 Januari 1951. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Desember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI KEUANGAN, ttd ONG ENG DIE Diundangkan pada tanggal 28 Desember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 84 TAHUN 1953 MEMORI PENJELASAN MENGENAI RANCANGAN UNDANG UNDANG TENTANG PENETAPAN \"UNDANG-UNDANG DARURAT NOMOR 15 TAHUN 1951, PENILAIAN DARI BAGIAN-BAGIAN PENDAPATAN DAN KEKAYAAN, BAIK YANG DIPEROLEH MAUPUN YANG BERADA DALAM UANG ASING UNTUK PEMUNGUTAN PAJAK PERALIHAN, PAJAK UPAH, PAJAK PERSEROAN DAN PAJAK KEKAYAAN DAN TENTANG PENGUBAHAN ORDONANSI PAJAK PERALIHAN 1944\" (LEMBARAN-NEGARA NOMOR 87 TAHUN 1951) SEBAGAI UNDANG-UNDANG. Isi memori penjelasan ini sesuai dengan apa yang termaktub dalam Tambahan Lembaran Negara No. 152. Diketahui: MENTERI KEHAKIMAN, ttd DJODY GONDOKUSUMO. CATATAN RALAT Pada kepala Lembaran Negara No. 84 tahun 1953 pada kalimat terakhir, terdapat salah cetak, yakni : \"Tambahan Lembaran Negara No. 448\" seharusnya: \"Tambahan Lembaran Negara No. 488\". Sekretaris Kementerian Kehakiman, Mr ABIMANJOE.",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
- ]
+ ],
+ "validation": {
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
+  ],
+  "publishMode": "QUARANTINE"
+ }
 }

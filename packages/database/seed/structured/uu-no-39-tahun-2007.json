@@ -32,9 +32,11 @@
  },
  "stats": {
   "bab": 7,
-  "pasal": 73,
+  "pasal": 74,
   "ayat_angka": 181,
-  "huruf": 52
+  "huruf": 50,
+  "pasal_di_pdf": 61,
+  "cakupan": 0.656
  },
  "nodes": [
   {
@@ -42,7 +44,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam undang-undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 11 Tahun 1995 tentang Cukai (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 76; Tambahan Lembaran Negara Republik Indonesia Nomor 3613) diubah sebagai berikut: Dalam undang-undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -50,7 +52,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Cukai adalah pungutan negara yang dikenakan terhadap sifat atau barang-barang karakteristik yang ditetapkan dalam undang-undang ini.",
+     "content": "Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut: tertentu Cukai adalah pungutan negara yang dikenakan terhadap sifat atau barang-barang karakteristik yang ditetapkan dalam undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1067,7 +1069,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pengembalian cukai sebagaimana dimaksud pada ayat (1) sejak (tiga puluh) hari dilakukan paling ditetapkannya kelebihan pembayaran. lama 30",
+       "content": "Pengembalian cukai sebagaimana dimaksud pada ayat (1) sejak (tiga puluh) hari lama 30 dilakukan paling ditetapkannya kelebihan pembayaran.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -2872,31 +2874,22 @@
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
-       "content": "Pada saat undang-undang ini mulai berlaku: Pasal II",
+       "content": "Pada saat undang-undang ini mulai berlaku:",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-39-tahun-2007/pasal-66/angka-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "peraturan pelaksanaan yang telah ada di bidang cukai tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan undang- undang ini;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-39-tahun-2007/pasal-66/angka-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "terhadap urusan cukai yang pada saat berlakunya undang- undang ini belum dapat diselesaikan, penyelesaiaannya dilakukan berdasarkan ketentuan perundang-undangan di bidang cukai yang meringankan setiap orang.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-2007/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "a. peraturan pelaksanaan yang telah ada di bidang cukai tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan undang- undang ini; b. terhadap urusan cukai yang pada saat berlakunya undang- undang ini belum dapat diselesaikan, penyelesaiaannya dilakukan berdasarkan ketentuan perundang-undangan di bidang cukai yang meringankan setiap orang.",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "uu-no-39-tahun-2007/pasal-66/angka-2",
+       "canonicalPath": "uu-no-39-tahun-2007/pasal-11/angka-2",
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
@@ -2905,7 +2898,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-39-tahun-2007/pasal-66/angka-3",
+       "canonicalPath": "uu-no-39-tahun-2007/pasal-11/angka-3",
        "type": "ANGKA",
        "orderIndex": 3,
        "label": "Angka 3",
@@ -2919,10 +2912,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..66): [3, 4, 11, 13, 15, 20, 21, 22, 23, 24]…"
+   "CAKUPAN RENDAH: hanya 65% judul pasal di PDF yang terbaca (61 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..66): [3, 4, 13, 15, 20, 21, 22, 23, 24, 28]…"
   ],
   "publishMode": "QUARANTINE"
  }

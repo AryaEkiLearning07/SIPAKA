@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 16,
-  "pasal": 39,
+  "pasal": 40,
   "ayat_angka": 53,
-  "huruf": 55
+  "huruf": 55,
+  "pasal_di_pdf": 68,
+  "cakupan": 0.588
  },
  "nodes": [
   {
@@ -1178,7 +1180,16 @@
      "type": "PASAL",
      "orderIndex": 50,
      "label": "Pasal 50",
-     "content": "(1) (2t (3) Pemerintah dan/atau pemerintah Daerah sebagaimana dimaksud dalam Pasal 28 dan Setiap Orang sebagaimana dimaksud dalam Pasal 29 ayat (I) yang mengakibatkan kerusakan Fungsi Tanah pada Lahan serta ,.r..,i-brlkr., kerugian pada pihak lain wajib membayar ganti rugi dan/atau melakukan tindakan tertentu beidasarkan putusan pengadilan. Dalam hal kewajiban membayar ganti rugi dan/atau melakukan tindakan tertentu sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, pengadilan dapat menetapkan pembayaran uang paksa terhadap keterlambatan atas pelaksanaan putusan pengadilan. Besarnya uang paksa diputuskan pengadilan berdasarkan ketentuan peraturan perundang_undangan. Paragraf 2 .. . PRfSIDEN R E tj'U Eri.. tK tNDOt\\.lt-,.!/\\ Paragraf 2 Hak Gugat Pemerintah dan Pemerintah Daerah Pasal 5 I (1) (2) (3) Pemerintah dan/atau Pemerintah Daerah sesuai dengan kewenangannya mengajukan gugatan ganti rugi dan/atau tindakan tertentu kepada badan hukum atau badan usaha yang kegiatannya menyebabkan kerusakan Fungsi Tanah pada Lahan. Gugatan ganti rugi dan tindakan tertentu sebagaimana dimaksud pada ayat (1) dapat dilakukan pada tanah milik privat atau tanah milik negara atau daerah. Ketentuan lebih lanjut mengenai ganti rugi diatur dalam Peraturan Pemerintah. Paragraf 3 Hak Gugat Masyarakat pasal 52 (1) (21 (s) Masyarakat berhak mengajukan gugatan perwakilan kelompok untuk kepentingan diri sendiri dan/atau untuk kepentingan masyarakat apabila mengalami kerugian akibat kerusakan Fungsi Tanah pada Lahan. Gugatan sebagaimana dimaksud pada ayat (l) dapat diajukan apabila terdapat kesamaan fakta atau peristiwa, dasar hukum, serta jenis tuntutan di antara wakil kelompok dan anggota kelompok. Hak gugat masyarakat dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Paragraf 4 . .. #PRESIDEN REPLT3*lK ii..t D O i..:- !. ip Paragraf 4 Hak Gugat Organisasi",
+     "content": "(1) (2t (3) Pemerintah dan/atau pemerintah Daerah sebagaimana dimaksud dalam Pasal 28 dan Setiap Orang sebagaimana dimaksud dalam Pasal 29 ayat (I) yang mengakibatkan kerusakan Fungsi Tanah pada Lahan serta ,.r..,i-brlkr., kerugian pada pihak lain wajib membayar ganti rugi dan/atau melakukan tindakan tertentu beidasarkan putusan pengadilan. Dalam hal kewajiban membayar ganti rugi dan/atau melakukan tindakan tertentu sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, pengadilan dapat menetapkan pembayaran uang paksa terhadap keterlambatan atas pelaksanaan putusan pengadilan. Besarnya uang paksa diputuskan pengadilan berdasarkan ketentuan peraturan perundang_undangan. Paragraf 2 .. . PRfSIDEN R E tj'U Eri.. tK tNDOt\\.lt-,.!/\\ Paragraf 2 Hak Gugat Pemerintah dan Pemerintah Daerah",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-37-tahun-2014/pasal-51",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 51",
+     "content": "(1) (2) (3) Pemerintah dan/atau Pemerintah Daerah sesuai dengan kewenangannya mengajukan gugatan ganti rugi dan/atau tindakan tertentu kepada badan hukum atau badan usaha yang kegiatannya menyebabkan kerusakan Fungsi Tanah pada Lahan. Gugatan ganti rugi dan tindakan tertentu sebagaimana dimaksud pada ayat (1) dapat dilakukan pada tanah milik privat atau tanah milik negara atau daerah. Ketentuan lebih lanjut mengenai ganti rugi diatur dalam Peraturan Pemerintah. Paragraf 3 Hak Gugat Masyarakat pasal 52 (1) (21 (s) Masyarakat berhak mengajukan gugatan perwakilan kelompok untuk kepentingan diri sendiri dan/atau untuk kepentingan masyarakat apabila mengalami kerugian akibat kerusakan Fungsi Tanah pada Lahan. Gugatan sebagaimana dimaksud pada ayat (l) dapat diajukan apabila terdapat kesamaan fakta atau peristiwa, dasar hukum, serta jenis tuntutan di antara wakil kelompok dan anggota kelompok. Hak gugat masyarakat dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Paragraf 4 . .. #PRESIDEN REPLT3*lK ii..t D O i..:- !. ip Paragraf 4 Hak Gugat Organisasi",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1561,9 +1572,10 @@
   }
  ],
  "validation": {
-  "skor": 80,
+  "skor": 40,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 58% judul pasal di PDF yang terbaca (68 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..69): [1, 3, 5, 9, 10, 11, 12, 16, 19, 20]…",
    "PASAL KOSONG: 1 (['uu-no-37-tahun-2014/pasal-39'])"
   ],

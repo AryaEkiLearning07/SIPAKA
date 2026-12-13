@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 23 Maret 1992 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA ttd MOERDIONO PRESIDEN REPUBLIK INDONESIA - 7 - PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 6 TAHUN 1992 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1992/93 UMUM Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1992/93 adalah Anggaran Pendapatan dan Belanja Negara tahun keempat dalam pelaksanaan Rencana Pembangunan Lima Tahun V, berdasarkan kepada Pola Umum Pembangunan Lima Tahun V yang tercantum dalam II/MPR/1988 Ketetapan Majelis Permusyawaratan Rakyat Nomor tentang Garis-garis Besar Haluan Negara. Prioritas diletakkan pada pembangunan bidang ekonomi, dengan titik berat pada sektor pertanian untuk memantapkan swasembada pangan dan meningkatkan produksi hasil pertanian lainnya, serta sektor industri khususnya industri yang menghasilkan untuk ekspor, industri yang banyak menyerap tenaga kerja, industri pengolahan hasil pertanian dan industri yang dapat menghasilkan mesin-mesin industri. Kebijaksanaan tersebut adalah dalam rangka mewujudkan struktur ekonomi yang seimbang antara industri dan pertanian, baik dari segi nilai tambah maupun dari segi penyerapan",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-6-tahun-1992",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 5,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 8,
+  "pasal": 23,
+  "ayat_angka": 10,
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -100,11 +102,315 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Perincian pendapatan sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut-turut dimuat dalam",
+     "content": "Perincian pendapatan sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut-turut dimuat dalam Lampiran I dan Lampiran II.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Tahun Anggaran 1992/93 terdiri atas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Belanja Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Belanja Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran Belanja Rutin sebagaimana dimaksud dalam ayat (1) huruf a diperkirakan berjumlah Rp 33.196.600.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggaran Belanja Pembangunan sebagaimana dimaksud dalam Rp diperkirakan berjumlah huruf (1) b ayat 22.912.000.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jumlah seluruh Anggaran Belanja Negara Tahun Anggaran 1992/ 93 diperkirakan berjumlah Rp 56.108.600.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Perincian Anggaran Belanja Rutin dan Anggaran Belanja Pembangunan sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut-turut dimuat dalam Lampiran III dan Lampiran IV. memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada kegiatan ditetapkan dengan Keputusan Presiden. memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada proyek-proyek ditetapkan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Perincian dalam Lampiran III sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-2/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Perincian dalam Lampiran IV sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada pertengahan Tahun Anggaran 1992/93 dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Pendapatan Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Pendapatan Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Anggaran Belanja Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Anggaran Belanja Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada pertengahan Tahun Anggaran 1992/93 dibuat laporan realisasi mengenai: disusun prognosa untuk 6 (enam) bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Kebijaksanaan Moneter dan Perkreditan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkembangan Lalu Lintas Pembayaran Luar Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam laporan sebagaimana dimaksud dalam ayat (1) dan ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Laporan sebagaimana dimaksud dalam ayat (1) dan ayat (2) dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Penyesuaian anggaran dengan perkembangan/perubahan keadaan dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kredit anggaran proyek-proyek pada Anggaran Belanja Pembangunan Tahun Anggaran 1992/93 yang pada akhir Tahun Anggaran menunjukkan sisa yang masih diperlukan untuk penyelesaian proyek, dengan Peraturan Pemerintah dipindahkan kepada Tahun Anggaran 1993/94 menjadi kredit anggaran Tahun Anggaran 1993/94.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sisa-anggaran-lebih Tahun Anggaran 1992/93 dipergunakan untuk membiayai anggaran belanja tahun-tahun anggaran berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) menyatakan pula, bahwa sisa kredit anggaran yang dipindahkan itu dikurangkan dari kredit anggaran Tahun Anggaran 1992/93.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan selambat-lambatnya pada akhir triwulan I Tahun Anggaran 1993/94.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Sebelum Tahun Anggaran 1992/93 berakhir, Pemerintah mengajukan Rancangan Undang-undang tentang Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1992/93 berdasarkan tambahan dan perubahan sebagai hasil penyesuaian sebagaimana dimaksud dalam Pasal 3 ayat (5) untuk mendapatkan persetujuan Dewan Perwakilan Rakyat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran 1992/93 berakhir dibuat perhitungan anggaran mengenai pelaksanaan anggaran yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1992/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perhitungan Anggaran Negara sebagaimana dimaksud dalam ayat (1) setelah diperiksa oleh Badan Pemeriksa Keuangan disampaikan oleh Pemerintah kepada Dewan Perwakilan Rakyat selambat-lambatnya 2 (dua) tahun setelah Tahun Anggaran yang bersangkutan berakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ketentuan-ketentuan Comptabiliteitswet (Undang-undang Perbendaharaan) yang bertentangan dengan bentuk, susunan, dan isi Undang-undang ini dinyatakan tidak berlaku. Indische dalam",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1992/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 April 1992. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 23 Maret 1992 ttd S0EHARTO Diundangkan di Jakarta pada tanggal 23 Maret 1992 MENTERI/SEKRETARIS NEGARA ttd MOERDIONO",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

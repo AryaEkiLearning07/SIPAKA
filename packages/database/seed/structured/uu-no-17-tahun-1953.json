@@ -24,18 +24,93 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-17-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dimaksudkan dalam Undang-undang ini dengan: a. Menteri, ialah Menteri Pertahanan; b. Kepala Staf Angkatan, ialah: Kepala Staf Angkatan Darat, Kepala Staf Angkatan Laut atau Kepala Staf Angkatan Udara; c. Anggota, ialah anggauta Angkatan Perang; d. Yang bersangkutan, ialah anggota Angkatan Perang yang diwajibkan untuk tetap dalam dinas ketentaraan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1953/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-17-tahun-1953/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam melakukan kekuasaannya seperti yang dimaksud dalam pasal 2 Undang-undang Nomor 13 tahun 1953 tentang penetapan peraturan dalam Undang-undang Darurat Nomor 12 tahun 1952.sebagai Undang-undang, Menteri dapat mewajibkan anggota Angkatan Perang untuk tetap dalam dinas ketentaraan buat selama-lamanya tiga tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-17-tahun-1953/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Keputusan yang dimaksud dalam ayat 1 dikeluarkan dengan surat perintah Menteri atas usul Kepala.Staf yang bersangkutan. Pasal 3 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1953/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-17-tahun-1953/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada anggota, yang diwajibkan tetap bekerja dalam dinas ketentaraan dapat diberi kenaikan gaji dengan mengajukan saat kenaikan gajinya yang akan datang, yang akan berlaku juga untuk kenaikan gaji seterusnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-17-tahun-1953/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Di samping kemungkinan tersebut dalam ayat 1, apabila tidak mengganggu kepentingan dinas, Menteri dapat memberikan kesempatan kepada yang bersangkutan untuk mendapatkan, memelihara dan memperdalam sesuatu atau beberapa cabang ilmu, pengetahuan umum atau pengetahuan vak, yang menurut perhitungan biasa dapat dicapai, apabila yang bersangkutan berada di luar dinas ketentaraan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1953/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut hingga tanggal 1 Januari 1953. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 20 Mei 1953. WAKIL PRESIDEN REPUBLIK INDONESIA ttd MOHAMMAD HATTA MENTERI PERTAHANAN R.I. ttd WILOPO Diundangkan pada tanggal 11 Juni 1953 MENTERI KEHAKIMAN ttd LOEKMAN WIRIADINATA LEMBARAN NEGARA NOMOR 47 TAHUN 1953",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

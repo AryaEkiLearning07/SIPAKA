@@ -24,18 +24,1097 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 39,
+  "pasal": 65,
+  "ayat_angka": 13,
+  "huruf": 0,
+  "pasal_di_pdf": 39,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk mengadili perkara-perkara landreform, dibentuk pengadilan tersendiri, yaitu Pengadilan-pengadilan Landreform Daerah dan Pengadilan Landreform Pusat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksud dengan perkara-perkara landreform yalah perkara- perkara perdata, pidana maupun administratif yang timbul di dalam melaksanakan peraturan-peraturan landreform.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang dimaksud dengan peraturan-peraturan landreform yalah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Undang-undang No. 5 tahun 1960 tentang Peraturan Dasar Pokok- pokok Agraria (Lembaran-Negara tahun 1960 No. 104) pasal- pasal 7, 10, 14, 15, 52 ayat (1) dan pasal 53;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Undang-undang No. 2 tahun 1960 tentang Perjanjian Bagi Hasil (Lembaran-Negara tahun 1960 No. 2);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Undang-undang No. 38 Prp. tahun 1960 tentang Penggunaan dan Penetapan Luas Tanah untuk tanaman-tanaman tertentu (Lembaran-Negara tahun 1960 No. 120) serta perubahan dan tambahannya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Undang-… Undang-undang No. 51 Prp. tahun 1960 tentang larangan pemakaian tanah tanpa izin yang berhak atau kuasanya (Lembaran- Negara tahun 1960 No. 158);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Undang-undang No. 56 Prp. tahun 1960 tentang Penetapan Luas Tanah Pertanian (Lembaran-Negara tahun 1960 No. 174);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Peraturan Pemerintah No. 224 tahun 1961 tentang Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian (Lembaran- Negara tahun 1961 No. 280);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Undang-undang No. 16 tahun 1964 tentang Bagi Hasil Perikanan (Lembaran-Negara tahun 1964 No. 97) sepanjang mengenai pelanggaran ketentuan-ketentuan pidana yang bersangkutan dengan bagi hasil tambak;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "Peraturan Pemerintah lainnya yang merupakan pelaksanaan dari peraturan-peraturan yang disebut dalam huruf a sampai dengan huruf g di atas;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-2/ayat-2/huruf-i",
+       "type": "HURUF",
+       "orderIndex": 9,
+       "label": "Huruf i",
+       "content": "Peraturan-peraturan lainnya yang secara tegas disebut sebagai peraturan Landreform.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila Pengadilan Landreform Daerah pada waktu menerima atau membuatkan surat gugat berpendapat bahwa ada sesuatu hal yang perlu diputus terlebih dahulu oleh Pengadilan lain, maka ia menasehatkan kepada penggugat untuk terlebih dahulu berusaha memperoleh putusan pengadilan yang bersangkutan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila… Apabila Pengadilan Landreform Daerah ataupun Pengadilan Landreform Pusat pada waktu pemeriksaan suatu perkara perdata menemukan sesuatu hal yang perlu diputus terlebih dahulu oleh atau masuk wewenang pengadilan lain, maka Pengadilan Landreform itu menetapkan menunda pemeriksaan perkara yang sedang dilakukan dan menyerahkan hal tersebut kepada pengadilan atau kejaksaan yang berwenang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila penyidik atau jaksa pada waktu melakukan pemeriksaan pendahuluan suatu perkara pidana berpendapat bahwa dalam perkara itu tersangkut perkara-perkara lain yang termasuk wewenang pengadilan lain, maka ia menyerahkan perkara yang menyangkut itu kepada Kejaksaan yang berwenang atau kepada pengadilan lain tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila Pengadilan Landreform Daerah berpendapat bahwa dalam perkara pidana yang diperiksanya tersangkut perkara lain yang termasuk wewenang pengadilan lain, maka Pengadilan Landreform Daerah menyerahkan kembali perkara yang menyangkut itu kepada jaksa dengan penetapan supaya jaksa menyerahkan perkara tersebut kepada kejaksaan lain yang berwenang atau kepada pengadilan lain tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Kejaksaan atau pengadilan yang menerima penyerahan perkara-perkara seperti termaksud dalam pasal 3 dan 4 wajib mendahulukan penyelesaian perkara-perkara tersebut. Pasal 6…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dalam hal terjadi sengketa wewenang mengadili antara Pengadilan Landreform Daerah dan Pengadilan lain, maka Mahkamah Agung memutus pengadilan mana yang akan mengadili perkara yang bersangkutan. BAB II. PENGADILAN LANDREFORM DAERAH.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Atas usul Menteri Agraria oleh Menteri Kehakiman ditetapkan tempat kedudukan dan daerah hukum Pengadilan Landreform Daerah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landreform Daerah terdiri dari satu kesatuan majelis atau lebih yang tiap-tiap kesatuan majelis terdiri dari: sub 2 diangkat dan diberhentikan langsung oleh Menteri Kehakiman atas usul Menteri/Ketua Mahkamah Agung. Hakim… Hakim anggota termaksud dalam ayat (1) sub 1 b diangkat dan diberhentikan oleh Menteri Kehakiman atas usul Menteri Agraria Daerah. Hakim anggota termaksud dalam ayat (1 ) sub 1 c diangkat dan diberhentikan oleh Menteri Kehakiman atas usul Front Nasional Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "a. 1 orang hakim Pengadilan Negeri setempat sebagai Ketua sidang;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-8/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "1 orang penjabat Departemen Agraria sebagai hakim anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-8/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "3 orang wakil organisasi-organisasi massa tani sebagai hakim anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "1 orang panitera atau panitera-pengganti.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketua sidang dan panitera termaksud dalam ayat (1) sub la dan ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketua sidang atau seorang di antara Ketua-ketua sidang termaksud dalam ayat (1) sub 1 a diangkat sebagai Kepala Pengadilan Landreform Daerah oleh Menteri Kehakitman atas usul Menteri/Ketua Mahkamah Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-8/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Panitera-pengganti diangkat dan diberhentikan oleh Kepala Pengadilan Landreform Daerah dari kalangan Pengadilan Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemeriksaan perkara-perkara pidana Landreform di persidangan terhadap tertuduh anggota Angkatan Darat, Angkatan Laut atau Angkatan Udara dilakukan oleh Pengadilan Landreform Daerah yang diketuai oleh Ketua Pengadilan Tentara dari angkatan yang bersangkutan. Dalam hal Ketua tersebut berhalangan, ia dapat menunjuk Ketua Pengganti atau hakim Pengadilan Tentara untuk mengetuai sidang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyidikan dan penuntutan perkara pidana termaksud dalam ayat (1) dilakukan oleh polisi dan jaksa dari angkatan yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sebelum memangku jabatannya, hakim panitera dan panitera- pengganti Pengadilan Landreform Daerah mengucapkan sumpah menurut cara agama yang dipeluknya atau janji. Sumpah/… Sumpah/janji berbunyi sebagai berikut: \"Saya bersumpah/berjanji, bahwa saya akan setia kepada Negara, Undang-undang Dasar Republik Indonesia, Revolusi Indonesia serta kepada Haluan Negara dan pedoman-pedoman pelaksanaannya; bahwa sesungguhnya saya tidak, baik dengan langsung, maupun dengan tidak langsung, dengan menggunakan nama atau cara apapun juga, untuk memperoleh jabatan saya, telah atau akan memberi atau menjanjikan barang sesuatu kepada siapapun juga; bahwa saya tidak akan menerima pemberian atau hadiah dari orang yang saya ketahui atau sangka sedang atau akan berperkara yang mungkin akan mengenai pelaksanaan jabatan, saya; bahwa selanjutnya saya akan menjalankan jabatan saya dengan jujur seksama dan dengan tidak membeda-bedakan orang dan akan berlaku dalam melaksanakan kewajiban saya seperti selayaknya bagi seorang hakim yang berbudi baik dan jujur\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Para Kepala Pengadilan landreform Daerah mengucapkan sumpah atau janji di hadapan Kepala Pengadilan Landreform Pusat atau seorang yang ditunjuk olehnya dengan disaksikan oleh sekurang- kurangnya dua orang hakim Pengadilan Negeri setempat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Para Hakim, paniter dan panitera-pengganti Pengadilan Landreform Daerah mengucapkan sumpah atau janji di hadapan Kepala Pengadilan Landreform Daerah dengan disaksikan oleh sekurang- kurangnya dua orang hakim Pengadilan Negeri setempat. Pasal 11…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sidang Pengadilan Landreform Daerah hanya sah apabila dihadiri oleh 5 orang hakim termaksud dalam pasal 8 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila salah seorang hakim atau lebih tidak dapat hadir, maka oleh Kepala Pengadilan Landreform Daerah ia diganti untuk Sidang itu dengan seorang hakim lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam perkara pidana wajib hadir seorang jaksa. (4) Jaksa termaksud dalam ayat (3) ditunjuk oleh Menteri/ Jaksa Agung yang dapat menyerahkan wewenang penunjukan itu kepada Jaksa Tinggi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landreform Daerah pada azasnya bersidang di tempat kedudukannya. (2) Jika dipandang perlu Pengadilan Landreform dapat memeriksa dan memutus perkara-perkara Landreform di tempat- tempat terjadinya perkara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landreform Daerah mengadili perkara-perkara Landreform pada tingkat pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-13/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang berwenang mengadili sesuatu perkara landreform adalah Pengadilan Landreform Daerah dari daerah tempat letak tanah yang tersangkut di dalam perkara itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Terhadap putusan Pengadilan Landreform Daerah dapat dimintakan banding kepada Pengadilan Landreform Pusat. Pasal 15…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Salinan dari tiap putusan Pengadilan Landreform Daerah yang telah memperoleh kekuatan hukum tetap dengan segera dikirim kepada Pengadilan Landreform Pusat dan Mahkamah Agung. BAB III. PENGADILAN LANGDREFORM PUSAT.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Pengadilan Landreform Pusat berkedudukan di Jakarta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landreform Pusat terdiri dari satu kesatuan majelis atau lebih yang tiap-tiap kesatuan majelis terdiri dari:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-17/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "a. 1 orang hakim pada Pengadilan Umum sebagai Ketua sidang;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-17/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "1 orang Pejabat tinggi Departemen Agraria sebagai hakim anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-21-tahun-1964/pasal-17/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "3 orang wakil organisasi-organisasi masa tani pusat sebagai hakim anggota,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-17/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "1 orang panitera atau panitera-pengganti.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketua sidang-termaksud dalam ayat (1) sub 1a diangkat dan diberhentikan oleh Presiden atas usul Menteri/Ketua Mahkamah Agung melalui Menteri Kehakiman. Ketua sidang atau seorang di antara Ketua-ketua sidang diangkat sebagai Kepala Pengadilan Landreform Pusat. Hakim anggota termaksud dalam ayat (1) sub lb diangkat dan diberhentikan oleh Presiden atas usul Menteri Agraria melalui Menteri Kehakiman. Hakim… Hakim anggota termaksud dalam ayat (1) sub 1c diangkat dan diberhentikan oleh Presiden atas usul Menteri/Sekretaris Jenderal Front Nasional melalui Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-17/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Panitera dan Panitera-pengganti termaksud dalam ayat (1) sub 2 diangkat dan diberhentikan oleh Kepala Pengadilan Landreform Pusat dari kalangan Pengadilan Negeri/Pengadilan Tinggi Jakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-18/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sebelum memangku jabatannya para hakim Pengadilan Landreform Pusat Mengucapkan sumpah atau janji sebagaimana termaksud dalam pasal 10 ayat (1) di hadapan Menteri/Ketua Mahkamah Agung dengan disaksikan oleh sekurang-kurangnya dua orang hakim Mahkamah Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-18/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Panitera dan Panitera-pengganti Pengadilan Landreform Pusat mengucapkan sumpah atau janji di hadapan Kepala Pengadilan Landreform Pusat dengan disaksikan oleh sekurang-kurangnya dua orang hakim dari Pengadilan Landreform Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sidang Pengadilan Landreform Pusat hanya sah apabila dihadiri oleh lima orang hakim termaksud dalam pasal 17 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila salah seorang hakim atau lebih tidak dapat hadir, maka oleh Kepala Pengadilan Landreform Pusat ia diganti untuk sidang itu dengan seorang hakim lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "Pengadilan Landreform Pusat adalah Pengadilan banding dari Pengadilan Landreform Daerah. Pasal 21…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "Dalam pemeriksaan banding perkara-perkara pidana termaksud dalam pasal 9 ayat (1) Pengadilan Landreform Pusat diketuai oleh Ketua Pengadilan Tentara Tinggi yang bertempat kedudukan di Jakarta. Dalam hal Ketua tersebut berhalangan, Ia dapat menunjuk Ketua Pengganti atau hakim Pengadilan Tentara Tinggi untuk mengetuai sidang.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-22",
+   "type": "PASAL",
+   "orderIndex": 22,
+   "label": "Pasal 22",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-22/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landrefonn Pusat memberi pimpinan kepada Pengadilan Landreform Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-22/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengadilan Landreform Pusat melakukan pengawasan terhadap jalan peradilan Landreform Daerah dan menjaga supaya peradilan diselenggarakan dengan seksama dan sewajarnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-22/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Perbuatan para hakim Pengadilan Landreform Daerah diawasi dengan teliti oleh Pengadilan Landreform Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-23",
+   "type": "PASAL",
+   "orderIndex": 23,
+   "label": "Pasal 23",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-23/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Terhadap putusan Pengadilan Landreform Pusat tidak dapat dimintakan kasasi kepada Mahkamah Agung kecuali kasasi untuk kepentingan hukum yang diajukan oleh Jaksa Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-23/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Salinan dan tiap putusan Pengadilan Landreform Pusat yan telah memperoleh kekuatan hukum tetap dengan segera dikirim kepada Mahkamah Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-23/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pengawasan tertinggi atas Pengadilan Landreform Daerah dan Pengadilan Landreform Pusat serta atas perbuatan-perbuatan hakim- hakimnya dilakukan oleh Mahkamah Agung. BAB IV… BAB IV. ACARA PENGADILAN LANDREFORM. § 1. Umum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-24",
+   "type": "PASAL",
+   "orderIndex": 24,
+   "label": "Pasal 24",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-24/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengadilan Landreform Daerah menggunakan hukum acara yang berlaku untuk Pengadilan Negeri dengan penyesuaian- penyesuaian seperlunya mengenai pejabat-pejabat dan dengan pengecualian- pengecualian sebagaimana tersebut dalam § 2.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-24/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengadilan Landreformn Pusat menggunakan hukum acara yang berlaku untuk pengadilan banding pada Pengadilan Tinggi dengan penyesuaian-penyesuaian seperlunya mengenai pejabat- pejabat dan pengecualian-pengecualian sebagai mana tersebut dalam § 3.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-24/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam pemeriksaan perkara landreform administratif digunakan hukumi acara perdata. § 2. Acara Pengadilan Landreform Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-24/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "ACARA PERDATA.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-25",
+   "type": "PASAL",
+   "orderIndex": 25,
+   "label": "Pasal 25",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Gugat diajukan kepada Pengadilan yang berwenang oleh orang yang bersangkutan atau seorang wakil yang sengaja dikuasakan untuk itu dengan sah menurut peraturan yang berlaku, dengan menerangkan soal-soal yang dijadikan dasar untuk memohon keadilan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penggugat dapat mengajukan gugatnya secara tertulis atau dengan lisan. Hakim membuat catatan dari gugat yang diajukan dengan lisan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penggugat… Penggugat termaksud dalam ayat (2) dapat juga mengajukan gugat dengan lisan kepada hakim Pengadilan Negeri setempat yang kemudian membuatkan surat gugat dan mengirimkannya kepada Pengadilan Landreform Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Gugat yang diajukan secara tertulis, diterimakan kepada Pengadilan dalam rangkap yang sama dengan jumlah tergugat ditambah dengan satu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Biaya-biaya pertama yang diperlukan untuk panggilan- panggilan, penyerahan surat-surat pertama dan lain-lainnya ditetapkan dalan peraturan bersama Menteri Kehakiman dan Menteri Agraria.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-25/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Apabila gugat diajukan oleh seorang petani miskin maka Ia dibebaskan dari biaya perkara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-26",
+   "type": "PASAL",
+   "orderIndex": 26,
+   "label": "Pasal 26",
+   "content": "Apabila Undang-undang ini atau peraturan pelaksanaannya tidak memberi ketentuan. Pengadilan mencari penyelesaian dengan acara yang ternyata diperlukan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-27",
+   "type": "PASAL",
+   "orderIndex": 27,
+   "label": "Pasal 27",
+   "content": "Pengadilan berusaha supaya tercapai kebenaran materiil, dan wajib menyelesaikan seluruh segi sengketa dalam waktu sesingkat- singkatnya, bukan saja antara menggugat dan tergugat, akan tetapi juga antara semua pihak yang bersangkutan, dengan pengertian, bahwa acara pemeriksaan dibatasi hingga pada penerimaan gugat, penerimaan jawaban dan tangkisan, pemeriksaan alat-alat pembuktian Kesimpulan-kesimpulan pihak yang berperkara, musyawarah dan putusan. Pasal 28…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-28",
+   "type": "PASAL",
+   "orderIndex": 28,
+   "label": "Pasal 28",
+   "content": "Untuk mencapai kebenaran materiil, Pengadilan berhak:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-28/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "mengadakan hubungan langsung dengan pihak yang bersengketa dengan jalan memanggilnya menghadiri sidang Pengadilan meskipun pihak itu memberi kuasa dalam acara;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-28/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "memberi penerangan dan bantuan kepada pihak-pihak serta menunjukkan alat-alat pembuktian, yang dapat-mereka ajukan sepanjang acara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-29",
+   "type": "PASAL",
+   "orderIndex": 29,
+   "label": "Pasal 29",
+   "content": "(1) Jika Pengadilan menganggap perlu, seorang saksi dapat disumpah sesudah saksi itu memberi keterangan. Dalam hal itu Pengadilan dapat memetik bahagian yang perlu dari keterangan saksi itu, jika perlu sesudah dirumuskan secara teratur, dan kemudian mengemukakan rumusan itu kepada saksi untuk disumpah.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-29/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Seorang saksi boleh mengucapkan sumpah menurut agamanya atau mengucapkan janji.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-29/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Saksi yang dipanggil oleh Pengadilan untuk memberi kesaksian harus datang sendiri dan tidak boleh menyerahkan kesaksiannya kepada orang lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-30",
+   "type": "PASAL",
+   "orderIndex": 30,
+   "label": "Pasal 30",
+   "content": "Setelah pemeriksaan selesai dan sebelum mengambil putusan para hakim mengadakan musyawarah. 2.ACARA… 2.ACARA PIDANA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-31",
+   "type": "PASAL",
+   "orderIndex": 31,
+   "label": "Pasal 31",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-31/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penyidikan dan penuntutan dilakukan masing-masing oleh pejabat Angkatan Kepolisian dan jaksa yang diserahi tugas untuk mengkhususkan perhatian mereka masing-masing kepada penyidikan dan penuntutan perkara-perkara pidana landreform.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-31/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyidik tersebut ditunjuk oleh Menteri/Panglima Angkatan Kepolisian yang dapat menyerahkan wewenang penunjukan itu kepada Kepala Polisi Komisariat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-32",
+   "type": "PASAL",
+   "orderIndex": 32,
+   "label": "Pasal 32",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-32/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam sidang Pengadilan dalam memeriksa perkara pidana wajib hadir seorang jaksa termaksud pasal 11 ayat (3).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-32/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk memperlancar jalannya peradilan jaksa setelah membaca dan mempelajari berita acara pemeriksaan pendahuluan yang dikirimkan kepadanya, wajib menghadapkan tertuduh dengan serta-merta lengkap dengan bukti-bukti dan saksi-saksi ahli-ahli atau jurubahasa ke sidang Pengadilan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-33",
+   "type": "PASAL",
+   "orderIndex": 33,
+   "label": "Pasal 33",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah tertuduh disidang menajawab segala pertanyaan yang diajukan oleh Ketua sidang tentang nama, tempat lahir, tempat tinggal, pekerjaan dan diperingatkan supaya memperhatikan segala sesuatu yang dilakukan dalam sidang, jaksa memberitahukan dengan lisan kepada tertuduh, tindak pidana yang dituduhkan kepadanya dengan menerangkan waktu, tempat dan keadaan dalam mana tindak pidana dilakukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemberitahuan dengan lisan ini dicatat dalam berita-acara tuduhan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemberitahuan… Pemberitahuan dengan lisan ini merupakan pengganti surat tuduhan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pengadilan dapat mempertangguhkan pemeriksaan atas permintaan tertuduh selama waktu yang dianggap perlu guna kepentingan pembelaan untuk selama-lamanya tujuh hari.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Apabila Pengadilan memandang perlu untuk terlebih dulu mengadakan pemeriksaan tambahan, maka jaksa diberi waktu selama-lamanya tujuh hari untuk menyelesaikan pemeriksaannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Setelah pemeriksaan selesai dan sebelum mengambil putusan para hakim mengadakan musyawarah terakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-33/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Putusan Pengadilan tidak dibuat tersendiri tetapi dicatat dan ditanda- tangani oleh lima orang hakim yang memutus perkara itu dalam berita-berita sidang Pengadilan. Untuk melaksanakan putusan itu Ketua sidang memberikan surat keterangan tentang isi putusan. Surat keterangan itu mempunyai kekuatan hukum yang sama seperti putusan biasa. § 3. ACARA PENGADILAN LANDREFORM PUSAT.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-34",
+   "type": "PASAL",
+   "orderIndex": 34,
+   "label": "Pasal 34",
+   "content": "Permohonan banding untuk perkara pidana hanya dapat diajukan oleh tertuduh.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-35",
+   "type": "PASAL",
+   "orderIndex": 35,
+   "label": "Pasal 35",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-35/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Selama perkara belum diputus dalam tingkat banding oleh Pengadilan Landreform Pusat, permohonan banding dapat dicabut kembali oleh pemohon dan jika dicabut tidak boleh diajukan lagi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1964/pasal-35/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila… Apabila perkara telah diperiksa oleh Pengadilan Landreform Pusat, sedang sebelum diputus pemohon banding menarik kembali permohonan bandingya, maka pemohon dapat dibebani oleh Pengadilan Landreform Pusat untuk membayar ongkos yang telah dikeluarkan hingga saat pencabutan kembali permohonan banding oleh Pengadilan Landreform Pusat. BAB V. PEMBIAYAAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-36",
+   "type": "PASAL",
+   "orderIndex": 36,
+   "label": "Pasal 36",
+   "content": "Pembiayaan Pengadilan Landreform Daerah dan Pengadilan Landreform Pusat dibebankan pada anggaran Departemen Agraria. KETENTUAN-KETENTUAN PERALIHAN DAN PENUTUP. BAB VI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-37",
+   "type": "PASAL",
+   "orderIndex": 37,
+   "label": "Pasal 37",
+   "content": "Perkara-perkara Landreform yang pada waktu: a. dibentuknya Pengadilan Landreform Daerah belum diputus oleh Pengadilan Negeri yang bersangkutan, diserahkan kepada Pengadilan Landreform Daerah untuk diadili; b. dibentuknya… b. dibentuknya Pengadilan Landreform Pusat sudah diputus oleh sesuatu Pengadilan Negeri dapat dimintakan banding pada Pengadilan Landreform Pusat; c. dibentuknya Pengadilan landreform Pusat masih dalam pemeriksaan pada tingkat banding pada Pengadilan Tinggi, diserahkan kepada Pengadilan Landrefrom Pusat untuk diadili; d. mulai berlakunya Undang-undang ini sudah diputus oleh Pengadilan Tinggi dapat dimintakan kasasi pada Mahkamah Agung di dalam tenggang waktu yang ditetapkan di dalam hukum acara yang berlaku; e. mulai berlakunya Undang-undang ini berada dalam pemeriksaan Mahkamah Agung pada tingkat kasasi akan dilanjutkan pemeriksaannya hingga mendapat putusan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-38",
+   "type": "PASAL",
+   "orderIndex": 38,
+   "label": "Pasal 38",
+   "content": "Mengenai soal-soal yang belum atau belum cukup diatur dalam Undang- undang ini, Mahkamah Agung diberi wewenang untuk memberikan pedoman-pedoman penyelenggaraannya jika hal itu dianggapnya perlu untuk memperlancar atau menyempurnakan penyelenggaraan Pengadilan Landreform.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1964/pasal-39",
+   "type": "PASAL",
+   "orderIndex": 39,
+   "label": "Pasal 39",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar… Agar supaya setiap orang dapat mengetahuinya memerintahkan pengunangan Undang-undang ini dengan penempatannya dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Oktober 1964. PD. PRESIDEN REPUBLIK INDONESIA ttd Dr. SUBANDRIO. Diundangkan di Jakarta pada tanggal 31 Oktober 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1964 NOMOR 109",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

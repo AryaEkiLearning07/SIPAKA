@@ -28,12 +28,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 11,
-  "pasal": 67,
+  "bab": 13,
+  "pasal": 68,
   "ayat_angka": 36,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-15-tahun-2013/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 19 Tahun 2012 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2013 (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 228, Tambahan Lembaran Negara Republik Indonesia Nomor 5361) diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-2013/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan ayat (2), ayat (3), ayat (4), dan ayat (5) Pasal 3 diubah, sehingga Pasal 3 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-15-tahun-2013/pasal-3",
    "type": "PASAL",
@@ -1077,18 +1098,27 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Rincian Pembiayaan Anggaran Tahun Anggaran 2013 adalah sebagaimana sebagaimana tercantum dalam penjelasan ayat ini. dimaksud pada ayat (2) Pasal II Undang-Undang diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Juni 2013 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 18 Juni 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 108 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Deputi Perundang-undangan Bidang Perekonomian, LYDIA SILVANNA DJAMAN",
+     "content": "Rincian Pembiayaan Anggaran Tahun Anggaran 2013 adalah sebagaimana sebagaimana tercantum dalam penjelasan ayat ini. dimaksud pada ayat (2)",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Juni 2013 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 18 Juni 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 108 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Deputi Perundang-undangan Bidang Perekonomian, LYDIA SILVANNA DJAMAN",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..17): [1, 2, 10, 11, 12, 15]"
+   "PASAL GAP (nomor hilang dari 1..17): [2, 10, 12, 15]"
   ],
   "publishMode": "QUARANTINE"
  }

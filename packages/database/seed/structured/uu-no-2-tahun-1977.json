@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 30 Juni 1977 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 44 PRESIDEN REPUBLIK INDONESIA - 5 - PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 1977 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1976 / 1977 UMUM. Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1976/1977 adalah Anggaran Pendapatan dan Belanja Negara tahun ke tiga dalam rangka pelaksanaan Pelita II. Disebabkan oleh berbagai perkembangan keadaan, antara lain perkembangan ekonomi dalam dan luar negeri yang mengiringi pelaksanaannya, maka Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1976/1977 ini masih menghadapi hal-hal yang mengharuskan adanya tambahan dan perubahan. Walaupun penerimaan pajak langsung tidak mencapai jumlah seperti yang direncanakan semula, akan tetapi dengan meningkatnya penerimaan pajak tidak langsung dan penerimaan bukan pajak, maka secara keseluruhan penerimaan dalam negeri masih melampaui jumlah yang direncanakan. Disamping itu kenaikan penerimaan pembangunan disebabkan oleh karena adanya realisasi bantuan proyek yang ",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-2-tahun-1977",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 5,
+  "pasal": 6,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -45,7 +47,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Anggaran Pendapatan Negara Tahun Anggaran 1976/1977 diperkirakan bertambah dengan Rp. 169.190.000.000,00 yang terdiri dari : huruf a dan b pasal ini masing-masing dimuat dalam",
+     "content": "Anggaran Pendapatan Negara Tahun Anggaran 1976/1977 diperkirakan bertambah dengan Rp. 169.190.000.000,00 yang terdiri dari : huruf a dan b pasal ini masing-masing dimuat dalam Lampiran I dan II Undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -78,6 +80,99 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1977/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1977/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Negara Tahun Anggaran 1976/1977 diperkirakan bertambah dengan Rp. 163.644.000.000,00 yang terdiri dari huruf a dan b pasal ini masing-masing dimuat dalam Lampiran III dan IV Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-1977/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Belanja ... Belanja Rutin bertambah dengan Rp. 29.459.000.000.00,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1977/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Belanja Pembangunan bertambah dengan Rp. 134.185.000.000,00",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1977/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perincian pengeluaran tambahan dan perubahan dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1977/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1977/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kredit anggaran proyek-proyek pada Anggaran Pembangunan tahun 1976/1977 yang telah disahkan dalam Undang-undang Nomor 1 Tahun 1976 tentang anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1976/1977 yang pada akhir tahun Anggaran 1976/1977 menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan ke tahun anggaran 1977/1978 dengan menambahkannya kepada kredit anggaran 1977/1978.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1977/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Saldo-anggaran-lebih tahun 1976/1977 ditambahkan kepada anggaran tahun 1977/1978 dan dipergunakan untuk membiayai Anggaran Pembangunan Tahun 1977/1978.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1977/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan-ketentuan dalam Indische Comptabiliteitswet (Undang- undang Perbendaharaan) yang bertentangan dengan bentuk, susunan, dan isi Undang-undang ini dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1977/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 April 1976. Agar … Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 Juni 1977 PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO Diundangkan di Jakarta pada tanggal 30 Juni 1977 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 44",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

@@ -26,18 +26,176 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 8,
+  "pasal": 9,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Keperluan umum menghendaki supaya De Javasche Bank N.V. dinasionalisasi untuk tujuan mana harus dicabut hak dari saham-saham De Javasche Bank N.V. agar menjadi milik penuh dan bebas dari Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Peraturan-peraturan dalam \"Onteigeningsordonnantie 1920\" (Staatsblad No. 574) untuk nasionalisasi ini tidak berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Saham-saham dalam modal pangkal dari De Javasche Bank N.V. yang belum dimiliki oleh Republik Indonesia, terhitung mulai berlakunya Undang- undang ini dicabut haknya oleh Republik Indonesia dan pindah menjadi milik penuh dan bebas dari Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dengan tidak mengurangi yang tersebut dalam pasal 4, kepada pemilik-pemilik saham De Javasche Bank N.V., yang sahamnya menurut pasal 2 tersebut di atas dicabut haknya, diberi pengganti kerugian sebesar 120% dari harga nominal sahamnya dalam mata-uang Belanda atau terhadap Warga Negara Indonesia, yang menurut peraturan devisen berkedudukan di Indonesia, 360% dari harga tersebut dalam mata-uang Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pemilik-pemilik saham De Javasche Bank N.V., yang sahamnya menurut pasal 2 tersebut di atas dicabut haknya, dan yang tidak menyetujui besarnya pengganti kerugian tersebut dalam pasal 3 di atas, dalam waktu dua bulan mulai dari hari berlakunya Undang-undang ini, diberi kesempatan untuk mengajukan pengaduan menurut peraturan-peraturan acara yang berlaku dalam pengadilan di Indonesia untuk minta ditetapkan oleh Hakim besarnya pengganti kerugian yang seadil- adilnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Hakim mendahulukan penjelasan urusan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-5/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Oleh Pemerintah Republik Indonesia disediakan uang pada De Javasche Bank N.V. sebesar jumlah yang diperlukan untuk pembayaran pengganti kerugian kepada pemegang-pemegang saham, yang saham-sahamnya dicabut haknya, dihitung berdasar atas peraturan tersebut dalam pasal 3 dari undang-undang ini. Selama waktu satu bulan terhitung dari mulai berlakunya Undang-undang ini De Javasche Bank N.V. membayarkan pengganti kerugian tersebut kepada pemegang-pemegang saham itu, yang menyerahkan sahamnya untuk Republik Indonesia beserta talon dan bukti-dividen yang belum dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-5/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Setelah waktu satu bulan tersebut dalam ayat (1) berakhir, maka De Javasche Bank N.V. mengumumkan nomornya saham-saham yang dicabut haknya menurut peraturan dalam pasal 2 dari Undang-undang ini, akan tetapi yang sesudahnya waktu satu bulan terhitung dari mulai berlakunya Undang-undang ini belum diserahkan menurut ayat (1), dan yang jumlah pengganti kerugiannya yang ditetapkan menurut pasal 3 telah disediakan pada bank itu. Pengumuman itu ditempatkan dalam Berita Negara dan dalam surat-surat kabar yang dipandang perlu oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-5/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Setelah tindakan tersebut dalam ayat (2) selesai, maka segala risiko dan biaya terhadap yang disediakan itu menjadi tanggungan yang berkepentingan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Terhadap modal yang berasal dari luar negeri, pemindahan ke luar negeri dari pengganti kerugian tersebut dalam pasal 3 dan 4, diizinkan dalam waktu tiga tahun setelah terjadi hak atas penggantian kerugian yang telah ditetapkan, dengan kurs pada hari terjadinya hak menerima pengganti kerugian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Menteri Keuangan diberi kuasa mengambil segala tindakan yang perlu untuk pelaksanaan Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1951/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Undang-undang ini dapat disebut \"Undang-undang Nasionalisasi De Javasche Bank N. V. \".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-24-tahun-1951/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Undang-undang ini mulai berlaku pada hari pengundangannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 6 Desember 1951 PRESIDEN REPUBLIK INDONESIA, SOEKARNO. MENTERI KEUANGAN, JUSUF WIBISONO. Diundangkan pada tanggal 15 Desember 1951. MENTERI KEHAKIMAN, MOEHAMMAD NASROEN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

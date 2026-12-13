@@ -24,18 +24,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Laba/pendapatan yang diperoleh karena usaha-usaha baru oleh modal nasional termasuk swasta dan domestic di bidang Pertanian, Perkebunan, Perikanan, Peternakan, Pertambangan, Perindustrian, Pengangkutan di air, dan Pengangkutan barang di darat dan usaha- usaha produksi baru lain, yang ditunjuk dengan surat Keputusan Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan setelah mendapat persetujuan Menteri Koordinator Kompartemen Keuangan, dibebaskan dari pengenaan pajak perseroan/pajak pendapatan untuk jangka waktu paling lama 3 tahun setelah kesatuan produksi menghasilkan, dengan pengertian, bahwa waktu pembebasan tersebut tidak boleh melampaui batas waktu 5 tahun setelah ijin usaha diberikan oleh instansi yang berwenang. Pasal 2…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Laba/pendapatan yang diperoleh para penyelenggara proyek atas dasar \"bagi hasil\" (production sharing) dapat dibebaskan dari pengenaan Pajak Perseroan/Pajak Pendapatan selama proyek masih harus menyerahkan sebagian hasil (share) kepada pihak pemberi kredit dengan batas waktu paling lama 5 tahun setelah saat proyek menghasilkan menurut rencana.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Penghapusan/penyusutan atas pengeluaran alat-alat perusahaan yang dipergunakan dalam usaha yang dimaksud dalam pasal 1 dan 2 dimulai pada saat laba/pendapatan tersebut dikerjakan pajak dengan cara yang ditentukan dalam Undang-undang Pajak Perseroan/Pajak Pendapatan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(1) Jika selama jangka waktu diberikannya pembebasan pajak pada akhirnya diderita kerugian fiskal, maka jumlah kerugian ini diperhitungkan dengan laba tahun-tahun berikutnya.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-27-tahun-1964/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam menetapkan kerugian fiskal tersebut pada ayat (1) tidak diperhatikan jumlah penghapusan/penyusutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pelaksanaan ketentuan-ketentuan tercantum dalam pasal-pasal tersebut di atas diatur oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan. Pasal 6…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-27-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Undang-undang ini berlaku pada hari diundangkannya dan untuk pertama kali diperlakukan terhadap: a. pengenaan pajak perseroan dari badan yang didirikan sesudah tanggal 1 Januari 1965 atau dari badan lama untuk usaha baru yang dimulai sesudah tanggal 1 Januari 1965; b. pengenaan pajak pendapatan untuk tahun-takwim/masa-pajak 1965. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 25 Nopember 1964. ttd SUKARNO. Diundangkan di Jakarta pada tanggal 25 Nopember 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN LEMBARAN NEGARA TAHUN 1964 NOMOR 118",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

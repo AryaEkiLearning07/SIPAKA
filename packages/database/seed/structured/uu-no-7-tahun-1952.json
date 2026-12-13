@@ -24,17 +24,195 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 12,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 0.75
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-7-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-7-tahun-1952/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Terhadap pajak yang dimaksudkan dalam pasal I berlaku semua peraturan Ordonansi Verponding 1928, kecuali hal-hal yang berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Permulaan masa, atas mana ketetapan pajak harus dikenakan, adalah juga saat, yang menentukan ketetapan pajak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Arti masa-pajak ialah tahun takwin 1951.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Tidak jalankan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pasal-pasal 1 ke-2 dan 15 ayat 1 dan 2;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dari pasal 15 ayat 3 kata-kata : \"geschiedt de aanslag voor zoveel jaren als van het belas- tingtijdvak nog niet geheel zijn verlopen en\";",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "dari pasal 15a ayat 1 : seluruh kalimat kedua;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "dari pasal 32 :",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "dalam ayat 1 kata-kata; \"of in het jaar, onmiddellijk daaraan voorafgaande\"; Kalau tanggung-pajak dari suatu barang yang harus kena pajak, yang harga- verpondingnya ditetapkan menurut harga-sewa atau harga-pakai tahunan ataupun menurut uang-sewa tahunan, menunjukkan, bahwa ditinjau dari permulaan sesuatu bulan takwim dari masa-pajak harga-verponding dihitung menurut ketentuan dalam ayat kedua, berjumlah kurang dari pada tiga perempat harga-verponding yang ketetapan-pajaknya telah ditetapkan, maka harga-verponding dan ketetapan-pajak dihitung kembali menurut keadaan barang itu pada saat tersebut diatas dan sesuai dengan itu dikurangkan terhitung mulai pada saat itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "dalam ayat kata-kata; indien dit \"of, belastingtijdvak voorafgaande jaar, met ingang van dat tijdvak\". laatste is geschied in de loop van het aan het Penghitungan-kembali dari harga-verponding dan ketetapan-pajak dilakukan menurut aturan-aturan dalam Undang-undang ini yang diberikan untuk penetapan tiap-tiap ketetapan-pajak, dengan pengecualian, bahwa bangunan yang belum ada pada saat yang menentukan ketetapan-pajak semula dan tidak menggantikan bangunan-bangunan yang dahulu ada, dianggap sebagai tidak ada\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Pasal 6 ayat 3 dibaca dengan tidak ada kata-kata; \"nabijgelegen\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Dalam menjalankan pasal 6 ayat 6 maka biaya-perolahan pada saat yang menentukan ketetapan-pajak, ditetapkan atas dasar biaya untuk mendapat pada 1 Januari 1942.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Dalam pasal 20 ayat 4 kata-kata; \"derde en vierde\" dibaca: \"tweede en derde\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Pasal 33 dibaca sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Dalam pasal 38 ayat 1, maka kata : \"een\" dibaca \"vijf\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Pasal 41 ayat I dibaca : \"Pajak tertagih dalam dua angsuran yang sama, yang hari pembayarannya 30 Juni dan 31 Desember dari masa-pajak\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1952/pasal-11/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Pasal 41 ayat 2 dibaca : \"Kalau penyerahan surat ketetapan-pajak terjadi sesudah hari pembayaran pertama dari masa-pajak, maka angsuran yang telah liwat pada saat penyerahan itu tertagih pada hari pembayaran kedua. Kalau penyerahan surat ketetapan-pajak terjadi sesudah masa-pajak, maka pajak yang terutang itu tertagih pada hari pembayaran yang pertama sesudah penyerahan itu sebagaimana dimaksudkan dalam ayat pertama\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-7-tahun-1952/pasal-111",
+   "type": "PASAL",
+   "orderIndex": 111,
+   "label": "Pasal 111",
+   "content": "Kepala Jawatan Pajak berhak menetapkan, aturan-aturan untuk itu memungut ketetapan-pajak untuk sebagian atau untuk seluruhnya atas barang tetap, yang hasilnya dalam rupa apapun juga oleh karena keadaan-keadaan sekarang hanya untuk sebagian atau untuk seluruhnya tidak diperoleh tanggung-pajak selama masa, atas mana hal sedemikian itu terjadi. Pasal 1V Ordonansi Verponding 1928 dimuat dalam Staatsblad 1928 No. 342, sebagaimana itu telah diubah dan ditambah terakhir dengan Ordonansi dalam Staatsblad 1937 No. 153, selama tahun takwim 1951 tidak dijalankan. Pasal kedua. Undang-undang ini mulai berlaku pada hari pengundangannya; serta perubahan- perubahan dan tambahan-tambahan berlaku surat hingga 1 Januari 1951. supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 2 Agustus 1952. Wakil Presiden Republik Indonesia, MOHAMMAD HATTA. Menteri Keuangan, SUMITRO DJOJOHADIKUSUMO. Diundangkan pada tanggal 12 Agustus 1952. Menteri Kehakiman, LOEKMAN WIRIADINATA. LN 1952/50",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 40,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 75% judul pasal di PDF yang terbaca (4 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..111): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…",
+   "PASAL KOSONG: 1 (['uu-no-7-tahun-1952/pasal-1'])"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -28,18 +28,93 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dalam segenap undang-undang, peraturan-peraturan dan ketentuan-ketentuan di mana tercantum kata atas nama : a. \"universiteit\", \"universitet\" dan \"universitit\" kata atau nama itu harus dibaca dalam bahasa Indonesia \"universitas\"; \"faculteit\", \"fakultet\" dan \"fakultit\" kata atau nama itu harus dibaca dalam bahasa Indonesia \"fakultas\"; \"Universiteit van Indonesia\" nama itu harus dibaca dalam bahasa Indonesia \"Universitas Indonesia.\" b. c.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-10-tahun-1955/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Universitas negeri berbunyi \"Universitit Negeri Gadjah Mada\" ditetapkan kini menjadi \"Universitas Gajah Mada\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1955/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Nama \"Universiteit van Indonesie\" atau \"Universitet Indonesia\" ditetapkan kini dalam bahasa Indonesia menjadi \"Universitas Indonesia.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1955/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini dapat disebut \"Undang-undang tentang nama Universitas dan Fakultas\" dan mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 11 Juli 1955. Presiden Republik Indonesia, ttd. SUKARNO. Menteri Pendidikan, Pengajaran dan Kebudayaan, ttd. MUHAMMAD YAMIN. Diundangkan pada tanggal 21 Juli 1955. Menteri Kehakiman, ttd. DJODY GONDOKUSUMO. MEMORI PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 10 TAHUN 1955 TENTANG PERUBAHAN NAMA UNIVERSITEIT, UNIVERSITET DAN UNIVERSITIT, FACULTEIT, FACULTET DAN FAKULTIT MENJADI UNIVERSITAS DAN FAKULTAS. Sebelum ada undang-undang ini maka tidak ada istilah dan nama badan yang seragam dalam bahasa Indonesia guna mengganti istilah dan nama \"Universiteit\" dan \"Faculteit\", sehingga di Indonesia terdapat tiga buah universitas negeri dengan nama :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-10-tahun-1955/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Unversitet Indonesia (di Jawa-Barat),",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1955/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Universitit Negeri Gajah Mada (di Jawa-Tengah),",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-10-tahun-1955/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Universitas Airlangga (di Jawa-Timur), yang berturut-turut terjadi atas beberapa Fakultet, Fakultit dan Fakultas. Ditinjau dari sudut kesatuan dan ilmu bahasa hal ini tidak dapat dibiarkan lebih lama lagi dan perlu ditetapkan suatu nama dan istilah yang sama untuk semua perguruan tinggi negeri di Indonesia. Kekacauan dalam nama haruslah dihilangkan dengan memakai istilah yang seragam. Bahwa istilah dan nama Universitas dan Fakultas ialah istilah yang dipandang tepat dan sebaik-baiknya untuk mencapai keseragaman istilah, dan berasal dari kata- kata Latin. Dengan undang-undang ini ditetapkan pula, bahwa Universiteit van Indonesie dan Universitit Negeri Gajah Mada diubah namanya dalam bahasa Indonesia menjadi Universitas Indonesia dan Universitas Gajah Mada, yang terjadi atas beberapa Fakultas. Selanjutnya bagi segala peraturan dan ketentuan istilah dan nama resmi untuk mengganti kata \"universiteit\" dan \"faculteit\" ialah \"universitas\" dan \"fakultas\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

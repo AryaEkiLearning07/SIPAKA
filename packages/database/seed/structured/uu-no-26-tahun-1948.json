@@ -26,18 +26,84 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 3,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-26-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Undang-undang Pajak Pendapatan 1932 (Ordonnantie op de Inkomstenbelasting 1932) diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-26-tahun-1948/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam pasal 11 huruf k: angka \"900,- diganti dengan \"3000,-\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-26-tahun-1948/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam pasal 22a angka \"900\" diganti dengan \"3000\" dan huruf dan perkataan \"A of\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-26-tahun-1948/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dalam pasal 27 ayat 3 angka \"200\" diganti dengan \"900\". IV. Dalam pasal 29: 1e. a. ayat 1 angka \"900\" tersebut pertama diganti dengan \"3000\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-26-tahun-1948/pasal-1/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "baris pertama sampai dengan baris ke-16 dari tabel dihapuskan dan sesudah \"f 11600,- of meer doch minder dan f 12000,- f 390\". tabel diubah dan ditambah sebagai berikut : f 12000,- sampai f 12400,-f 400,- \" 12400,- \" \" 12800,- \" 410,- \" 12800,- \" \" 13200,- \" 420,- \" 13200,- \" \" 13600,- \" 430,- \" 13600,- \" \" 14000,- \" 440,- \" 14000,- \" \" 14400,- \" 450,- \" 14400,- \" \" 14800,- \" 460,- \" 14800,- \" \" 15200,- \" 470,- \" 15200,- \" \" 15600,- \" 480,- \" 15600,- \" \" 16000,- \" 490,- \" 16000,- keatas \" 500,- 2e. ayat 3 angka \"900\" diganti dengan \"3000\" dan perkataan dan huruf \"of A\" dihapuskan. V. Dalam pasal 30 huruf A dihapuskan. VI. Dalam pasal 38 ayat 2 huruf a angka-angka \"1200\" dan \"900\" diganti dengan \"4000\" dan \"3000\". VII. Dalam pasal 50 ayat 5 dan 6 angka \"1200\" diganti dengan \"4000\". VIII. Dalam pasal 53: ayat 1a dihapuskan. IX. Dalam pasal 67 ayat 3 perkataan-perkataan \"tarieven A en B\" diganti dengan \"\"tarief\" \"B\" dan angka \"900\" diganti dengan \"3000\". X. Dalam pasal 75 ayat 6 perkataan-perkataan \"tarieven\" \"A dan B\" diganti dengan \"tarief B\". XI. Dalam pasal 60 ayat 2 angka \"900\" diganti dengan \"3000\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-26-tahun-1948/pasal-1/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "ayat 1 sesudah koma kalimat diganti dengan \"hetzij naar een het hoofd der in spectie te begrooten bedrag\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-26-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diumumkan dan untuk pertama kali dijalankan untuk tahun-pajak 1948/1949. Ditetapkan di Yogyakarta. pada tanggal 13 Agustus 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, A.A. MARAMIS. Diumumkan pada tanggal 13 Agustus 1948. Wakil Sekretaris Negara, RATMOKO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

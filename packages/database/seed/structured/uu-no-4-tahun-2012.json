@@ -31,7 +31,9 @@
   "bab": 23,
   "pasal": 163,
   "ayat_angka": 38,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 28,
+  "cakupan": 0.821
  },
  "nodes": [
   {
@@ -39,7 +41,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini, yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 22 Tahun 2011 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2012 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 113, Tambahan Lembaran Negara Republik Indonesia Nomor 5254) diubah sebagai berikut: Dalam Undang-Undang ini, yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -47,7 +49,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Anggaran Pendapatan dan Belanja Negara, yang selanjutnya disingkat APBN, adalah rencana keuangan tahunan pemerintahan negara yang disetujui oleh Dewan Perwakilan Rakyat.",
+     "content": "Ketentuan angka 16, angka 21, dan angka 33 Pasal 1 diubah, angka 17 dihapus, sehingga Pasal 1 berbunyi sebagai berikut: Anggaran Pendapatan dan Belanja Negara, yang selanjutnya disingkat APBN, adalah rencana keuangan tahunan pemerintahan negara yang disetujui oleh Dewan Perwakilan Rakyat.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1144,7 +1146,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "Subsidi benih dalam Tahun Anggaran 2012 diperkirakan sebesar Rp129.500.000.000,00 (seratus dua puluh sembilan miliar lima ratus juta rupiah).",
+   "content": "Subsidi benih dalam Tahun Anggaran 2012 diperkirakan sebesar Rp129.500.000.000,00 (seratus dua puluh sembilan miliar lima ratus juta rupiah). Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Maret 2012 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 31 Maret 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 87 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Deputi Perundang-undangan Bidang Perekonomian, SETIO SAPTO NUGROHO",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -2081,7 +2083,7 @@
      "type": "ANGKA",
      "orderIndex": 27,
      "label": "Angka 27",
-     "content": "Di antara Pasal 43 dan Pasal 44 disisipkan 1 (satu) pasal, yakni Pasal 43A, sehingga berbunyi sebagai berikut: Pasal 43A Pemerintah dapat melakukan pengeluaran belanja bunga dan cicilan pokok utang yang melebihi pagu anggaran yang ditetapkan dalam APBN Perubahan Tahun Anggaran 2012, yang selanjutnya dilaporkan Pemerintah dalam Laporan Keuangan Pemerintah Pusat (LKPP) Tahun 2012. Undang-Undang ini mulai berlaku pada tanggal diundangkan. Pasal II Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Maret 2012 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 31 Maret 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 87 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Deputi Perundang-undangan Bidang Perekonomian, SETIO SAPTO NUGROHO",
+     "content": "Di antara Pasal 43 dan Pasal 44 disisipkan 1 (satu) pasal, yakni Pasal 43A, sehingga berbunyi sebagai berikut: Pasal 43A Pemerintah dapat melakukan pengeluaran belanja bunga dan cicilan pokok utang yang melebihi pagu anggaran yang ditetapkan dalam APBN Perubahan Tahun Anggaran 2012, yang selanjutnya dilaporkan Pemerintah dalam Laporan Keuangan Pemerintah Pusat (LKPP) Tahun 2012. Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -2089,9 +2091,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 82% judul pasal di PDF yang terbaca (28 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..43): [6, 16, 17, 19, 21, 22, 24, 25, 28, 31]…"
   ],
   "publishMode": "QUARANTINE"

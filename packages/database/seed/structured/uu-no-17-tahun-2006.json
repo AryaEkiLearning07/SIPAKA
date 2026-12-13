@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 82,
+  "pasal": 84,
   "ayat_angka": 203,
-  "huruf": 80
+  "huruf": 80,
+  "pasal_di_pdf": 91,
+  "cakupan": 0.549
  },
  "nodes": [
   {
@@ -37,9 +39,18 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan: 1. adalah yang Kepabeanan berhubungan dengan pengawasan atas lalu lintas barang yang masuk atau keluar daerah pabean serta pemungutan bea masuk dan bea keluar. sesuatu segala",
+   "content": "tentang Kepabeanan Beberapa ketentuan dalam Undang-Undang Nomor 10 Tahun (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Tahun 1995 Nomor 3612) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan: 1. adalah yang Kepabeanan berhubungan dengan pengawasan atas lalu lintas barang yang masuk atau keluar daerah pabean serta pemungutan bea masuk dan bea keluar. sesuatu segala",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-17-tahun-2006/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 angka 1 dan angka 17 diubah dan ditambah 4 (empat) angka, yaitu angka 15a, angka 19, angka 20, dan angka 21 sehingga Pasal 1 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "uu-no-17-tahun-2006/pasal-1/angka-2",
      "type": "ANGKA",
@@ -1964,7 +1975,7 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Ketentuan mengenai pedoman penyelenggaraan lanjut dengan atau pembukuan diatur berdasarkan peraturan menteri. lebih",
+       "content": "Ketentuan mengenai pedoman penyelenggaraan lanjut dengan atau lebih pembukuan diatur berdasarkan peraturan menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -2457,7 +2468,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pejabat bea dan cukai berwenang melakukan pemeriksaan pabean atas barang impor atau barang ekspor setelah pemberitahuan pabean diserahkan. Untuk kepentingan pengawasan, pejabat bea dan cukai berwenang melakukan pemeriksaan karena jabatan atas fisik barang impor atau barang ekspor sebelum atau sesudah pemberitahuan pabean disampaikan. diatur",
+       "content": "Pejabat bea dan cukai berwenang melakukan pemeriksaan pabean atas barang impor atau barang ekspor setelah pemberitahuan pabean diserahkan. Untuk kepentingan pengawasan, pejabat bea dan cukai berwenang melakukan pemeriksaan karena jabatan atas fisik barang impor atau barang ekspor sebelum atau sesudah pemberitahuan pabean disampaikan. diatur pada ayat lebih berdasarkan peraturan menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -2466,7 +2477,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pejabat bea dan cukai berwenang meminta importir, eksportir, pengangkut, pengusaha tempat penimbunan sementara, pengusaha tempat penimbunan berikat, atau yang mewakilinya menyerahkan barang untuk diperiksa, membuka atau bagiannya, dan membuka setiap bungkusan atau pengemas yang akan diperiksa. sarana pengangkut Ketentuan mengenai tata cara sebagaimana dimaksud lanjut dengan atau pada ayat lebih berdasarkan peraturan menteri.",
+       "content": "Pejabat bea dan cukai berwenang meminta importir, eksportir, pengangkut, pengusaha tempat penimbunan sementara, pengusaha tempat penimbunan berikat, atau yang mewakilinya menyerahkan barang untuk diperiksa, membuka atau bagiannya, dan membuka setiap bungkusan atau pengemas yang akan diperiksa. sarana pengangkut Ketentuan mengenai tata cara sebagaimana dimaksud lanjut dengan atau",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3378,7 +3389,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Barang impor sebagaimana dimaksud dalam Pasal 102, Pasal 103 huruf d, atau Pasal 104 huruf a, barang ekspor sebagaimana dimaksud dalam Pasal 102A, atau barang tertentu sebagaimana dimaksud dalam Pasal 102D yang berasal dari tindak pidana, dirampas untuk negara. Sikap dan perilaku pegawai Direktorat Jenderal Bea dan Cukai terikat pada kode etik yang menjadi pedoman pelaksanaan tugas sebagaimana diatur dalam Undang-Undang ini. Dalam hal terdapat indikasi tindak pidana kepabeanan yang menyangkut pegawai Direktorat Jenderal Bea dan Cukai, Menteri dapat menugasi unit pemeriksa internal di lingkungan Departemen Keuangan untuk melakukan pemeriksaan pegawai guna menemukan bukti permulaan. Orang perseorangan, kelompok orang, dan/atau unit kerja yang berjasa dalam menangani pelanggaran kepabeanan berhak memperoleh premi. Barang yang dimasukkan atau dikeluarkan ke dan dari serta berada di kawasan yang telah ditunjuk sebagai dan/atau perdagangan pelabuhan bebas dapat diawasi oleh Direktorat Jenderal Bea dan Cukai. daerah bebas Setiap pegawai Direktorat Jenderal Bea dan Cukai dilarang memberitahukan segala sesuatu yang diketahuinya atau diberitahukan kepadanya oleh orang dalam rangka jabatan atau pekerjaannya untuk menjalankan ketentuan Undang-Undang ini kepada pihak lain yang tidak berhak. dan ayat Pasal II Ketentuan Peralihan",
+       "content": "Barang impor sebagaimana dimaksud dalam Pasal 102, Pasal 103 huruf d, atau Pasal 104 huruf a, barang ekspor sebagaimana dimaksud dalam Pasal 102A, atau barang tertentu sebagaimana dimaksud dalam Pasal 102D yang berasal dari tindak pidana, dirampas untuk negara. Sikap dan perilaku pegawai Direktorat Jenderal Bea dan Cukai terikat pada kode etik yang menjadi pedoman pelaksanaan tugas sebagaimana diatur dalam Undang-Undang ini. Dalam hal terdapat indikasi tindak pidana kepabeanan yang menyangkut pegawai Direktorat Jenderal Bea dan Cukai, Menteri dapat menugasi unit pemeriksa internal di lingkungan Departemen Keuangan untuk melakukan pemeriksaan pegawai guna menemukan bukti permulaan. Orang perseorangan, kelompok orang, dan/atau unit kerja yang berjasa dalam menangani pelanggaran kepabeanan berhak memperoleh premi. Barang yang dimasukkan atau dikeluarkan ke dan dari serta berada di kawasan yang telah ditunjuk sebagai dan/atau perdagangan pelabuhan bebas dapat diawasi oleh Direktorat Jenderal Bea dan Cukai. daerah bebas Setiap pegawai Direktorat Jenderal Bea dan Cukai dilarang memberitahukan segala sesuatu yang diketahuinya atau diberitahukan kepadanya oleh orang dalam rangka jabatan atau pekerjaannya untuk menjalankan ketentuan Undang-Undang ini kepada pihak lain yang tidak berhak. dan ayat",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3435,9 +3446,19 @@
        "content": "Di antara Pasal 115 dan BAB XVII disisipkan 3 (tiga) pasal, yaitu Pasal 115A, Pasal 115B, dan Pasal 115C yang berbunyi sebagai berikut: Pasal 115A . . . Pasal 115A",
        "versionTag": "ORIGINAL",
        "children": []
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-17-tahun-2006/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Ketentuan Peralihan",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "uu-no-17-tahun-2006/pasal-109/angka-1",
+       "canonicalPath": "uu-no-17-tahun-2006/pasal-11/angka-1",
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
@@ -3445,7 +3466,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-17-tahun-2006/pasal-109/angka-1/huruf-a",
+         "canonicalPath": "uu-no-17-tahun-2006/pasal-11/angka-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -3454,7 +3475,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-17-tahun-2006/pasal-109/angka-1/huruf-b",
+         "canonicalPath": "uu-no-17-tahun-2006/pasal-11/angka-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -3465,7 +3486,7 @@
        ]
       },
       {
-       "canonicalPath": "uu-no-17-tahun-2006/pasal-109/angka-2",
+       "canonicalPath": "uu-no-17-tahun-2006/pasal-11/angka-2",
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
@@ -3474,7 +3495,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-17-tahun-2006/pasal-109/angka-3",
+       "canonicalPath": "uu-no-17-tahun-2006/pasal-11/angka-3",
        "type": "ANGKA",
        "orderIndex": 3,
        "label": "Angka 3",
@@ -3488,10 +3509,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..109): [4, 7, 8, 9, 10, 11, 12, 18, 19, 20]…"
+   "CAKUPAN RENDAH: hanya 54% judul pasal di PDF yang terbaca (91 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..109): [4, 7, 8, 9, 10, 12, 18, 19, 20, 21]…"
   ],
   "publishMode": "QUARANTINE"
  }

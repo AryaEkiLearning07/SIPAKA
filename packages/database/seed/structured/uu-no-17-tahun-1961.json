@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-17-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pada huruf c dari pasal 1 ayat 1 Undang-undang Nomor 21 tahun 1952 (Lembaran Negara tahun 1952 Nomor 78 jo. Lembaran Negara tahun 1957 Nomor 100), ditambah kata \"Ketua\" di muka kata-kata \"Dewan Perwakilan Rakyat\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1961/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Huruf g dari pasal 1 ayat 1 Undang-undang Nomor 21 tahun 1961 (Lembaran Negara tahun 1952 Nomor 78 jo. Lembaran Negara tahun 1957 Nomor 100) dicabut dan diganti dengan huruf g baru yang berbunyi sebagai berikut: g. \"Ketua/Pejabat Ketua Majelis Permusyawaratan Rakyat Sementara: yang mengenai pegawai yang dipekerjakan pada Majelis itu, kecuali yang tersebut dalam huruf a di atas\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1961/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya-surut sampai tanggal 1 Pebruari 1961. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 12 Juli 1961 Presiden Republik Indonesia, SOEKARNO. Diundangkan di Jakarta pada tanggal 12 Juli 1961. Sekretaris Negara, MOHD. ICHSAN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1961 NOMOR 259",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

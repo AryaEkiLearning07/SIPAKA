@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-19-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Bea pemburuan termaksud dalam Pasal 5 ayat 2 \"Jachtordonnantie Java en Madura 1940\" (Staatsblad 1939 Nr 733), untuk: Akte Pemburuan A dinaikkan menjadi Rp. 50,- Akte Pemburuan B dinaikkan menjadi Rp. 100,- Akte Pemburuan C dinaikkan menjadi Rp. 200,- Akte Pemburuan D dinaikkan menjadi Rp. 300,- Akte Pemburuan E dinaikkan menjadi Rp. 500,-",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1953/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku. pada hari diundangkan. Agar … Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 25 Juni 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI PERTANIAN, ttd MOHAMMAD SARJAN Diundangkan pada tanggal 25 Juni 1953 MENTERI KEHAKIMAN, ttd LOEKMAN WIRIADINATA LEMBARAN NEGARA NOMOR 53 TAHUN 1953",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

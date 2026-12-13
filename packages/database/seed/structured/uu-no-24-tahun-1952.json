@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-24-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat tentang pungutan tambahan pokok pajak mengenai pajak kekayaan dan pajak perseroan 1951 (Undang- undang Darurat No. 35 tahun 1950) ditetapkan sebagai Undang-undang dengan perubahan-perubahan sehingga bunyinya sebagai berikut: Dipungut tambahan pokok pajak seratus persen (100%) dari ketetapan pajak kekayaan buat tahun 1951.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dipungut tambahan pokok pajak tiga ratus persen (300%) dari ketetapan pajak perseroan mengenai masa berakhir pada suatu tanggal di antara 30 Juni 1950 dan 1 Juli 1951.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-24-tahun-1952/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 30 Desember 1952. Presiden Republik Indonesia, SOEKARNO. Menteri Keuangan, SUMITRO DJOJOHADIKUSUMO. Diundangkan pada tanggal 8 Januari 1953. Menteri Kehakiman, LOEKMAN WIRIADINATA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

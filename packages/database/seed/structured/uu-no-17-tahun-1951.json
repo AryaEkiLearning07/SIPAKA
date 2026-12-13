@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-17-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menteri Keuangan diberi kuasa, menurut adanya kebutuhan, untuk mengeluarkan uang kertas atas nama pembawa, yang memberi hak piutang terhadap Republik Indonesia kepada pembawanya sampai jumlah yang tertulis di atasnya dalam rupiah Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Uang-uang kertas termaksud dalam pasal I dikeluarkan dalam pemecahan (coupure) lima rupiah dan sepuluh rupiah sampai jumlah semua setinggi-tingginya R. dari 230;000.000.- (dua ratus tiga puluh juta rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Uang-uang kertas itu merupakan alat-alat pembayaran yang sah sampai setiap jumlah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-17-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan-peraturan lanjut tentang pengeluaran uang-uang kertas yang dimaksud dalam pasal 1 ditetapkan oleh Menteri Keuangan, yang diserahi pula pelaksanaan Undang-undang ini. PASAL II. Undang-undang ini mulai berlaku pada hari pengundangannya dan dianggap berlaku surut sampai tanggal 31 Mei 1950. supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 12 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO., MENTERI KEUANGAN, JUSUF WIBISONO. Diundangkan pada tanggal 15 Oktober 1951. MENTERI KEHAKIMAN, a.i., M.A. PELLAUPESSY. LN 1951/100",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

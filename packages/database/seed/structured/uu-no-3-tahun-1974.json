@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 3 Juni 1974 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 29 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 3 TAHUN 1974 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1973/1974 UMUM Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1973/1974 adalah Anggaran Pendapatan dan Belanja Negara Tahun terakhir dalam rangka pelaksanaan Pelita I dimana anggaran pembangunan sejauh mungkin disusun berdasarkan sistim Planning Programming - Budgeting (PPB). Disebabkan oleh keadaan ekonomi dalam negeri dan luar negeri yang mengiringi pelaksanaannya, maka Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1973/1974 ini masih menghadapi hal-hal yang mengharuskan adanya tambahan dan perubahan. Penyempurnaan tarip, intensifikasi dan ekstensifikasi pemungutan pajak, penyempurnaan administrasi dan aparatur penerimaan Negara serta perkembangan perekonomian telah mendorong bertambahnya penerimaan. Pendapatan rutin, yaitu penerimaan dalam negeri, yang terdiri dari penerimaan pajak langsung, pajak tidak langsung dan",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-3-tahun-1974",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 5,
+  "pasal": 5,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -45,7 +47,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Anggaran Pendapatan Negara Tahun Anggaran 1973/1974 diperkirakan bertambah dengan Rp. 309.281.000.000,00 yang terdiri dari : sub a dan sub b pasal ini masing-masing dimuat dalam",
+     "content": "Anggaran Pendapatan Negara Tahun Anggaran 1973/1974 diperkirakan bertambah dengan Rp. 309.281.000.000,00 yang terdiri dari : sub a dan sub b pasal ini masing-masing dimuat dalam Lampiran I dan II Undang-undang ini. Pasal 2 …",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -78,6 +80,90 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1974/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-3-tahun-1974/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Negara Tahun Anggaran 1973/1974 diperkirakan bertambah dengan Rp. 301.858.000.000,00 yang terdiri dari : sub a dan sub b pasal ini masing-masing dimuat dalam Lampiran III dan IV Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-3-tahun-1974/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Belanja Rutin bertambah dengan Rp.195.002.000.000,00,-",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-3-tahun-1974/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Belanja Pembangunan bertambah dengan Rp.106.856.000.000,00,-",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1974/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perincian pengeluaran tambahan dan perubahan dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1974/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1)Kredit anggaran proyek-proyek pada Anggaran Pembangunan Tahun 1973/1974 yang telah disahkan dalam Undang-undang Nomor 3 Tahun 1973 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1973/1974 yang pada akhir tahun anggaran 1973/1974 menunjukkan sisa dengan Peraturan Pemerintah dipindahkan kepada tahun anggaran 1974/1975 dengan menambahkannya kepada kredit anggaran 1974/ 1975.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-3-tahun-1974/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Saldo-anggaran-lebih tahun 1973/1974 ditambahkan kepada anggaran tahun 1974/1975 dan dipergunakan untuk membiayai Anggaran Pembangunan Tahun 1974/1975.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1974/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan (Indische Comptabiliteitswet) yang bertentangan dengan bentuk, susunan dan isi Undang-undang ini, dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1974/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai barlaku pada hari diundangkan dan mempunyai daya surut sampai dengan tanggal 1 April 1973. Agar … Agar supaya satiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 3 Juni 1974 PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO JENDERAL TNI. Diundangkan di Jakarta pada tanggal 3 Juni 1974 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 29",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

@@ -10,7 +10,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 14 Maret 1974 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 2 TAHUN 1974 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1974/1975 UMUM. Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1974/1975 adalah Anggaran Pendapatan dan Belanja Negara tahun pertama dalam rangka pelaksanaan PELITA II 1974/1975 - 1978/1979. Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1974/1975 mengikuti prioritas nasional sebagaimana ditetapkan didalam pola umum PELITA II Ketetapan Majelis Permusyawaratan Rakyat Nomor IV/MPR/1973 tentang Garis-garis Besar Haluan Negara. Prioritas pembangunan ekonomi dengan titik berat pembangunan sektor pertanian dan peningkatan industri yang mengolah bahan mentah menjadi bahan baku mengandung arti bahwa sektor yang menunjang sektor pertanian dan industri terus diperkembangkan, sedangkan kegiatan-kegiatan lainnya tetap akan dilakukan dalam kadar dan intensitas sesuai dengan prioritas pembangunan nasional. Melalui pembangunan sektor ekonomi seperti tersebut diatas, usaha peningkatan, dan perbaikan taraf hidup rak",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-2-tahun-1974",
@@ -28,10 +28,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 5,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 8,
+  "pasal": 24,
+  "ayat_angka": 10,
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -102,11 +104,324 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Perincian pendapatan dimaksud pada ayat (2) dan (3) pasal ini berturut-turut dimuat dalam",
+     "content": "Perincian pendapatan dimaksud pada ayat (2) dan (3) pasal ini berturut-turut dimuat dalam Lampiran I dan 11 Undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Negara Tahun Anggaran 1974/1975 terdiri atas :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Belanja Rutin dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Belanja Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran Belanja Rutin dimaksud pada ayat (1) sub a pasal ini menurut perkiraan berjumlah Rp. 961.600.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggaran Belanja Pembangunan dimaksud pada ayat (1) sub b pasal ini menurut perkiraan berjumlah Rp. 615.700.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jumlah seluruh Anggaran Belanja Negara Tahun Anggaran 1974/1975 menurut perkiraan berjumlah Rp. 1.577.300.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Perincian pengeluaran dimaksud pada ayat (2) dan (3) pasal ini berturut-turut dimuat dalam Lampiran III dan IV Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Perincian dalam Lampiran III dimaksud dalam ayat (5) pasal ini memuat bidang dan sektor, sedang perincian lebih lanjut sampai pada kegiatan ditentukan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-2/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Perincian dalam Lampiran IV dimaksud dalam ayat (5) pasal ini memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada proyek-proyek ditentukan dengan Keputusan Presiden. Pasal 3 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Pendapatan Rutin,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Pendapatan Pembangunan,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Anggaran Belanja Rutin.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Anggaran Belanja Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Kebijaksanaan perkreditan,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkembangan lalu-lintas pembayaran luar negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam laporan dimaksud pada ayat (1) dan (2) pasal ini disusun prognosa untuk enam bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Laporan dimaksud dalam ayat (1) dan (2) pasal ini dibahas bersama antara Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Penyesuaian anggaran dengan perkembangan/perubahan keadaan, dibahas bersama antara Pemerintah dengan Dewan Perwakilan Rakyat. Pasal 4 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kredit anggaran proyek-proyek pada Anggaran Pembangunan tahun 1974/1975 yang pada akhir tahun anggaran menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan kepada tahun anggaran 1975/1976 dengan menambahkannya kepada kredit anggaran 1975/1976.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Saldo anggaran lebih tahun 1974/1975 ditambahkan kepada anggaran tahun 1975/1976 dan dipergunakan untuk membiayai Anggaran Pembangunan Tahun 1975/1976.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Peraturan Pemerintah yang dimaksud dalam ayat (1) pasal ini menyatakan pula bahwa sisa. kredit anggaran yang ditambahkan itu, dikurangkan dari kredit anggaran tahun 1974/1975.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Sisa kredit anggaran dimaksud pada ayat (1) pasal ini sebelum ditambahkan kepada Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1975/1976 terlebih dahulu diperiksa dan dinyatakan kebenarannya oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Peraturan Pemerintah yang dimaksud dalam ayat (1) pasal ini disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan selambat-lambatnya pada akhir triwulan I Tahun Anggaran 1975/1976. Pasal 5 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Selambat-lambatnya pada akhir Tahun Anggaran 1974/1975 oleh Pemerintah diajukan Rancangan Undang-undang tentang Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1974/1975 berdasarkan tambahan dan perubahan sebagai hasil penyesuaian dimaksud dalam Pasal 3 ayat (5) Undang-undang ini untuk mendapatkan persetujuan dari Dewan Perwakilan Rakyat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran 1974/1975 berakhir, dibuat Perhitungan Anggaran mengenai pelaksanaan Anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-1974/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perhitungan Anggaran dalam ayat (1) pasal ini setelah diperiksa oleh Badan Pemeriksa Keuangan diberitahukan oleh Pemerintah kepada Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan (Indische Comptabiliteitswet) yang bertentangan dengan bentuk, susunan dan isi Undang-undang ini, dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1974/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 April 1974. Agar … Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 14 Maret 1974 PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO JENDERAL TNI. Diundangkan di Jakarta pada tanggal 14 Maret 1974 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH.",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

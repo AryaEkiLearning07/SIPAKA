@@ -25,17 +25,57 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 2,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-22-tahun-1959/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 43 tahun 1950 tentang perubahan pasal 45 \"Zegelverordening 1921\" (Lembaran-Negara tahun 1950 No. 85) ditetapkan sebagai Undang-undang dengan perubahan-perubahan, sehingga berbunyi sebagai berikut : Pasal tunggal. Pasal 45, ayat 1 dan 2 \"Zegelverordening 1921\" (Staatsblad 1921 No. 498) diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-1959/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Visum-visum, paspor-paspor biasa, paspor orang asing, surat izin kembali, pas-pas Mekah dan lain-lain surat perjalanan yang akan diberikan, surat izin mendarat, surat izin masuk, surat izin penduduk dan surat-surat keterangan kependudukan dan juga pengembalian surat izin penduduk yang telah dicabut, pemberian duplikat surat izin masuk, duplikat surat izin penduduk dan duplikat surat-surat keterangan kependudukan dan juga perpanjangan waktu dokumen-dokumen Imigrasi yang diperlukan untuk itu, dikenakan bea meterai tetap sebanyak dengan jumlah yang di- haruskan untuk masing-masing surat-surat itu, sesuai dengan peraturan-peraturan yang berkenaan dengan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-1959/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembayaran-pembayaran bea meterai dikembalikan dalam hal-hal yang ditetapkan dalam peraturan-peraturan yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-1959/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar ... Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 1 Juli 1959 Pejabat Presiden Republik Indonesia, ttd SARTONO. Diundangkan, pada tanggal 4 Juli 1959. Menteri Kehakiman, ttd G.A. MAENGKOM. Menteri Keuangan, ttd SOETIKNO SLAMET. Menteri Luar Negeri, ttd SUBANDRIO. LEMBARAN NEGARA TAHUN 1959 NOMOR 66 MEMORI PENJELASAN MENGENAI USUL UNDANG-UNDANG tentang PENETAPAN UNDANG-UNDANG DARURAT No. 43 TAHUN 1950 TENTANG PERUBAHAN PASAL 45 \"ZEGELVERORDENING 1921\" (LEMBARAN-NEGARA TAHUN 1950 No. 85), SEBAGAI UNDANG-UNDANG. Ternyata mengenai cara susunan tarip-tarip dalam Undang-undang Imigrasi perlu diadakan perubahan, tidak hanya mengenai pemungutan-pemungutan yang sudah ada yang kebanyakan dirasa perlu menaikkannya tetapi juga mengingat beberapa tarip yang baru diadakan dan yang seluruhnya masih baru. Berhubung dengan itu, maka cara susunan akan lebih baik, apabila tarip-tarip yang masih belum disebutkan dalam \"Penetapan Izin Masuk\" (Staatsblad 1916 - 1947) dan \"Ordonansi Izin Masuk\" (Staatsblad 1949 No. 33 1), diikhtiarkan dalam Undang-undang yang tersendiri. Untuk ini maka ayat-ayat 1 dan 2, pasal 45 \"Zegelverordening 192l\" harus diubah sesuai dengan yang diuraikan dalam pasal 1 Undang-undang Darurat ini. Termasuk Lembaran-Negara No. 66 tahun 1959. Diketahui: Menteri Kehakiman, ttd G.A. MAENGKOM. TAMBAHAN LEMBARAN NEGARA NOMOR 1810",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

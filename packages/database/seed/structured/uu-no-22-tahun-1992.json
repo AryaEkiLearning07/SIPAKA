@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-22-tahun-1992/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1992 tentang Penangguhan Mulai Berlakunya Undang-undang Nomor 14 Tahun 1992 tentang Lalu Lintas dan Angkutan Jalan ditetapkan menjadi Undang-undang, dengan ketentuan yang berbunyi sebagai berikut : \"Menangguhkan mulai berlakunya Undang-undang Nomor 14 Tahun 1992 tentang Lalu Lintas dan Angkutan Jalan (Lembaran Negara Tahun 1992 Nomor 49, Tambahan Lembaran Negara Nomor 3480) selama satu tahun dari tanggal 17 September 1992 sampai tanggal 17 September 1993.\"",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-1992/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 September 1992 ttd SOEHARTO Diundangkan di Jakarta pada tanggal 17 September 1992 MENTERI/SEKRETARIS NEGARA ttd MOERDIONO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

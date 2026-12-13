@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 23,
+  "bab": 24,
   "pasal": 94,
   "ayat_angka": 48,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 41,
+  "cakupan": 0.585
  },
  "nodes": [
   {
@@ -36,7 +38,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 77, Tambahan 3344) Lembaran Negara Republik sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2004 tentang Perubahan Atas Undang-Undang Nomor 5 Tahun 1986 tentang Peradilan Tata Usaha Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 35, Tambahan Lembaran Negara Republik Indonesia Nomor 4380) diubah sebagai berikut: Indonesia Nomor Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -44,7 +46,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Pengadilan adalah pengadilan tata usaha negara dan pengadilan tinggi tata usaha negara di lingkungan peradilan tata usaha negara.",
+     "content": "Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut: Pengadilan adalah pengadilan tata usaha negara dan pengadilan tinggi tata usaha negara di lingkungan peradilan tata usaha negara.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1370,7 +1372,7 @@
      "type": "ANGKA",
      "orderIndex": 29,
      "label": "Angka 29",
-     "content": "Di antara Pasal 107 dan Pasal 108 disisipkan 1 (satu) pasal yakni Pasal 107A yang berbunyi sebagai berikut: Pasal 107 A",
+     "content": "Di antara Pasal 107 dan Pasal 108 disisipkan 1 (satu) pasal yakni Pasal 107A yang berbunyi sebagai berikut: Pasal 107A",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1507,7 +1509,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Tata cara pelaksanaan ketentuan ayat (1) dan ayat (2) diatur dalam peraturan perundang-undangan Biaya perkara sebagaimana pada ayat (1) meliputi biaya kepaniteraan dan biaya proses penyelesaian perkara. Pihak yang tidak mampu sebagaimana dimaksud pada ayat (2) harus melampirkan surat keterangan tidak yang mampu dari kelurahan bersangkutan. tempat domisili Pasal 144D Bantuan hukum dan pos bantuan hukum sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan peraturan perundang-undangan. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 29 Oktober 2009 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 29 Oktober 2009 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2009 NOMOR 160 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan sesuai dengan aslinya",
+     "content": "Tata cara pelaksanaan ketentuan ayat (1) dan ayat (2) diatur dalam peraturan perundang-undangan Biaya perkara sebagaimana pada ayat (1) meliputi biaya kepaniteraan dan biaya proses penyelesaian perkara. Pihak yang tidak mampu sebagaimana dimaksud pada ayat (2) harus melampirkan surat keterangan tidak yang mampu dari kelurahan bersangkutan. tempat domisili Pasal 144D Bantuan hukum dan pos bantuan hukum sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan sesuai dengan peraturan perundang-undangan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1548,13 +1550,23 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-51-tahun-2009/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 29 Oktober 2009 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 29 Oktober 2009 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2009 NOMOR 160 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan sesuai dengan aslinya",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..135): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 58% judul pasal di PDF yang terbaca (41 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..135): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-36-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Guna acara pidana dari Pengadilan Tentara dapat dipakai peraturan \"Summier\" yang termuat dalam titel XI Herziene Inlandsch Reglement untuk segala perkara di seluruh Indonesia. Apabila pasal 1 dijalankan, Pengadilan Tentara bersidang dengan seorang Hakim yaitu Ketuanya, seorang Jaksa Tentara (Agung), seorang Panitera dan sebagai penasehat seorang opsir tentara yang ditunjuk oleh Hakim itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-36-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jika perlu, Hakim dapat menentukan tempat sidang di luar tempat kedudukannya atau di luar daerah hukumnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-36-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-36-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 28 Nopember 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Perdana Menteri, AMIR SJARIFOEDDIN. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 28 Nopember 1947. Sekretaris Negara,",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

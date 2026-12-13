@@ -37,9 +37,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 34,
-  "ayat_angka": 47,
-  "huruf": 13
+  "pasal": 36,
+  "ayat_angka": 49,
+  "huruf": 13,
+  "pasal_di_pdf": 36,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -326,7 +328,7 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "PRES IDEN REPUBLIK INDONESIA -7 Pasal 1O",
+     "content": "PRES IDEN REPUBLIK INDONESIA -7",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -334,7 +336,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Lembaga negara, kementerian, lembaga pemerintah nonkementerian, dan perguruan tinggi yang memublikasikan Karya Rekam wqiib menyerahkan i (satu) salinan rekaman dari setiap judul Karya Rekam kepada Perpustakaan Nasional. (21 Penyerahan Karya Rekam sebagaimana dimaksud pada ayat (U dilakukan paling lama 3 (tiga) bulan setelah dipublikasikan. Pemerintah Daerah dan dewan perwakilan rakyat daerah yang menerbitkan Karya Cetak wajib menyerahkan 2 (dua) eksemplar dari setiap judul Karya Cetak kepada Perpustakaan Nasional dan perpustakaan provinsi sesuai dengan domisili. {21 Penyerahan Karya cetak sebagaimana dimaksud pada ayat (1) dilakukan paling lama 3 (tiga) bulan seielah diterbitkan.",
+       "content": "Lembaga negara, kementerian, lembaga pemerintah nonkementerian, dan perguruan tinggi yang memublikasikan Karya Rekam wqiib menyerahkan i (satu) salinan rekaman dari setiap judul Karya Rekam kepada Perpustakaan Nasional. (21 Penyerahan Karya Rekam sebagaimana dimaksud pada ayat (U dilakukan paling lama 3 (tiga) bulan setelah dipublikasikan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -343,7 +345,26 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Perpustakaan Nasional mengoordinasikan pengumpulan Karya Cetak dan Karya Rekam yang dihasilkan lembaga negara dan lembaga daerah. Pasal 1 1",
+       "content": "Perpustakaan Nasional mengoordinasikan pengumpulan Karya Cetak dan Karya Rekam yang dihasilkan lembaga negara dan lembaga daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2018/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-13-tahun-2018/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah Daerah dan dewan perwakilan rakyat daerah yang menerbitkan Karya Cetak wajib menyerahkan 2 (dua) eksemplar dari setiap judul Karya Cetak kepada Perpustakaan Nasional dan perpustakaan provinsi sesuai dengan domisili. {21 Penyerahan Karya cetak sebagaimana dimaksud pada ayat (1) dilakukan paling lama 3 (tiga) bulan seielah diterbitkan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -522,11 +543,39 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Perpustakaan Nasional dan perpustakaan provinsi melakukan penerimaan Karya cetak dan Karya Rekam melalui penyerahan langsung atau pengiriman. Perpustakaan Nasional dapat melakukan pengadaan untuk menghimpun Karya Cetak dan Karya Rekam terhadap:",
+       "content": "Perpustakaan Nasional dan perpustakaan provinsi melakukan penerimaan Karya cetak dan Karya Rekam melalui penyerahan langsung atau pengiriman.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-13-tahun-2018/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penerimaan sebagaimana dimaksud pada ayat (1) sesuai dengan kebutuhan dan perkembangan teknotogi. ' Bagian Ketiga Pengadaan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2018/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-13-tahun-2018/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Perpustakaan Nasional dapat melakukan pengadaan untuk menghimpun Karya Cetak dan Karya Rekam terhadap:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-13-tahun-2018/pasal-19/ayat-1/huruf-a",
+         "canonicalPath": "uu-no-13-tahun-2018/pasal-20/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -535,7 +584,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-13-tahun-2018/pasal-19/ayat-1/huruf-b",
+         "canonicalPath": "uu-no-13-tahun-2018/pasal-20/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -544,15 +593,6 @@
          "children": []
         }
        ]
-      },
-      {
-       "canonicalPath": "uu-no-13-tahun-2018/pasal-19/ayat-2",
-       "type": "AYAT",
-       "orderIndex": 2,
-       "label": "Ayat (2)",
-       "content": "Penerimaan sebagaimana dimaksud pada ayat (1) sesuai dengan kebutuhan dan perkembangan teknotogi. ' Bagian Ketiga Pengadaan Pasal 2O",
-       "versionTag": "ORIGINAL",
-       "children": []
       }
      ]
     },
@@ -1005,11 +1045,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..36): [11, 20]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

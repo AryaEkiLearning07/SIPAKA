@@ -25,18 +25,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-36-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-36-tahun-1964/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Atas pemberian surat-surat izin devisa yang pembiayaannya tidak langsung pada anggaran Negara dipungut dibebankan secara sumbangan wajib. (2) Jumlah sumbangan wajib tersebut dalam ayat (1) pasal ini untuk impor barang-barang ditetapkan 5% (lima perseratus) dari nilai lawan dalam rupiah daripada jumlah valuta asing seperti yang tercantum dalam surat izin devisa, menurut Nilai Transaksi Rupiah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-1964/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pungutan tersebut dalam ayat (1) pasal ini dilakukan pula dalam hal pemberian surat-surat izin devisa untuk jasa-jasa dan lainnya oleh Badan yang diserahi tugas untuk memberi izin devisa yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-1964/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Ketentuan dalam ayat (2) berlaku juga terhadap impor barang dengan devisa lainnya yang tidak dibebaskan dari bea masuk menurut Undang-undang lain. Pungutan ini dilakukan oleh Direktorat Bea dan Cukai dan dihitung dari Nilai Transaksi Rupiah dari devisa yang dipergunakan untuk impor itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-1964/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dengan Peraturan Pemerintah akan ditetapkan barang- barang yang dapat dibebaskan dari pungutan menurut ketentuan pada ayat (2) dan (4).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-36-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Menteri Urusan Bank Sentral bersama Menteri Perdagangan dan Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan ditunjuk untuk mengatur cara-cara pelaksanaannya dengan ketentuan bahwa pungutan itu harus dikreditkan pada rekening Thesauri Negara pada Bank Indonesia di Jakarta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-36-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar... supaya Agar pengundangan Undang-undang Lembaran-Negara Republik Indonesia. setiap orang dapat mengetahuinya memerintahkan ini dengan penempatannya dalam Disahkan di Jakarta pada tanggal 31 Desember 1964. PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 31 Desember 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1964 NOMOR 141",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

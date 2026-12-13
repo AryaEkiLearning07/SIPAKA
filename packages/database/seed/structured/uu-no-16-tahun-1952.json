@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-16-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Perjanjian Persahabatan antara Negara Republik Indonesia da dan Negara India tertanggal tiga (3) bulan Maret 1951, yang salinannya dilampirkan pada Undang- undang ini, dengan ini disetujui. Perjanjian Persahabatan tersebut mulai berlaku pada tanggal pertukaran surat-surat pengesahan di New Delhi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1952/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 2 Oktober 1952. Wakil Presiden Republik Indonesia, MOHAMMAD HATTA. Menteri Luar Negeri, MUKARTO NOTOWIDIGDO. Diundangkan pada tanggal 7 Oktober 1952. Menteri Kehakiman, LOEKMAN WIRIADINATA. LN 1952/68",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

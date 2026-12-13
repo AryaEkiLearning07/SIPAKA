@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 31 Desember 1966. SEKRETARIS NEGARA, MOHD. ICHSAN S.H. PENJELASAN ATAS UNDANG-UNDANG NOMOR 12 TAHUN 1966 TENTANG PENETAPAN ANGGARAN INDUK BESERTA TAMBAHAN DAN PERUBAHAN ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN 1965. 1. UMUM. Setelah teryata bahwa Rencana Induk Anggaran Pendapatan dan Belanja Negara Tahun 1965, sebagaimana telah diajukan oleh Pemerintah dan sudah disetujui oleh Dewan Perwakilan Rakyat Gotong Royong pada tanggal 13 Juli 1965, belum pernah diundangkan oleh Presiden Republik Indonesia, maka Pemerintah mendapatkan mufakat dengan Dewan Perwakilan Rakyat Gotong Royong untuk mengajukan lagi Induk Anggaran Pendapatan dan Belanja Negara tahun 1965, sekaligus disertai dengan perubahan dan Tambahan-tambahannya, dan tetap mengundangkannya sebagaimana mestinya. Pengundangan tersebut tidak berarti bahwa Dewan Perwakilan Rakyat Gotong Royong dengan sendirinya telah membenarkan pelaksanaan yang merupakan penyelewengan-penyelewengan [Catatan Penyunting: Didalam dokumen ini terdapat format gambar. Untuk dapat menampilkan format gambar tersebut, tekanlah TAB dan kemudian tekan ENTER] Catatan : a. Mengenai Anggaran Devisa dalam Undang-undang ters",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-12-tahun-1966",
@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-12-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Anggaran Induk Pendapatan dan Belanja Negara Tahun 1965 adalah Rencana Anggaran Pendapatan dan Belanja Negara tahun 1965 sebagaimana telah disetujui oleh Dewan Perwakilan Rakyat Gotong-Royong pada tanggal 13 Juli 1965.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(1) Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Routine terdiri dari: a.perkiraan penerimaan routine ditambah dengan Rp 289.516.183.000 dan b.perkiraan pengeluaran routine ditambah dengan Rp 923.309.700.000. c.perincian penerimaan dan pengeluaran dimaksud pada sub a dan b dimuat berturut-turut dalam Lampiran I dan II Undang-undang ini; (2) Tambahan dan Perubahan atas Belanja Pembangunan terdiri dari: a.perkiraan pengeluaran pembangunan ditambah dengan Rp 221.015.210.000. b.perincian pengeluaran dimaksud pada sub a dimuat dalam Lampiran III Undang- undang ini; (3) Tambahan dan perubahan Anggaran Kredit terdiri dari: a.perkiraan pemberian kredit oleh Perbankan ditambah dengan Rp 140.117.000.000 dan b.kesanggupan pemberian kredit oleh Perbankan ditambah dengan Rp 233.885.000.000; c.perincian pemberian kredit dan kesanggupan pemberian kredit oleh Perbankan dimaksud pada sub a dan b dimuat dalam Lampiran IV Undang-undang ini; (4) Tambahan dan Perubahan atas Anggaran Devisa terdiri dari: a.perkiraan penerimaan devisa ditambah dengan Rp 85.370.000.000 dan b.perkiraan pengeluaran devisa ditambah dengan Rp 104.728.750.000; c.perincian penerimaan dan pengeluaran devisa dimaksud pada sub a dan b dimuat dalam Lampiran V Undang-undang ini. (5) Tambahan dan Perubahan atas Anggaran Khusus terdiri dari: a.perkiraan pengeluaran khusus ditambah dengan Rp 487.175.900.000; b.perincian pengeluaran dimaksud pada sub a dimuat dalam Lampiran VI Undang- undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan Negara (I.C.W.) yang bertentangan dengan bentuk dan susunan Undang-undang ini tidak berlaku lagi. Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai dengan tanggal 1 Januari 1965.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang- undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 31 Desember 1966 PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diundangkan di Jakarta pada tanggal 31 Desember 1966. SEKRETARIS NEGARA, MOHD. ICHSAN S.H.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

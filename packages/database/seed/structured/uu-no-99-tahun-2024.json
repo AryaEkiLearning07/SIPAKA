@@ -28,9 +28,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 8,
-  "ayat_angka": 3,
-  "huruf": 4
+  "pasal": 9,
+  "ayat_angka": 6,
+  "huruf": 4,
+  "pasal_di_pdf": 10,
+  "cakupan": 0.9
  },
  "nodes": [
   {
@@ -42,6 +44,43 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-99-tahun-2024/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-99-tahun-2024/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Provinsi Jawa Barat adalah bagian dari wilayah Negara Kesatuan Republik Indonesia berdasarkan Undang-Undang Nomor 10 Tahun 2023 tentang Provinsi Jawa Barat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-99-tahun-2024/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Kabupaten Sukabumi adalah daerah kabupaten yang berada di wilayah Provinsi Jawa Barat yang dibentuk berdasarkan Undang-Undang Nomor L4 Tahun 1950 tentang pembentukan daerah-daerah kabupaten dalam lingkungan Propinsi Djawa Barat sebagaimana telah diubah dengan Undang-Undang Nomor 4 Tahun 1968 tentang Pembentukan Kabupaten Purwakarta dan Kabupaten Subang dengan Mengubah Undang-Undang Nomor 14 Tahun 1950 tentang Pembentukan Daerah-Daerah Kabupaten dalam Lingkungan Propinsi Jawa Barat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-99-tahun-2024/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Kecamatan adalah kecamatan yang ada di wilayah Kabupaten Sukabumi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "uu-no-99-tahun-2024/pasal-2",
      "type": "PASAL",
@@ -206,10 +245,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..10): [1, 9]"
+   "CAKUPAN RENDAH: hanya 90% judul pasal di PDF yang terbaca (10 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..10): [9]"
   ],
   "publishMode": "QUARANTINE"
  }

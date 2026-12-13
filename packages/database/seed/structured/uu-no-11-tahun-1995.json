@@ -33,9 +33,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 7,
-  "ayat_angka": 30,
-  "huruf": 22
+  "pasal": 68,
+  "ayat_angka": 181,
+  "huruf": 67,
+  "pasal_di_pdf": 72,
+  "cakupan": 0.944
  },
  "nodes": [
   {
@@ -46,7 +48,386 @@
    "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam undang-undang ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Cukai adalah pungutan negara yang dikenakan terhadap barang barang tertentu yang mempunyai sifat atau karakteristik yang ditetapkan dalam Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pabrik adalah tempat tertentu termasuk bangunan, halaman, dan lapangan yang merupakan bagian daripadanya, yang dipergunakan untuk menghasilkan Barang Kena Cukai dan/atau untuk mengemas Barang Kena Cukai dalam kemasan untuk penjualan eceran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Pengusaha Pabrik adalah orang yang mengusahakan Pabrik.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Tempat ... REPUBLIK INDONESIA Tempat Penyimpanan adalah tempat, bangunan, dan/atau lapangan yang bukan merupakan bagian dari Pabrik, yang dipergunakan untuk menyimpan Barang Kena Cukai berupa etil alkohol yang masih terutang cukai dengan tujuan untuk disalurkan, dijual atau diekspor.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Pengusaha Tempat Penyimpanan adalah orang yang mengusahakan Tempat Penyimpanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Tempat Penjualan Eceran adalah tempat untuk menjual secara eceran Barang Kena Cukai kepada konsumen akhir.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Dokumen cukai adalah dokumen yang digunakan dalam rangka pelaksanaan Undang-undang ini, dalam bentuk formulir atau melalui media elektronik.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Orang adalah badan hukum atau orang pribadi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Kantor adalah Kantor Direktorat Ienderal Bea dan Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Direktorat Ienderal Bea dan Cukai adalah unsur pelaksana tugas pokok dan fungsi Departemen Keuangan di bidang kepabeanan dan cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "Menteri adalah Menteri Keuangan Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-12",
+       "type": "ANGKA",
+       "orderIndex": 12,
+       "label": "Angka 12",
+       "content": "Direktur Ienderal adalah Direktur Ienderal Bea dan Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-13",
+       "type": "ANGKA",
+       "orderIndex": 13,
+       "label": "Angka 13",
+       "content": "Pejabat Bea dan Cukai adalah pegawai Direktorat Ienderal Bea dan Cukai yang ditunjuk dalam jabatan tertentu untuk melaksanakan tugas tertentu berdasarkan Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-14",
+       "type": "ANGKA",
+       "orderIndex": 14,
+       "label": "Angka 14",
+       "content": "Tempat ... REPUBLIK INDONESIA Tempat Penimbunan Sementara adalah bangunan dan/atau lapangan atau tempat lain yang disamakan dengan itu di Kawasan Pabean untuk menimbun barang sementara menunggu pemuatan atau pengeluarannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-15",
+       "type": "ANGKA",
+       "orderIndex": 15,
+       "label": "Angka 15",
+       "content": "Tempat Penimbunan Berikat adalah bangunan, tempat atau kawasan yang memenuhi persyaratan tertentu yang digunakan untuk menimbun, mengolah, memamerkan, dan/atau menyediakan barang untuk dijual dengan mendapatkan penangguhan bea masuk.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-1/angka-16",
+       "type": "ANGKA",
+       "orderIndex": 16,
+       "label": "Angka 16",
+       "content": "Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan, dan ruang udara di atasnya serta tempat tempat tertentu di zona ekonomi eksklusif dan landas kontirien yang di dalamnya berlaku Undang-undang tentang Kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang-barang tertentu yang mempunyai sifat atau karakteristik yang ditetapkan dikenai cukai berdasarkan Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang-barang sebagaimana dimaksud pada ayat (1) dinyatakan sebagai Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengenaan cukai mulai berlaku untuk Barang Kena Cukai yang dibuat di Indonesia pada saat selesai dibuat dan untuk Barang Kena Cukai yang diimpor pada saat pemasukannya ke dalam Daerah ... REPUBLIK INDONESIA Daerah Pabean sesuai dengan ketentuan U ndang-undang tentang Kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tanggung jawab cukai untuk Barang Kena Cukai yang dibuat di Indonesia berada pada Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan, dan untuk Barang Kena Cukai yang diimpor berada pada Importir atau pihak-pihak lain sebagaimana dimaksud dalam Undang-undang tentang Kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-3/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemenuhan ketentuan dalam undang-undang ini dilakukan dengan menggunakan dokumen cukai dan/atau dokumen pelengkap cukai. BAB II BARANG KENA CUKAI, TARIF CUKAI, DAN HARGA DASAR Bagian Pertama Barang Kena Cukai",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Cukai dikenakan terhadap Barang Kena Cukai yang terdiri dari:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-4/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "etil alkohol atau etanol, dengan tidak mengindahkan bahan yang digunakan dan proses pembuatannya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-4/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "minuman yang mengandung etil alkohol dalam kadar berapa pun, dengan tidak mengindahkan bahan yang digunakan dan proses pembuatannya, termasuk konsentrat yang mengandung etil alkohol;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-4/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "hasil ... REPUBLIK INDONESIA hasil tembakau, yang meliputi sigaret, cerutu, rokok daun, tembakau iris, dan hasil pengolahan tembakau lainnya, dengan tidak mengindahkan digunakan atau tidak bahan pengganti atau bahan pembantu dalam pembuatannya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penambahan atau pengurangan jenis Barang Kena Cukai diatur lebih lanjut dengan Peraturan Pemerintah. Bagian Kedua Tarif Cukai",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai yang dibuat di Indonesia dikenai cukai berdasarkan tarif setinggi-tingginya:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "dua ratus lima puluh persen dari Harga Dasar apabila Harga Dasar yang digunakan adalah Harga Jual Pabrik; atau b. lima puluh lima persen dari Harga Dasar apabila Harga Dasar yang digunakan adalah Harga Jual Eceran.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang Kena Cukai yang diimpor dikenai cukai berdasarkan tarif setinggi-tingginya:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "dua ratus lima puluh persen dari Harga Dasar apabila Harga Dasar yang digunakan adalah Nilai Pabean ditambah Bea Masuk; atau b. lima puluh lima persen dari Harga Dasar apabila Harga Dasar yang digunakan adalah Harga Jual Eceran. \" ,",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Tarif ... REPUBLIK INDONESIA Tarif cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat diubah dari persentase harga dasar menjadi jumlah dalam rupiah untuk setiap satuan Barang Kena Cukai atau sebaliknya atau penggabungan dari keduanya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-5/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan tentang besarnya tarif cukai untuk setiap jenis Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dan ayat (2), serta perubahan tarif cukai sebagaimana dimaksud pada ayat (3) diatur lebih lanjut oleh Menteri. Bagian Ketiga Harga Dasar",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-6/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Harga Dasar yang digunakan untuk perhitungan cukai atas Barang Kena Cukai yang dibuat di Indonesia adalah Harga JualPabrik atau Harga Jual Eceran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Harga Dasar yang digunakan untuk perhitungan cukai atas Barang Kena Cukai yang diimpor adalah Nilai Pabean ditambah Bea Masuk atau Harga Jual Eceran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-6/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang penetapan Harga Dasar diatur lebih lanjut oleh Menteri. BAB III ... (J",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-11-tahun-1995/bab-iii",
@@ -70,126 +451,25 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Cukai atas Barang Kena Cukai yang dibuat di Indonesia, dilunasi pada saat pengeluaran Barang Kena Cukai dari Pabrik atau Tempat Penyimpanan. Cukai tidak dipungut atas Barang Kena Cukai sebagaimana di maksud dalam Pasal4 ayat (I) terhadap: a. tembakau iris yang dibuat dari tembakau hasil tanaman di Indonesia yang tidak dikemas untuk penjualan eceran atau dike mas untuk penjualan eceran dengan bahan pengemas tradisional yang lazim dipergunakan, apabila dalam pembuatannya tidak dicampur atau ditambah dengan tembakau yang berasal dari luar ... '10 luar negeri atau bahan lain yang lazim dipergunakan dalam pembuatan hasil tembakau dan/atau pada kemasannya ataupun tembakau irisnya tidak dibubuhi merek dagang, etiket, atau yang sejenis itu; Pembebasan cukai dapat diberikan atas Barang Kena Cukai:",
+       "content": "Cukai atas Barang Kena Cukai yang dibuat di Indonesia, dilunasi pada saat pengeluaran Barang Kena Cukai dari Pabrik atau Tempat Penyimpanan.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "minuman yang mengandung etil alkohol hasil peragian atau pe nyulingan yang dibuat oleh rakyat di Indonesia secara seder hana, semata-mata untuk mata pencaharian dan tidak dikemas untuk penjualan eceran. untuk keperluan penelitian dan pengembangan ilmu penge tahuan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "yang digunakan sebagai bahan baku atau bahan penolong dalam pembuatan barang hasil akhir yang bukan merupakan Barang Kena Cukai;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "untuk keperluan perwakilan negara asmg beserta para pejabatnya yang bertugas di Indonesia berdasarkan asas timbal balik;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "untuk keperluan tenaga ahli bangsa asing yang bertugas pada badan atau organisasi internasional di Indonesia;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "yang dibawa oleh penumpang, awak sarana pengangkut, pelintas batas atau kiriman dari luar negeri dalam jumlah yang ditentu kan; .'. '",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-f",
-         "type": "HURUF",
-         "orderIndex": 6,
-         "label": "Huruf f",
-         "content": "yang ... REPUBLIK INDONESIA yang dipergunakan untuk tujuan sosial;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-1/huruf-g",
-         "type": "HURUF",
-         "orderIndex": 7,
-         "label": "Huruf g",
-         "content": "yang dimasukkan ke dalam Tempat Penimbunan Berikat.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Cukai atas Barang Kena Cukai yang diimpor dilunasi pada saat Barang Kena Cukai diimpor untuk dipakai. Cukai juga tidak dipungut atas Barang Kena Cukai apabila: Pembebasan cukai dapat juga diberikan atas Barang Kena Cukai tertentu yaitu:",
+       "content": "Cukai atas Barang Kena Cukai yang diimpor dilunasi pada saat Barang Kena Cukai diimpor untuk dipakai.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-2/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "diangkut terus atau diangkut lanjut dengan tujuan luar Daerah Pabean; etil alkohol yang dirusak sehingga tidak baik untuk diminum;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-2/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "diekspor; minuman yang mengandung etil alkohol dan hasil tembakau, yang dikonsumsi oleh penumpang dan awak sarana pengangkut yang berangkat langsung ke luar Daerah Pabean.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-2/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "dimasukkan ke dalam Pabrik atau Tempat Penyimpanan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-2/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "digunakan sebagai bahan baku atau bahan penolong dalam pembuatan barang hasil akhir yang merupakan Barang Kena Cukai; e. telah musnah atau rusak sebelum dikeluarkan dari Pabrik, Tempat Penyimpanan atau sebelum diberikan persetujuan impor untuk dipakai.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "uu-no-11-tahun-1995/pasal-7/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pelunasan cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan dengan cara: Pengusaha Pabrik, Pengusaha Tempat Penyimpanan, Importir atau setiap orang yang melanggar ketentuan tentang tidak dipungutnya cukai ... REPUBLIK INDONESIA cukai sebagaimana dimaksud pada ayat (2), dikenai sanksi admi nistrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai yang seharusnya dibayar. Pengusaha Pabrik, Pengusaha Tempat Penyimpanan, Importir atau setiap orang yang melanggar ketentuan tentang pembebasan cukai sebagaimana dimaksud pada ayat (1) atau ayat (2), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai yang seharusnya dibayar.",
+       "content": "Pelunasan cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaksanakan dengan cara:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -217,7 +497,7 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Pita cukai sebagaimana dimaksud pada ayat (3) huruf b disediakan oleh Menteri. Ketentuan tentang pelaksanaan ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri. Paragraf2 Pembebasan Cukai Pasal9 Ketentuan tentang pembebasan cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri.",
+       "content": "Pita cukai sebagaimana dimaksud pada ayat (3) huruf b disediakan oleh Menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -253,7 +533,229 @@
        "type": "AYAT",
        "orderIndex": 8,
        "label": "Ayat (8)",
-       "content": "Ketentuan tentang pelunasan cukai diatur lebih lanjut oleh Menteri. Bagian Kedua Fasilitas Paragraf 1 Tidak Dipungut Cukai Pasal8",
+       "content": "Ketentuan tentang pelunasan cukai diatur lebih lanjut oleh Menteri. Bagian Kedua Fasilitas Paragraf 1 Tidak Dipungut Cukai",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Cukai tidak dipungut atas Barang Kena Cukai sebagaimana di maksud dalam Pasal4 ayat (I) terhadap: a. tembakau iris yang dibuat dari tembakau hasil tanaman di Indonesia yang tidak dikemas untuk penjualan eceran atau dike mas untuk penjualan eceran dengan bahan pengemas tradisional yang lazim dipergunakan, apabila dalam pembuatannya tidak dicampur atau ditambah dengan tembakau yang berasal dari luar ... '10 luar negeri atau bahan lain yang lazim dipergunakan dalam pembuatan hasil tembakau dan/atau pada kemasannya ataupun tembakau irisnya tidak dibubuhi merek dagang, etiket, atau yang sejenis itu;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "minuman yang mengandung etil alkohol hasil peragian atau pe nyulingan yang dibuat oleh rakyat di Indonesia secara seder hana, semata-mata untuk mata pencaharian dan tidak dikemas untuk penjualan eceran.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Cukai juga tidak dipungut atas Barang Kena Cukai apabila:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "diangkut terus atau diangkut lanjut dengan tujuan luar Daerah Pabean;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "diekspor;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "dimasukkan ke dalam Pabrik atau Tempat Penyimpanan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "digunakan sebagai bahan baku atau bahan penolong dalam pembuatan barang hasil akhir yang merupakan Barang Kena Cukai; e. telah musnah atau rusak sebelum dikeluarkan dari Pabrik, Tempat Penyimpanan atau sebelum diberikan persetujuan impor untuk dipakai.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengusaha Pabrik, Pengusaha Tempat Penyimpanan, Importir atau setiap orang yang melanggar ketentuan tentang tidak dipungutnya cukai ... REPUBLIK INDONESIA cukai sebagaimana dimaksud pada ayat (2), dikenai sanksi admi nistrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai yang seharusnya dibayar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-8/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan tentang pelaksanaan ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri. Paragraf2 Pembebasan Cukai",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pembebasan cukai dapat diberikan atas Barang Kena Cukai:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "yang digunakan sebagai bahan baku atau bahan penolong dalam pembuatan barang hasil akhir yang bukan merupakan Barang Kena Cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "untuk keperluan penelitian dan pengembangan ilmu penge tahuan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "untuk keperluan perwakilan negara asmg beserta para pejabatnya yang bertugas di Indonesia berdasarkan asas timbal balik;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "untuk keperluan tenaga ahli bangsa asing yang bertugas pada badan atau organisasi internasional di Indonesia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "yang dibawa oleh penumpang, awak sarana pengangkut, pelintas batas atau kiriman dari luar negeri dalam jumlah yang ditentu kan; .'. '",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "yang ... REPUBLIK INDONESIA yang dipergunakan untuk tujuan sosial;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-1/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "yang dimasukkan ke dalam Tempat Penimbunan Berikat.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pembebasan cukai dapat juga diberikan atas Barang Kena Cukai tertentu yaitu:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "etil alkohol yang dirusak sehingga tidak baik untuk diminum;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "minuman yang mengandung etil alkohol dan hasil tembakau, yang dikonsumsi oleh penumpang dan awak sarana pengangkut yang berangkat langsung ke luar Daerah Pabean.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengusaha Pabrik, Pengusaha Tempat Penyimpanan, Importir atau setiap orang yang melanggar ketentuan tentang pembebasan cukai sebagaimana dimaksud pada ayat (1) atau ayat (2), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai yang seharusnya dibayar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-9/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan tentang pembebasan cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -270,6 +772,71 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Direktur Jenderal melakukan penagihan terhadap:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "utang ... utang cukai yang tidak dilunasi pada waktunya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "kekurangan cukai karena kesalahan perhitungan dalam dokumen pemberitahuan atau pemesanan pita cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "denda administrasi.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Cukai dan denda administrasi sebagaimana dimaksud pada ayat (1), dilunasi selambat-lambatnya dalam waktu empat belas hari setelah tanggal diterimanya surat tagihan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-10/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang tata cara penagihan diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "uu-no-11-tahun-1995/pasal-11",
      "type": "PASAL",
@@ -357,7 +924,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pengembalian cukai yang telah dibayar diberikan dalam hal: a. terdapat kelebihan pembayaran karena kesalahan perhitungan; Hak menagih utang berdasarkan undang-undang ini menjadi keda luwarsa setelah sepuluh tahun sejak timbulnya kewajiban memba- yar.",
+       "content": "Pengembalian cukai yang telah dibayar diberikan dalam hal: a. terdapat kelebihan pembayaran karena kesalahan perhitungan;",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -403,7 +970,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pengembalian cukai sebagaimana dimaksud pada ayat (1) dilakukan selambat-lambatnya tiga puluh hari sejak ditetapkannya kelebihan pembayaran. Masa kedaluwarsa sebagaimana dimaksud pada ayat (1) tidak dapat diperhitungkan dalam hal ada pengakuan utang. -~ , BAB V ... REPUBLIK INDONESIA",
+       "content": "Pengembalian cukai sebagaimana dimaksud pada ayat (1) dilakukan selambat-lambatnya tiga puluh hari sejak ditetapkannya kelebihan pembayaran.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -421,7 +988,35 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Ketentuan tentang pengembalian cukai diatur lebih lanjut oleh Menteri. Bagian Ketiga Kedaluwarsa Pasal13",
+       "content": "Ketentuan tentang pengembalian cukai diatur lebih lanjut oleh Menteri. Bagian Ketiga Kedaluwarsa",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-13/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Hak menagih utang berdasarkan undang-undang ini menjadi keda luwarsa setelah sepuluh tahun sejak timbulnya kewajiban memba- yar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-13/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Masa kedaluwarsa sebagaimana dimaksud pada ayat (1) tidak dapat diperhitungkan dalam hal ada pengakuan utang. -~ , BAB V ... REPUBLIK INDONESIA",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -438,6 +1033,208 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk menjalankan usaha sebagai:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Pengusaha Pabrik; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pengusaha Tempat Penyimpanan; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Pengusaha Tempat Penjualan Eceran Barang Kena Cukai tertentu; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Importir Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai, masing-masing wajib memiliki izin dari Menteri.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Izin sebagaimana dimaksud pada ayat (1) diberikan kepada:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "badan hukum atau orang pribadi yang berkedudukan di Indone- sia; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "badan hukum atau orang pribadi yang secara sah mewakili badan hukum atau orang pribadi yang berkedudukan di luar Indonesia.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam hal pemegang izin sebagaimana dimasud pada ayat (2) huruf a adalah orang pribadi, apabila yang bersangkutan meninggal dunia, izin dapat dipergunakan selama dua belas bulan sejak tanggal meninggal yang bersangkutan oleh ahli waris atau yang dikuasa kan dan setelah lewat jangka waktu tersebut, izin wajib diperba harui.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Izin ... REPUBLIK INDONESIA Izin sebagaimana dimaksud pada ayat (1) dapat dicabut dalam hal:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "atas permohonan pemegang izin yang bersangkutan; b. tidak dilakukan kegiatan selama satu tahun;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "persyaratan perizinan tidak lagi dipenuhi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "pemegang izin tidak lagi secara sah mewakili badan hukum atau orang pribadi yang berkedudukan di luar Indonesia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "pemegang izin dinyatakan pailit;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "tidak dipenuhi ketentuan sebagaimana dimaksud pada ayat (3);",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "pemegang izin dipidana berdasarkan keputusan hakim yang telah mempunyai kekuatan hukum tetap karena melanggar ketentuan Undang-undang ini;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-4/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "pemegang izin melanggar ketentuan Pasal 30.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Dalam hal izin sebagaimana dimaksud pada ayat (1) dicabut, ter hadap Barang Kena Cukai yang belum dilunasi cukainya yang masih berada di dalam Pabrik atau Tempat Penyimpanan harus di lunasi cukainya dan dikeluarkan dari Pabrik atau Tempat Penyim panan dalam waktu tiga puluh hari sejak diterimanya surat kepu tusan pencabutan izin.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Ketentuan sebagaimana dimaksud pada ayat (5) tidak berlaku untuk pengusaha Tempat Penjualan Eceran Barang Kena Cukai tertentu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "content": "Barangsiapa tanpa memiliki izin sebagaimana dimaksud pada ayat (1), menjalankan usaha Pabrik, Tempat Penyimpanan, Tempat Penjualan ... fbi Penjualan Eceran Barang Kena Cukai tertentu, atau mengimpor Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai, dikenai sanksi administrasi berupa denda paling banyak Rpl00.000.000,OO (seratus juta rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-14/ayat-8",
+       "type": "AYAT",
+       "orderIndex": 8,
+       "label": "Ayat (8)",
+       "content": "Ketentuan tentang pemberian izin dan pencabutan izin diatur lebih lanjut dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "uu-no-11-tahun-1995/pasal-15",
      "type": "PASAL",
@@ -490,7 +1287,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pengusaha Pabrik wajib: huruf a dan Pengusaha Tempat Penyimpanan yang tidak melakukan pencatatan sebagaimana dimaksud pada ayat (2), dikenai sanksi administrasi berupa denda sebesar satu kali nilai cukai dari Barang Kena Cukai yang tidak dicatat. dan ayat (2) diatur lebih lanjut oleh Menteri. Pasal17 Pejabat Bea dan Cukai wajib menyelenggarakan Buku Rekening Barang Kena Cukai untuk setiap Pengusaha Pabrik atau Pengusaha Tempat ... REPUBLIK INDONESIA Tempat Penyimpanan mengenai Barang Kena Cukai tertentu yang masih terutang cukai dan berada di Pabrik atau Tempat Penyimpanan. Buku Rekening Barang Kena Cukai ditutup pada setiap akhir tahun takwim. Pejabat Bea dan Cukai wajib menyelenggarakan Buku Rekening Kredit untuk setiap Pengusaha Pabrik atau Importir mengenai cukai , ~. yang ... REPUBLIK INDONESIA yang mendapatkan penundaan sebagaimana dimaksud dalam Pasal 7 ayat (6) dan pelunasan atau penyelesaiannya. Barang Kena Cukai tertentu yang ada dalam Pabrik atau Tempat Penyimpanan setiap waktu dapat dicacah oleh Pejabat Bea dan Cukai. Dalam hal jumlah hasil pencacahan sebagaimana dimaksud dalam Pasal 20 kedapatan lebih kecil daripada jumlah yang tercantum dalam Buku Rekening Barang Kena Cukai, kepada Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan diberikan potongan ... REPUBLIK INDONESIA potongan setinggi-tingginya sepuluh persen dari jurnlah Barang Kena Cukai yang dihasilkan atau dirnasukkan sejak pencacahan terakhir. Kekurangan Barang Kena Cukai sebagairnana dirnaksud dalarn Pasal 21 ayat",
+       "content": "Pengusaha Pabrik wajib: huruf a dan Pengusaha Tempat Penyimpanan yang tidak melakukan pencatatan sebagaimana dimaksud pada ayat (2), dikenai sanksi administrasi berupa denda sebesar satu kali nilai cukai dari Barang Kena Cukai yang tidak dicatat. dan ayat (2) diatur lebih lanjut oleh Menteri.",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -518,7 +1315,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pengusaha Tempat Penyimpanan wajib mencatat dalam Buku Persediaan mengenai Barang Kena Cukai yang dimasukkan ke atau dikeluarkan dari Tempat Penyimpanan. Pejabat Bea dan Cukai mencatat Barang Kena Cukai yang masih terutang cukai sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf b dan Pasal 25 ayat (1) atau ayat (3) ke dalam Buku Rekening Barang Kena Cukai. Buku Rekening Barang Kena Cukai juga ditutup setelah dilakukan pencacahan atau atas permintaan Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan. Ketentuan tentang Buku Rekening Kredit diatur lebih lanjut oleh Menteri. Bagian Kedua Pencacahan Pasal20 Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan wajib menunjukkan semua Barang Kena Cukai yang ada di dalam tempat yang dimaksud pada ayat (1), serta menyediakan tenaga dan peralatan untuk keperluan pencacahan. Potongan sebagairnana dirnaksud pada ayat (1), dikurangkan dari selisih antara hasil pencacahan dengan Buku Rekening Barang Kena Cukai, dan sisanya rnerupakan kekurangan yang cukainya harus dilunasi oleh Pengusaha Pabrik atau Pengusaha Ternpat Penyirnpanan dalarn waktu tiga puluh hari setelah tanggal penutupan Buku Rekening Barang Kena Cukai. diberikan kelonggaran yang besarnya tidak rnelebihi tiga kali jurnlah potongan sebagairnana dirnaksud dalarn Pasal 21 ayat (1). Kelebihan ... REPUBLIK INDONESIA Kelebihan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 22, diberikan kelonggaran yang besarnya tidak melebihi satu persen dari jumlah Barang Kena Cukai yang seharusnya ada menurut Buku Rekening Barang Kena Cukai.",
+       "content": "Pengusaha Tempat Penyimpanan wajib mencatat dalam Buku Persediaan mengenai Barang Kena Cukai yang dimasukkan ke atau dikeluarkan dari Tempat Penyimpanan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -527,7 +1324,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pengusaha Pabrik yang tidak melakukan pencatatan sebagaimana dimaksud pada ayat Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan bertanggung jawab atas utang cukai dari Barang Kena Cukai yang ada menurut Buku Rekening Barang Kena Cukai. Pasal18 Ketentuan tentang Buku Rekening Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dan ayat (2), serta dalam Pasal 17 ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri. Pasal19 Ketentuan tentang pencacahan diatur lebih lanjut oleh Menteri. Pasal21 Ketentuan tentang jenis Barang Kena Cukai yang dapat diberikan potongan dan besarnya potongan diatur lebih lanjut oleh Menteri. Pasa122 Potongan tidak diberikan apabila jurnlah hasil pencacahan sebagairnana dirnaksud dalarn Pasal 20 kedapatan sarna atau lebih besar daripada jurnlah sediaan yang tercanturn dalarn Buku Rekening Barang Kena Cukai. Pasa123 Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang di dalam Pabrik atau Tempat Penyimpanannya kedapatan kekurangan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 21 ayat (2) atau kelebihan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 22 yang melebihi kelonggaran sebagaimana dimaksud pada ayat (1) atau ayat (2), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai dari Barang Kena Cukai yang kedapatan kurang atau lebih.",
+       "content": "Pengusaha Pabrik yang tidak melakukan pencatatan sebagaimana dimaksud pada ayat",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -550,6 +1347,182 @@
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-17/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai wajib menyelenggarakan Buku Rekening Barang Kena Cukai untuk setiap Pengusaha Pabrik atau Pengusaha Tempat ... REPUBLIK INDONESIA Tempat Penyimpanan mengenai Barang Kena Cukai tertentu yang masih terutang cukai dan berada di Pabrik atau Tempat Penyimpanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-17/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pejabat Bea dan Cukai mencatat Barang Kena Cukai yang masih terutang cukai sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf b dan Pasal 25 ayat (1) atau ayat (3) ke dalam Buku Rekening Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-17/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan bertanggung jawab atas utang cukai dari Barang Kena Cukai yang ada menurut Buku Rekening Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-18/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Buku Rekening Barang Kena Cukai ditutup pada setiap akhir tahun takwim.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-18/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Buku Rekening Barang Kena Cukai juga ditutup setelah dilakukan pencacahan atau atas permintaan Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-18/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang Buku Rekening Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dan ayat (2), serta dalam Pasal 17 ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-19/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai wajib menyelenggarakan Buku Rekening Kredit untuk setiap Pengusaha Pabrik atau Importir mengenai cukai , ~. yang ... REPUBLIK INDONESIA yang mendapatkan penundaan sebagaimana dimaksud dalam Pasal 7 ayat (6) dan pelunasan atau penyelesaiannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketentuan tentang Buku Rekening Kredit diatur lebih lanjut oleh Menteri. Bagian Kedua Pencacahan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai tertentu yang ada dalam Pabrik atau Tempat Penyimpanan setiap waktu dapat dicacah oleh Pejabat Bea dan Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-20/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan wajib menunjukkan semua Barang Kena Cukai yang ada di dalam tempat yang dimaksud pada ayat (1), serta menyediakan tenaga dan peralatan untuk keperluan pencacahan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-20/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang pencacahan diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-21/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal jumlah hasil pencacahan sebagaimana dimaksud dalam Pasal 20 kedapatan lebih kecil daripada jumlah yang tercantum dalam Buku Rekening Barang Kena Cukai, kepada Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan diberikan potongan ... REPUBLIK INDONESIA potongan setinggi-tingginya sepuluh persen dari jurnlah Barang Kena Cukai yang dihasilkan atau dirnasukkan sejak pencacahan terakhir. Kekurangan Barang Kena Cukai sebagairnana dirnaksud dalarn Pasal 21 ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-21/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Potongan sebagairnana dirnaksud pada ayat (1), dikurangkan dari selisih antara hasil pencacahan dengan Buku Rekening Barang Kena Cukai, dan sisanya rnerupakan kekurangan yang cukainya harus dilunasi oleh Pengusaha Pabrik atau Pengusaha Ternpat Penyirnpanan dalarn waktu tiga puluh hari setelah tanggal penutupan Buku Rekening Barang Kena Cukai. diberikan kelonggaran yang besarnya tidak rnelebihi tiga kali jurnlah potongan sebagairnana dirnaksud dalarn Pasal 21 ayat (1). Kelebihan ... REPUBLIK INDONESIA Kelebihan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 22, diberikan kelonggaran yang besarnya tidak melebihi satu persen dari jumlah Barang Kena Cukai yang seharusnya ada menurut Buku Rekening Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-21/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang jenis Barang Kena Cukai yang dapat diberikan potongan dan besarnya potongan diatur lebih lanjut oleh Menteri. Pasa122 Potongan tidak diberikan apabila jurnlah hasil pencacahan sebagairnana dirnaksud dalarn Pasal 20 kedapatan sarna atau lebih besar daripada jurnlah sediaan yang tercanturn dalarn Buku Rekening Barang Kena Cukai. Pasa123 Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang di dalam Pabrik atau Tempat Penyimpanannya kedapatan kekurangan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 21 ayat (2) atau kelebihan Barang Kena Cukai sebagaimana dimaksud dalam Pasal 22 yang melebihi kelonggaran sebagaimana dimaksud pada ayat (1) atau ayat (2), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai dari Barang Kena Cukai yang kedapatan kurang atau lebih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     }
    ]
   },
@@ -561,7 +1534,941 @@
    "title": "PENIMBUNAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-24/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai yang belum dilunasi cukainya dapat ditimbun dalam Tempat Penimbunan Sementara atau Tempat Penimbunan Berikat sebagaimana diatur dalam Undang-undang tentang Kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-24/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang Kena Cukai yang belum dilunasi cukainya yang dipergunakan sebagai bahan baku atau bahan penolong dapat ditimbun dalam Pabrik. ! ;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-24/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan ... Ketentuan tentang penimbunan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri. nAB VIII PEMASUKAN, PENGELUARAN, PENGANGKUTAN,DANPERDAGANGAN Bagian Pertama Pemasukan dan Pengeluaran",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-25",
+     "type": "PASAL",
+     "orderIndex": 25,
+     "label": "Pasal 25",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-25/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemasukan atau pengeluaran Barang Kena Cukai ke atau dari Pabrik atau Tempat Penyimpanan, wajib diberitahukan kepada Kepala Kantor dan dilindungi dengan dokumen cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-25/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pemasukan atau pengeluaran Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dapat dilakukan di bawah pengawasan Pejabat Bea dan Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-25/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam hal pemasukan atau pengeluaran Barang Kena Cukai di bawah pengawasan Pejabat Bea dan Cukai, yang menjadi dasar untuk membukukan dalam Buku Rekening Barang Kena Cukai sebagaimana dimaksud dalam Pasal 17 adalah yang didapati oleh Pejabat Bea dan Cukai yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-25/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang mengeluarkan Barang Kena Cukai dari Pabrik atau Tempat Penyimpanan tanpa mengindahkan ketentuan sebagaimana dimaksud pada ayat (1), dikenai sanksi administrasi berupa denda sebesar satu kali nilai cukai dari Barang Kena Cukai yang dikeluarkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-25/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Ketentuan ... REPUBLIK INDONESIA Ketentuan tentang pemasukan atau pengeluaran Barang Kena Cukai sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-26",
+     "type": "PASAL",
+     "orderIndex": 26,
+     "label": "Pasal 26",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-26/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam keadaan darurat, Barang Kena Cukai yang belum dilunasi cukainya dapat dipindahkan ke luar Pabrik atau Tempat Penyimpanan tanpa dilindungi dokumen cukai. harus segera dilaporkan kepada Kepala Kantor dalam jangka waktu yang ditetapkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-26/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pemindahan Barang Kena Cukai sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-26/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang tidak melaporkan pemindahan Barang Kena Cukai yang belum dilunasi cukainya karena keadaan darurat sebagaimana dimaksud pada ayat (2), dikenai sanksi administrasi berupa denda paling banyak Rp5.000.000,OO (lima juta rupiah) dan paling sedikit Rp500.000,OO (lima ratus ribu rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-26/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan tentang pelaksanaan ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri. Bagian ... REPUBLIK INDONESIA Bagian kedua Pengangkutan dan Perdagangan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-27/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengangkutan Barang Kena Cukai yang belum dilunasi cukainya harus dilindungi dengan dokumen cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-27/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengangkutan Barang Kena Cukai tertentu, walaupun sudah dilunasi cukainya, harus dilindungi dengan dokumen cukai. diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-27/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Barangsiapa tidak memenuhi ketentuan tentang pengangkutan Barang Kena Cukai yang belum dilunasi cukainya sebagaimana dimaksud pada ayat (1), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai yang seharusnya dibayar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-27/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Barangsiapa tidak memenuhi ketentuan tentang pengangkutan Barang Kena Cukai sebagaimana dimaksud pada ayat (2), dikenai sanksi administrasi berupa denda paling banyak Rp5.000.000,OO (lima juta rupiah) dan paling sedikit Rp500.000,OO (lima ratus ribu rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-27/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Ketentuan tentang pengangkutan Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dan ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-28",
+     "type": "PASAL",
+     "orderIndex": 28,
+     "label": "Pasal 28",
+     "content": "Jangka waktu yang telah ditetapkan dalam dokumen cukai sebagaimana dimaksud dalam Pasal 27 ayat (1) atau ayat (2), sebelum dilampaui ... REPUBLIK INDONESIA dilampaui dapat diperpanjang masa berlakunya oleh Kepala Kantor yang mengawasi tempat Barang Kena Cukai bersangkutan berada.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-29",
+     "type": "PASAL",
+     "orderIndex": 29,
+     "label": "Pasal 29",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-29/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai hanya boleh ditawarkan, diserahkan, dijual, atau disediakan untuk dijual, setelah dikemas untuk penjualan eceran dan dilekati pita cukai yang diwajibkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-29/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai yang berada dalam Tempat Penjualan Eceran atau tempat lain yang kegiatannya adalah untuk menjual eceran dianggap disediakan untuk dijual. diatur lebih lanjut oleh Menteri. BABIX LARANGAN",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-29/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang perdagangan Barang Kena Cukai sebagaimana dimaksud pada ayat (I) dan ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-30/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Di dalam Pabrik dilarang menghasilkan barang selain Barang Kena Cukai yang ditetapkan dalam surat izin yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-30/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Larangan sebagaimana dimaksud pada ayat (1) tidak berlaku terhadap:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-30/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Pabrik ... REPUBLIK INDONESIA Pabrik etil alkohol yang memproduksi secara terpadu barang lain yang bukan merupakan Barang Kena Cukai dengan menggunakan etil alkohol sebagai bahan baku atau bahan penolong;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-30/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pabrik Barang Kena Cukai selain etil alkohol yang menghasilkan barang lainnya yang bukan Barang Kena Cukai, sepanjang di dalam Pabrik tersebut dilakukan pemisahan secara fisik antara Barang Kena Cukai dan bukan Barang Kena Cukai, baik dalam produksinya maupun tempat penimbunan bahan baku atau bahan penolong dan hasil produksi akhirnya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-31/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Di dalam Tempat Penyimpanan dilarang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-31/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "menyimpan Barang Kena Cukai yang telah dilunasi cukainya atau yang mendapatkan pembebasan cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-31/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "menyimpan barang selain Barang Kena Cukai yang ditetapkan dalam surat izin bersangkutan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-31/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang Kena Cukai yang telah dilunasi cukainya atau yang mendapatkan pembebasan cukai yang kedapatan berada di dalam Tempat Penyimpanan dianggap belum dilunasi cukainya atau tidak mendapatkan pembebasan cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-31/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengusaha Tempat Penyimpanan yang melanggar ketentuan larangan sebagaimana dimaksud pada ayat (1) huruf b, dikenai sanksi administrasi berupa denda paling banyak Rpl0.000.000,OO (sepuluh juta rupiah) dan paling sedikit Rpl.000.000,OO (satu juta rupiah). Pasal 32 ... REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-32",
+     "type": "PASAL",
+     "orderIndex": 32,
+     "label": "Pasal 32",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-32/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Di dalam Pabrik, tempat usaha Importir, dan Tempat Penjualan Eceran Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai dilarang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-32/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "menyimpan atau menyediakan pita cukai yang telah dipakai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-32/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "menyimpan atau menyediakan pengemas Barang Kena Cukai yang telah dipakai dengan pita cukai yang masih utuh.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-32/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengusaha Pabrik, Importir atau pengusaha Tempat Penjualan Eceran Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai yang melanggar ketentuan larangan sebagaimana dimaksud pada ayat (1), dikenai sanksi administrasi berupa denda paling banyak sepuluh kali nilai cukai dan paling sedikit dua kali nilai cukai dari pita cukai yang kedapatan telah dipakai atau masih utuh. BABX KEWENANGAN DI BIDANG CUKAI Bagian Pertama Umum",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-33",
+     "type": "PASAL",
+     "orderIndex": 33,
+     "label": "Pasal 33",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-33/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai berwenang mengambil tindakan yang diperlukan atas Barang Kena Cukai berupa penghentian, pemeriksaan ... REPUBLIK INDONESIA pemeriksaan, penegahan, dan penyegelan untuk melaksanakan Undang-undang ini. dan ayat (2) Pejabat Bea dan Cukai dapat dilengkapi dengan senjata api yang jenis dan syarat-syarat penggunaannya diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-33/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pejabat Bea dan Cukai berwenang menegah Barang Kena Cukai dan/atau sarana pengangkut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-33/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam melaksanakan kewenangan sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-33/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan tentang tata cara penindakan sebagaimana dimaksud pada ayat (1) dan penegahan sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-34",
+     "type": "PASAL",
+     "orderIndex": 34,
+     "label": "Pasal 34",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-34/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam melaksanakan tugas berdasarkan Undang-undang ini, Pejabat Bea dan Cukai dapat meminta bantuan angkatan bersenjata dan/atau instansi lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-34/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Atas permintaan sebagaimana dimaksud pada ayat (1), angkatan bersenjata dan/atau instansi lainnya berkewajiban untuk memenuhinya. Bagian ... 3' Bagian Kedua Pemeriksaan Bangunan dan Sarana Pengangkut",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-35",
+     "type": "PASAL",
+     "orderIndex": 35,
+     "label": "Pasal 35",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-35/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai berwenang melakukan pemeriksaan atas Pabrik, Tempat Penyimpanan atau tempat-tempat lain yang digunakan untuk menyimpan Barang Kena Cukai yang belum dilunasi cukainya atau memperoleh pembebasan cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-35/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pejabat Bea dan Cukai berwenang melakukan pemeriksaan atas bangunan atau tempat lain yang secara langsung atau tidak langsung berhubungan dengan bangunan atau tempat sebagaimana dimaksud pada ayat (1).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-35/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pejabat Bea dan Cukai berwenang untuk memeriksa Tempat Penjualan Eceran atau tempat-tempat lain yang bukan rumah tinggal yang di dalamnya terdapat Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-35/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Dalam melakukan pemeriksaan sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3), Pejabat Bea dan Cukai berwenang mengambil contoh Barang Kena Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-35/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Barangsiapa menyebabkan Pejabat Bea dan Cukai tidak dapat melaksanakan ketentuan sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3), dikenai sanksi administrasi berupa denda paling banyak Rp50.000.000,OO (lima puluh juta rupiah) dan paling sedikit Rp5.000.000,OO (lima juta rupiah). Pasal 36 ... REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-36",
+     "type": "PASAL",
+     "orderIndex": 36,
+     "label": "Pasal 36",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-36/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan atau orang yang terhadapnya dilakukan pemeriksaan, wajib menyediakan tenaga, peralatan dan menyerahkan catatan atau dokumen yang wajib diadakan berdasarkan Undang-undang ini dan pembukuan perusahaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-36/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan atau orang yang terhadapnya dilakukan pemeriksaan yang tidak menyediakan tenaga atau peralatan atau tidak menyerahkan catatan, dokumen atau pembukuan perusahaan pada waktu dilakukan pemeriksaan sebagaimana dimaksud pada ayat (1), dikenai sanksi administrasi berupa denda paling banyak Rp50.000.000,OO (lima puluh juta rupiah) dan paling sedikit Rp5.000.000,OO (limajuta rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-37",
+     "type": "PASAL",
+     "orderIndex": 37,
+     "label": "Pasal 37",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-37/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai berwenang untuk menghentikan dan memeriksa sarana pengangkut serta Barang Kena Cukai yang berada di atasnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-37/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengangkut wajib menunjukkan dokumen cukai dan/atau dokumen pelengkap cukai yang diwajibkan menurut Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-37/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Sarana pengangkut yang disegel oleh dinas pos atau penegak hukum lain, dikecualikan dari pemeriksaan sebagaimana dimaksud pada ayat (1).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-37/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Barangsiapa ... Barangsiapa menyebabkan Pejabat Bea dan Cukai tidak dapat melaksanakan ketentuan sebagaimana dimaksud pada ayat (1) dan pengangkut yang tidak mengindahkan ketentuan sebagaimana dimaksud pada ayat (2), dikenai sanksi administrasi berupa denda paling banyak Rp 5.000.000,00 (lima juta rupiah) dan paling sedikit Rp 500.000,00 (lima ratus ribu rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-38",
+     "type": "PASAL",
+     "orderIndex": 38,
+     "label": "Pasal 38",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-38/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemeriksaan atas bangunan atau tempat lain sebagaimana dimaksud dalam Pasal 35 harus dengan surat perintah dari Direktur Jenderal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-38/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Surat Perintah sebagaimana dimaksud pada ayat (1) tidak diperlukan untuk melakukan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-38/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "pengejaran orang dan/atau Barang Kena Cukai yang memasuki bangunan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-38/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pemeriksaan bangunan atau tempat lain oleh Pejabat Bea dan Cukai yang secara tetap ditunjuk untuk melakukan pengawasan atas bangunan atau tempat lain.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-39",
+     "type": "PASAL",
+     "orderIndex": 39,
+     "label": "Pasal 39",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-39/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat Bea dan Cukai berwenang memeriksa buku, catatan, atau dokumen yang diwajibkan oleh Undang-undang ini dan pembukuan perusahaan yang berkaitan dengan Barang Kena Cukai serta sediaan Barang Kena Cukai dari Pabrik, Tempat Penyimpanan atau tempat-tempat lain sebagaimana dimaksud dalam Pasal 35 untuk keperluan audit di bidang cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-39/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barangsiapa ... REPUBLIK INDONESIA Barangsiapa menyebabkan Pejabat Bea dan Cukai tidak dapat melaksanakan ketentuan sebagaimana dimaksud pada ayat (1), dikenai sanksi administrasi berupa denda paling banyak Rp50.000.000,OO (lima puluh juta rupiah) dan paling sedikit Rp5.000.000,OO (lima juta rupiah). Bagian Ketiga Penyegelan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "Pejabat Bea dan Cukai berwenang untuk mengunci, menyegel, dan/atau melekatkan tanda pengaman yang diperlukan pada bagian bagian dari Pabrik, Tempat Penyimpanan, Tempat Penjualan Eceran, tempat-tempat lain atau sarana pengangkut yang di dalamnya terdapat Barang Kena Cukai guna pengamanan cukai. KEBERATAN, BANDING, DAN LEMBAGA BANDING BABXI Bagian Pertama Keberatan dan Banding",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan dapat mengajukan keberatan secara tertulis hanya kepada Direktur Jenderal ... REPUBLIK INDONESIA Jenderal atas hasil penutupan Buku Rekening Barang Kena Cukai sebagaimana dimaksud dalam Pasal 18 dalam jangka waktu tiga puluh hari setelah tanggal penutupan, dengan menyerahkan jaminan sebesar cukai yang kurang dibayar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Orang yang dikenai sanksi administrasi dapat mengajukan keberatan secara tertulis hanya kepada Direktur Jenderal dalam jangka waktu tiga puluh hari sejak diterimanya surat pemberitahuan dengan menyerahkan jaminan sebesar sanksi administrasi yang ditetapkan. dalam jangka waktu enam puluh hari sejak diterimanya keberatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Direktur Jenderal memutuskan keberatan sebagaimana dimaksud pada ayat (1) dan ayat Direktur Jenderal tidak memberikan keputusan, keberatan yang bersangkutan dianggap diterima dan jaminan dikembalikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Apabila dalam jangka waktu en am puluh hari sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Apabila Direktur Jenderal memutuskan menerima keberatan yang diajukan, jaminan dikembalikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Dalam hal jaminan berupa uang tunai, apabila pengembalian jaminan sebagaimana dimaksud pada ayat (4) dan ayat (5) dilakukan setelah jangka waktu enam puluh hari sebagaimana dimaksud pada ayat (3), Pemerintah memberikan bunga dua persen sebulan untuk selama-lamanya dua puluh empat bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-41/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "content": "Apabila ... ., . REPUBLIK INDONESIA Apabila Direktur Jenderal memutuskan meno1ak keberatan yang diajukan, jaminan dicairkan dan cukai dan/atau sanksi administrasi yang ditetapkan dianggap te1ah di1unasi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-42",
+     "type": "PASAL",
+     "orderIndex": 42,
+     "label": "Pasal 42",
+     "content": "Orang yang berkeberatan atas pencabutan izin bukan atas permohonan sendiri sebagaimana dimaksud da1am Pasal 14 ayat (4) huruf b, huruf c, huruf d, huruf e, huruf f, huruf g, atau huruf h, atau atas keputusan Direktur Jenderal sebagaimana dimaksud da1am Pasal 41 ayat (3) dapat mengajukan banding da1am jangka waktu enam puluh hari sejak tanggal penetapan atau keputusan, setelah cukai dan/atau sanksi administrasi yang terutang dilunasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-43",
+     "type": "PASAL",
+     "orderIndex": 43,
+     "label": "Pasal 43",
+     "content": "Permohonan banding sebagaimana dimaksud dalam Pasal 42 diajukan hanya kepada badan peradilan pajak sebagaimana dimaksud da1am Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana te1ah diubah dengan Undang-undang Nomor 9 Tahun 1994.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-44",
+     "type": "PASAL",
+     "orderIndex": 44,
+     "label": "Pasal 44",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-44/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Sebe1um badan peradilan pajak dibentuk, permohonan banding diajukan kepada 1embaga banding yang putusannya bukan merupakan keputusan Tata Usaha Negara . I,. ., .",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-44/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Permohonan ... Permohonan sebagaimana dimaksud pada ayat (1) diajukan secara tertulis dalam bahasa Indonesia dengan alasan yang jelas, dilampiri salinan dari penetapan atau keputusan pejabat administrasi yang dimohonkan banding.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-44/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Putusan badan peradilan pajak merupakan putusan akhir dan bersifat tetap. Bagian Kedua Lembaga Banding",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-45",
+     "type": "PASAL",
+     "orderIndex": 45,
+     "label": "Pasal 45",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-45/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Lembaga banding sebagaimana dimaksud dalam Pasal 44 ayat (1) disebut Lembaga Pertimbangan Bea dan Cukai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-45/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Lembaga Pertimbangan Bea dan Cukai berkedudukan di Jakarta.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-45/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Lembaga Pertimbangan Bea dan Cukai dipimpin oleh seorang ketua dan beranggotakan unsur pemerintah, pengusaha swasta, dan pakar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-46",
+     "type": "PASAL",
+     "orderIndex": 46,
+     "label": "Pasal 46",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-46/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Ketua Lembaga Pertimbangan Bea dan Cukai menunjuk majelis untuk memutuskan permohonan banding yang diajukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-46/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Setiap majelis terdiri dari tiga anggota, yakni satu dari unsur pemerintah, satu dari unsur pengusaha swasta, dan satu dari unsur pakar. Pasal 47 ... REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-47",
+     "type": "PASAL",
+     "orderIndex": 47,
+     "label": "Pasal 47",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-47/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Persidangan majelis untuk memutuskan suatu permohonan banding bersifat tertutup.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-47/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Putusan majelis diambil berdasarkan musyawarah untuk mufakat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-47/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam hal tidak dicapai permufakatan sebagaimana dimaksud pada ayat (2), putusan didasarkan pada suara terbanyak.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-47/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Putusan majelis diberitahukan kepada pemohon banding dan Direktur Jenderal selambat-lambatnya empat belas hari sejak tanggal ditetapkan putusan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-48",
+     "type": "PASAL",
+     "orderIndex": 48,
+     "label": "Pasal 48",
+     "content": "Anggota majelis yang mempunyai kepentingan pribadi dengan permasalahan yang diperiksa harus mengundurkan diri dari majelis.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-49",
+     "type": "PASAL",
+     "orderIndex": 49,
+     "label": "Pasal 49",
+     "content": "Susunan organisasi dan tata kerja serta urusan mengenai administrasi, tunjangan, pengeluaran, dan tata tertib Lembaga Pertimbangan Bea dan Cukai ditetapkan dengan Peraturan Pemerintah. BAB XII ... REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-11-tahun-1995/bab-xii",
@@ -571,7 +2478,228 @@
    "title": "REPUBLIK INDONESIA",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-50",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 50",
+     "content": "Barangsiapa tanpa memiliki izin sebagaimana dimaksud dalam Pasal 14, menjalankan usaha Pabrik, Tempat Penyimpanan, atau mengimpor Barang Kena Cukai yang pelunasan cukainya dengan cara pelekatan pita cukai yang mengakibatkan kerugian negara, dipidana dengan pidana penjara paling lama empat tahun dan denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-51",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 51",
+     "content": "Pengusaha Pabrik yang tidak melakukan pencatatan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf a atau Pengusaha Tempat Penyimpanan yang tidak melakukan pencatatan sebagaimana dimaksud dalam Pasal 16 ayat (2), yang mengakibatkan kerugian negara, dipidana dengan pidana penjara paling lama empat tahun dan/atau denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-52",
+     "type": "PASAL",
+     "orderIndex": 52,
+     "label": "Pasal 52",
+     "content": "Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang mengeluarkan Barang Kena Cukai dari Pabrik atau Tempat Penyimpanan tanpa mengindahkan ketentuan sebagaimana dimaksud dalam Pasal 25 ayat (1), yang mengakibatkan kerugian negara, dipidana dengan pidana penjara paling lama empat tahun dan denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar. Pasal53 ... REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-53",
+     "type": "PASAL",
+     "orderIndex": 53,
+     "label": "Pasal 53",
+     "content": "Barangsiapa membuat, menggunakan, atau menyerahkan buku sebagaimana dimaksud dalam Pasal 16, Pasal 17, dan Pasal 19, atau dokumen cukai yang palsu atau dipalsukan, dipidana dengan pidana penjara paling lama enam tahun dan denda paling banyak RpI50.000.000,00 (seratus lima puluh juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-54",
+     "type": "PASAL",
+     "orderIndex": 54,
+     "label": "Pasal 54",
+     "content": "Barangsiapa menawarkan, menyerahkan, menjual, atau menyediakan untuk dijual Barang Kena Cukai yang tidak dikemas untuk penjualan eceran atau tidak dilekati pita cukai sebagaimana dimaksud dalam Pasal 29 ayat (1), dipidana dengan pidana denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-55",
+     "type": "PASAL",
+     "orderIndex": 55,
+     "label": "Pasal 55",
+     "content": "Barangsiapa secara melawan hukum: a. membuat, meniru, atau memalsukan pita cukai; atau b. membeli, menyimpan, mempergunakan, menjual, menawarkan, menyerahkan, menyediakan untuk dijual, atau mengimpor pita cukai yang palsu atau dipalsukan atau dibuat secara melawan hukum; atau c. mempergunakan ... V(\\ c. mempergunakan, menjual, menawarkan, menyerahkan, menyedia kan untuk dijual, atau mengimpor pita cukai yang sudah dipakai, dipidana dengan pidana penjara paling lama delapan tahun dan denda paling banyak dua puluh kali nilai cukai yang seharusnya dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-56",
+     "type": "PASAL",
+     "orderIndex": 56,
+     "label": "Pasal 56",
+     "content": "Barangsiapa menimbun, menyimpan,· memiliki, menjual, menukar, memperoleh, atau memberikan Barang Kena Cukai yang berasal dari tindak pidana berdasarkan Undang-undang ini, dipidana dengan pidana penjara paling lama empat tahun dan/atau denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-57",
+     "type": "PASAL",
+     "orderIndex": 57,
+     "label": "Pasal 57",
+     "content": "Barangsiapa tanpa izin membuka, melepas, atau merusak kunci, segel, atau tanda pengaman sebagaimana dimaksud dalam Pasal 40, di pidana dengan pidana penjara paling lama dua tahun dan/atau denda paling banyak RpI50.000.000,OO (seratus lima puluh juta rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-58",
+     "type": "PASAL",
+     "orderIndex": 58,
+     "label": "Pasal 58",
+     "content": "Barangsiapa menawarkan, menjual, atau menyerahkan pita cukai kepada yang tidak berhak, atau membeli, menerima, atau menggunakan pita cukai yang bukan haknya, dipidana dengan pidana penjara paling lama empat tahun dan/atau denda paling banyak sepuluh kali nilai cukai yang seharusnya dibayar. Pasal 59 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-59",
+     "type": "PASAL",
+     "orderIndex": 59,
+     "label": "Pasal 59",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-59/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal pidana denda tidak dibayar oleh yang bersangkutan, diambilkan dari kekayaan dan/atau pendapatan yang bersangkutan sebagai gantinya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-59/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal penggantian sebagaimana dimaksud pada ayat (1) tidak dapat dipenuhi, pidana denda diganti dengan pidana kurungan paling lama enam bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "Tindak pidana dalam Undang-undang ini tidak dapat dituntut setelah lampau waktu sepuluh tahun sejak terjadinya tindak pidana.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-61",
+     "type": "PASAL",
+     "orderIndex": 61,
+     "label": "Pasal 61",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Jika suatu tindak pidana menurut Undang-undang ini dilakukan oleh atau atas nama suatu badan hukum, perseroan, perusahaan, perkumpulan, yayasan, atau koperasi, tuntutan pidana dan sanksi pidana dijatuhkan terhadap:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "badan hukum, perseroan, perusahaan, perkumpulan, yayasan, atau koperasi tersebut; dan/atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "mereka yang memberikan perintah untuk melakukan tindak pidana tersebut atau yang bertindak sebagai pimpinan atau yang melalaikan pencegahannya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tindak pidana menurut Undang-undang ini dianggap dilakukan oleh atau atas nama badan hukum, perseroan, perusahaan, perkumpulan, yayasan ... REPUBLIK INDONESIA yayasan, atau koperasi jika tindak pidana tersebut dilakukan oleh orang-orang, baik berdasarkan hubungan kerja maupun berdasarkan hubungan lain, bertindak dalam lingkungan badan hukum, perseroan, perusahaan, perkumpulan, yayasan, atau koperasi tersebut, tanpa memperhatikan apakah orang-orang itu masing-masing telah melakukan tindak secara sendiri-sendiri atau bersama-sama.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Jika suatu tuntutan pidana dilakukan terhadap suatu badan hukum, perseroan, perkumpulan, yayasan, atau koperasi pada waktu penuntutan diwakili oleh seorang pengurus, atau jika ada lebih dari seorang pengurus oleh salah seorang dari mereka itu dan wakil tersebut dapat diwakili oleh orang lain.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-61/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Terhadap badan hukum, perseroan, perusahaan, perkumpulan, yayasan, atau koperasi yang dipidana berdasarkan Undang-undang ini, pidana pokok yang dijatuhkan senantiasa berupa pidana denda paling banyak Rp300.000.000,OO(tiga ratus juta rupiah) jika tindak pidana tersebut diancam dengan pidana penjara, dengan tidak menghapuskan pidana denda apabila tindak pidana tersebut diancam dengan pidana penjara dan pidana denda.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-62",
+     "type": "PASAL",
+     "orderIndex": 62,
+     "label": "Pasal 62",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-62/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai yang tersangkut tindak pidana berdasarkan ketentuan Undang-undang ini dirampas untuk negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-62/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang-barang lain yang tersangkut tindak pidana berdasarkan ketentuan Undang-undang ini dapat dirampas untuk negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-62/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan ... REPUBLIK INDONESIA Ketentuan tentang penyelesaian atas barang yang dirampas untuk negara sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-11-tahun-1995/bab-xiii",
@@ -582,6 +2710,153 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-63",
+     "type": "PASAL",
+     "orderIndex": 63,
+     "label": "Pasal 63",
+     "content": "(I) Pejabat Pegawai Negeri Sipil tertentu di lingkungan Direktorat Jenderal Bea dan Cukai diberi wewenang khusus sebagai penyidik sebagaimana dimaksud dalam Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana untuk melakukan penyidikan tindak pidana di bidang cukai.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyidik sebagaimana dimaksud pada ayat (I) karena kewajibannya berwenang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "menerima laporan atau keterangan dari seseorang tentang adanya tindak pidana di bidang cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "memanggil orang untuk didengar dan diperiksa sebagai tersangka atau saksi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "melakukan penangkapan dan penahanan terhadap orang yang disangka melakukan tindak pidana di bidang cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "memotret dan/atau merekam melalui media audio visual terhadap orang, barang, sarana pengangkut, atau apa saja yang dapat dijadikan bukti adanya tindak pidana di bidang cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "memeriksa ... memeriksa catatan dan pembukuan yang diwajibkan menurut Undang-undang ini dan pembukuan lainnya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "mengambil sidik jari orang;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "menggeledah rumah tinggal, pakaian dan badan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-2/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "menggeledah tempat atau sarana pengangkut dan memeriksa barang yang terdapat di dalamnya apabila dicurigai adanya tindak pidana di bidang cukai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-63/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "menyita benda-benda yang diduga keras merupakan barang yang dapat dijadikan bukti dalam perkara tindak pidana di bidang cukai; J. memberikan tanda pengaman dan mengamankan apa saja yang dapat dipakai sebagai bukti sehubungan dengan tindak pidana di bidang cukai; menyuruh berhenti seorang tersangka pelaku tindak pidana di bidang cukai serta memeriksa tanda pengenal diri tersangka;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/angka-1/huruf-k",
+         "type": "HURUF",
+         "orderIndex": 11,
+         "label": "Huruf k",
+         "content": "mendatangkan tenaga ahli yang diperlukan dalam hubungannya dengan pemeriksaan perkara;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/angka-1/huruf-m",
+         "type": "HURUF",
+         "orderIndex": 13,
+         "label": "Huruf m",
+         "content": "menghentikan penyidikan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-11-tahun-1995/pasal-63/angka-1/huruf-n",
+         "type": "HURUF",
+         "orderIndex": 14,
+         "label": "Huruf n",
+         "content": "melakukan tindakan lain yang perlu untuk kelancaran penyidikan tindak pidana di bidang cukai menurut hukum yang bertanggung jawab.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Penyidik ... REPUBLIK INDONESIA Penyidik sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-63/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "memberitahukan dimulainya penyidikan dan menyampaikan hasil penyidikannya kepada Penuntut Umum sesuai dengan ketentuan yang diatur oleh Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "uu-no-11-tahun-1995/pasal-64",
      "type": "PASAL",
@@ -620,7 +2895,109 @@
    "title": "KETENTUAN LAIN-LAIN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-65",
+     "type": "PASAL",
+     "orderIndex": 65,
+     "label": "Pasal 65",
+     "content": "Pengusaha Pabrik, Pengusaha Tempat Penyimpanan, atau Importir Barang Kena Cukai bertanggung jawab atas perbuatan orang yang dipekerjakan atau yang ditunjuknya sebagai wakil atau sebagai kuasa yang berhubungan dengan pekerjaan mereka dalam rangka pelaksanaan Undang-undang ini. Pasal66 ... REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-66",
+     "type": "PASAL",
+     "orderIndex": 66,
+     "label": "Pasal 66",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-66/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Barang Kena Cukai dan barang lain yang berasal dari pelanggar tidak dikenal dikuasai negara dan berada di bawah pengawasan Direktorat Jenderal Bea dan Cukai, dan apabila dalam jangka waktu empat belas hari sejak dikuasai negara pelanggarnya tetap tidak diketahui, Barang Kena Cukai dan barang lain tersebut menjadi milik negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-66/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Barang Kena Cukai yang pemiliknya tidak diketahui, dikuasai negara dan berada di bawah pengawasan serta wajib diumumkan secara resmi oleh Direktorat Jenderal Bea dan Cukai untuk diselesaikan oleh yang bersangkutan dalam waktu tiga puluh hari terhitung sejak dikuasai negara, dan apabila dalam jangka waktu dimaksud yang bersangkutan tidak menyelesaikan kewajibannya, Barang Kena Cukai tersebut menjadi milik negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-66/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan tentang penyelesaian Barang Kena Cukai sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-67",
+     "type": "PASAL",
+     "orderIndex": 67,
+     "label": "Pasal 67",
+     "content": "Persyaratan dan tata cara impor Barang Kena Cukai dari suatu kawasan yang telah ditunjuk sebagai daerah perdagangan bebas dan/atau pelabuhan bebas serta Pemberitahuan Pabean di instalasi dan alat-alat yang berada di Landas Kontinen Indonesia dan Zona Ekonomi Eksklusif Indonesia berlaku Undang-undang tentang Kepabeanan. Pasal68 ... REPUBLIK INDONESIA Pasal.68 Ketentuan tentang tata cara pengenaan sanksi administrasi dan penyesuaian besarnya sanksi administrasi serta penyesuaian besarnya bunga menurut Undang-undang ini diatur lebih lanjut dengan Peraturan Pemerintah. BABXV KETENTUAN PERALIHAN",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-69",
+     "type": "PASAL",
+     "orderIndex": 69,
+     "label": "Pasal 69",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-69/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dengan berlakunya Undang-undang ini, semua izin yang telah ada dan ditentukan batas waktunya dinyatakan tetap berlaku sampai habis masa berlakunya, sedangkan bagi izin yang tidak ditentukan masa berlakunya dinyatakan tetap berlaku selama satu tahun sejak berlakunya Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-69/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Izin sebagaimana dimaksud pada ayat (1) apabila telah berakhir masa berlakunya, harus diperbaharui berdasarkan ketentuan dalam Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-1995/pasal-69/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Terhadap Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan yang sebelum berlakunya Undang-undang ini telah menjalankan usahanya yang karena peraturan perundang-undangan cukai yang lama tidak diwajibkan memiliki izin sebagaimana diatur dalam Undang-undang ini, dalam jangka waktu tiga bulan sejak berlakunya Undang-undang ini harus sudah memiliki izin. Pasal 70 ... REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-1995/pasal-70",
+     "type": "PASAL",
+     "orderIndex": 70,
+     "label": "Pasal 70",
+     "content": "Terhadap urusan cukai yang pada saat berlakunya Undang-undang ini belum dapat diselesaikan, penyelesaiannya dilakukan berdasarkan ketentuan perundang-undangan di bidang cukai yang meringankan setiap orang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-11-tahun-1995/bab-xvi",
@@ -690,10 +3067,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..71): [1, 2, 3, 4, 5, 6, 8, 9, 10, 13]…"
+   "CAKUPAN RENDAH: hanya 94% judul pasal di PDF yang terbaca (72 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..71): [22, 23, 68]"
   ],
   "publishMode": "QUARANTINE"
  }

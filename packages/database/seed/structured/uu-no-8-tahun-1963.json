@@ -10,7 +10,7 @@
    "Pasal-pasal 7, 8 ayat (2) dan 10 Ketetapan Majelis Permusyawaratan Rakyat Sementara Republik Indonesia No. II/ MPRS/1960; Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong. Memutuskan:"
   ]
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 24 Agustus 1963. Sekretaris Negara, TTD MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1963 NOMOR 90",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-8-tahun-1963",
@@ -28,12 +28,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-8-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Susunan Anggaran Pendapatan dan Belanja Negara tahun 1962 sebagaimana ditetapkan dengan Undang-undang No. 9 tahun 1962 (Lembaran-Negara tahun 1962 No. 27) diubah dan ditambah seperti tercantum dalam Lampiran 1 Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pendapatan Negara untuk tahun 1961 diubah ditambah menurut perkiraan dengan jumlah Rp. 16.194.645.000,- terdiri atas : a. pendapatan Negara Tambahan Routine sebesar Rp. 15.219.145.000,- dan b. pendapatan Negara Tambahan Pembangunan sebesar Rp. 975.500.000,- masing-masing terperinci dalam Lampiran II dan Lampiran III Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Belanja Negara untuk tahun 1962 diubah/ditambah dengan jumlah Rp. 19.233.460.473,- terdiri atas : a. belanja Negara Tambahan Routine sebesar Rp. 11.610.895.023,- yang perinciannya dimuat dalam Lampiran IV Undang-undang ini, dan b. belanja … b. belanja Negara Tambahan Pembangunan sebesar Rp. 7.622.565.450,- yang perinciannya dimuat dalam Lampiran V Undang-undang ini, tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan-ketentuan tersebut dalam Undang-undang Perbendaharaan Indonesia yang bertentangan dengan bentuk dan susunan Undang-undang ini, tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1962. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 24 Agustus 1963. Presiden Republik Indonesia, TTD SUKARNO. Diundangkan di Jakarta pada tanggal 24 Agustus 1963. Sekretaris Negara, TTD MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1963 NOMOR 90",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

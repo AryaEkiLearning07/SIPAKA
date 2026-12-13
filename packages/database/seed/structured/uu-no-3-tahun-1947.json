@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-3-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan Pemerintah No. 1, tahun 1947 tanggal 6 Januari 1947 (Berita Negara 1947 No. 1) tentang bea masuk dan bea keluar yang ditetapkan dengan mempergunakan pasal 22 Undang-undang Dasar Negara Republik ini disahkan menjadi Undang-undang. Indonesia, dengan Undang-undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 12 Pebruari 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, SAFROEDIN PRAWIRANEGARA. Diumumkan pada tanggal 12 Pebruari 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

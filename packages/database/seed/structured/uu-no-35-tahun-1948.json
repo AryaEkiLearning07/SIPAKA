@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-35-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Bea masuk atas barang-barang tersebut pada pos-pos dari lampiran A (yang terakhir diumumkan dalam Stbl. 1934 No. 1) dari Indische Tariefwet (Stbl. 1873 No. 35) dan perubahan serta penambahan semenjak itu, diubah sebagai berikut: a. pos 356 pangkalII dan VII a dari 12% menjadi 6% b. c. d. e. f. g. h. i. j. \"167\" II bunyinya menjadi \"Overige artikel- en\" ............6% \"834\" I dari 20% menjadi 6% \"834\"II\" 12% \" 6% \"835\" I perkataan-perkataan 12% (dua kali) diganti dengan 6% \"835\" II dari 20% menjadi 12% \"836\" I perkataan-perkataan 12% (dua kali) diganti dengan 6% \"836\" II dari 20% menjadi 12% \"837\" \" 20% \" 6% \"838\" I\" 20%\" 6% \"838\"II\" 20%\" 6% \"838\" IIIa\" 12%\" 6% \"838\" IIIb\" 20%\" 6% \"839\" I\" 20%\" 6% \"839\"II\" 12%\" 6% \"840\"IIa\" 20%\" 6% \"840\"IIb\" 12%\" 6% pos235 pangkal I dari 12% menjadi 6% k. \"789\" Ia\" 12%\" 6%",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Untuk Jawa dan madura Undang-undang ini mulai berlaku pada hari pengumumannya, untuk daerah lain pada hari yang ditetapkan oleh Menteri Keuangan. Ditetapkan di Yogyakarta pada tanggal 11 December 1948. PRESIDEN RPEUBLIK INDONESIA, SOEKARNO. Menteri Keuangan a.i., MOHAMMAD HATTA. Diumumkan pada tanggal 11 December 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

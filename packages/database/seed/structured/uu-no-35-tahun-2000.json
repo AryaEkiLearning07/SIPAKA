@@ -10,7 +10,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 21 Desember 2000 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd DJOHAN EFFENDI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 250",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-35-tahun-2000",
@@ -28,10 +28,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 8,
-  "pasal": 40,
-  "ayat_angka": 9,
-  "huruf": 0
+  "bab": 17,
+  "pasal": 58,
+  "ayat_angka": 21,
+  "huruf": 0,
+  "pasal_di_pdf": 17,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -553,11 +555,370 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Rincian Pengeluaran Rutin dan Pengeluaran Pembangunan sebagaimana dimaksud dalam ayat (1) menjadi",
+     "content": "Rincian Pengeluaran Rutin dan Pengeluaran Pembangunan sebagaimana dimaksud dalam ayat (1) menjadi Lampiran yang tidak terpisahkan dari Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pelaksanaan lebih lanjut dari ketentuan sebagaimana dimaksud dalam ayat (1) dan ayat (2) diatur dengan Keputusan Presiden.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Pasal 9 …",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dana Perimbangan sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf b terdiri dari : huruf a direncanakan sebesar Rp20.259.255.500.000,00 (dua puluh triliun dua ratus lima puluh sembilan miliar dua ratus lima puluh lima juta lima ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Dana Bagi Hasil;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dana Alokasi Umum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Dana Alokasi Khusus.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dana Bagi Hasil sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dana Alokasi Umum sebagaimana dimaksud dalam ayat (1) huruf b direncanakan sebesar Rp60.516.690.700.000,00 (enam puluh triliun lima ratus enam belas miliar enam ratus sembilan puluh juta tujuh ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dana Alokasi Khusus sebagaimana dimaksud dalam ayat (1) huruf c direncanakan sebesar Rp900.562.300.000,00 (sembilan ratus miliar lima ratus enam puluh dua juta tiga ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-9/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Pembagian lebih lanjut Dana Perimbangan dilakukan sesuai dengan ketentuan dalam Undang-undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "dari",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan jumlah anggaran Pendapatan Negara Tahun Anggaran 2001 sebesar Rp263.226.580.400.000,00 (dua ratus enam puluh tiga triliun dua ratus dua puluh enam miliar lima ratus delapan puluh juta empat ratus ribu rupiah) sebagaimana dimaksud dalam Pasal 3 ayat (5), lebih kecil sebesar Rp315.756.061.400.000,00 (tiga ratus lima belas triliun tujuh ratus lima puluh enam miliar enam puluh satu juta empat ratus ribu rupiah) sebagaimana dimaksud dalam Pasal 6 ayat (4), maka dalam Tahun Anggaran sebesar Rp52.529.481.000.000,00 (lima puluh dua triliun lima ratus dua puluh sembilan miliar empat ratus delapan puluh satu juta rupiah), yang akan dibiayai dari Pembiayaan Defisit Anggaran. anggaran anggaran terdapat Belanja jumlah Negara defisit",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembiayaan Defisit Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2001 sebagaimana dimaksud dalam ayat (1) diperoleh dari sumber-sumber :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-10/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pembiayaan Dalam Negeri sebesar Rp33.500.000.000.000,00 (tiga puluh tiga triliun lima ratus miliar rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-10/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pembiayaan Luar Negeri Bersih sebesar Rp19.029.481.000.000,00 (sembilan belas triliun dua puluh sembilan miliar empat ratus delapan puluh satu juta rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian Pembiayaan Defisit Anggaran Pendapatan dan Belanja Negara (2) sebagaimana dalam ayat dimaksud Tahun Anggaran 2001 dicantumkan dalam penjelasan ayat ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Pasal 11 …",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada pertengahan Tahun Anggaran 2001, Pemerintah menyusun laporan semester I mengenai : Pemerintah",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Realisasi Pendapatan Negara;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Realisasi Pengeluaran Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Realisasi Pengeluaran Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Realisasi Dana Perimbangan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Realisasi Pembiayaan Defisit;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Perkembangan Moneter dan Perkreditan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Perkembangan Neraca Pembayaran dan Perdagangan Luar Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam laporan sebagaimana dimaksud dalam ayat menyusun prognosa untuk 6 (enam) bulan berikut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Laporan sebagaimana dimaksud dalam ayat (1) dan ayat (2) disampaikan kepada Dewan Perwakilan Rakyat selambat-lambatnya pada akhir bulan Juli 2001, untuk dibahas bersama antara Dewan Perwakilan Rakyat dengan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-11/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penyesuaian Anggaran Pendapatan dan Belanja Negara dengan perkembangan dan atau perubahan keadaan dibahas bersama Dewan Perwakilan Rakyat dengan Pemerintah dalam rangka penyusunan perkiraan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2001.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sisa Kredit Anggaran proyek-proyek pada Pengeluaran Pembangunan Tahun Anggaran 2001 yang masih diperlukan untuk penyelesaian proyek, dipindahkan ke Tahun Anggaran 2002 menjadi Kredit Anggaran Tahun Anggaran 2002.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemindahan Sisa Kredit Anggaran proyek-proyek sebagaimana dimaksud dalam ayat (1) ditetapkan dengan Peraturan Pemerintah. disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan paling lambat pada akhir Triwulan I Tahun Anggaran 2002.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-12/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Realisasi dari pemindahan Sisa Kredit Anggaran proyek-proyek yang ditetapkan dengan Peraturan Pemerintah sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Sisa Lebih Pembiayaan Anggaran Tahun Anggaran 2001 ditampung pada pembiayaan dalam negeri dan dapat digunakan untuk membiayai defisit anggaran tahun-tahun anggaran berikutnya. Pasal 14 …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Pemerintah mengajukan Rancangan Undang-undang tentang Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2001 berdasarkan perubahan sebagaimana dimaksud dalam Pasal 10 untuk mendapatkan persetujuan Dewan Perwakilan Rakyat sebelum Tahun Anggaran 2001 berakhir.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-15/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran Pemerintah membuat perhitungan anggaran Negara mengenai pelaksanaan anggaran yang bersangkutan. berakhir,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2000/pasal-15/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah mengajukan Rancangan Undang-undang tentang Perhitungan Anggaran Negara setelah perhitungan anggaran Negara sebagaimana dimaksud dalam ayat (1) diperiksa oleh Badan Pemeriksa Keuangan, paling lambat 15 (lima belas) bulan setelah Tahun Anggaran 2001 berakhir, untuk mendapatkan persetujuan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan Indonesia (Indische Comptabiliteitswet, Staatsblad Tahun 1925 Nomor 448) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 9 Tahun 1968 tentang Perubahan Pasal 7 Indische Comptabiliteitswet (Lembaran Negara Republik Indonesia Tahun 1968 Nomor 53, Tambahan Lembaran Negara Nomor 2860) yang bertentangan dengan bentuk, susunan, dan isi Undang-undang ini dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2000/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 Januari 2001. Agar pengundangan orang mengetahuinya, memerintahkan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. setiap Disahkan di Jakarta pada tanggal 21 Desember 2000 PRESIDEN REPUBLIK INDONESIA, ttd ABDURRAHMAN WAHID Diundangkan di Jakarta pada tanggal 21 Desember 2000 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd DJOHAN EFFENDI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 250",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

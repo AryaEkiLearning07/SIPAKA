@@ -25,17 +25,385 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 31,
+  "ayat_angka": 7,
+  "huruf": 0,
+  "pasal_di_pdf": 22,
+  "cakupan": 0.091
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-28-tahun-2004/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan, penjelasan umum, dan penjelasan pasal dalam Undang-undang Nomor 16 Tahun 2001 tentang Yayasan (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 112, Tambahan Lembaran Negara Nomor 4132), diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 3 substansi tetap dan penjelasannya diubah sehingga rumusan penjelasan Pasal 3 adalah sebagaimana tercantum dalam Penjelasan Pasal Demi Pasal Angka 1 Undang- undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 5 diubah, sehingga berbunyi sebagai berikut : “Pasal 5",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kekayaan Yayasan baik berupa uang, barang, maupun kekayaan lain yang diperoleh Yayasan berdasarkan Undang- undang ini, dilarang dialihkan atau dibagikan secara langsung atau tidak langsung, baik dalam bentuk gaji, upah, maupun honorarium, atau bentuk lain yang dapat dinilai dengan uang kepada Pembina, Pengurus dan Pengawas. Yayasan memperoleh status badan hukum setelah akta pendirian Yayasan sebagaimana dimaksud dalam Pasal 9 ayat (2), memperoleh pengesahan dari Menteri. Permohonan pengesahan sebagaimana dimaksud dalam Pasal 11 ayat (2), diajukan secara tertulis kepada Menteri. Akta pendirian Yayasan yang telah disahkan sebagai badan hukum atau perubahan Anggaran Dasar yang telah disetujui atau telah diberitahukan wajib diumumkan dalam Tambahan Berita Negara Republik Indonesia. Pengurus Yayasan diangkat oleh Pembina berdasarkan keputusan rapat Pembina untuk jangka waktu 5 (lima) tahun dan dapat diangkat kembali. Dalam hal terjadi penggantian Pengurus, Pengurus yang menggantikan menyampaikan pemberitahuan secara tertulis kepada Menteri. Pengurus Yayasan sewaktu-waktu dapat diberhentikan berdasarkan keputusan rapat Pembina. Yayasan dilarang mengadakan perjanjian dengan organisasi yang terafiliasi dengan Yayasan, Pembina, Pengurus, dan/atau Pengawas Yayasan, atau seseorang yang bekerja pada Yayasan. Pengawas Yayasan diangkat oleh Pembina berdasarkan keputusan rapat Pembina untuk jangka waktu selama 5 (lima) tahun dan dapat diangkat kembali. Dalam hal terjadi penggantian Pengawas, Pengurus menyampaikan pemberitahuan secara tertulis kepada Menteri. Pengawas Yayasan sewaktu-waktu dapat diberhentikan berdasarkan keputusan rapat Pembina. Ikhtisar laporan tahunan Yayasan diumumkan pada papan pengumuman di kantor Yayasan. Pengurus dari masing-masing Yayasan yang akan menggabungkan diri dan yang akan menerima penggabungan menyusun usul rencana penggabungan. Dalam hal penggabungan Yayasan diikuti dengan perubahan Anggaran Dasar yang memerlukan persetujuan Menteri, maka akta perubahan Anggaran Dasar Yayasan wajib disampaikan kepada Menteri untuk memperoleh persetujuan dengan dilampiri akta penggabungan. Kekayaan sisa hasil likuidasi diserahkan kepada Yayasan lain yang mempunyai kesamaan kegiatan dengan Yayasan yang bubar. Pada saat Undang-undang ini mulai berlaku, Yayasan yang : Yayasan yang sebagian kekayaannya berasal dari bantuan Negara, bantuan luar negeri, dan/atau sumbangan masyarakat yang diperolehnya sebagai akibat berlakunya suatu peraturan perundang-undangan wajib mengumumkan ikhtisar laporan keuangan sebagaimana dimaksud dalam Pasal 52 ayat (2) yang mencakup kekayaannya selama 10 (sepuluh) tahun sebelum Undang-undang ini diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "telah … telah didaftarkan di Pengadilan Negeri dan diumumkan dalam Tambahan Berita Negara Republik Indonesia; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "telah didaftarkan di Pengadilan Negeri dan mempunyai izin melakukan kegiatan dari instansi terkait; tetap diakui sebagai badan hukum dengan ketentuan dalam jangka waktu paling lambat 3 (tiga) tahun terhitung sejak tanggal Undang-undang ini mulai berlaku, Yayasan tersebut wajib menyesuaikan Anggaran Dasarnya dengan ketentuan Undang-undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengecualian … Pengecualian atas ketentuan sebagaimana dimaksud pada ayat (1), dapat ditentukan dalam Anggaran Dasar Yayasan bahwa Pengurus menerima gaji, upah, atau honorarium, dalam hal Pengurus Yayasan : Untuk memperoleh pengesahan sebagaimana dimaksud pada ayat (1), pendiri atau kuasanya mengajukan permohonan kepada Menteri melalui Notaris yang membuat akta pendirian Yayasan tersebut. Pengesahan terhadap permohonan sebagaimana dimaksud pada ayat (1), diberikan atau ditolak dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal permohonan diterima secara lengkap. Pengumuman sebagaimana dimaksud pada ayat (1), dilakukan oleh Menteri dalam jangka waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal akta pendirian Yayasan disahkan atau perubahan Anggaran Dasar disetujui atau diterima Menteri. Pengurus Yayasan dapat diangkat kembali setelah masa jabatan pertama berakhir untuk masa jabatan sebagaimana dimaksud pada ayat (1), ditentukan dalam Anggaran Dasar. Pemberitahuan … Pemberitahuan sebagaimana dimaksud pada ayat (1), wajib disampaikan dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal penggantian Pengurus Yayasan.” Dalam hal pengangkatan, pemberhentian, dan penggantian Pengurus dilakukan tidak sesuai dengan ketentuan Anggaran Dasar, atas permohonan yang berkepentingan atau atas permintaan Kejaksaan dalam hal mewakili kepentingan umum, Pengadilan dapat membatalkan pengangkatan, pemberhentian, atau penggantian tersebut dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal permohonan pembatalan diajukan.” Larangan sebagaimana dimaksud pada ayat (1), tidak berlaku dalam hal perjanjian tersebut bermanfaat bagi tercapainya maksud dan tujuan Yayasan.” Pengawas Yayasan dapat diangkat kembali setelah masa jabatan pertama berakhir untuk masa jabatan sebagaimana dimaksud pada ayat (1), ditentukan dalam Anggaran Dasar. Pemberitahuan sebagaimana dimaksud pada ayat (1), wajib disampaikan dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal penggantian Pengawas Yayasan.” Dalam … Dalam hal pengangkatan, pemberhentian dan penggantian Pengawas dilakukan tidak sesuai dengan ketentuan Anggaran Dasar, atas permohonan yang berkepentingan atau atas permintaan Kejaksaan dalam hal mewakili kepentingan umum, Pengadilan dapat membatalkan pengangkatan, pemberhentian, atau penggantian Pengawas tersebut dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal permohonan pembatalan diajukan.” Ikhtisar laporan keuangan yang merupakan bagian dari ikhtisar laporan tahunan sebagaimana dimaksud pada ayat (1), wajib diumumkan dalam surat kabar harian berbahasa Indonesia bagi Yayasan yang : Usul rencana penggabungan sebagaimana dimaksud pada ayat (1), dituangkan dalam rancangan akta penggabungan oleh Pengurus dari Yayasan yang akan menggabungkan diri dan yang akan menerima penggabungan. Persetujuan sebagaimana dimaksud pada ayat (1), diberikan dalam jangka waktu paling lambat 60 (enam puluh) hari terhitung sejak tanggal permohonan diterima. Kekayaan sisa hasil likuidasi sebagaimana dimaksud pada ayat (1), dapat diserahkan kepada badan hukum lain yang mempunyai kesamaan kegiatan dengan Yayasan yang bubar, apabila hal tersebut diatur dalam Undang-undang mengenai badan hukum tersebut. Yayasan yang telah didirikan dan tidak memenuhi ketentuan sebagaimana dimaksud pada ayat (1), dapat memperoleh status badan hukum dengan cara menyesuaikan Anggaran Dasarnya dengan ketentuan Undang-undang ini, dan mengajukan permohonan kepada Menteri dalam jangka waktu paling lambat 1 (satu) tahun terhitung sejak tanggal Undang-undang ini mulai berlaku. Pengumuman ikhtisar laporan tahunan sebagaimana dimaksud pada ayat (1), tidak menghapus hak dan dari pihak yang berwajib untuk melakukan pemeriksaan, penyidikan, dan penuntutan, apabila ada dugaan terjadi pelanggaran hukum.”",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bukan pendiri Yayasan dan tidak terafiliasi dengan Pendiri, Pembina, dan Pengawas; dan memperoleh bantuan Negara, bantuan luar negeri, dan/atau pihak lain sebesar Rp500.000.000,00 (lima ratus juta rupiah) atau lebih, dalam 1 (satu) tahun buku; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "melaksanakan kepengurusan Yayasan secara langsung dan penuh. mempunyai kekayaan di luar harta wakaf sebesar Rp20.000.000.000,00 (dua puluh miliar rupiah) atau lebih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penentuan mengenai gaji, upah, atau honorarium sebagai- mana dimaksud pada ayat (2), ditetapkan oleh Pembina sesuai dengan kemampuan kekayaan Yayasan.” Notaris sebagaimana dimaksud pada ayat (2), wajib menyampaikan permohonan pengesahan kepada Menteri dalam jangka waktu paling lambat 10 (sepuluh) hari terhitung sejak tanggal akta pendirian Yayasan ditandatangani. Dalam hal diperlukan pertimbangan sebagaimana dimaksud dalam Pasal 11 ayat (4), pengesahan diberikan atau ditolak dalam jangka waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal jawaban atas permintaan pertimbangan dari instansi terkait diterima. Tata cara mengenai pengumuman dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Susunan Pengurus sekurang-kurangnya terdiri atas : Ketentuan lebih lanjut mengenai susunan, tata cara pengangkatan, pemberhentian, dan penggantian Pengawas diatur dalam Anggaran Dasar.” Laporan keuangan Yayasan sebagaimana dimaksud pada ayat (2), wajib diaudit oleh Akuntan Publik. Rancangan akta penggabungan harus mendapat persetujuan dari Pembina masing-masing Yayasan. Dalam … Dalam hal permohonan ditolak, maka penolakan tersebut harus diberitahukan kepada pemohon secara tertulis disertai alasannya dalam jangka waktu sebagaimana dimaksud pada ayat (2). Dalam hal kekayaan sisa hasil likuidasi tidak diserahkan kepada Yayasan lain atau kepada badan hukum lain sebagaimana dimaksud pada ayat (1) dan ayat (2), kekayaan tersebut diserahkan kepada Negara dan penggunaannya dilakukan sesuai dengan kegiatan Yayasan yang bubar.” Yayasan sebagaimana dimaksud pada ayat (1), wajib diberitahukan kepada Menteri paling lambat 1 (satu) tahun setelah pelaksanaan penyesuaian.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "seorang ketua;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "seorang sekretaris; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "seorang bendahara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketentuan Pasal 11 diubah, sehingga berbunyi sebagai berikut : “Pasal 11",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam … Dalam memberikan pengesahan akta pendirian Yayasan sebagaimana dimaksud pada ayat (1), Menteri dapat meminta pertimbangan dari instansi terkait dalam jangka waktu paling lambat 7 (tujuh) hari terhitung sejak tanggal permohonan diterima secara lengkap. Dalam … Dalam hal jawaban atas permintaan pertimbangan tidak diterima, pengesahan diberikan atau ditolak dalam jangka waktu paling lambat 30 (tiga puluh) hari terhitung sejak tanggal permintaan pertimbangan disampaikan kepada instansi terkait.” Pengumuman sebagaimana dimaksud pada ayat (1), dikenakan biaya yang besarnya ditetapkan dengan Peraturan Pemerintah.” Dalam hal Pengurus sebagaimana dimaksud pada ayat (1), selama menjalankan tugas melakukan tindakan yang oleh Pembina dinilai merugikan Yayasan, maka berdasarkan keputusan rapat Pembina, Pengurus tersebut dapat diberhentikan sebelum masa kepengurusannya berakhir. Hasil audit terhadap laporan keuangan Yayasan sebagaimana dimaksud pada ayat (3), disampaikan kepada Pembina Yayasan yang bersangkutan dan tembusannya kepada Menteri dan instansi terkait. Rancangan akta penggabungan sebagaimana dimaksud pada ayat (3), dituangkan dalam akta penggabungan yang dibuat di hadapan Notaris dalam bahasa Indonesia.” Dalam hal persetujuan atau penolakan tidak diberikan dalam jangka waktu sebagaimana dimaksud pada ayat (2), maka perubahaan Anggaran Dasar dianggap disetujui dan Menteri wajib mengeluarkan keputusan persetujuan.” Yayasan yang tidak menyesuaikan Anggaran Dasarnya dalam jangka waktu sebagaimana dimaksud pada ayat (1) dan Yayasan sebagaimana dimaksud pada ayat (2), tidak dapat menggunakan kata “Yayasan” di depan namanya dan dapat dibubarkan berdasarkan putusan Pengadilan atas permohonan Kejaksaan atau pihak yang berkepentingan.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Instansi terkait sebagaimana dimaksud pada ayat (4), wajib menyampaikan jawaban dalam jangka waktu paling lambat 14 (empat belas) hari terhitung sejak tanggal permintaan pertimbangan diterima. Ketentuan lebih lanjut mengenai susunan, tata cara pengangkatan, pemberhentian, dan penggantian Pengurus diatur dalam Anggaran Dasar.” Laporan … Laporan keuangan disusun sesuai dengan Standar Akuntansi Keuangan yang berlaku.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Permohonan pengesahan akta pendirian Yayasan dikenakan biaya yang besarnya ditetapkan dalam Peraturan Pemerintah.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Ketentuan Pasal 12 diubah, sehingga berbunyi sebagai berikut : “Pasal 12",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Di antara Pasal 13 dan Pasal 14 disisipkan 1 (satu) pasal, yakni Pasal 13A, sehingga berbunyi sebagai berikut : “Pasal 13A Perbuatan hukum yang dilakukan oleh Pengurus atas nama Yayasan sebelum Yayasan memperoleh status badan hukum menjadi tanggung jawab Pengurus secara tanggung renteng.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Ketentuan Pasal 24 diubah, sehingga berbunyi sebagai berikut : “Pasal 24",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Pasal 25 … Pasal 25 dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Ketentuan Pasal 32 diubah, sehingga berbunyi sebagai berikut : “Pasal 32",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Ketentuan Pasal 33 diubah, sehingga berbunyi sebagai berikut : “Pasal 33",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Ketentuan Pasal 34 diubah, sehingga berbunyi sebagai berikut : “Pasal 34",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Ketentuan Pasal 38 diubah, sehingga berbunyi berikut : “Pasal 38",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Pasal 41 dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Ketentuan … Ketentuan Pasal 44 diubah, sehingga berbunyi sebagai berikut : “Pasal 44",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Ketentuan Pasal 45 diubah, sehingga berbunyi sebagai berikut : “Pasal 45",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Ketentuan Pasal 46 diubah, sehingga berbunyi sebagai berikut : “Pasal 46",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Ketentuan Pasal 52 diubah, sehingga berbunyi sebagai berikut : “Pasal 52",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Ketentuan Pasal 58 diubah, sehingga berbunyi sebagai berikut : “Pasal 58",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Ketentuan Pasal 60 diubah, sehingga berbunyi sebagai berikut : “Pasal 60",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Ketentuan Pasal 68 diubah, sehingga berbunyi sebagai berikut : “Pasal 68",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Ketentuan Pasal 71 diubah, sehingga berbunyi sebagai berikut: “Pasal 71",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Ketentuan Pasal 72 diubah, sehingga berbunyi sebagai berikut: “Pasal 72 … “Pasal 72",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Di antara Pasal 72 dan Pasal 73 disisipkan 2 (dua) pasal, yakni Pasal 72 A dan Pasal 72 B, sehingga berbunyi sebagai berikut : “Pasal 72 A Pada saat Undang-undang ini mulai berlaku, ketentuan Anggaran Dasar Yayasan sebagaimana dimaksud dalam Pasal 71 ayat (1) dan ayat (2) yang belum disesuaikan dengan ketentuan Undang- undang ini, tetap berlaku sepanjang tidak bertentangan dengan Undang-undang ini. Pasal 72B Pada saat Undang-undang ini mulai berlaku, permohonan pengesahan akta pendirian Yayasan, permohonan perubahan Anggaran Dasar Yayasan, dan pemberitahuan penyesuaian Anggaran Dasar Yayasan yang telah diterima Menteri, diproses berdasarkan Undang-undang ini dan peraturan pelaksanaannya.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Penjelasan … Penjelasan Umum Alinea Ketiga, frase “atau pejabat yang ditunjuk”, di antara frase “Menteri Kehakiman dan Hak Asasi Manusia” dan frase “Ketentuan tersebut” dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-24",
+     "type": "ANGKA",
+     "orderIndex": 24,
+     "label": "Angka 24",
+     "content": "Penjelasan Umum Alinea Keempat, frase “dapat diajukan kepada Kepala Kantor Wilayah Departemen Kehakiman dan Hak Asasi Manusia yang wilayah kerjanya meliputi tempat kedudukan Yayasan” di antara frase “permohonan pendirian Yayasan” dan frase “Di samping itu”, diganti menjadi frase “diajukan kepada Menteri melalui Notaris yang membuat akta pendirian Yayasan tersebut.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-28-tahun-2004/pasal-1/angka-25",
+     "type": "ANGKA",
+     "orderIndex": 25,
+     "label": "Angka 25",
+     "content": "Penjelasan Umum Alinea Ketujuh, frase “ Yayasan yang kekayaannya berasal dari Negara,” di antara frase ”Selanjutnya, terhadap” dan frase “bantuan luar negeri atau pihak lain,” diubah menjadi frase “Yayasan yang memperoleh bantuan dari Negara,” dan frase “laporan tahunannya wajib diumumkan” di antara frase “oleh akuntan publik dan” dan frase “dalam surat kabar berbahasa Indonesia”, diubah menjadi frase “laporan keuangannya wajib diumumkan”.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-28-tahun-2004/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku 1 (satu) tahun terhitung sejak tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 6 Oktober 2004 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 6 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 115. Salinan sesuai dengan aslinya, Deputi Sekretaris Kabinet Bidang Hukum dan Perundang-undangan ttd Lambock V. Nahattands",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 9% judul pasal di PDF yang terbaca (22 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

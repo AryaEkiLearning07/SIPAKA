@@ -27,10 +27,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 54,
+  "bab": 56,
   "pasal": 133,
   "ayat_angka": 31,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 86,
+  "cakupan": 0.651
  },
  "nodes": [
   {
@@ -38,7 +40,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 4235) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -46,7 +48,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan. 2. Perlindungan Anak adalah segala kegiatan untuk menjamin dan melindungi Anak dan hak-haknya agar dapat hidup, tumbuh, berkembang, dan berpartisipasi secara optimal dan martabat harkat sesuai kemanusiaan, serta mendapat perlindungan dari kekerasan dan diskriminasi. dengan",
+     "content": "Ketentuan . . . Ketentuan angka 7, angka 8, angka 12, angka 15, dan angka 17 diubah, di antara angka 15 dan angka 16 disisipkan 1 (satu) angka, yakni angka 15a, dan ditambah 1 (satu) angka yakni angka 18, sehingga Pasal 1 berbunyi sebagai berikut: Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan. 2. Perlindungan Anak adalah segala kegiatan untuk menjamin dan melindungi Anak dan hak-haknya agar dapat hidup, tumbuh, berkembang, dan berpartisipasi secara optimal dan martabat harkat sesuai kemanusiaan, serta mendapat perlindungan dari kekerasan dan diskriminasi. dengan",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1816,14 +1818,24 @@
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "memperlakukan Anak Penyandang Disabilitas secara diskriminatif. Pasal 76B Setiap Orang dilarang menempatkan, membiarkan, melibatkan, menyuruh melibatkan Anak dalam situasi perlakuan salah dan penelantaran. Pasal 76C Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan Kekerasan terhadap Anak. Pasal 76D Setiap Orang dilarang melakukan Kekerasan atau ancaman Kekerasan memaksa Anak melakukan persetubuhan dengannya atau dengan orang lain. Pasal 76E Setiap Orang dilarang melakukan Kekerasan atau ancaman Kekerasan, memaksa, melakukan tipu muslihat, melakukan serangkaian kebohongan, atau atau membujuk membiarkan dilakukan perbuatan cabul. untuk melakukan Anak Pasal 76F . . . Pasal 76F Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan dan/atau perdagangan Anak. penculikan, penjualan, Pasal 76G Setiap Orang dilarang menghalang-halangi Anak untuk menikmati budayanya sendiri, mengakui dan dan/atau melaksanakan menggunakan tanpa mengabaikan akses pembangunan Masyarakat dan budaya. ajaran bahasanya agamanya sendiri Pasal 76H Setiap Orang dilarang merekrut atau memperalat Anak untuk kepentingan militer dan/atau lainnya dan membiarkan Anak tanpa perlindungan jiwa. Pasal 76I Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan eksploitasi secara ekonomi dan/atau seksual terhadap Anak. Pasal 76J (1) sengaja Setiap Orang dilarang dengan menempatkan, membiarkan, melibatkan, menyuruh dalam penyalahgunaan, serta produksi dan distribusi narkotika dan/atau psikotropika. melibatkan Anak",
+       "content": "memperlakukan Anak Penyandang Disabilitas secara diskriminatif. Pasal 76B Setiap Orang dilarang menempatkan, membiarkan, melibatkan, menyuruh melibatkan Anak dalam situasi perlakuan salah dan penelantaran. Pasal 76C Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan Kekerasan terhadap Anak. Pasal 76D Setiap Orang dilarang melakukan Kekerasan atau ancaman Kekerasan memaksa Anak melakukan persetubuhan dengannya atau dengan orang lain. Pasal 76E Setiap Orang dilarang melakukan Kekerasan atau ancaman Kekerasan, memaksa, melakukan tipu muslihat, melakukan serangkaian kebohongan, atau atau membujuk membiarkan dilakukan perbuatan cabul. untuk melakukan Anak Pasal 76F . . . Pasal 76F Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan dan/atau perdagangan Anak. penculikan, penjualan, Pasal 76G Setiap Orang dilarang menghalang-halangi Anak untuk menikmati budayanya sendiri, mengakui dan dan/atau melaksanakan menggunakan tanpa mengabaikan akses pembangunan Masyarakat dan budaya. ajaran bahasanya agamanya sendiri Pasal 76H Setiap Orang dilarang merekrut atau memperalat Anak untuk kepentingan militer dan/atau lainnya dan membiarkan Anak tanpa perlindungan jiwa.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2014/pasal-761",
+   "type": "PASAL",
+   "orderIndex": 761,
+   "label": "Pasal 761",
+   "content": "Setiap Orang dilarang menempatkan, membiarkan, melakukan, menyuruh melakukan, atau turut serta melakukan eksploitasi secara ekonomi dan/atau seksual terhadap Anak. Pasal 76J (1) sengaja Setiap Orang dilarang dengan menempatkan, membiarkan, melibatkan, menyuruh dalam penyalahgunaan, serta produksi dan distribusi narkotika dan/atau psikotropika. melibatkan Anak",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "uu-no-35-tahun-2014/pasal-76/ayat-2",
+     "canonicalPath": "uu-no-35-tahun-2014/pasal-761/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
@@ -1832,7 +1844,7 @@
      "children": []
     },
     {
-     "canonicalPath": "uu-no-35-tahun-2014/pasal-76/angka-63",
+     "canonicalPath": "uu-no-35-tahun-2014/pasal-761/angka-63",
      "type": "ANGKA",
      "orderIndex": 63,
      "label": "Angka 63",
@@ -2051,18 +2063,28 @@
      "type": "ANGKA",
      "orderIndex": 73,
      "label": "Angka 73",
-     "content": "Di antara Pasal 91 dan Pasal 92 disisipkan 1 (satu) pasal, yakni Pasal 91A sehingga berbunyi sebagai berikut: Pasal 91A Komisi Perlindungan Anak Indonesia yang dibentuk berdasarkan Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak tetap menjalankan tugas berdasarkan ketentuan Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak. Pasal II Undang-Undang diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 Oktober 2014 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta, pada tanggal 17 Oktober 2014 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 297",
+     "content": "Di antara Pasal 91 dan Pasal 92 disisipkan 1 (satu) pasal, yakni Pasal 91A sehingga berbunyi sebagai berikut: Pasal 91A Komisi Perlindungan Anak Indonesia yang dibentuk berdasarkan Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak tetap menjalankan tugas berdasarkan ketentuan Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2014/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 Oktober 2014 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta, pada tanggal 17 Oktober 2014 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 297",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..89): [2, 3, 4, 5, 7, 8, 10, 11, 13, 16]…"
+   "CAKUPAN RENDAH: hanya 65% judul pasal di PDF yang terbaca (86 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..761): [2, 3, 4, 5, 7, 8, 10, 13, 16, 17]…"
   ],
   "publishMode": "QUARANTINE"
  }

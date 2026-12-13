@@ -29,12 +29,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 10,
-  "pasal": 50,
+  "bab": 12,
+  "pasal": 51,
   "ayat_angka": 30,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 14,
+  "cakupan": 0.857
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-9-tahun-2005/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengubah beberapa ketentuan dalam Undang-Undang Nomor 36 Tahun 2004 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2005 (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 4442) sebagaimana telah diubah dengan Undang-Undang Nomor 1 Tahun 2005 (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 61, Tambahan Lembaran Negara Republik Indonesia Nomor 4512) sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-9-tahun-2005/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 2 ayat (2) sampai dengan ayat (5) diubah, sehingga keseluruhan Pasal 2 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-9-tahun-2005/pasal-2",
    "type": "PASAL",
@@ -850,7 +871,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Rincian Pembiayaan Defisit Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2005 sebagaimana dimaksud pada ayat (2) tercantum dalam penjelasan ayat ini. Pelaksanaan sebagaimana program/kegiatan dimaksud pada ayat (1) berlaku ketentuan Pasal 8A ayat (2), ayat (3) dan ayat (4). Pasal II Undang-undang tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 Januari 2005. ini mulai berlaku pada Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal, 25 Oktober 2005 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal, 25 Oktober 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd HAMID AWALUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 110 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID",
+     "content": "Rincian Pembiayaan Defisit Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2005 sebagaimana dimaksud pada ayat (2) tercantum dalam penjelasan ayat ini. Pelaksanaan sebagaimana program/kegiatan dimaksud pada ayat (1) berlaku ketentuan Pasal 8A ayat (2), ayat (3) dan ayat (4).",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -864,13 +885,22 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-9-tahun-2005/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 Januari 2005. ini mulai berlaku pada Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal, 25 Oktober 2005 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal, 25 Oktober 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd HAMID AWALUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 110 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 60,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..12): [1, 11]"
+   "CAKUPAN RENDAH: hanya 85% judul pasal di PDF yang terbaca (14 di PDF) — kemungkinan terpotong"
   ],
   "publishMode": "QUARANTINE"
  }

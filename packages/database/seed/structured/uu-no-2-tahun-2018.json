@@ -19,18 +19,39 @@
    "relasiMencabut": [],
    "scrapedAt": "2026-10-05T16:45:39.986953+00:00"
   },
-  "sha256": "01774d28bc4abd353581c46d00d7a189067f4d8fa16d7a64d2fa4b55def502fc",
+  "sha256": "1a88750b3db4ac0763c4a286d1a371c6dc814218d5dfec06ccb46410a1882d35",
   "penerbit": "JDIH BPK (peraturan.bpk.go.id)",
   "metode": "pdfminer.six + parser generik",
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 7,
-  "pasal": 32,
-  "ayat_angka": 22,
-  "huruf": 0
+  "bab": 21,
+  "pasal": 84,
+  "ayat_angka": 47,
+  "huruf": 0,
+  "pasal_di_pdf": 33,
+  "cakupan": 0.636
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "REPUJintt,'.?Sf;*=r,o Beberapa ketentuan dalam Undang-Undang Nomor 17 Tahun 2Ol4 tentang Majelis Permusyawaratan Ralryat, Dewan Perwakilan Ra}ryat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568) sebagaimana telah diubah dengan Undang-Undang Nomor 42 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 17 Tahun 2OL4 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 383, Tambahan Lembaran Negara Republik Indonesia Nomor 5650) diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 15 ayat (1) diubah sehingga Pasal 15 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-2-tahun-2018/pasal-15",
    "type": "PASAL",
@@ -530,7 +551,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Badan Legislasi bertugas:",
+     "content": "Badan Legislasi bertugas: DPR menetapkan susunan dan keanggotaan BAKN pada permulaan masa keanggotaan DPR dan permulaan tahun sidang. Anggota BAKN berjumlah paling sedikit 7 (tujuh) orang dan paling banyak sesuai dengan jumlah fraksi yang ada di DPR atas usul fraksi yang ditetapkan dalam rapat paripurna pada permulaan masa keanggotaan DPR dan permulaan tahun sidang. (1) (21 (3) (1)",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -583,20 +604,839 @@
        "type": "HURUF",
        "orderIndex": 10,
        "label": "Huruf j",
-       "content": "mengikuti .",
+       "content": "mengikuti . R E P u J,-Tn= t,'nootf; * . r, o mengikuti perkembangan dan melakukan evaluasi terhadap pembahasan materi muatan rancangan undang-undang melalui koordinasi dengan komisi dan/atau panitia khusus;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-105/ayat-1/huruf-k",
+       "type": "HURUF",
+       "orderIndex": 11,
+       "label": "Huruf k",
+       "content": "melakukan sosialisasi program legislasi nasional dan/ atau Prolegnas perubahan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-105/ayat-1/huruf-l",
+       "type": "HURUF",
+       "orderIndex": 12,
+       "label": "Huruf l",
+       "content": "membuat laporan kinerja dan inventarisasi masalah di bidang perundang-undangan setiap akhir tahun sidang untuk disampaikan kepada Pimpinan DPR; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-105/ayat-1/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "membuat laporan kinerja dan inventarisasi masalah di bidang perundang-undangan pada akhir masa keanggotaan DPR untuk dapat digunakan oleh Badan Legislasi pada masa keanggotaan berikutnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-105/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Badan Legislasi menyusun rencana kerja dan anggaran untuk pelaksanaan tugasnya sesuai dengan kebutuhan, yang selanjutnya disampaikan kepada Badan Urusan Rumah Tangga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-105/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Di antara Paragraf 5 dan Paragraf 6 disisipkan satu paragraf, yakni Paragraf5A dan di antara Pasal ll2 dan Pasal 113 disisipkan 7 (tujuh) pasal, yakni Pasal ll2L, Pasal ll2B, Pasal ll2c, Pasal ll2D, Pasal lL2E, Pasal ll2F, dan Pasal ll2c, yang berbunyi sebagai berikut: Paragraf 5A Badan Akuntabilitas Keuangan Negara Pasal 112A Badan Akuntabilitas Keuangan Negara, yang selanjutnya disingkat BAKN, dibentuk oleh DPR dan merupakan alat kelengkapan DPR yang bersifat tetap. Pasal ll2B . PRES I DEN REPUBLIK INDONESIA .t2- Pasal lL2B (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-112c",
+   "type": "PASAL",
+   "orderIndex": 112.1,
+   "label": "Pasal 112c",
+   "content": "Pimpinan BAKN merupakan satu kesatuan pimpinan yang bersifat kolektif dan kolegial. Pimpinan BAKN terdiri atas 1 (satu) orang ketua d,an 2 (dua) orang wakit ketua yang ditetapkan dari dan oleh anggota BAKN berdasarkan prinsip musyawarah untuk mufakat dan proporsional menurut perimbangan jumlah anggota tiap-tiap fraksi. Penetapan pimpinan BAKN sebagaimana dimaksud pada ayat (21 dilakukan dalam rapat BAKN yang dipimpin oleh pimpinan DPR setelah penetapan susunan dan keanggotaan BAKN. Pasal 112D BAKN bertugas: a. melakukan penelaahan terhadap temuan hasil pemeriksaan BPK yang disampaikan kepada DPR; b. menyampaikan hasil penelaahan sebagaimana dimaksud dalam huruf a kepada komisi; c. menindaklanjuti hasil pembahasan komisi terhadap temuan hasil pemeriksaan BPK atas permintaan komisi; dan d. memberikan REPUBLIK INDONESIA .13- d. memberikan masukan kepada BPK dalam hal rencana kerja pemeriksaan tahunan, hambatan pemeriksaan, serta penyajian dan kualitas laporan. (21 Dalam melaksanakan tugas sebagaimana dimaksud pada ayat (1) huruf c, BAKN dapat meminta penjelasan dari BPK, Pemerintah, pemerintah daerah, lembaga negara lainnya, Bank Indonesia, badan usaha milik negara, badan layanan umum, badan usaha milik daerah, dan lembaga atau badan lain yang mengelola keuangan negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-112c/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "BAKN dapat mengusulkan kepada komisi agar BPK melakukan pemeriksaan lanjutan. (41 Hasil kerja sebagaimana dimaksud pada ayat (1) huruf a, huruf b, dan huruf d disampaikan kepada pimpinan DPR dalam rapat paripurna secara berkala. Pasal 112B Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal ll2D ayat (1), BAKN dapat dibantu oleh akuntan, ahti hukum, analis keuangan, dan/atau peneliti. Pasal 112F BAKN menyusun rancangan anggaran untuk pelaksanaan tugasnya sesuai dengan kebutuhan yang selanjutnya disampaikan kepada Badan Urusan Rumah Tangga. Pasal LL2G Ketentuan lebih lanjut mengenai tata cara pembentukan, susunan, tugas, wewenang, dan mekanisme kerja BAKN diatur dalam peraturan DPR tentang tata tertib.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-112c/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Ketentuan R E P u JtT': t,',isf; * . r, o Ketentuan Pasal l2l ayat(2) diubah sehingga Pasal 121 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-121",
+   "type": "PASAL",
+   "orderIndex": 121,
+   "label": "Pasal 121",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pimpinan Mahkamah merupakan satu kesatuan kolektif dan kolegial. Kehormatan Dewan pimpinan yang bersifat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pimpinan Mahkamah Kehormatan Dewan terdiri atas 1 (satu) orang ketua dan paling banyak 4 (empat) orang wakil ketua yang dipilih dari dan oleh anggota Mahkamah Kehormatan Dewan dalam satu paket yang bersifat tetap berdasarkan usulan fraksi sesuai dengan prinsip musyawarah untuk mufakat. tidak tercapai, keputusan diambil berdasarkan suara terbanyak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Setiap fraksi sebagaimana dimaksud pada ayat (2) dapat mengajukan 1 (satu) orang bakal calon pimpinan Mahkamah Kehormatan Dewan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam hal pemilihan pimpinan Mahkamah Kehormatan Dewan berdasarkan musyawarah untuk mufakat sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Pemilihan pimpinan Mahkamah Kehormatan Dewan sebagaimana dimaksud pada ayat (21 dilakukan dalam rapat Mahkamah Kehormatan Dewan yang dipimpin oleh pimpinan DPR setelah penetapan susunan dan keanggotaan Mahkamah Kehormatan Dewan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Pimpinan Mahkamah Kehormatan Dewan ditetapkan dengan keputusan pimpinan DPR'",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Ketentuan lebih lanjut mengenai tata cara pemilihan pimpinan Mahkamah Kehormatan Dewan diatur dalam peraturan DPR tentang tata tertib.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-121/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Di antara R E P u JrTnt t,',?o=f; * r' o Di antara Pasal l2l dan Pasal 122 disisipkan 1 (satu) pasal, yakni Pasal t2l\\ yang berbunyi sebagai berikut: Pasal L2lA Mahkamah Kehormatan Dewan melaksanakan fungsi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-121/angka-10/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pencegahan dan pengawasan; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-121/angka-10/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "penindakan. 1 1. Ketentuan Pasal 122 diubah sehingga berbunyi sebagai berikut:",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-122",
+   "type": "PASAL",
+   "orderIndex": 122,
+   "label": "Pasal 122",
+   "content": "Dalam melaksanakan fungsi sebagaimana dimaksud dalam Pasal 121A, Mahkamah Kehormatan Dewan bertugas: a. melakukan pencegahan terjadinya pelanggaran Kode Etik; b. melakukan pengawasan terhadap ucapan, sikap, perilaku, dan tindakan anggota DPR; c. melakukan pengawasan terhadap ucapan, sikap, perilaku, dan tindakan sistem pendukung DPR yang berkaitan dengan tugas dan wewenang anggota DPR; d. melakukan pemantapan niiai dan norma yang terkandung dalam Pancasila, peraturan perundang-undangan, dan Kode Etik; e. melakukan penyelidikan perkara pelanggaran Kode Etik; f. melakukan penyelidikan perkara pelanggaran Kode Etik sistem pendukung yang berkaitan dengan pelanggaran Kode Etik yang dilakukan sistem pendukung DPR; g. memeriksa dan mengadili perkara pelanggaran Kode Etik; h. memeriksa. . PRES I DEN REPUBLIK INDONESIA h. memeriksa dan mengadili perkara pelanggaran Kode Etik sistem pendukung yang berkaitan dengan Pelanggaran Kode Etik sistem pendukung DPR, terkecuali sistem pendukung Pegawai Negeri Sipil; i. menyelenggarakan administrasi perkara pelanggaran Kode Etik; j. melakukan peninjauan kembali terhadap putusan perkara pelanggaran Kode Etik; k. mengevaluasi pelaksanaan putusan perkara pelanggaran Kode Etik;",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "mengambil langkah hukum dan/atau langkah lain terhadap orang perseorangan, kelompok orang, atau badan hukum yang merendahkan kehormatan DPR dan anggota DPR;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-1/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "mengajukan rancangan peraturan DPR mengenai kode etik dan tata beracara Mahkamah Kehormatan Dewan kepada Pimpinan DPR dan Pimpinan DPR selanjutnya menugaskan kepada alat kelengkapan DPR yang bertugas menyusun peraturan DPR; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-1/huruf-n",
+       "type": "HURUF",
+       "orderIndex": 14,
+       "label": "Huruf n",
+       "content": "menyusun rencana kerja dan anggaran setiap tahun sesuai dengan kebutuhan yang selanjutnya disampaikan kepada badan/panitia yang menyelenggarakan urusan rumah tangga DPR.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Di antara Pasal 122 dan Pasal 123 disisipkan 2 (dua) pasal, yakni Pasal 122A dan Pasal l22B yang berbunyi sebagai berikut: Pasal 122A Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 122, Mahkamah Kehormatan Dewan berwenang:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-12/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "melakukan kegiatan surat men)rurat di internal DPR;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-12/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "memberikan . PRES IDEN REPUBLIK INDONESIA -t7- b. C. d. e. f. g. h. i. j. k. t. m. n. o. memberikan imbauan kepada anggota DPR untuk mematuhi Kode Etik; memberikan imbauan kepada sistem pendukung DPR untuk mematuhi Kode Etik sistem pendukung DPR; melakukan kerja sama dengan lembaga lain untuk mengawasi ucapan, sikap, perilaku, dan tindakan anggota DPR; menyelenggarakan sosialisasi peraturan DPR mengenai kode etik DPR; menyelenggarakan sosialisasi peraturan DPR mengenai kode etik sistem pendukung DPR; meminta data dan informasi dari lembaga lain dalam rangka penyelesaian perkara pelanggaran kode etik DPR dan sistem pendukung DPR; memanggil pihak terkait dalam rangka penyelesaian perkara pelanggaran kode etik DPR; memanggil pihak terkait dalam rangka penyelesaian perkara pelanggaran kode etik sistem pendukung DPR; memeriksa dan memutus perkara pelanggaran kode etik DPR; memeriksa dan memutus perkara pelanggaran kode etik sistem Pendukung DPR; menghentikan penyelidikan perkara pelanggaran kode etik DPR; menghentikan penyelidikan perkara pelanggaran kode etik sistem Pendukung DPR; memutus perkara peninjauan kembali terhadap putusan pelanggaran kode etik DPR dan pelanggaran kode etik sistem pendukung DPR; dan memberikan rekomendasi kepada pimpinan aparatur sipil negara terkait pelanggaran Kode Etik sistem pendukung yang berkaitan dengan pelanggaran Kode Etik anggota DPR. Pasal 122B PRES IDEN REPUELIK INDONESIA 18- Pasal 122B Mahkamah Kehormatan Dewan dalam melaksanakan fungsi, tugas, dan wewenangnya, dapat memberdayakan satuan tugas pengamanan dalam Lembaga Perwakilan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-122/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Ketentuan Pasal 164 ayat (1) diubah sehingga Pasal 164 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-164",
+   "type": "PASAL",
+   "orderIndex": 164,
+   "label": "Pasal 164",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Usul rancangan undang-undang dapat diajukan oleh anggota DPR, komisi, gabungan komisi, atau Badan Legislasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Usul rancangan undang-undang disampaikan secara tertulis oleh anggota DPR, pimpinan komisi, atau pimpinan Badan Legislasi kepada pimpinan DPR disertai daftar nama dan tanda tangan pengusul.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "DPR memutuskan usul rancangan undang-undang sebagaimana dimaksud pada ayat (21 dalam rapat paripurna, berupa:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "persetujuan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "persetujuan dengan pengubahan; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "penolakan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam hal persetujuan dengan pengubahan, DPR menugasi komisi, Badan Legislasi, atau panitia khusus untuk menyempurnakan rancangan undang-undang tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Rancangan undang-undang yar:g telah disiapkan oleh DPR disampaikan dengan surat pimpinan DPR kepada Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-164/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Di antara {D PRES I DEN REPUBLIK INDONESIA 19- 14. Di antara Pasal 180 dan Pasal 181 disisipkan 1 (satu) pasal, yakni Pasal 180A yang berbunyi sebagai berikut: Pasal 180A Sebelum pengambilan keputusan Rancangan Undang- Undang tentang APBN antara Badan Anggaran dan Pemerintah pada Pembicaraan Tingkat I sebagaimana dimaksud dalam Pasal l7O, Badan Anggaran wajib mengonsultasikan dan melaporkan hasil pembahasan atas Rancangan Undang-Undang tentang APBN dalam rapat pimpinan DPR. 15. Ketentuan Pasal 204 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-204",
+   "type": "PASAL",
+   "orderIndex": 204,
+   "label": "Pasal 204",
+   "content": "(1) (2t (3) (4) Dalam melaksanakan tugasnya, panitia angket dapat memanggil warga negara Indonesia dan/atau orang asing yang bertempat tinggal di Indonesia untuk dimintai keterangan. Warga negara Indonesia dan/atau orang asing sebagaimana dimaksud pada ayat (1) wajib memenuhi panggilan panitia angket. Dalam hal warga negara Indonesia dan/atau orang asing sebagaimana dimaksud pada ayat (2) tidak memenuhi panggilan setelah dipanggil 3 (tiga) kali berturut-turut tanpa alasan yang sah, panitia angket dapat memanggil secara paksa dengan bantuan Kepolisian Negara Republik Indonesia. Bantuan Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (3) didasarkan atas permintaan pimpinan DPR kepada Kepala Kepolisian Negara Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-204/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Permintaan R E P u J.Tnt t,',?Sf; * . r, o Permintaan Pimpinan DPR sebagaimana dimaksud pada ayat (41 diajukan secara tertulis kepada Kepala Kepolisian Negara Republik Indonesia yang paling sedikit memuat dasar dan alasan pemanggilan paksa serta nama dan alamat pihak yang dipanggil paksa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-204/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Kepala Kepolisian Negara Republik Indonesia memerintahkan Kepala Kepolisian Daerah di tempat domisili yang dipanggil paksa sebagaimana dimaksud pada ayat (3). (71 Dalam hal menjalankan panggilan paksa sebagaimana dimaksud pada ayat (5) dan ayat (6), Kepolisian Negara Republik Indonesia dapat menyandera badan hukum dan/atau warga masyarakat paling lama 15 (lima belas) Hari'",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-204/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "Ketentuan lebih lanjut mengenai pemanggilan paksa sebagaimana dimaksud pada ayat (4) dan penyanderaaan sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-204/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "diatur dengan Peraturan Kepolisian Negara Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-204/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Ketentuan Pasal 224 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-224",
+   "type": "PASAL",
+   "orderIndex": 224,
+   "label": "Pasal 224",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-224/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggota DPR tidak dapat d.ituntut 'di depan pengadilan karena pernyataan, pertanyaan, dan/atau pendapat yang dikemukakannya baik secara lisan maupun tertulis di dalam rapat DPR ataupun di luar rapat DPR yang berkaitan dengan fungsi serta wewenang dan tugas DPR.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-224/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggota DPR tidak dapat dituntut di depan pengadilan karena sikap, tindakan, kegiatan di dalam rapat DPR ataupun di luar rapat DPR yarrg semata-mata karena hak dan kewenangan konstitusional DPR dan/atau anggota DPR.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-224/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggota . t,'*ootf; R E P u JrT,[ -2t- * r' o Anggota DPR tidak dapat diganti antarwaktu karena pernyataan, pertanyaan, dan/atau pendapat yang dikemukakannya baik di dalam rapat DPR maupun di luar rapat DPR yang berkaitan dengan fungsi serta wewenang dan tugas DPR.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-224/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku dalam hal anggota yang bersangkutan mengumumkan materi yang telah disepakati dalam rapat tertutup untuk dirahasiakan atau hal lain yang dinyatakan sebagai rahasia negara menurut ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-224/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Pasal 245 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-245",
+   "type": "PASAL",
+   "orderIndex": 245,
+   "label": "Pasal 245",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-245/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemanggilan dan permintaan keterangan kepada anggota DPR sehubungan dengan terjadinya tindak pidana yang tidak sehubungan dengan pelaksanaan tugas sebagaimana dimaksud dalam Pasal 224 haruts mendapatkan persetujuan tertulis dari Presiden setelah mendapat pertimbangan dari Mahkamah Kehormatan Dewan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-245/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Persetujuan tertulis sebagaimana dimaksud pada ayat (1) tidak berlaku apabila anggota DPR:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-245/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "tertangkap tangan melakukan tindak pidana;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-245/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "disangka melakukan tindak pidana kejahatan yang diancam dengan pidana mati atau pidana penjara seumur hidup atau tindak pidana kejahatan terhadap kemanusiaan dan keamanan negara berdasarkan bukti permulaan Yang cukuP; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-245/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "disangka melakukan tindak pidana khusus'",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-245/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Ketentuan . R E P u JrTnt t,',?otf; * .,, o Ketentuan Pasal 249 ayat (1) ditambah 1 (satu) huruf, yakni huruf j sehingga Pasal 249 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-249",
+   "type": "PASAL",
+   "orderIndex": 249,
+   "label": "Pasal 249",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "DPD mempunyai wewenang dan tugas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "mengajukan rancangan undang-undang yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, Pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta yang berkaitan dengan perimbangan keuangan pusat dan daerah kePada DPR;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "ikut membahas rancangan undang-undang yang berkaitan dengan hal sebagaimana dimaksud dalam huruf.a;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "menyusun dan menyampaikan daftar inventaris masalah rancangan undang-undang yarrg berasal dari DPR atau Presiden yang berkaitan dengan hal sebagaimana dimaksud dalam huruf a;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "memberikan pertimbangan kepada DPR atas rancangan undang-undang tentang APBN dan rancangan undang-undang yang berkaitan dengan Pajak, Pendidikan, dan agama;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "dapat melakukan pengawasan atas pelaksanaan undang-undang mengenai otonomi daerah, pembentukan, pemekaran, dan penggabungan daerah, hubungan pusat dan daerah, pengelolaan surnber daya alarn, dan sumber daYa ekonomi lainnYa, pelaksanaan APBN, pajak, pendidikan, dan agama; f.menyampaikan... PRES IDEN REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "menyampaikan hasil pengawasan atas pelaksanaan undang-undang mengenai otonomi daerah, pembentukan, pemekaran, dan penggabungan daerah, hubungan pusat dan daerah, pengelolaan sumber daya alam dan sumber daYa ekonomi lainnYa, pelaksanaan undang-undang APBN, pajak, pendidikan, dan agama kepada DPR sebagai bahan pertimbangan untuk ditindaklanjuti;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "menerima hasil pemeriksaan atas keuangan negara dari BPK sebagai bahan membuat pertimbangan kepada DPR tentang rancangan undang-undang yang berkaitan dengan APBN;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "memberikan pertimbangan kepada DPR dalam pemilihan anggota BPK;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-i",
+       "type": "HURUF",
+       "orderIndex": 9,
+       "label": "Huruf i",
+       "content": "menyusun program legislasi nasional yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, Pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta yang berkaitan dengan perimbangan keuangan pusat dan daerah; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-1/huruf-j",
+       "type": "HURUF",
+       "orderIndex": 10,
+       "label": "Huruf j",
+       "content": "melakukan pemantauan dan evaluasi atas rancangan peraturan daerah dan peraturan daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-249/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam menjalankan tugas pengawasan sebagaimana dimaksud pada ayat (1) huruf e, anggota DPD dapat melakukan rapat dengan pemerintah daerah, DPRD, dan unsur masyarakat di daerah pemilihannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-249/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Ketentuan R E P u J.Tnt t,',?5| *. r, o Ketentuan Pasal 250 ayat (1) diubah sehingga Pasal 250 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-250",
+   "type": "PASAL",
+   "orderIndex": 250,
+   "label": "Pasal 250",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam melaksanakan wewenang dan tugas sebagaimana dimaksud dalam Pasal 249, DPD memiliki kemandirian dalam menyusun anggaran yang dituangkan ke dalam program dan kegiatan yang disampaikan kepada Presiden sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam menyusun program dan kegiatan DPD sebagaimana dimaksud pada ayat (1), untuk memenuhi kebutuhannya, DPD dapat menyusun standar biaya khusus dan mengajukannya kepada Pemerintah untuk dibahas bersama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pengelolaan anggaran DPD sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Sekretariat Jenderal DPD di bawah pengawasan Panitia Urusan Rumah Tangga sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "DPD menetapkan pertanggungjawaban pengelolaan anggaran DPD dalam peraturan DPD sesuai dengan ketentuan peraturan perundang- undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "DPD melaporkan pengelolaan anggaran sebagaimana dimaksud pada ayat (3) kepada publik dalam laporan kinerja tahunan'",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-250/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Ketentuan Pasal 260 ayat (1) diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-260",
+   "type": "PASAL",
+   "orderIndex": 260,
+   "label": "Pasal 260",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pimpinan DPD terdiri atas 1 (satu) orang ketua dan 3 (tiga) orang wakil ketua yang dipilih dari dan oleh anggota DPD dalam sidang paripurna DPD'",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam PRES I DEN REPUBLIK INDONESIA Dalam hal pimpinan DPD sebagaimana dimaksud pada ayat (1) belum terbentuk, DPD dipimpin oleh pimpinan sementara DPD.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pimpinan sementara DPD sebagaimana dimaksud pada ayat (2) terdiri atas 1 (satu) orang ketua sementara dan 1 (satu) orang wakil ketua sementara yang merupakan anggota tertua dan anggota termuda usianYa. Badan . . R E P u JrTnt t,'toSf; * . r, o Badan Keahlian DPR sebagaimana dimaksud dalam Pasal 413 ayat (2) dalam memberikan dukungan pelaksanaan fungsi pengawasan DPR berkoordinasi dan bertanggung jawab kepada alat kelengkapan dewan yang melaksanakan fungsi pengawasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam hal anggota tertua dan/atau anggota termuda sebagaimana dimaksud pada ayat (3) berhalangan, sebagai penggantinya adalah anggota tertua dan/atau anggota termuda berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Ketua dan wakil ketua DPD diresmikan dengan keputusan DPD.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Pimpinan DPD sebelum memangku jabatannya mengucapkan sumpah/janji yang teksnya sebagaimana dimaksud dalam Pasal 258 yang dipandu oleh Ketua Mahkamah Agung. (71 Ketentuan lebih lanjut mengenai tata cara pemilihan pimpinan DPD diatur dalam peraturan DPD tentang tata tertib. 2r. Di antara Pasal 413 dan Pasal 414 disisipkan 1 (satu) pasal, yakni Pasal 413A yang berbunyi sebagai berikut: Pasal 413A ( 1) Badan Keahlian DPR sebagaimana dimaksud daiam Pasal 413 ayat (21 dalam memberikan dukungan pelaksanaan fungsi legislasi DPR berkoordinasi dan bertanggung jawab kepada Badan Legislasi. (21 Badan Keahlian DPR sebagaimana dimaksud dalam Pasal 413 ayat (2) dalam memberikan dukungan pelaksanaan fungsi anggaran DPR berkoordinasi dan bertanggung jawab kepada Badan Anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-260/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Ketentuan Pasal 424 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-424",
+   "type": "PASAL",
+   "orderIndex": 424,
+   "label": "Pasal 424",
+   "content": "Peraturan pelaksanaan dari Undang-Undang ini harus ditetapkan paling lama 6 (enam) bulan terhitung sejak Undang-Undang ini diundangkan. 23.Di antara Pasal 427 dan Pasal 428 disisipkan 5 (lima) pasal, yakni Pasal 427A, Pasal 4278, Pasal 427C, Pasal 427D, dan Pasal4278 yang berbunyi sebagai berikut: Pasal 427A Pada saat Undang-Undang ini berlaku: a. pimpinan MPR dan DPR yang berasal dari fraksi yang sedang menjabat tetap melaksanakan tugasnya sampai berakhirnya periode keanggotaan MPR dan DPR hasil pemilihan umum Tahun 2Ol4; b. penambahan kursi pimpinan MPR sebagaimana dimaksud dalam Pasal 15 dan pimpinan DPR sebagaimana dimaksud dalam Pasal 84 untuk jabatan wakil ketua; dan c. penambahan wakil ketua MPR sebagaimana dimaksud dalam Pasal 15 diberikan kepada partai yang memperoleh suara terbanyak di DPR dalam pemilihan umum Tahun 2Ol4 urutan ke-1 (satu), urutan ke-3 (tiga), serta urtrtan ke-6 (enam) dan penambahan wakil ketua DPR sebagaimana dimaksud dalam Pasal 84 diberikan kepada partai yang memperoleh suara terbanyak di DPR dalam pemilihan umum Tahun 2OL4 urutan ke-1 (satu). Pasal 427B PRES I DEN REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-4278",
+   "type": "PASAL",
+   "orderIndex": 4278,
+   "label": "Pasal 4278",
+   "content": "(1) (2) (1) Ketentuan mengenai jumlah dan mekanisme penetapan pimpinan MPR dan DPR sebagaimana diatur dalam Pasal 15, Pasal 84, dan Pasal 427A berlaku sampai berakhirnya masa keanggotaan MPR dan DPR hasil pemilihan umum tahun 2014. Ketentuan mengenai jumlah dan mekanisme penetapan pimpinan komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT sebagaimana diatur dalam Pasal 97, Pasal 104, Pasal 109, Pasal 115, Pasa1 l2l, dan Pasal 152 berlaku sampai berakhirnya masa keanggotaan DPR hasil pemilihan umum tahun 2Ot4. Pasal 427C Susunan dan mekanism.e pemilihan pimpinan MPR masa keanggotaan MPR setelah hasil pemilihan umum tahun 2019 dilaksanakan dengan ketentuan sebagai berikut: a. pimpinan MPR terdiri atas 1 (satu) orang ketua dan 4 (empat) orang wakil ketua yang dipilih dari dan oleh anggota MPR; b. pimpinan MPR sebagaimana dimaksud pada huruf a dipilih dari dan oleh anggota MPR dalam satu paket yang bersifat tetap; c. bakal calon pimpinan MPR berasal dari fraksi dan/atau kelompok anggota disampaikan di dalam sidang paripurna; d. tiap fraksi dan kelompok anggota sebagaimana dimaksud pada huruf c dapat mengajukan 1 (satu) orang bakal calon pimpinan MPR; e. pimpinan MPR sebagaimana dimaksud pada huruf a dipilih secara musyawarah untuk mufakat dan ditetapkan dalam rapat paripurna MPR; f.dalam... PRES IDEN REPUBLIK INDONESIA f. dalam hal musyawarah untuk mufakat sebagaimana dimaksud pada huruf e tidak tercapai, pimpinan MPR dipilih dengan pemungutan suara dan yang memperoleh suara terbanyak ditetapkan sebagai pimpinan MPR dalam rapat paripurna MPR; g. selama pimpinan MPR sebagaimana dimaksud pada huruf a belum terbentuk, sidang MPR pertama kali untuk menetapkan pimpinan MPR dipimpin oleh pimpinan sementara MPR; h. pimpinan sementara MPR sebagaimana dimaksud pada huruf g berasal dari anggota MPR yang tertua dan termuda dari fraksi dan/atau kelompok anggota yang berbeda; dan i. pimpinan MPR ditetapkan dengan keputusan MPR. (21 Ketentuan lebih lanjut mengenai tata cara pemilihan pimpinan MPR diatur dalam peraturan MPR tentang tata tertib. Pasal 427D (1) Susunan dan mekanisme penetapan pimpinan DPR masa keanggotaan DPR setelah hasil pemilihan umum tahun 2019 dilaksanakan dengan ketentuan sebagai berikut: a. pimpinan DPR terdiri atas 1 (satu) orang ketua dan 4 (empat) orang wakil ketua yang berasal dari partai politik berdasarkan urutan perolehan kr.rrsi terbanyak di DPR; b. ketua DPR ialah anggota DPR yang berasal dari partai politik yang memperoleh kursi terbanyak pertama di DPR; c. wakil PRES I DEN REPUBLIK INDONESIA c. wakil Ketua DPR ialah anggota DPR yang berasal dari partai politik yang memperoleh kursi terbanyak kedua, ketiga, keempat, dan kelima; d. dalam hal terdapat lebih dari 1 (satu) partai politik yang memperoleh kursi terbanyak sama, ketua dan wakil ketua sebagaimana dimaksud pada huruf b dan huruf c ditentukan berdasarkan urutan hasil perolehan suara terbanyak dalam pemilihan umum; dan e. dalam hal terdapat lebih dari I (satu) partai politik yang memperoleh suara sama, ketua dan wakil ketua sebagaimana dimaksud pada huruf b dan huruf c ditentukan berdasarkan persebaran perolehan suara. (2t Ketentuan lebih lanjut mengenai mekanisme penetapan pimpinan DPR sebagaimana dimaksud pada ayat (1) diatur dalam peraturan DPR tentang tata tertib. (1) Susunan dan mekanisme penetapan pimpinan komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT masa keanggotaan DPR setelah hasil pemilihan umum tahun 2019 dilaksanakan dengan ketentuan sebagai berikut: a. pirnpinan komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT merupakan satu kesatuan pimpinan yang bersifat kolektif dan kolegial; b. pimpinan PRES IDEN REPUBLIK INDONESIA b. pimpinan komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT terdiri atas 1 (satu) orang ketua dan paling banyak 4 (empat) orang wakil ketua, yang ditetapkan dari dan oleh anggota komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT berdasarkan prinsip musyawarah untuk mufakat dan ProPorsional menurut perimbangan jumlah anggota tiap-tiap fraksi; dan c. penetapan pimpinan komisi, Badan Legislasi' Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT sebagaimana dimaksud pada huruf b dilakukan dalam rapat komisi, Badan Legislasi, Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT Yang diPimPin oleh pimpinan DPR setelah penetapan susunan dan keanggotaan komisi, Badan Legislasi' Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT'",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-2-tahun-2018/pasal-4278/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan lebih tanjut mengenai mekanisme penetapan pimpinan komisi, Badan Legislasi' Badan Anggaran, BKSAP, Mahkamah Kehormatan Dewan, dan BURT sebagaimana dimaksud pada ayat (1) diatur dalam peraturan DPR tentang tata tertib.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-2018/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini diundangkan. mulai berlaku Pada tanggal Agar... REPUJiF=,',?rt|*==,o Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Diundangkan di Jakarta pada tanggal 15 Maret 2Ol8 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY Undang-Undang ini dinYatakan ayat (5) Undang-Undang Dasar sah berdasarkan ketentuan Pasal 20 Negara Republik Indonesia Tahun 1945' LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OI8 NOMOR 29 Salinan sesuai dengan asiinYa KEMENTERIAN SEKRETARIAT NEGARA Asisten Deputi Bidang Politik, Hukum, dan Kear44nan, DePuti Bidang Hukum dang-undangan, PRES I DEN REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..105): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 63% judul pasal di PDF yang terbaca (33 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..4278): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

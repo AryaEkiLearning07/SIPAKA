@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 50,
-  "ayat_angka": 88,
-  "huruf": 65
+  "pasal": 55,
+  "ayat_angka": 93,
+  "huruf": 65,
+  "pasal_di_pdf": 57,
+  "cakupan": 0.965
  },
  "nodes": [
   {
@@ -509,7 +511,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pendidikan profesi sebagaimana dimaksud dalam Pasal 8 diselenggarakan oleh perguruan tinggi bekerja sama dengan induk organisasi profesi himpunan Psikologi yang bertanggung jawab atas mutu layanan profesi. (21 Program pada pendidikan profesi program spesialis dan program subspesialis sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf b dan huruf c memiliki bidang keilmuan. Lulusan pendidikan akademik sebagaimana dimaksud dalam Pasal 6 mendapatkan ljazah dan gelar akademik sesuai dengan ketentuan peraturan perundang-undangan. Pendidikan Psikologi sebagaimana dimaksud dalam Pasal 5 diselenggarakan oleh perguruan tinggi sesuai dengan ketentuan peraturan perundang-undangan.",
+       "content": "Pendidikan profesi sebagaimana dimaksud dalam Pasal 8 diselenggarakan oleh perguruan tinggi bekerja sama dengan induk organisasi profesi himpunan Psikologi yang bertanggung jawab atas mutu layanan profesi. (21 Program pada pendidikan profesi program spesialis dan program subspesialis sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf b dan huruf c memiliki bidang keilmuan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -518,16 +520,63 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Bidang keilmuan sebagaimana dimaksud pada ayat (2) ditetapkan oleh Pemerintah Pusat berdasarkan usulan dari asosiasi penyelenggara pendidikan tinggi Psikologi di Indonesia dan induk organisasi profesi himpunan Psikologi. Pasal 10. . . SK No 148435 A Pasal 1O",
+       "content": "Bidang keilmuan sebagaimana dimaksud pada ayat (2) ditetapkan oleh Pemerintah Pusat berdasarkan usulan dari asosiasi penyelenggara pendidikan tinggi Psikologi di Indonesia dan induk organisasi profesi himpunan Psikologi. Pasal 10. . . SK No 148435 A",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-23-tahun-2022/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Lulusan pendidikan akademik sebagaimana dimaksud dalam Pasal 6 mendapatkan ljazah dan gelar akademik sesuai dengan ketentuan peraturan perundang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "uu-no-23-tahun-2022/pasal-9/ayat-2",
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-10/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Lulusan pendidikan profesi sebagaimana dimaksud dalam Pasal 8 mendapatkan Sertifikat Profesi dan gelar profesi sesuai dengan ketentuan peraturan perundang-undangan. Bagian Kedua Penyelenggaraan Pendidikan Psikologi Pasal 1 I Penyelenggaraan Pendidikan Psikologi sebagaimana dimaksud pada ayat (1) berada di bawah pengelolaan dan/atau pembinaan kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan. Bagian Ketiga Kurikulum",
+       "content": "Lulusan pendidikan profesi sebagaimana dimaksud dalam Pasal 8 mendapatkan Sertifikat Profesi dan gelar profesi sesuai dengan ketentuan peraturan perundang-undangan. Bagian Kedua Penyelenggaraan Pendidikan Psikologi",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-23-tahun-2022/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pendidikan Psikologi sebagaimana dimaksud dalam Pasal 5 diselenggarakan oleh perguruan tinggi sesuai dengan ketentuan peraturan perundang-undangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyelenggaraan Pendidikan Psikologi sebagaimana dimaksud pada ayat (1) berada di bawah pengelolaan dan/atau pembinaan kementerian yang menyelenggarakan urusan pemerintahan di bidang pendidikan. Bagian Ketiga Kurikulum",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -826,7 +875,16 @@
      "type": "PASAL",
      "orderIndex": 21,
      "label": "Pasal 21",
-     "content": "SILP sebagaimana dimaksud dalam Pasal L7 tidak berlaku apabila: a. habis masa berlakunya; b. Psikolog meninggal dunia; c. dicabut atas dasar putusan hakim yang berkekuatan hukum tetap; atau d. dicabut atas permintaan sendiri. Pasal22 Ketentuan lebih lanjut mengenai tata cara penerbitan dan pencabutan STR, serta penerbitan, perpanjangan, dan pencabutan SILP diatur dengan Peraturan Pemerintah.",
+     "content": "SILP sebagaimana dimaksud dalam Pasal L7 tidak berlaku apabila: a. habis masa berlakunya; b. Psikolog meninggal dunia; c. dicabut atas dasar putusan hakim yang berkekuatan hukum tetap; atau d. dicabut atas permintaan sendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-23-tahun-2022/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Ketentuan lebih lanjut mengenai tata cara penerbitan dan pencabutan STR, serta penerbitan, perpanjangan, dan pencabutan SILP diatur dengan Peraturan Pemerintah.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -835,7 +893,16 @@
      "type": "PASAL",
      "orderIndex": 23,
      "label": "Pasal 23",
-     "content": "SK No l52ll2 A REPUBLIK INDONESIA Dalam hal pelaksanaan ketentuan sebagaimana dimaksud dalam Pasal 15 ayat (2) dan Pasal 18 ayat (1) huruf b tidak dilaksanakan atau tidak sesuai dengan ketentuan peraturan perundang-undangan serta menimbulkan ketidakpastian hukum, Pemerintah Pusat mengambil alih kewenangan pemberian STR dan pemberian rekomendasi untuk perpanjangan SILP. Pasal24 Ketentuan mengenai regiStrasi dan rzin praktik bagi Psikolog yang memberikan Layanan Psikologi di fasilitas pelayanan kesehatan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan bidang kesehatan.",
+     "content": "SK No l52ll2 A REPUBLIK INDONESIA Dalam hal pelaksanaan ketentuan sebagaimana dimaksud dalam Pasal 15 ayat (2) dan Pasal 18 ayat (1) huruf b tidak dilaksanakan atau tidak sesuai dengan ketentuan peraturan perundang-undangan serta menimbulkan ketidakpastian hukum, Pemerintah Pusat mengambil alih kewenangan pemberian STR dan pemberian rekomendasi untuk perpanjangan SILP.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-23-tahun-2022/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Ketentuan mengenai regiStrasi dan rzin praktik bagi Psikolog yang memberikan Layanan Psikologi di fasilitas pelayanan kesehatan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan bidang kesehatan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1002,7 +1069,7 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Pemberian Layanan Psikologi dapat dilakukan oleh Psikolog secara perorangan atau kelembagaan. Pasal2T Persetujuan sebagaimana dimaksud pada ayat (1) tidak diperlukan:",
+       "content": "Pemberian Layanan Psikologi dapat dilakukan oleh Psikolog secara perorangan atau kelembagaan. Pasal 2T Persetujuan sebagaimana dimaksud pada ayat (1) tidak diperlukan:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -1114,7 +1181,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Psikolog subspesialis sebagaimana dimaksud dalam Pasal 26 ayat (3) huruf c berwenang melakukan tindakan promotif untuk pengembangan potensi diri, serta tindakan preventif, kuratif, rehabilitatif, dan paliatif untuk mengatasi gangguan psikologis berat khususnya untuk bidang subspesialisasinya. Kewenangan Psikolog ttmllm, Psikolog spesialis, dan Psikolog subspesialis disusun oleh Pemerintah Fusat setelah berkoordinasi dengan penyelenggara pendidikan tinggi Psikologi dan induk organisasi profesi himpunan Psikologi.",
+       "content": "Psikolog subspesialis sebagaimana dimaksud dalam Pasal 26 ayat (3) huruf c berwenang melakukan tindakan promotif untuk pengembangan potensi diri, serta tindakan preventif, kuratif, rehabilitatif, dan paliatif untuk mengatasi gangguan psikologis berat khususnya untuk bidang subspesialisasinya.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1123,7 +1190,35 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Kewenangan Psikolog subspesialis sebagaimana dimaksud pada ayat (1), bertujuan untuk membantu mengembalikan fungsi psikologis dalam kehidupan, memaksimalkan kehidupan sesuai dengan kondisi, serta meningkatkan kesejahteraan psikologis diri Klien. Pasal 3 1 SK No 152116 A REPUBLIK INDONESIA Pasal 3 I Ketentuan lebih lanjut mengenai kewenangan Psikolog umum, Psikolog spesialis, dan Psikolog subspesialis sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah. Bagian Kedua Jenis Layanan",
+       "content": "Kewenangan Psikolog subspesialis sebagaimana dimaksud pada ayat (1), bertujuan untuk membantu mengembalikan fungsi psikologis dalam kehidupan, memaksimalkan kehidupan sesuai dengan kondisi, serta meningkatkan kesejahteraan psikologis diri Klien.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-23-tahun-2022/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "SK No 152116 A REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-31/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Kewenangan Psikolog ttmllm, Psikolog spesialis, dan Psikolog subspesialis disusun oleh Pemerintah Fusat setelah berkoordinasi dengan penyelenggara pendidikan tinggi Psikologi dan induk organisasi profesi himpunan Psikologi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-23-tahun-2022/pasal-31/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketentuan lebih lanjut mengenai kewenangan Psikolog umum, Psikolog spesialis, dan Psikolog subspesialis sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah. Bagian Kedua Jenis Layanan",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -2021,7 +2116,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..57): [10, 11, 22, 24, 27, 31, 47]"
+   "PASAL GAP (nomor hilang dari 1..57): [27, 47]"
   ],
   "publishMode": "QUARANTINE"
  }

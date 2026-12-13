@@ -26,18 +26,239 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 11,
+  "pasal": 13,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan diberi kuasa untuk melakukan pinjaman atas beban Negara setinggi- tingginya sepuluh ribujuta rupiah dengan mengeluarkan lembaran- lembaran surat-surat Obligasi atas unjuk.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Atas Pinjaman Obligasi seperti tersebut dalam pasal 1 dibayarkan bunga lima belas per seratus setiap tahun dan pembayaran dilakukan atas kupon-kupon tengah tahunan pada waktu yang akan ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kupon-kupon, yang telah jatuh waktu dan tidak dimintakan pembayarannya, menjadi kedaluwarsa setelah lampau lima tahun terhitung sejak hari tanggal jatuh waktu kupon-kupon tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Kupon-kupon, yang telah jatuh waktu dapat dimintakan pembayarannya pada semua kantor-kantor Bank Indonesia, Bank- bank Negara dan Badan-badan lain di Indonesia yang akan ditunjuk menurut cara-cara yang akan ditentukan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan. Pasal 3…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pinjaman Obligasi ini dilunaskan a-pari setiap tahun untuk pertama kali dalam tahun 1970 secara undian selama lima tahun pada waktu- waktu dan menurut cara-cara yang masih akan ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dengan ketentuan bahwa pelunasan dapat dipercepat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk pelunasan sebagaimana dimaksud dalam ayat (1) pada dasarnya disediakan seperlima dari jumlah seluruh pinjaman yang dilakukan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan sebagaimana dimaksudkan dalam pasal 1 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Hak menagih surat-surat Obligasi, yang telah dinyatakan dapat dilunaskan menjadi hilang setelah lampau sepuluh tahun sesudah waktu tersebut pada ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dapat memberi bunga kepada pemegang surat-surat Obligasi yang telah dapat dilunaskan tetapi bersedia menunda penggunaan hak menagih surat Obligasi tersebut sampai akhir masa dimaksud dalam ayat (3) di atas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Bunga atas surat Obligasi yang dikeluarkan berdasarkan Undang- undang ini, hanya dihitung sampai pada waktu surat-surat Obligasi tersebut dinyatakan dapat dilunaskan sebagaimana termaksud dalam ayat (10), kecuali dalam hal yang dimaksud dalam ayat (4) dari pasal ini. Pasal 4…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kesempatan untuk ikut serta dalam pinjaman ini diadakan dalam pecahan-pecahan dari Rp. 10.000,-, Rp. 50.000,-, Rp. 100.000,- dan Rp. 1.000.000,- yang pengeluarannya akan disalurkan melalui Bank Indonesia dan dibantu oleh semua Bank-Bank Negara dan Badan- badan lain yang ditunjuk oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Uang yang digunakan untuk penyertaan di atas tidak dijadikan alasan bagi Badan-badan Pemerintah yang bertugas di bidang fiskal atau pidana mengadakan suatu pertanyaan, penyelidikan dan pemeriksaan tentang asal-usulnya. (3) Jika penyertaan pertama dalam pinjaman Obligasi ini menyebabkan diketahuinya keterangan-keterangan yang memberikan kepastian bahwa berdasarkan \"Ordonansi Pajak Pendapatan 1944\" (Staatsblad 1944 No. 17) sebagaimana telah diubah dan ditambah terakhir dengan Undang-undang No. 23 tahun 1964 (Lembaran-Negara tahun 1964 No. 114), Ordonansi Pajak Kekayaan 1932\" (Staatsblad 1932 No. 405) sebagaimana telah diubah dan ditambah terakhir dengan Undang-undang No. 24 tahun 1964 (Lembaran-Negara tahun 1964 No. 115) dan \"Ordonansi Pajak Perseroan 1925\" (Staatsblad 1925 No. 319) sebagaimana telah diubah dan ditambah terakhir dengan Undang-undang No. 22 tahun 1964 (Lembaran-Negara tahun 1964 No. 113) suatu pajak berkenaan dengan penyertaan pertama itu tidak dikenakan ataupun dikenakan terlampau rendah, dikurangkan atau dihapuskan, maka keterangan-keterangan itu, mengenai masa pengenaan pajak di mana penyertaan untuk pinjaman Obligasi itu terjadi dan masa pengenaan pajak sebelumnya, tidak dapat digunakan untuk menetapkan pajak yag masih sementara atau untuk meninjau kembali ketetapan atau untuk mengenakan pajak bila mula-mula telah diberikan pembebasan pajak, atau untuk mengenakan tagihan tambahan atau susulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Hasil… Hasil yang timbul daripada penyertaan ini tidak merupaka penghasilan seperti dimaksud oleh \"Ordonansi Pajak Pendapatan tahun 1944\" (Staatsblad 1944 no. 17) sebagaimana telah diubah dan ditambah terakhir dengan Undang-undang No. 23 tahun 1964 (Lembaran-Negara tahun 1964 No. 114) dan \"Ordonansi Pajak Perseroan tahun 1925\" (Staatsblad 1925 No. 319) sebagaimana telah diubah dan ditambah terakhir dengan Undang-undang No. 22 tahun 1964 (Lembaran-Negara tahun 1964 No. 113) tentang Pajak Dividen, sehingga bebas dari pengenaan pajak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat-surat obligasi termaksud dalam pasal 1 ditandatangani oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dan akan didaftarkan pada Badan Pemeriksaan Keuangan atau menurut cara- cara yang disetujui oleh Badan Pemeriksa Keuangan sebelum dikeluarkan, untuk pendaftaran mana diberi bukti pendaftaran seperti lazimnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-30-tahun-1964/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Surat obligasi yang diterima kembali karena telah dilunaskan dan kupon-kupon yang sudah dibayar, setelah dibuat tidak berlaku harus dikirimkan oleh Departemen Urusan Pendapatan, pembiayaan dan Pengawasan kepada Badan Pemeriksa Keuangan untuk dimusnahkan, sehingga tidak dapat digunakan lagi dalam peredaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pengeluaran-pengeluaran untuk pembayaran bunga dan pelunasan obligasi termaksud dalam pasal 1, pasal 2 dan pasal 3, demikian pula biaya untuk menyelenggarakan pengeluaran pinjaman obligasi ini dibebankan kepada anggaran Negara Republik Indonesia. Pasal 7…",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Segala kwitansi-kwitansi, surat-surat pemastian perjanjian dan lain-lain, yang dibuat untuk menjalankan Undang-undang ini bebas dari bea meterai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Untuk surat-surat Obligasi dan kupon-kupon yang cacat, hilang atau musnah dapat diberi gantinya menurut peraturan-peraturan yang akan ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Kepada Bank-bank dan Badan-badan lain, yang ditunjuk oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan untuk turut membantu melaksanakan pinjaman obligasi ini dapat diberi provisi menurut peraturan- peraturan yang akan ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Hal-hal yang belum diatur guna melaksanakan Undang-undang ini, ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-30-tahun-1964/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini dapat disebut ,Undang-Undang Pinjaman Obligasi Konfrontasi Republik Indonesia tahun 1964\". Agar... Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 25 Nopember 1964 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 25 Nopember 1964. SEKRETARIS NEGARA, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1964 NOMOR 121",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

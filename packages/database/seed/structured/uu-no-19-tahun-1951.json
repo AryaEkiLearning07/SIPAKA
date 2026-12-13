@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-19-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "termaktub dalam \"Undang-undang Darurat Peraturan-peraturan yang tentang perubahan \"Tariefordonnantie\" (Staatsblad 1910 No. 628, sebagai telah di rubah dan ditambah, terakhir dengan ordonansi 15 Desember 1949 (StAatsblad No. 391), (Undang-undang Darurat No. 32 tahun 1950)\", ditetapkan sebagai Undang-undang, dengan perubahan-perubahan dan tambahan-tambahan sehingga berbunyi sebagai berikut Pasal tunggal. Pada Ordonansi 7 Desember 1910 (Staatsblad No. 628) sebagai telah dirubah dan ditambah, terakhir dengan Ordonansi 15 Desember tahun 1949 (Staatsblad No. 391) yang dimaksud pada pasal I, diadakan perubahan seperti berikut : a. Bagian kalimat : \"(met uitzondering van het eiland We)\" yang terdapat di bagian Ten Tweede : I. ayat le dihapuskan; b. Bagian kalimat : \"(met uitzolidering van het eiland We)\" yang terdapat di bagian Ten Tweede : II. ayat A dihapuskan; c. Bagian kalimat : \"(met uitzondering van het eilnad We) ; yang terdapat di bagian Ten Derde :, di bawah IV. Tarief vo- or : ayat c dan d dihapuskan; d. Perkataan : \"Europeesch\" yang terdapat dalam kalimat yang terakhir di bagian Ten Derde : dihapuskan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1951/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari pengundangannya dan berlaku surut sampai tanggal 21 Nopember 1950. supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 12 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. MENTERI KEUANGAN, JUSUF WIBISONO. Diundangkan pada tanggal 16 Oktober 1951. MENTERI KEHAKIMAN a.i., M.A. PELLAUPESSY. LN 1951/102",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

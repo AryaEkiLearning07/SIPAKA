@@ -24,12 +24,24 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 1,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 1,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-16-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku 30 hari sesudah diumumkan. Ditetapkan di Yogyakarta pada tanggal 31 Mei 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, A.A. MARAMIS. Diumumkan Pada tanggal 31 Mei 1948. Sekretaris Negara, A.G. PRINGGODIGDO. PENJELASAN. Kenaikan harga kertas dan bahan-bahan serta ongkosongkos guna pencetakan meterai, menyebabkan berubahnya perbandingan antara penerimaan negara yang didapat dari penjualan meterai dan ongkos-ongkosnya yang harus dikeluarkan. terbanyak Dengan menaikkan bea-meterai yang jumlahnya terrendah (minimum zegelrecht)- akan tetapi yang sehingga perbandingan antara ongkos dan penerimaan sebagai termaksud diatas dapat diperbaiki kembali. terpakainya diharapkan tambahnya penerimaan tersebut, Inilah maksud terutama dari Undang-undang ini, yang mengadakan perubahan pasal? Aturan Bea Meterai 1921. Selain dari pada itu dirasakan jumlah beberapa bea meterai sudah tidak sesuai lagi dengan harga barang-barang yang dijadikan dasar mengenakan bea itu. Hal sedemikian ini nyata sekali terdapat pada bea-meterai dagang, yang dikenakan dari beberapa jenis bahan-bahan, terutama barang-barang hasil-bumi dan yang harganya sekarang umumnya sudah berlipat ganda harganya dahulu. Pun pula dianggap perlu menambah banyaknya jenis barang-barang termaksud dengan beberapa lainnya yang baik mengingat sifat dan jenisnya maupun cara perdagangannya, tidak banyak perbedaannya. Perubahan pasal 109 Aturan Bea Meterai 1921 sebagai dimaksudkan dalam Undang-undang diharapkan sebagai juga halnya dengan penaikan pajak potong pada harga daging - tidak atau sangat sedikit mempunyai pengaruh pada harga barang-barang yang dikenakan bea meterai ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
+  "bab": 7,
   "pasal": 18,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 0.875
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 19 Tahun 2006 tentang Dewan Pertimbangan Presiden (Irmbaran Negara Republik Indonesia Tahun 2006 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4670) diubah sebog4i berikut:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -43,7 +45,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Dewan Pertimbangan Presiden Republik Indonesia adalah lembaga negara yang bertugas memberikan nasihat dan pertimbangan kepada Presiden sebagaimana dimaksud dalam Pasal 16 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "content": "Ketentuan angka 1 Pasal 1 diubah sehingga berbunyi sebagai berikut: Dewan Pertimbangan Presiden Republik Indonesia adalah lembaga negara yang bertugas memberikan nasihat dan pertimbangan kepada Presiden sebagaimana dimaksud dalam Pasal 16 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -211,11 +213,20 @@
    "type": "PASAL",
    "orderIndex": 12,
    "label": "Pasal 12",
-   "content": "Anggota Dewan Pertimbangan Presiden Republik Indonesia tidak boleh merangkap jabatan sebagai: a. pejabat negara sesuai dengan peraturan perundang- undangan; b. pejabat manajerial dan nonmanajerial pada instansi pemerintah; dan c. pejabat lain. Pasal II",
+   "content": "Anggota Dewan Pertimbangan Presiden Republik Indonesia tidak boleh merangkap jabatan sebagai: a. pejabat negara sesuai dengan peraturan perundang- undangan; b. pejabat manajerial dan nonmanajerial pada instansi pemerintah; dan c. pejabat lain.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-64-tahun-2024/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "uu-no-64-tahun-2024/pasal-12/angka-1",
+     "canonicalPath": "uu-no-64-tahun-2024/pasal-11/angka-1",
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
@@ -224,7 +235,7 @@
      "children": []
     },
     {
-     "canonicalPath": "uu-no-64-tahun-2024/pasal-12/angka-2",
+     "canonicalPath": "uu-no-64-tahun-2024/pasal-11/angka-2",
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
@@ -233,7 +244,7 @@
      "children": []
     },
     {
-     "canonicalPath": "uu-no-64-tahun-2024/pasal-12/angka-3",
+     "canonicalPath": "uu-no-64-tahun-2024/pasal-11/angka-3",
      "type": "ANGKA",
      "orderIndex": 3,
      "label": "Angka 3",
@@ -242,7 +253,7 @@
      "children": []
     },
     {
-     "canonicalPath": "uu-no-64-tahun-2024/pasal-12/angka-4",
+     "canonicalPath": "uu-no-64-tahun-2024/pasal-11/angka-4",
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
@@ -254,10 +265,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..12): [3, 4, 5, 6, 10, 11]"
+   "CAKUPAN RENDAH: hanya 87% judul pasal di PDF yang terbaca (8 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..12): [3, 4, 5, 6, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

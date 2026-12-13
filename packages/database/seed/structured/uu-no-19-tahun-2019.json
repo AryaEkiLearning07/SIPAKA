@@ -35,7 +35,9 @@
   "bab": 25,
   "pasal": 99,
   "ayat_angka": 37,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 47,
+  "cakupan": 0.532
  },
  "nodes": [
   {
@@ -43,7 +45,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 137, Tambahan Lembaran Negara Republik Indonesia Nomor 4250), sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2015 tentang Perubahan Atas Undang-Undang Nomor 30 Tahun 2002 tentang Komisi Pemberantasan Tindak Pidana Korupsi menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 107, Tambahan Lembaran Negara Republik Indonesia Nomor 5698) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -51,7 +53,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Tindak Pidana Korupsi adalah tindak pidana sebagaimana dimaksud dalam undang-undang yang mengatur mengenai Pemberantasan Tindak Pidana Korupsi. 2019, No. 197",
+     "content": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Tindak Pidana Korupsi adalah tindak pidana sebagaimana dimaksud dalam undang-undang yang mengatur mengenai Pemberantasan Tindak Pidana Korupsi. 2019, No. 197",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -367,7 +369,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "dimaksud dalam Pasal 6 huruf e, Komisi Pemberantasan Korupsi berwenang melakukan penyelidikan, penyidikan, dan penuntutan terhadap Tindak Pidana Korupsi yang: a. melibatkan aparat penegak hukum, Penyelenggara Negara, dan orang lain yang ada kaitannya dengan Tindak Pidana Korupsi yang dilakukan oleh aparat penegak hukum atau Penyelenggara Negara; dan/atau b. menyangkut kerugian negara paling sedikit Rp1.000.000.000,00 (satu milyar rupiah).",
+   "content": "dimaksud dalam Pasal 6 huruf e, Komisi Pemberantasan Korupsi berwenang melakukan penyelidikan, penyidikan, dan penuntutan terhadap Tindak Pidana Korupsi yang: a. melibatkan aparat penegak hukum, Penyelenggara Negara, dan orang lain yang ada kaitannya dengan Tindak Pidana Korupsi yang dilakukan oleh aparat penegak hukum atau Penyelenggara Negara; dan/atau b. menyangkut kerugian negara paling sedikit Rp1.000.000.000,00 (satu milyar rupiah). Undang-Undang ini mulai berlaku pada tanggal diundangkan. 2019, No. 197 Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Diundangkan di Jakarta pada tanggal 17 Oktober 2019 PLT. MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd TJAHJO KUMOLO Undang-Undang ini dinyatakan sah berdasarkan ketentuan Pasal 20 ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -1516,7 +1518,7 @@
      "type": "ANGKA",
      "orderIndex": 37,
      "label": "Angka 37",
-     "content": "Di antara Pasal 70 dan Pasal 71 disisipkan 3 (tiga) pasal, yakni Pasal 70A, Pasal 70B, dan Pasal 70C, yang berbunyi sebagai berikut: Pasal 70A Pengangkatan, pembinaan, dan pemberhentian Pegawai Komisi Pemberantasan Korupsi dilaksanakan sesuai dengan ketentuan peraturan perundang- undangan. Pasal 70B Pada saat Undang-Undang ini berlaku, semua peraturan perundang-undangan yang bertentangan dengan Undang-Undang ini dicabut dan dinyatakan tidak berlaku. Pasal 70C Pada saat Undang-Undang ini berlaku, semua tindakan penyelidikan, penyidikan, dan penuntutan Tindak Pidana Korupsi yang proses hukumnya belum selesai harus dilakukan berdasarkan ketentuan sebagaimana diatur dalam Undang- Undang ini. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. 2019, No. 197 Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Diundangkan di Jakarta pada tanggal 17 Oktober 2019 PLT. MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd TJAHJO KUMOLO Undang-Undang ini dinyatakan sah berdasarkan ketentuan Pasal 20 ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "content": "Di antara Pasal 70 dan Pasal 71 disisipkan 3 (tiga) pasal, yakni Pasal 70A, Pasal 70B, dan Pasal 70C, yang berbunyi sebagai berikut: Pasal 70A Pengangkatan, pembinaan, dan pemberhentian Pegawai Komisi Pemberantasan Korupsi dilaksanakan sesuai dengan ketentuan peraturan perundang- undangan. Pasal 70B Pada saat Undang-Undang ini berlaku, semua peraturan perundang-undangan yang bertentangan dengan Undang-Undang ini dicabut dan dinyatakan tidak berlaku. Pasal 70C Pada saat Undang-Undang ini berlaku, semua tindakan penyelidikan, penyidikan, dan penuntutan Tindak Pidana Korupsi yang proses hukumnya belum selesai harus dilakukan berdasarkan ketentuan sebagaimana diatur dalam Undang- Undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -1524,9 +1526,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 53% judul pasal di PDF yang terbaca (47 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..47): [2, 4, 14, 16, 17, 18, 20, 22, 23, 25]…"
   ],
   "publishMode": "QUARANTINE"

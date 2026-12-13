@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-20-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Sekedar tentang hal itu diberikan pembebasan yang sama di negeri negeri asing kepada pegawai-pegawai diplomatik dan konsuler Negara Republik Indonesia, dapatlah Menteri Keuangan, dengan syarat-syarat yang ditetapkan olehnya, memberikan pembebasan atau pengembalian cukai atas barang-barang yang ditujukan untuk pemakaian sendiri oleh pegawai-pegawai diplomatik atau konsuler dari negeri-negeri asing yang menjalankan tugasnya di negeri ini, jika mereka orang asing dan tidak melakukan perusahaan atau pekerjaan di Indonesia.Dengan pemakaian sendiri diartikan juga pemakaian oleh anggauta- anggauta keluarganya. Undang-undang ini mulai berlaku pada hari diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. MENTERI KEUANGAN, JUSUF WIBISONO. Diundangkan pada tanggal 7 Nopember 1951. MENTERI KEHAKIMAN a.i., M.A. PELLAUPESSY. LN 1951/107",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

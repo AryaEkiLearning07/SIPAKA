@@ -1,10 +1,7 @@
 {
  "slug": "uu-no-20-tahun-1952",
  "preamble": {
-  "menimbang": [
-   "bahwa menganggap perlu mengadakan satu peraturan mengenai hal itu yang berlaku untuk semua Pegawai Negeri; Mengingat : a. Peraturan Pemerintah Republik Indonesia No. 34 tahun 1949;",
-   "Staatsblad 1926 No. 550, sebagaimana telah diubah dan ditambah kemudian;"
-  ],
+  "menimbang": [],
   "mengingat": []
  },
  "penutup": "",
@@ -25,18 +22,416 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 20,
+  "pasal": 19,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 20,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Arti pegawai Negeri Dalam Undang-undang ini, yang dimaksud dengan pegawai Negeri ialah pegawai yang diangkat sebagai pegawai Negeri tetap dan sementara. (Selanjutnya disebut pegawai Negeri).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Masa kerja.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Masa kerja yang dihitung untuk menentukan pensiun ialah waktu mulai bekerja : a. b. c. d. sebagai pegawai Negeri tetap dengan menerima gaji atau uang tunggu menurut peraturan Negeri yang berlaku; sebagai pegawai sementara dengan menerima gaji dari anggaran Negara dan kemudian diangkat menjadi pegawai Negeri; sebagai tenaga tidak termasuk dalam huruf a dan b, dengan menerima penghasilan dari anggaran Negara dan kemudian langsung mendapat kedudukan termaksud dalam huruf b; sebagai pegawai Daerah Otonom.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Masa kerja mereka yang kedudukannya tidak termasuk dalam ayat (1), dalam hal- hal yang akan ditentukan oleh Peraturan Pemerintah, dapat dihitung untuk sebagian atau penuh untuk menentukan pensiunnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam perhitungan masa kerja untuk pensiun, pecahan bulan dibulatkan menjadi sebulan penuh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dasar pensiun. Yang dimaksud dengan dasar pensiun dalam Undang-undang ini ialah gaji tertinggi sebulan yang telah diterima.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Gaji.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksud dengan gaji ialah gaji pokok, termasuk gaji tambahan peralihan, yang diterima menurut peraturan gaji yang berlaku, tidak terhitung tunjangan- tunjangan dan sebagainya. Jikalau pegawai beristirahat didalam atau Luar Negeri dengan hanya menerima sebagian dari gaji semestinya, maka yang dimaksud gaji untuk menghitung dasar- pensiun termaksud pada pasal 3 adalah gaji menurut ayat (1). (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hak pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pegawai Negeri yang diberhentikan dari jabatan Negeri berhak menerima pensiun, jikalau;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "mempunyai mesa-kerja sekurang-kuranpya 25 tahun dan telah mencapai umur 50 tahun dalam jabatan Negeri, atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dianggap tidak dapat bekerja lagi dalam jabatan apapun juga karena keadaan jasmani dan/atau rohani disebabkan oleh dan dalam ia menjalankan kewajiban jabatannya, atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "mempunyai masa-kerja sekurang-kurangnya 4 tahun dan dianggap tidak dapat bekerja lagi dalam jabatan apapun juga karena keadaan jasmani dan/atau rohani, tidak disebabkan oleh dan dalam ia menjalankan kewajiban jabatannya, atau telah mencapai umur 50 tahun dalam jabatan Negeri dan mempunyai masa- kerja sekurang-kurangnya 15 tahun, dengan ketentuan, bahwa jumlah umur dan masa-kerja tidak kurang dari 75 tahun, atau d.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "mempunyai masa-kerja sekurang-kurangnya 25 tahun, dengan ketentuan bahwa jumlah umur dan masa-kerja tidak kurang dari 75 tahun, atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pegawai Negeri yang diberhentikan dari jabatannya setelah mempunyai masa- kerja sekurang-kurangnya 10 tahun karena penghapusan jabatan atau perubahan dalam susunan pegawai sehingga tenaganya tidak diperlukan lagi dan kemudian hingga ia mencapai umur 50 tahun tidak ada kemungkinan untuk ditempatkan kembali, berhak menerima pensiun, setelah diberhentikan dari jabatan Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pegawai Negeri yang setelah memangku jabatan Presiden, Wakil-Presiden atau Menteri Negara, hingga mencapai umur 50 tahun tidak bekerja kembali dalam sesuatu jabatan Negeri dan diberhentikan dari jabatan Negeri, berhak menerima pensiun jika mempunyai masa-kerja sebagai pegawai Negeri sekurang-kurangnya 10 tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pensiun yang dimaksudkan dalam ayat (1) diatas tidak diberikan apabila pegawai yang bersangkutan diberhentikan karena sesuatu pelanggaran jabatan yang mengakibatkan mereka dituntut dimuka hakim dan dijatuhi hukuman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "(1) (2) (3) Jumlah pensiun sebulan adalah sebagai berikut: a. dalam hal termasuk pada pasal 5 ayat (1) huruf a, c, d, dan e, ayat (2) dan (3), untuk tiap-tiap tahun masa-kerja 1,6% dari dasar pensiun apabila masa- kerja itu tidak lebih dari 25 tahun dan untuk tiap-tiap tahun masa-kerja lebih dari 25 tahun jumlah tersebut ditambah dengan 2% dari dasar pensiun, dengan ketentuan bahwa jumlah pensiun setinggi-tingginya 50% dari dasar pensiun dan dalam hal termaksud pada pasal 5 ayat (1) huruf c, d dan e sekurang-kurangnya 25% dari dasar itu; b. dalam hal termaksud pada pasal 5 ayat (1) huruf b,50% dari dari pensiun. Jumlah pensiun menurut ayat (1) diatas paling sedikit 75% dari gaji terendah menurut peraturan gaji yang berlaku. Jumlah pensiun dibayar dengan perhitungan rupiah bulat; pecahan rupiah dibulatkan keatas menjadi satu rupiah penuh.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Keterangan hal umur dalam surat Pengangkatan. Pada surat pengangkatan pertama sebagai pegawai Negeri tetap harus disebutkan tanggal kelahiran berdasarkan bukti-bukti yang sah atau jika tanggal kelahiran itu tidak dapat ditetapkan secara demikian, disebutkan umur menurut keterangan yang berkepentingan, dengan ketentuan bahwa tanggal kelahiran itu kemudian tidak dapat diubah lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Permintaan pensiun. Untuk mendapat pensiun yang berkepentingan harus mengajukan surat permintaan kepada Kepala Kantor Urusan Pegawai disertai : a. b. daftar riwayat pekerjaan yang disahkan oleh yang berwajib, serta surat-surat surat keputusan pemberhentian dari jabatan Negeri; c. keputusan untuk membuktikan daftar riwayat tersebut; surat keterangan dari yang berkepentingan, bahwa semua surat-surat milik Negara, baik yang asli maupun turunan atau kutipan, itu berhubung dengan kewajiban jabatan semula ada padanya, telah diserahkan kembali kepada yang berwajib. jika surat-surat",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Pensiun sementara. Jikalau syarat-syarat yang tersebut dalam pasal 8 tidak dipenuhi maka keputusan tentang kemungkinan pemberian pensiun atau pensiun sementara diserahkan pada pertimbangan Kepala Kantor Urusan Pegawai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Yang berhak memberi pensiun. Pensiun diberikan oleh Kepala Kantor Urusan Pegawai dengan menyebutkan alasan- alasan pemberiannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Mulai dan berakhirnya pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pensiun dibayarkan mulai bulan berikutnya bulan pemberhentian dari jabatan Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pensiun berakhir pada penghabisan bulan dari saat yang berkepentingan meninggal dunia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal tersebut pada pasal 12 ayat (1) dan 13 ayat (1), maka pensiun berakhir pada penghabisan bulah hal itu terjadi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Pembatalan pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila yang mendapat pensiun diangkat kembali menjadi pegawai Negeri, maka pembayaran pensiun dihentikan dan surat keputusan pemberian pensiun dibatalkan. Jikalau pegawai yang termaksud pada ayat (1) kemudian diberhentikan lagi dari jabatan Negeri, maka pensiunnya diberikan lagi dan diatur kembali dengan mengingat jumlah masa-kerja dan gaji lama dan baru, apabila perhitungan ini lebih menguntungkan. (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Hapusnya hak pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hak pensiun hapus, jikalau yang berkepentingan tidak seizin Presiden menjadi (2) anggota tentara asing atau menjadi pegawai Negeri asing. Jikalau ternyata, bahwa keterangan-keterangan yang diajukan tidak benar, maka surat-keputusan pemberian pensiun diubah sebagaimana mestinya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Penetapan kembali pensiun. Apabila penetapan pensiun dikemudian hari tenyata keliru, maka penetapan tersebut diubah sebagaimana mestinya, dengan surat keputusan baru, yang memuat alasan- alasan perubahan itu, akan tetapi kelebihan pensiun yang mungkin telah dibayarkan, tidak dipungut kembali.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Tanggungan pinjaman. Surat penetapan pensiun boleh dipergunakan untuk tanggungan guna mendapat pinjaman dari salah satu Bank, yang ditunjuk oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Pemindahan hak pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hak pensiun tidak boleh dipindahkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Orang yang menerima pensiun tidak boleh menggadaikan atau dengan maksud itu secara lain menguasakan haknya kepada siapapun juga. (3) Semua perjanjian yang bertentangan dengan yang dimaksudkan dalam ayat (1) dan (2) diatas dianggap tidak mempunyai kekuatan hukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "Iuran pensiun.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pegawai Negeri diwajibkan membayar iuran pensiun, tiap-tiap bulan sebanyak 2% dari gaji atau uang tunggunya. Apabila karena rupa-rupa sebab pemungutan iuran-pensiun itu tidak dapat dijalankan, maka jumlah iuran pensiun yang belum dipungut itu dibayar berangsur-angsur tiap-tiap bulan 2% dari gaji jika ada, ditambah pensiun atau uang tunggu yang diterima.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk masa kerja termaksud dalam pasal 2 ayat (1) huruf b, c dan/atau d, pegawai yang berkepentingan diharuskan membayar iuran pensiun 2% dari gaji - jika ada, ditambah pensiun - atau uang tunggu yang diterima selama waktu tersebut, dengan memperhitungkan jumlah iuran pensiun yang telah dibayar dalam masa itu. Jumlah iuran pensiun yang harus dibayar ditetapkan dengan surat keputusan Kepala Kantor Urusan Pegawai atas usul dan bahan-bahan dari Kementerian Jawatan yang bersangkutan. Pembayaran iuran itu dilakukan berangsur-angsur tiap-tiap bulan 2% dari gaji atau uang tunggu mulai bulan sesudah ia diangkat menjadi pegawai Negeri. Jika iuran pensiun termaksud dalam ayat (1) dan (2) pada waktu pegawai diberhentikan dari jabatan Negeri dengan hak pensiun belum dibayar penuh, maka sisa iuran pensiun tersebut dipungut berangsur-angsur tiap-tiap bulan 2% dari pensiun tadi, dengan ketentuan bahwa angsuran itu dinaikkan sedemikian sehingga sisa itu lunas dalam masa selambat-lambatnya 10 tahun. luran pensiun yang telah dipungut menurut peraturan ini tidak dibayar kembali. (3) (4) Hal-hal dengan surat putusan Presiden. luar biasa yang tidak diatur dalam Undang-undang ini, dapat ditetapkan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "BAB II. PERATURAN PERALIHAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "I. II. Jikalau pegawai Negeri pada tanggal mulai berlakunya peraturan ini memenuhi atau dalam waktu setahun akan memenuhi syarat-syarat untuk memperoleh hak pensiun menurut peraturan-peraturan pensiun yang hingga saat itu berlaku terhadapnya, maka hak itu dapat dipergunakan olehnya berdasarkan peraturan- peraturan itu selambat-lambatnya dua tahun sesudah tanggal termaksud.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk menghitung masa kerja dan persentasi pensiun mengenai masa sebelum tanggal mulai berlakunya peraturan ini, terhadap mereka yang itu masih mempunyai kedudukan sebagai pegawai dalam pada tanggal jabatan Negeri - jika menguntungkan - dipergunakan cara menghitung masa- kerja dan persentasi itu menurut peraturan-peraturan pensiun yang hingga tanggal termaksud berlaku baginya. Dalam penetapan pensiun. menurut peraturan ini gaji-gaji yang diterima sebelum tanggal 1 Juli 1950 tidak diindahkan. Gaji yang diatur menurut peraturan gaji yang berlaku sebelum tanggal 1 Juli 1950 terlebih dahulu disesuaikan dengan peraturan gaji yang mulai berlaku pada atau sesudah tanggal tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-20-tahun-1952/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan menyimpang dari ayat (1), maka masa kerja selama istirahat diluar Negeri atau didalam Negeri sebagai ganti istirahat diluar Negeri dengan menerima gaji istirahat, begitu pula waktu selama menerima gaji non-aktif diluar Negeri, selalu dihitung menurut peraturan pensiun lama termaksud diatas. III. Apabila pada dan sesudah tanggal 1 Juli 1950 hingga saat pemberhentian dari jabatan Negeri dengan berhak pensiun tidak diterima gaji melainkan uang-tunggu, maka dasar pensiun ditetapkan berdasarkan gaji terakhir sebelum tanggal tersebut setelah disesuaikan dengan peraturan gaji yang mulai berlaku pada atau sesudah tanggal termaksud. Undang-undang ini mulai berlaku pada hari diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-20-tahun-1952/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Oktober 1952. Presiden Republik Indonesia, SOEKARNO. Menteri Urusan Pegawai, SOEROSO. Menteri Keuangan, SUMITRO DJOJOHADIKUSUMO. Diundangkan pada tanggal 21 Oktober 1952. Menteri Kehakiman, LOEKMAN WIRIADINATA. LN 1952/74; TLN NO. 305",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

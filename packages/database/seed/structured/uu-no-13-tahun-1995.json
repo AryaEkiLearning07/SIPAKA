@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 30 Desember 1995 MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA ttd. MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1995 NOMOR 84 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 13 TAHUN 1995 TENTANG PERHITUNGAN ANGGARAN NEGARA TAHUN ANGGARAN 1993/94 UMUM Perhitungan Anggaran Negara Tahun Anggaran 1993/94 diajukan oleh Pemerintah kepada Dewan Perwakilan Rakyat untuk memenuhi kewajiban mengadakan perhitungan dan pertanggungjawaban tentang pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1993/94, sebagaimana dimaksud dalam Pasal 6 ayat (1) Undang-undang Nomor 3 Tahun 1993 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1993/94. Perhitungan Anggaran Negara ini merupakan tahap terakhir dari rangkaian siklus anggaran negara yang berkaitan erat dengan pelaksanaan kebijaksanaan anggaran berimbang yang dinamis sebagaimana diamanatkan dalam Garis-garis Besar Haluan Negara. Dalam Perhitungan Anggaran Negara Tahun Anggaran 1993/94 tersebut terdapat Sisa Anggaran Kurang sebesar Rp 1.852.394.926.191,00 (satu triliun delapan ratus lima puluh dua miliar tiga ratus sembilan puluh empat ju",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-13-tahun-1995",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 4,
+  "bab": 3,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -71,11 +73,48 @@
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Perincian Perhitungan Pendapatan Negara, Belanja Negara dan Sisa Anggaran Kurang sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) adalah seperti tersebut pada",
+     "content": "Perincian Perhitungan Pendapatan Negara, Belanja Negara dan Sisa Anggaran Kurang sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) adalah seperti tersebut pada Lampiran Undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1995/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-13-tahun-1995/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Belanja Negara Tahun Anggaran 1992/93 berubah menjadi sebesar Rp 60.512.737.775.280,00 (enam puluh triliun lima ratus dua belas miliar tujuh ratus tiga puluh tujuh juta tujuh ratus tujuh puluh lima ribu dua ratus delapan puluh rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-1995/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sisa Anggaran Kurang Perhitungan Anggaran Negara Tahun Anggaran 1992/93 berubah menjadi sebesar Rp 552.284.729.174,00 (lima ratus lima puluh dua miliar dua ratus delapan puluh empat juta tujuh ratus dua puluh sembilan ribu seratus tujuh puluh empat rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-13-tahun-1995/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada tangga diundangkan. Agar… - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 Desember 1995 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 30 Desember 1995 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1995 NOMOR 84",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

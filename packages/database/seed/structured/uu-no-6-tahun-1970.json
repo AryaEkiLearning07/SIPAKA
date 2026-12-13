@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 17 Juli 1970. Sekretaris Negara Republik Indonesia, ALAMSJAH Mayor Jenderal TNI PRESIDEN REPUBLIK INDONESIA - 4 - PENJELASAN ATAS UNDANG-UNDANG NOMOR 6 TAHUN 1970 TENTANG TAMBAHAN DAN PERUBAHAN ATAS ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN1969/1970 UMUM Anggaran Pendapatan dan Belanja Negara tahun 1969/1970 adalah Anggaran Pendapatan dan Belanja Negara pertama dalam rangka pelaksanaan PELITA I 1969/1970 di mana Anggaran Pembangunan disusun berdasarkan sistem Planning-Programming-Budgeting (PPB). oleh sebab itu di dalam Anggaran Pendapatan dan Belanja Negara tersebut dimuat beberapa kebijaksanaan pokok yang bertujuan di samping mempertahankan dan bahkan juga menyempurnakan hasil-hasil stabilisasi, juga meletakkan dasar-dasar yang kuat pada permulaan pelaksanaan pembangunan. Penataan kembali di segala bidang, terutama di bidang ekonomi yang masih terus dijalankan oleh Pemerintah menyebabkan bahwa untuk beberapa waktu pelaksanaan sesuatu anggaran akan menghadapi keadaan-keadaan khusus yang perlu ditampung. Untuk Anggaran Pendapatan dan Belanja Negara tahun 1969/1970, keadaan dimaksud adalah kewajiban Republik Indonesia terhadap kebutuhan Irian B",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-6-tahun-1970",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 4,
+  "pasal": 1,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -35,17 +37,71 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "(1) Pendapatan Negara tahun 1969/1970 diperkirakan bertambah dengan Rp.7.040.000.000,00 yang terdiri dari: a. Pendapatan Rutin bertambah dengan Rp.15.228,000.000,00 dan b. Perincian Pembangunan berkurang dengan Rp.8.188.000.000,00. (2) Perincian pendapatan tambahan dimaksud pada ayat (1) sub a dan sub b masing-masing dimuat dalam",
+   "content": "(1) Pendapatan Negara tahun 1969/1970 diperkirakan bertambah dengan Rp.7.040.000.000,00 yang terdiri dari: a. Pendapatan Rutin bertambah dengan Rp.15.228,000.000,00 dan b. Perincian Pembangunan berkurang dengan Rp.8.188.000.000,00. (2) Perincian pendapatan tambahan dimaksud pada ayat (1) sub a dan sub b masing-masing dimuat dalam Lampiran I dan II Undang- undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1970/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1970/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Belanja Negara tahun 1969/1970 diperkirakan bertambah dengan Rp.6.949.000.000,00 yang terdiri dari:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1970/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Belanja Rutin bertambah dengan Rp. 1 2.500.000.000,00",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1970/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Belanja Pembangunan berkurang dengan Rp.5.551.000.000,00 (2) Perincian pengeluaran tambahan dimaksud dalam ayat (1) sub a dan sub b, masing-masing dimuat dalam Lampiran III dan IV Undang- undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1970/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan (Indische Comptabiliteitswet) yang bertentangan dengan Undang-undang ini, dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1970/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai dengan tanggal 1 April 1969. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta. pada tanggal 17 Juli 1970. Presiden Republik Indonesia, SOEHARTO Jenderal TNI Diundangkan di Jakarta pada tanggal 17 Juli 1970. Sekretaris Negara Republik Indonesia, ALAMSJAH Mayor Jenderal TNI",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

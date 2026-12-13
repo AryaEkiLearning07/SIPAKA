@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-6-tahun-1949/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1) (2) Kepada partai-partai politik, yang cukup tersebar di seluruh Indonesia dan belum mempunyai wakil dalam Badan Pekerja Komite Nasional Pusat, diberi kesempatan menempatkan seorang wakilnya. Tiap-tiap partai politik, yang mempunyai wakil di dalam Badan Pekerja Komite Nasional Pusat, diberi kesempatan melengkapkan perwakilannya di dalam Komite Nasional Pusat sampai duabelas orang. Undang-Undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1949/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 28 Nopember 1949. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 28 Nopember 1949. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

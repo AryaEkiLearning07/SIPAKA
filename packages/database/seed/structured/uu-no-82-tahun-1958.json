@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-82-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk Seluruh Wilayah Negara Republik Indonesia maka jangka waktu keadaan perang sebagai yang dinyatakan dengan Keputusan Presiden Republik Indonesia No.225 tahun 1957 tanggal 17 Desember 1957 dan yang disahkan dengan Undang-undang No.79 tahun 1959 (Lembaran- Negara tahun 1957 No. 170) diperpanjang dengan waktu satu tahun, terhitung mulai tanggal 17 Desember 1958.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-82-tahun-1958/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini dapat disebut \"Undang-undang perpanjangan keadaan perang\" dan mulai berlaku pada tanggal 17 Desember 1958. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 Desember 1958 Presiden Republik Indonesia, ttd SOEKARNO Diundangkan pada tanggal 17 Desember 1958 ttd. Menteri Kehakiman, ttd. G.A. MAENGKOM",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

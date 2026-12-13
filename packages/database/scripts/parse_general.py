@@ -98,7 +98,7 @@ def temukan_akhir_body(teks: str, awal: int) -> int:
     return min(kandidat) if kandidat else len(teks)
 
 
-_RE_JUDUL_OCR = re.compile(r"^Pasal\s*([0-9OIl]+(?:\s[0-9OIl])*)\s*([A-Za-z]?)\s*$")
+_RE_JUDUL_OCR = re.compile(r"^Pasal\s*([0-9OIl]+(?:\s[0-9OIl])*)\s*([A-Za-z]?)\s*\.?\s*$")
 
 
 def norm_judul_pasal(baris: str) -> str:
@@ -121,7 +121,7 @@ def pilih_batang_tubuh(teks: str):
     if not kand:
         a = temukan_awal_body(teks)
         return a, temukan_akhir_body(teks, a)
-    judul = re.compile(r"^\s*Pasal\s+\d+\s*[A-Za-z]?\s*$", re.MULTILINE)
+    judul = re.compile(r"^\s*Pasal\s+\d+\s*[A-Za-z]?\s*\.?\s*$", re.MULTILINE)
     terbaik = None
     for a in kand:
         z = temukan_akhir_body(teks, a)
@@ -167,7 +167,7 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
 
     re_bab = re.compile(r"^BAB\s+([IVXLCDM]+)\s*$")
     re_buku = re.compile(r"^BUKU\s+([IVXLCDM]+)\s*$")
-    re_pasal = re.compile(r"^Pasal\s+(\d+[a-z]?)\s*$")
+    re_pasal = re.compile(r"^Pasal\s+(\d+[a-z]?)\s*\.?\s*$")
     re_ayat = re.compile(r"^\((\d+[a-z]?)\)\s+(.*)$")
     re_angka = re.compile(r"^(\d+)\.\s+(.*)$")
     re_huruf = re.compile(r"^([a-z])\.\s+(.*)$")
@@ -308,7 +308,7 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
     # Pagar kelengkapan: bandingkan pasal yang berhasil diparse dengan SEMUA judul pasal
     # yang terlihat di teks PDF (termasuk Penjelasan). Mencegah dokumen terpotong lolos.
     def _label_pasal(txt: str):
-        m2 = re.match(r"^Pasal\s+(\d+)([A-Za-z]?)$", txt)
+        m2 = re.match(r"^Pasal\s+(\d+)([A-Za-z]?)\s*\.?$", txt)
         return f"{int(m2.group(1))}{m2.group(2).upper()}" if m2 else None
 
     di_pdf = {x for x in (_label_pasal(norm_judul_pasal(l.strip())) for l in teks.split("\n")) if x}

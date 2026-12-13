@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 9,
+  "bab": 10,
   "pasal": 10,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -36,7 +38,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "",
+   "content": "(1) Di sini dijelaskan, bahwa majikan atau pengurus sesudahnya memenuhi kewajibannya sebagaimana ditetapkan diundang-undang ini, janganlah menganggap dirinya dibebaskan dari kewajiban melaporkan sesuatu mengenai perusahaannya kepada instansi-instansi Pemerintah lainnya. Yang dimaksudkan dengan \"pengurus ditetapkan\" ialah pegawai perusahaan yang dengan tegas oleh majikannya diserahi pimpinan langsung suatu perusahaan atau bagian perusahaan. (2) Perusahaan yang terdiri dari beberapa bagian yang tersendiri, baik bagian-bagian ini tersebar di beberapa daerah atau bagian-bagian ini terletak bersama-sama di satu complex, maka bagi tiap-tiap bagian tadi harus diberi laporan terpisah.",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -64,7 +66,7 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "",
+   "content": "Bagi perusahaan-perusahaan yang sudah ada pada waktu Undang-undang ini mulai berlaku, majikan/pengurus harus dalam waktu 30 hari sesudah tanggal berlakunya Undang-undang ini memberi laporan mengenai pendirian perusahaan itu. Bagi perusahaan yang didirikan sesudah tanggal ini tadi, majikan/pengurus harus melakukan kewajiban melaporkan itu dalam waktu 30 hari sesudah pembangunan. Kewajiban melaporkan diharuskan juga pada setiap dipindahkan, dihentikan atau dibubarkan perusahaan/bagian perusahaan.",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -100,7 +102,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Dengan suatu Peraturan Pemerintah ditetapkan keterangan- keterangan apa yang harus diberikan menurut keadaan yang sebenarnya, oleh majikan atau pengurus sebagai dimaksudkan dalam Pasal 2 tersebut di atas.",
+     "content": "Dengan suatu Peraturan Pemerintah ditetapkan keterangan- keterangan apa yang harus diberikan menurut keadaan yang sebenarnya, oleh majikan atau pengurus sebagai dimaksudkan dalam Pasal 2 tersebut di atas. Mengingat lapangan pekerjaan pengawasan perburuhan, maka sepantasnyalah Kepala Jawatan Pengawasan Perburuhan yang menetapkan keterangan-keterangan apa yang harus diberikan oleh majikan/pengurus. Sudah tentu jumlah dan jenis keterangan ini tidak melebihi maksudnya, ialah memberikan pendapat yang globaal mengenai perusahaan. (2) Daftar … (2) Daftar yang dimaksudkan dipergunakan untuk melaporkan pendirian dan harus memberikan keterangan sebenarnya pada waktu dibuatnya.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -120,7 +122,7 @@
    "type": "PASAL",
    "orderIndex": 5,
    "label": "Pasal 5",
-   "content": "Laporan termaksud pada Pasal 2 tidak perlu diberikan oleh perusahaan- perusahaan: a. di mana dipekerjakan hanya anggota-anggota keluarga majikan; b. yang dikecualikan oleh Kepala Jawatan Pengawasan Perburuhan dari Kementerian Perburuhan berhubung dengan sifat atau kecilnya perusahaan itu.",
+   "content": "Laporan termaksud pada Pasal 2 tidak perlu diberikan oleh perusahaan- perusahaan: a. di mana dipekerjakan hanya anggota-anggota keluarga majikan; b. yang dikecualikan oleh Kepala Jawatan Pengawasan Perburuhan dari Kementerian Perburuhan berhubung dengan sifat atau kecilnya perusahaan itu. Maksud pasal ini ialah mengecualikan; a. perusahaan keluarga, karena pada umumnya di sini hubungan kerja agak lunak dan pertentangan modal buruh tidak tajam. Yang dimaksudkan dengan anggota- anggota keluarga majikan atau pengurus ialah keturunan mereka langsung ke atas dan ke bawah; b. perusahaan yang karena sifatnya dan sedikitnya buruh dipekerjakan, tak diperlukan laporan.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -129,7 +131,7 @@
    "type": "PASAL",
    "orderIndex": 6,
    "label": "Pasal 6",
-   "content": "",
+   "content": "Pasal ini memberikan aturan hukuman.",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -157,7 +159,7 @@
    "type": "PASAL",
    "orderIndex": 7,
    "label": "Pasal 7",
-   "content": "",
+   "content": "Pasal ini memberikan aturan tuntutan dan hukuman, jika majikan suatu badan hukum.",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -185,7 +187,7 @@
    "type": "PASAL",
    "orderIndex": 8,
    "label": "Pasal 8",
-   "content": "Selain dari pegawai-pegawai yang berkewajiban mengusut pelanggaran pada umumnya, pegawai-pegawai Pengawasan Perburuhan yang dimaksud dalam Undang-undang No. 3 tahun 1951 tentang pengawasan perburuhan, diwajibkan juga mengusut pelanggaran termaksud pada Pasal",
+   "content": "Selain dari pegawai-pegawai yang berkewajiban mengusut pelanggaran pada umumnya, pegawai-pegawai Pengawasan Perburuhan yang dimaksud dalam Undang-undang No. 3 tahun 1951 tentang pengawasan perburuhan, diwajibkan juga mengusut pelanggaran termaksud pada Pasal Di sini disebut pegawai-pegawai yang khusus diwajibkan mengusut pelanggaran mengenai Undang-undang ini. TAMBAHAN LEMBARAN NEGARA NOMOR 471 TAHUN 1953",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -203,17 +205,24 @@
    "type": "PASAL",
    "orderIndex": 10,
    "label": "Pasal 10",
-   "content": "Undang-undang ini mulai berlaku pada hari ke-30 sesudah hari pengundangannya. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Djakarta pada tanggal 25 Nopember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI PERBURUHAN, ttd S.M. ABIDIN Diundangkan pada tanggal 25 Nopember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 70TAHUN 1953 MEMORI",
+   "content": "Undang-undang ini mulai berlaku pada hari ke-30 sesudah hari pengundangannya. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Djakarta pada tanggal 25 Nopember 1953 PRESIDEN REPUBLIK INDONESIA, ttd SUKARNO MENTERI PERBURUHAN, ttd S.M. ABIDIN Diundangkan pada tanggal 25 Nopember 1953 MENTERI KEHAKIMAN, ttd JODY GONDOKUSUMO LEMBARAN NEGARA NOMOR 70TAHUN 1953 MEMORI PENJELASAN TENTANG KEWAJIBAN MELAPORKAN PERUSAHAAN Guna melaksanakan politik perburuhan Pemerintah, maka perlu sekali diketahui adanya dan jumlah perusahaan diseluruh Indonesia dan tersebarnya perusahaan- perusahaan itu disegala daerah, pun pula susunan buruh diperusahaan, pembagian pekerjaan dalam beberapa tingkat serta jumlah buruh dimasing-masing tingkat. Maka untuk memenuhi keperluan-keperluan ini, Pemerintah menetapkan suatu Undang-undang yang mewajibkan perusahaan-perusahaan melaporkan keterangan- keterangan yang dibutuhkan Pemerintah. Undang-undang Pengawasan Perburuhan 1948 (Undang-undang No. 3 tahun 1951) menetapkan bahwa pegawai-pegawai yang ditunjuk dipasal 2 ayat 1 berkewajiban menjalankan pengawasan perburuhan dan berhak meminta dari majikan atau pengurus perusahaan keterangan-keterangan yang dipandang perlu olehnya guna memperoleh pendapat yang pasti tentang hubungan kerja dan keadaan perburuhan pada umumnya. Pengawasan demikian oleh pihak Pemerintah tidak dapat effectief dilakukan, jika majikan tak dibebankan kewajiban memberi laporan tentang adanya perusahaannya. Disamping keterangan ini diperlukan juga keterangan mengenai beberapa hal, hingga pegawai-pegawai yang bersangkutan mempunyai suatu pendapat yang globaal mengenai perusahaan itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-23-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dibebankan memberikan laporan ialah majikan atau jika pengurus ditetapkan pengurus sesuatu perusahaan atau bagian perusahaan, dimana dilakukan pekerjaan dengan menerima upah. Yang dimaksudkan dengan perusahaan disini ialah \"organisasi dari alat-alat produksi untuk menghasilkan barang-barang atau jasa guna memuaskan kebutuhan masyarakat\", sesuai dengan definisi didalam penjelasan Peraturan Pemerintah No. 13 tahun 1950 pasal 1. Pasal 2 …",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..10): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

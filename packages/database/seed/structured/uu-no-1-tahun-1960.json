@@ -24,18 +24,56 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 2,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-1-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ancaman hukuman dalam pasal-pasal 359, 360 dan 188 Kitab Undang-undang Hukum Pidana dinaikkan sehingga pasal-pasal tersebut seluruhnya berbunyi sebagai berikut: Pasal 359: Barang siapa karena kesalahannya menyebabkan orang mati, dihukum dengan hukuman penjara selama-lamanya lima tahun atau hukuman kurungan selama-lamanya satu tahun. Pasal 360:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1960/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barangsiapa karena kesalahannya menyebabkan orang luka berat dihukum penjara selama-lamanya lima tahun atau hukuman kurungan selama-lamanya satu tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1960/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang siapa karena kesalahannya menyebabkan orang luka sedemikian rupa sehingga orang itu menjadi sakit sementara atau tidak dapat menjalankan jabatan atau pekerjaannya sementara, dihukum dengan hukuman penjara selama-lamanya sembilan bulan atau hukuman kurungan selama-lamanya enam bulan atau hukuman denda setinggi-tingginya tiga ratus rupiah. Pasal 188: Barang siapa menyebabkan karena kesalahannya kebakaran, peletusan atau banjir, dihukum dengan hukuman penjara selama-lamanya lima tahun atau hukuman kurungan selama-lamanya satu tahun atau hukuman denda sebanyak-banyaknya tiga ratus rupiah, jika terjadi bahaya umum untuk barang karena hal itu, jika terjadi bahaya kepada maut orang lain, atau jika hal itu berakibat matinya seseorang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1960/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 5 Januari 1960. SUKARNO. Diundangkan pada tanggal 5 Januari 1960. MENTERI MUDA KEHAKIMAN SAHARDJO MEMORI PENJELASAN MENGENAI RANCANGAN UNDANG-UNDANG TENTANG PERUBAHAN KITAB UNDANG-UNDANG HUKUM PIDANA. UMUM. Sudah lama dirasakan perlu adanya tindakan tegas terhadap keteledoran orang yang menyebabkan orang mati atau luka berat, teristimewa terhadap pengemudi- pengemudi kendaraan bermotor, yang karena kelalaian atau sifatnya kurang mengindahkan nilai jiwa sesama manusia; menyebabkan terjadi kecelakaan- kecelakaan lalu-lintas berupa tubrukan-tubrukan, terjerumusnya kendaraan dalam jurang atau kali, atau bergulingnya kendaraan karena terlampau banyaknya muatan berupa barang atau orang atau karena putus as atau kebakaran karena kurang perawatan atau penelitian sebelum mengemudi kendaraan itu, yang semuanya itu meminta korban manusia. Rupanya ancaman hukuman penjara setahun atau hukuman kurungan 9 bulan dalam pasal-pasal 359 dan 360 Kitab Undang- undang Hukum Pidana itu tidak cukup merupakan kekangan, sedangkan kalau hukuman dijatuhkan meskipun yang terberat, sering dirasakan tidak setimpal dengan perbuatan yang dilakukannya, sehingga ancaman itu harus diperberat. Selain itu dalam waktu belakangan ini sering terjadi kebakaran-kebakaran yang disebabkan oleh kelalaian-kelalaian, misalnya kurang hati-hati menyalakan lampu, memasang kompor, menaruh pelita dimana saja dan sebagai akibat kebakaran itu, ialah kerugian besar diderita oleh penduduk sekitarnya. Oleh karena itu perlu diperberat ancaman hukuman terhadap mereka yang karena kelalaian menyebabkan kebakaran. Bencana yang disebabkan karena letusan atau banjir karena kechilafan seseorang jarang sekali terjadi. Meskipun demikian ancaman hukuman terhadap orang-orang yang karena kekhilafannya menyebabkan bencana-bencana itu perlu juga diperberat karena apabila bencana itu terjadi akibatnya tidak kurang dari pada akibat kebakaran. Tingkatan-tingkatan mengenai ancaman hukuman yang diadakan dalam pasal 188 tidak dipakai lagi karena seringkali tidak sesuai dengan keadaan yang sebenarnya. Umpamanya kebakaran hanya menyebabkan bahaya umum untuk barang, atau bahaya maut, tetapi kerugiannya yang diderita berjumlah jutaan rupiah, sehingga perlu memberikan kesempatan pada hakim untuk memberi hukuman yang sama beratnya, jikalau kebakaran menyebabkan ada orang yang mati. PASAL DEMI PASAL. Cukup jelas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

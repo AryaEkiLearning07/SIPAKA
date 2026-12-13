@@ -24,18 +24,759 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 28,
+  "pasal": 43,
+  "ayat_angka": 9,
+  "huruf": 0,
+  "pasal_di_pdf": 28,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Presiden dapat menyatakan seluruh atau sebagian dari daerah Negara Republik Indonesia berada dalam keadaan bahaya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Keadaan bahaya dinyatakan, jika terjadi : serangan, a.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "bahaya serangan,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pemberontakan atau perusuhan, hingga dikhawatirkan pemerintah sipil tidak sanggup menjalankan pekerjaannya,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "bencana alam.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam pernyataan keadaan bahaya diterangkan sebab-sebabnya seperti yang dimaksudkan dalam ayat 2.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pernyataan keadaan bahaya disahkan dengan Undang-undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pernyataan tersebut disampaikan kepada Dewan Perwakilan Rakyat (Badan Pekerja Komite Nasional Pusat) pada hari pengumumannya untuk mendapat pengesahan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dengan tidak mengurangi yang dimaksudkan dalam pasal 1 peraturan-peraturan dalam Undang-undang ini berlaku sejak hari pernyataan, dengan tidak menunggu pengesahan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penghapusan keadaan bahaya dinyatakan oleh Presiden dan hal itu disampaikan kepada Dewan Perwakilan Rakyat (Badan Pekerja Komite Nasional Pusat) pada hari pengumumannya, untuk mendapat pengesahan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah pernyataan keadaan bahaya dilakukan untuk sebagian maupun untuk seluruh Daerah Negara, maka kekuasaan yang menjalankan peraturan-peraturan dalam Undang-undang ini, ialah suatu Dewan Pertahanan Negara yang terdiri dari :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Perdana-Menteri, Menteri Pertahanan, Menteri Dalam Negeri, Menteri Keuangan, Menteri Kemakmuran dan Menteri Perhubungan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Panglima Besar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "3 wakil-wakil organisasi rakyat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dewan Pertahanan Negara bertanggung jawab kepada Dewan Menteri. (3). Anggauta-anggauta Dewan Pertahanan Negara sub a dan b menjadi anggauta karena setelah mendengar c diangkat anggauta Presiden, oleh sub jabatannya, organisasi-organisasi rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Ketua Dewan Pertahanan Negara ialah Perdana Menteri, Wakil Ketuanya Menteri Pertahanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(1) (2) Jika seluruh negara dinyatakan dalam keadaan bahaya, maka di tiap-tiap Karesidenan dibentuk suatu Dewan Pertahanan Daerah. Jika hanya sebagian atau beberapa bagian dari negara dinyatakan dalam keadaan bahaya, di bagian-bagian itu saja diadakan Dewan Pertahanan Daerah.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dewan Pertahanan Daerah terdiri dari :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Residen dan 2 anggauta Badan Executief dari Badan Perwakilan Rakyat Daerah Karesidenan,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Komandan Tentara tertinggi dalam daerah itu,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "3 wakil organisasi rakyat di daerah itu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Residen dan Komandan menjadi anggauta karena jabatannya dan anggauta-anggauta lainnya diangkat oleh Ketua Dewan Pertahanan Daerah atas usul Dewan Perwakilan Daerah, dan disahkan oleh Ketua Dewan Pertahanan Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Ketua Dewan Pertahanan Daerah ialah Residen, Wakil Ketuanya, Komandan tersebut dalam ayat 3 sub b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-4/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Dewan Pertahanan Daerah menerima perintah dari, dan bertanggung jawab kepada Dewan Pertahanan Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "(1) Jika dalam suatu Karesidenan terjadi hal-hal yang tersebut dalam pasal 1 ayat 2, sedang perhubungan antara Pemerintah Karesidenan dengan Pemerintah Pusat terputus sehingga Pemerintah Karesidenan tidak dapat menyampaikan hal-hal itu kepada Pemerintah Pusat, maka Residen bersama-sama dengan pemimpin Tentera tertinggi di daerah itu dan Badan Executief dari Badan Perwakilan Rakyat Daerah Karesidenan tersebut, dapat menyatakan daerah itu dalam keadaan bahaya.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pernyataan tersebut berlaku pada hari pengumumannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Segera sesudah perhubungan baik kembali Residen harus memberitahukan pernyataan keadaan bahaya tersebut kepada Pemerintah Pusat disertai dengan alasan-alasannya untuk disahkan dengan Undang-undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Peraturan-peraturan dalam ayat 1, 2 dan 3, pasal ini, hanya berlaku untuk daerah di luar pulau Jawa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-5/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Semua aturan-aturan dalam Undang-undang ini berlaku untuk daerah yang dimaksudkan dalam pasal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Selama perhubungan terputus Dewan Pertahanan Daerah termaksud dalam pasal 5 mempunyai hak-hak Dewan Pertahanan Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam Keadaan Bahaya Kekuasaan membentuk Undang-undang tetap ditangan Presiden dan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dewan Pertahanan Negara berhak menetapkan peraturan yang mempunyai kekuasaan sama dengan Undang-undang dalam daerah yang berada dalam keadaan bahaya dengan alasan yang dimaksud dalam pasal 1 ayat 2 sub a.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam waktu selambat-lambatnya 10 hari, peraturan tersebut dimintakan persetujuan oleh Presiden kepada Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Dewan Pertahanan Negara berhak membatasi atau menghapuskan kemerdekaan berserikat dan berkumpul atau kemerdekaan mengeluarkan pikiran, menurut aturan-aturan yang ditetapkan olehnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Dewan Pertahanan Negara berhak membatasi atau melarang pencetakan atau pengumuman menurut aturan-aturan yang ditetapkan olehnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Dewan Pertahanan Negara berhak membatasi atau melarang pengiriman berita, dengan perantaraan pos, tilpon, tilgram dan radio menurut aturan-aturan yang ditetapkan olehnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Aturan-aturan yang dimaksud dalam pasal 7, 8 dan 9 berlaku selama-lamanya 3 bulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Memperpanjang waktu aturan-aturan berlakunya tersebut diatur dengan Undang-undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak menahan seseorang selama-lamanya 15 hari.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam 3 hari setelah ditahan, maka orang itu harus diperiksa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-12/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Alasan-alasan penahanan serta turunan surat-surat pemeriksaan selekas-lekasnya dikirimkan kepada Kejaksaan Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Dewan Pertahanan Negara (Daerah) berhak menyuruh atau melarang seseorang atau segerombolan orang meninggalkan sesuatu daerah, dengan jaminan perumahan dan makanan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Dewan Pertahanan Negara (Daerah) berhak membatasi atau melarang perhubungan dengan alat kendaraan darat, laut atau udara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Dewan Pertahanan Negara (Daerah) berhak membatasi atau melarang pengeluaran, pemasukan, pemakaian atau perdagangan senjata api disesuatu daerah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak melakukan pemeriksaan dalam tempat-tempat milik seseorang dalam daerah yang dinyatakan dalam keadaan bahaya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal tersebut dalam ayat (1) yang bersangkutan diwajibkan memberikan bantuannya untuk memudahkan jalannya pemeriksaan tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak menggunakan barang, tanah, bangunan dan (2) perusahaan, kepunyaan partikulir atau yang dikuasai oleh Jawatan Negeri. Jumlah kerugian penggunaan tersebut ditetapkan oleh sebuah panitya terdiri dari beberapa ahli.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-17/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Orang-orang yang karena rumahnya digunakan tidak mempunyai kediaman lagi, diberi kediaman lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-17/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Orang-orang yang bekerja di perusahaan yang digunakan menurut ayat (1), harus tetap bekerja, sedangkan upahnya dijamin dari semula.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "Dewan Pertahanan Negara (Daerah) berhak melarang segala perubahan bentuk tanah, bangunan, perusahaan atau perubahan tentang hak-hak yang ada diatasnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak menutup atau membatasi waktu-buka balai pertemuan, rumah bola, rumah makan dan lain-lain tempat penghiburan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak mengadakan jam malam.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-20/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Di dalam daerah yang dinyatakan dalam keadaan bahaya, Polisi, pembantu polisi, barisan pemadam api dan Penjaga Bahaya Udara, dianggap sebagai tentera.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-20/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Menganggap golongan atau jawatan lain dari pada yang tersebut dalam ayat (1) sebagai tentera, harus diatur dengan Undang-undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "Berhubung dengan alasan-alasan yang dimaksudkan dalam pasal 1 ayat 2, maka ditetapkan : 1. Jika yang menjadi alasan keadaan bahaya adalah yang disebutkan dalam sub b, maka pasal 18 dari Undang-undang ini tidak berlaku. Jika yang menjadi alasan keadaan bahaya adalah yang disebutkan dalam sub c, maka pasal 17 dan pasal 18 dari Undang-undang ini tidak berlaku. Jika yang menjadi alasan keadaan bahaya adalah yang disebutkan dalam sub d, maka pasal-pasal 8, 9, 10, 11, 12, 13, 14, 15, 16 dan 19 dari Undang-undang ini tidak berlaku. 2. 3.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-22",
+   "type": "PASAL",
+   "orderIndex": 22,
+   "label": "Pasal 22",
+   "content": "(1) Jika seseorang dalam pelaksanaan pasal-pasal 8 sampai 19 merasa diperlakukan melampaui batas, ia atau orang lain berhak mengadu dengan lisan atau surat kepada Ketua Pengadilan Negara pada tempat itu.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-22/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengaduan dengan surat itu dapat dilakukan dengan tidak ditanda tangani.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-22/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pengaduan-pengaduan itu diperiksa selambat-lambatnya dalam 5 hari sesudah (4) menerimanya. Jikalau dalam pemeriksaan itu terbukti kebenaran pengaduan, perkara harus diadili selambat-lambatnya dalam waktu 2 bulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-23",
+   "type": "PASAL",
+   "orderIndex": 23,
+   "label": "Pasal 23",
+   "content": "(1) Jika seseorang dalam pelaksanaan pasal-pasal 16, 17, 18 dan 19 merasa menderita kerugian benda, ia atau wakilnya berhak mengadu kepada panitya yang diadakan oleh Dewan Pertahanan Negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-23/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Panitya tersebut menetapkan besarnya kerugian yang diderita dan kedua pihak tunduk pada putusan panitya itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-24",
+   "type": "PASAL",
+   "orderIndex": 24,
+   "label": "Pasal 24",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-24/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pertahanan Negara (Daerah) berhak memaksa, sekalipun dengan kekerasan agar ini atau peraturan-peraturan yang ditetapkan berdasar atas Undang-undang Undang-undang ini di-indahkan serta dipenuhi. Jika untuk melakukan tindakan tersebut di atas Pemerintah terpaksa mengeluarkan ongkos maka pelanggar-pelanggar itu dapat diharuskan memikul ongkos-ongkos tersebut. (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-25",
+   "type": "PASAL",
+   "orderIndex": 25,
+   "label": "Pasal 25",
+   "content": "Jawatan-jawatan pemerintahan sipil dengan segenap pegawainya tunduk pada perintah yang dikeluarkan oleh Dewan Pertahanan Negara (Daerah) menurut peraturan yang disusun oleh Presiden.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-26",
+   "type": "PASAL",
+   "orderIndex": 26,
+   "label": "Pasal 26",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-26/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Segala sesuatu yang harus diatur untuk menjalankan Undang-undang ini ditetapkan oleh Dewan Pertahanan Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-26/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sebelum terbentuknya Dewan Pertahanan Negara, segala sesuatu yang harus diatur untuk menjalankan Undang-undang ini ditetapkan oleh Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-27",
+   "type": "PASAL",
+   "orderIndex": 27,
+   "label": "Pasal 27",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-27/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hukuman yang setinggi-tingginya, dapat ditetapkan untuk perkara-perkara yang mengenai peraturan-peraturan dalam Undang-undang dan peraturan-peraturan oleh Dewan Pertahanan Negara (Daerah), ialah : a) 3 bulan hukuman kurungan. b) 20 tahun hukuman penjara. f 50.000,- hukuman denda. c) Undang-undang ini disebut \"Undang-undang keadaan bahaya\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1946/pasal-27/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang-barang yang langsung bersangkutan dengan pelanggaran, baik milik pelanggar peraturan, maupun milik orang lain, boleh dirampas atau dirusak. Undang-undang ini berlaku sejak hari pengumumannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1946/pasal-28",
+   "type": "PASAL",
+   "orderIndex": 28,
+   "label": "Pasal 28",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 6 Juni 1946. SOEKARNO. Menteri Pertahanan AMIR SJARIFOEDIN. Diumumkan pada tanggal 6 Juni 1946. Sekretaris Negara. A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

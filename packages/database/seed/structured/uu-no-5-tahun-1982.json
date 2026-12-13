@@ -9,7 +9,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 11 Maret 1982 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. SUDHARMONO, S.H. PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA www.djpp.depkumham.go.id NOMOR 5 TAHUN 1982 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1982/1983 UMUM Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 adalah Anggaran Pendapatan dan Belanja Negara Tahun keempat dalam rangka pelaksanaan REPELITA III 1979/1980 - 1983/1984. Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 mengikuti prioritas nasional sebagaimana ditetapkan di dalam Pola Umum Pelita Ketiga Ketetapan Majelis Permusyawaratan Rakyat Nomor IV/MPR/1978 tentang Garis-garis Besar Haluan Negara. Prioritas diletakkan pada pembangunan bidang ekonomi dengan titik berat pada pembangunan sektor pertanian menuju swasembada pangan dengan meningkatkan sektor industri yang mengolah bahan mentah menjadi bahan baku dan barang jadi dalam rangka menseimbangkan struktur ekonomi Indonesia. Melalui pembangunan sektor ekonomi seperti tersebut di atas, usaha peningkatan dan perbaikan taraf hidup rakyat banyak diharapkan akan dapat diwujudkan dalam rangka mencapai sasaran-sasaran sep",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-5-tahun-1982",
@@ -27,10 +27,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 11,
-  "ayat_angka": 4,
-  "huruf": 0
+  "bab": 8,
+  "pasal": 23,
+  "ayat_angka": 10,
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -184,11 +186,232 @@
      "type": "AYAT",
      "orderIndex": 6,
      "label": "Ayat (6)",
-     "content": "Perincian dalam",
+     "content": "Perincian dalam Lampiran III sebagaimana dimaksud dalam ayat (5)pasal ini memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada kegiatan ditentukan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-2/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Perincian dalam Lampiran IV sebagaimana dimaksud dalam ayat (5)pasal ini memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada proyek-proyek ditentukan dengan Keputusan Presiden.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Pendapatan Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Pendapatan Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Anggaran Belanja Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Anggaran Belanja Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Kebijaksanaan Perkreditan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkembangan Lalu lintas Pembayaran Luar Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam laporan sebagaimana dimaksud dalam ayat (1) dan (2) pasal ini disusun prognosa untuk 6 (enam) bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Laporan sebagaimana dimaksud dalam ayat (1) dan (2) pasal ini dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Penyesuaian Anggaran dengan perkembangan/perubahan keadaan dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "1) Kredit anggaran proyek-proyek pada Anggaran Belanja Pembangunan Tahun Anggaran 1982/1983 yang pada akhir Tahun Anggaran menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan kepada Tahun Anggaran 1983/1984, dengan menambahkannya kepada kredit anggaran Tahun Anggaran 1983/1984.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Saldo anggaran lebih Tahun Anggaran 1982/1983 ditambahkan kepada anggaran Tahun Anggaran 1983/1984 dan dipergunakan untuk membiayai Anggaran Belanja Pembangunan Tahun Anggaran 1983/1984.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) pasal ini menyatakan pula, bahwa sisa kredit anggaran yang ditambahkan itu dikurangkan dari kredit anggaran Tahun Anggaran 1982/1983.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Sisa kredit anggaran sebagaimana dimaksud dalam ayat (1) pasal ini sebelum ditambahkan kepada Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1983/1984 terlebih dahulu diperiksa dan dinyatakan kebenarannya oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) pasal ini disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan selambat lambatnya pada akhir triwulan I Tahun Anggaran 1983/1984.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Selambat lambatnya pada akhir Tahun Anggaran 1982/1983 oleh Pemerintah diajukan Rancangan Undang-undang tentang Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1982/1983 berdasarkan tambahan dan perubahan sebagai hasil penyesuaian sebagaimana dimaksud dalam ayat (5) Pasal 3 Undang-undang ini untuk mendapatkan persetujuan Dewan Perwakilan Rakyat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran 1982/1983 berakhir dibuat perhitungan anggaran mengenai pelaksanaan anggaran yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1982/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perhitungan anggaran Negara sebagaimana dimaksud dalam ayat (1)pasal ini setelah diperiksa oleh Badan Pemeriksa Keuangan disampaikan oleh Pemerintah kepada Dewan Perwakilan Rakyat selambat lambatnya 3 (tiga) tahun setelah Tahun Anggaran yang bersangkutan berakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ketentuan-ketentuan dalam Indische Comptabiliteitswet (Undang-undang Perbendaharaan) yang bertentangan dengan bentuk, susunan, dan isi Undang-undang ini dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1982/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Undang-undang ini mulai berlaku pada tanggal 1 April 1982. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 11 Maret 1982 PRESIDEN REPUBLIK INDONESIA, ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 11 Maret 1982 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. SUDHARMONO, S.H.",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

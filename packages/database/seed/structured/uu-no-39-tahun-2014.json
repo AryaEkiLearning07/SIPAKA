@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 18,
-  "pasal": 15,
+  "pasal": 16,
   "ayat_angka": 34,
-  "huruf": 46
+  "huruf": 46,
+  "pasal_di_pdf": 93,
+  "cakupan": 0.172
  },
  "nodes": [
   {
@@ -1043,7 +1045,17 @@
    "title": "PERAN SERTA MASYARAKAT",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-39-tahun-2014/pasal-101",
+     "type": "PASAL",
+     "orderIndex": 101,
+     "label": "Pasal 101",
+     "content": "Ketentuan lebih laniut diatur dengan peratuian mengenai peran serta masvarakat Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-39-tahun-2014/bab-xvi",
@@ -1106,9 +1118,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 17% judul pasal di PDF yang terbaca (93 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..112): [1, 2, 3, 4, 5, 6, 8, 9, 10, 11]…"
   ],
   "publishMode": "QUARANTINE"

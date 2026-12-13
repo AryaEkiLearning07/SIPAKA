@@ -24,12 +24,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-16-tahun-1968/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pada saat Undang-undang ini mulai berlaku dibentuk Pengadilan Tinggi yang berkedudukan di Banda Aceh. Daerah Hukum Pengadilan Tinggi tersebut pada Pasal 1 meliputi Daerah Hukum semua Pengadilan Negeri dalam Propinsi Daerah Istimewa Aceh.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1968/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Daerah Hukum Pengadilan Tinggi di Medan dikurangi dengan Daerah Hukum semua Pengadilan Negeri dalam Propinsi Daerah Istimewa Aceh.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1968/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan peralihan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1968/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Perkara-perkara yang berasal dari Pengadilan Negeri dalam Propinsi Daerah Istimewa Aceh yang pada saat berlakunya Undang-undang ini sudah terdaftar tetapi belum diputus oleh Pengadilan Tinggi di Medan, diperiksa dan diputus oleh Pengadilan Tinggi di Banda Aceh. Ketentuan penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1968/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan ini dengan penempatannya dalam Lembaran-Negara Republik Undang-undang Indonesia. Disahkan di Jakarta, pada tanggal 17 Desember 1968. PRESIDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta, pada tanggal 17 Desember 1968. Sekretaris Negara R.I., ALAMSYAH. Major Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

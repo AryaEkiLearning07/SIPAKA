@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-23-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-23-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(Directeur van Binnenlandsch Bestuur), Tugas-kewajiban Menteri Dalam Negeri tersebut dalam \"Undang-undang Pilem 1940\" (Filmordonnantie 1940, Staatsblad 1940 No. 507), \"Peraturan Pilem 1940\" (Filmverordening 1940, Staatsblad 1940 No. 539 yang telah diubah dengan Staatsblad 1948 No. 155 dan Lembaran Negara No. 38/1951) dan \"Keputusan pilem 1940\" (Film besluit 1940, Bijblad 14490, yang telah diubah dengan Putusan Menteri Dalam Negeri No.S.U.4/2/41 tahun 1951), dijalankan oleh Menteri Pendidikan, Pengajaran dan kebudayaan. Undang-undang ini mulai berlaku pada hari pengundangannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-23-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 28 Nopember 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. PERDANA MENTERI, SUKIMAN WIRJOSANDJOJO. MENTERI DALAM NEGERI, ISKAQ TJOKROHADISURJO. MENTERI PENDIDIKAN, PENGAJARAN DAN KEBUDAYAAN WONGSONEGORO. Diundangkan pada tanggal 10 Desember 1951 MENTERI KEHAKIMAN, MOHAMMAD NASRUN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

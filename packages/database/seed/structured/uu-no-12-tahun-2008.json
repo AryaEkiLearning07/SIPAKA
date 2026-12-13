@@ -30,12 +30,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 15,
-  "pasal": 112,
+  "bab": 17,
+  "pasal": 113,
   "ayat_angka": 48,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 22,
+  "cakupan": 0.773
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-12-tahun-2008/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-2008/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 26 ditambah 4 (empat) ayat, yakni ayat (4), ayat (5), ayat (6), dan ayat (7), sehingga Pasal 26 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-12-tahun-2008/pasal-26",
    "type": "PASAL",
@@ -1627,18 +1648,28 @@
      "type": "ANGKA",
      "orderIndex": 18,
      "label": "Angka 18",
-     "content": "Di antara Pasal 239 dan Pasal 240 disisipkan 1(satu) pasal, yakni Pasal 239A, yang berbunyi sebagai berikut: Pasal 239A Pada saat Undang-Undang ini mulai berlaku, semua ketentuan dalam peraturan perundang-undangan yang bertentangan dengan Undang-Undang ini dinyatakan tidak berlaku. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap orang mengetahuinya, memerintahkan Agar dengan Undang-Undang pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. ini Disahkan di Jakarta pada tanggal 28 April 2008 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 28 April 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 59 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+     "content": "Di antara Pasal 239 dan Pasal 240 disisipkan 1(satu) pasal, yakni Pasal 239A, yang berbunyi sebagai berikut: Pasal 239A Pada saat Undang-Undang ini mulai berlaku, semua ketentuan dalam peraturan perundang-undangan yang bertentangan dengan Undang-Undang ini dinyatakan tidak berlaku.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2008/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap orang mengetahuinya, memerintahkan Agar dengan Undang-Undang pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. ini Disahkan di Jakarta pada tanggal 28 April 2008 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 28 April 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 59 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..235): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 77% judul pasal di PDF yang terbaca (22 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..235): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

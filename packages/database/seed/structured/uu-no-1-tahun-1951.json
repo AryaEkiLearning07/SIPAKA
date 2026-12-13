@@ -22,18 +22,685 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 21,
+  "pasal": 43,
+  "ayat_angka": 8,
+  "huruf": 0,
+  "pasal_di_pdf": 21,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam undang-undang ini yang dimaksudkan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pekerjaan, ialah pekerjaan yang dijalankan oleh buruh untuk majikan dalam suatu hubungan kerja dengan menerima upah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Orang dewasa, ialah orang laki-laki maupun perempuan, yang berumur 18 tahun ke atas;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Orang muda, ialah orang laki-laki maupun perempuan yang berumur di atas 14 tahun, akan tetapi di bawah 18 tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Anak-anak, ialah orang laki-laki maupun perempuan yang berumur 14 tahun ke bawah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Hari, ialah waktu sehari-semalam selama 24 jam;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Siang-hari, ialah waktu antara jam 6 sampai jam 18;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Malam-hari, ialah waktu antara jam 18 sampai jam 6;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-1/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "Seminggu, ialah waktu selama 7 hari.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam arti kata majikan termasuk juga kepala, pemimpin atau pengurus perusahaan, atau bagian perusahaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Disamakan dengan perusahaan ialah segala tempat pekerjaan, dari Pemerintah maupun partikelir. Bagian II. Tentang pekerjaan anak-anak dan orang muda.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Anak-anak tidak boleh menjalankan pekerjaan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Jikalau seorang anak yang berumur 6 tahun atau lebih, terdapat dalam ruangan yang tertutup, di mana sedang dijalankan pekerjaan, maka dianggap bahwa anak itu menjalankan pekerjaan di tempat itu kecuali ternyata yang sebaliknya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang muda tidak boleh menjalankan pekerjaan pada malam hari.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dapat dikecualikan dari larangan termaksud dalam ayat (1) hal-hal di mana pekerjaan orang muda pada malam hari itu tidak dapat dihindarkan berhubung dengan kepentingan atau kesejahteraan umum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan hal-hal yang dikecualikan termaksud dalam ayat (2) beserta syarat-syarat untuk menjaga kesehatan buruh muda itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang muda tidak boleh menjalankan pekerjaan di dalam tambang, lobang di dalam tanah atau tempat mengambil logam dan bahan-bahan lain dari dalam tanah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Larangan tersebut dalam ayat (1) tidak berlaku terhadap kepada buruh muda yang berhubung dengan pekerjaannya kadang-kadang harus turun di bagian-bagian tambang di bawah tanah dan tidak menjalankan pekerjaan tangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Tentang:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang muda tidak boleh menjalankan pekerjaan yang berbahaya bagi kesehatan atau keselamatannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan pekerjaan termaksud dalam ayat (1). Bagian Ill. Tentang pekerjaan orang wanita.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang wanita tidak boleh menjalankan pekerjaan pada malam hari, kecuali jikalau pekerjaan itu menurut sifat, tempat dan keadaan seharusnya dijalankan oleh orang wanita.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dapat dikecualikan dari larangan termaksud dalam ayat (1) hal-hal di mana pekerjaan wanita pada malam hari itu tidak dapat dihindarkan berhubung dengan kepentingan atau kesejahteraan umum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan hal-hal yang dikecualikan termaksud dalam ayat (2) beserta syarat-syarat untuk menjaga kesehatan dan kesusilaan buruh wanita itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang wanita tidak boleh menjalankan pekerjaan di dalam tambang, lobang di dalam tanah atau tempat lain untuk mengambil logam dan bahan-bahan lain dari dalam tanah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Larangan tersebut dalam ayat (1) tidak berlaku terhadap kepada orang wanita, yang berhubung dengan pekerjaannya kadang-kadang harus turun di bagian- bagian tambang di bawah tanah dan tidak menjalankan pekerjaan tangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Orang wanita tidak boleh menjalankan pekerjaan yang berbahaya bagi kesehatan atau keselamatannya, demikian pula pekerjaan yang menurut sifat, tempat dan keadaannya berbahaya bagi kesusilaannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan pekerjaan yang termaksud dalam ayat (1). Bagian IV. Tentang waktu kerja dan waktu istirahat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Buruh tidak boleh menjalankan pekerjaan lebih dari 7 jam sehari dan 40 jam seminggu. Jikalau pekerjaan dijalankan pada malam hari atau berbahaya bagi kesehatan atau keselamatan buruh, waktu kerja tidak boleh lebih dari 6 jam sehari dan 35 jam seminggu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Setelah buruh menjalankan pekerjaan selama 4 jam terus-menerus, harus diadakan waktu istirahat yang sedikit-dikitnya setengah jam lamanya, waktu istirahat itu tidak termasuk jam bekerja termaksud dalam ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tiap-tiap minggu harus diadakan sedikit-dikitnya satu hari istirahat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-10/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan pekerjaan yang berbahaya bagi kesehatan atau keselamatan buruh termaksud dalam ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-10/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dalam peraturan Pemerintah dapat pula diadakan aturan-aturan lebih lanjut tentang waktu kerja dan waktu istirahat untuk pekerjaan-pekerjaan atau perusahaan-perusahaan yang tertentu yang dipandang perlu untuk menjaga kesehatan dan keselamatan buruh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Buruh tidak boleh menjalankan pekerjaan pada hari-hari raya, yang ditetapkan dalam peraturan Pemerintah, kecuali jikalau pekerjaan itu menurut sifatnya harus dijalankan terus pada hari-hari raya itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam hal-hal, di mana pada suatu waktu atau biasanya pada tiap-tiap waktu atau dalam masa yang tertentu ada pekerjaan yang bertimbun-timbun yang harus lekas diselesaikan, boleh dijalankan pekerjaan dengan menyimpang dari yang ditetapkan dalam pasal 10 dan 11, akan tetapi waktu kerja itu tidak boleh lebih dari 54 jam seminggu. Aturan ini tidak berlaku terhadap pekerjaan yang berbahaya bagi kesehatan atau keselamatan buruh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan hal-hal termaksud dalam ayat (1) beserta syarat-syarat untuk menjaga kesehatan dan keselamatan buruh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Buruh wanita tidak boleh diwajibkan bekerja pada hari pertama dan kedua waktu haidh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-13/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Buruh wanita harus diberi istirahat selama satu setengah bulan sebelum saatnya ia menurut perhitungan akan melahirkan anak dan satu setengah bulan sesudah melahirkan anak atau gugur-kandung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-13/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Waktu istirahat sebelum saat buruh menurut perhitungan akan melahirkan anak, dapat diperpanjang sampai selama-lamanya tiga bulan jikalau di dalam suatu keterangan dokter dinyatakan, bahwa hal itu perlu untuk menjaga kesehatannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-13/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dengan tidak mengurangi yang telah ditetapkan dalam pasal 10 ayat (1) dan (2) buruh wanita yang anaknya masih menyusu, harus diberi kesempatan sepatutnya untuk menyusukan anaknya, jikalau hal itu harus dilakukan selama waktu kerja.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-14/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Selain waktu istirahat seperti tersebut dalam pasal 10 dan 13, buruh yang menjalankan pekerjaan untuk satu atau beberapa majikan dari satu organisasi harus diberi idzin untuk beristirahat sedikit-dikitnya dua minggu tiap-tiap tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-14/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Buruh yang telah bekerja 6 tahun berturut-turut pada suatu majikan atau beberapa majikan yang tergabung dalam satu organisasi mempunyai hak istirahat 3 bulan lamanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-15/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan tidak mengurangi yang telah ditetapkan dalam pasal 10 ayat (1) dan (2), buruh harus diberi kesempatan yang sepatutnya untuk menjalankan kewajiban menurut agamanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-15/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada hari 1 Mei buruh dibebaskan dari kewajiban bekerja. Bagian V. Tentang tempat kerja dan perumahan buruh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tempat kerja dan perumahan buruh yang disediakan oleh majikan harus memenuhi syarat-syarat kesehatan dan kebersihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam peraturan Pemerintah akan diadakan aturan-aturan yang lebih lanjut tentang syarat-syarat kesehatan yang dimaksudkan dalam ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-16/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pegawai-pegawai pengawasan perburuhan yang ditunjuk oleh Menteri yang diserahi urusan perburuhan berhak untuk memberi perintah-perintah tentang penjagaan kebersihan dan kesehatan dalam tempat kerja dan perumahan buruh yang disediakan oleh majikan. Bagian VI. Tentang tanggung jawab.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan berwajib menjaga supaya aturan-aturan dalam undang-undang ini dan dalam peraturan-peraturan Pemerintah yang dikeluarkan berhubung dengan undang-undang ini, demikian juga perintah-perintah yang diberikan oleh pegawai- pegawai pengawasan perburuhan termaksud dalam pasal 16 ayat (3) diindahkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kewajiban termaksud dalam ayat (1) ada juga pada pegawai-pegawai majikan yang mengawasi pekerjaan dan yang diserahi dengan tegas oleh majikan untuk menjaga, bahwa aturan-aturan dan perintah-perintah termaksud dalam ayat (1) diindahkan. Bagian VII. Aturan hukuman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-18/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan dan pegawai yang mengawasi termaksud dalam pasal 17, yang tidak memenuhi kewajibannya termaksud dalam pasal 17 ayat (1), dihukum dengan hukuman kurungan selama-lamanya tiga bulan atau denda sebanyak- banyaknya lima ratus rupiah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-18/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau pelanggaran itu terjadi di dalam waktu dua tahun semenjak yang melanggar dikenakan hukuman yang tidak dapat berubah lagi, karena pelanggaran yang sama, maka dapat dijatuhkan hukuman kurungan selama- lamanya enam bulan atau denda sebanyak-banyaknya seribu rupiah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-18/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Hal-hal yang dapat dikenakan hukuman menurut pasal ini dianggap sebagai pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jikalau majikan suatu badan hukum, maka tuntutan dan hukuman dijalankan (2) terhadap pengurus badan hukum itu. Jikalau pengurus badan hukum itu diserahkan kepada badan hukum lain, maka tuntutan dan hukuman dijalankan terhadap kepada pengurus badan hukum yang mengurus. Bagian VIII. Tentang mengusut pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "Selain dari pada pegawai-pegawai yang berkewajiban mengusut pelanggaran pada umumnya, pegawai-pegawai pengawasan perburuhan dan orang-orang lain yang menurut undang-undang ditunjuk dan diberi kekuasaan untuk itu, kecuali diwajibkan untuk menjaga dan membantu supaya aturan-aturan dalam undang-undang ini dan dalam peraturan-peraturan Pemerintah yang dikeluarkan berhubung dengan undang- undang ini serta perintah-perintah termaksud dalam pasal 16 ayat (3) dijalankan, diwajibkan juga untuk mengusut pelanggaran. Bagian IX. Aturan tambahan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-1-tahun-1951/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-21/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam peraturan Pemerintah akan ditetapkan saat mulai berlakunya undang- undang ini, demikian juga akan diatur berangsur-angsur berlakunya undang- undang ini terhadap pekerjaan atau macam pekerjaan yang tertentu untuk seluruh atau sebagian dari aturan-aturan dalam undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-1-tahun-1951/pasal-21/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam peraturan Pemerintah tersebut dalam ayat (1) dapat juga diadakan aturan- aturan peralihan. PASAL II. Hari mulai berlakunya undang-undang ini akan ditetapkan dengan peraturan Pemerintah secara berangsur-angsur terhadap pekerjaan atau macam pekerjaan yang tertentu, terhadap seluruh atau sebagian dari aturan-aturan dalam undang-undang ini. Dalam peraturan Pemerintah tersebut dapat juga diadakan aturan-aturan peralihan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 6 Januari 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diundangkan pada tanggal 8 Januari 1951. MENTERI KEHAKIMAN,MENTERI PERBURUHAN, WONGSONEGORO.SUROSO.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,12 +24,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-21-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pada saat Undang-undang ini mulai berlaku diadakan Pengadilan Tinggi yang berkedudukan di Bukit Tinggi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Daerah hukum Pengadilan Tinggi tersebut pada pasal 1 meliputi daerah hukum semua Pengadilan Negeri dalam daerah-daerah tingkat I Sumatera barat dan Riau.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Daerah hukum Pengadilan Tinggi di Medan dikurangi dengan daerah hukum semua Pengadilan Negeri dalam daerah-daerah tingkat I Sumatera Barat dan Riau. Peraturan peralihan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Perkara-perkara yang berasal dari Pengadilan Negeri dalam daerah- daerah tingkat I Sumatera Barat dan Riau yang pada saat berlakunya Undang-undang ini sudah terdaftar tetapi belum diputus oleh Pengadilan Tinggi di Medan, diperiksa dan diputus oleh Pengadilan Tinggi di Bukit Tinggi. Peraturan Penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1965/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkannya. Agar… Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 24 Nopember 1965. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 24 Nopember 1965. Sekretaris Negara, ttd MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1965 NOMOR 101",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

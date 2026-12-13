@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 14,
-  "pasal": 56,
+  "bab": 15,
+  "pasal": 58,
   "ayat_angka": 47,
-  "huruf": 13
+  "huruf": 13,
+  "pasal_di_pdf": 31,
+  "cakupan": 0.71
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-14-tahun-1997/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-undang Nomor 19 Tahun 1992 tentang Merek diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-14-tahun-1997/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 6 ayat (1) dan ayat (2) diubah dan ditambahkan ayat (3) dan ayat (4) baru, sehingga keseluruhan Pasal 6 berbunyi sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-14-tahun-1997/pasal-6",
    "type": "PASAL",
@@ -1214,7 +1235,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Tindak pidana sebagaimana dimaksud dalam ayat (1) adalah pelanggaran. Keberatan terhadap keputusan penolakan sebagaimana dimaksud dalam ayat (1) dapat diajukan ke Pengadilan Negeri sebagaimana dimaksud dalam Pasal 52. Pasal II Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar … - - setiap orang mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO",
+       "content": "Tindak pidana sebagaimana dimaksud dalam ayat (1) adalah pelanggaran. Keberatan terhadap keputusan penolakan sebagaimana dimaksud dalam ayat (1) dapat diajukan ke Pengadilan Negeri sebagaimana dimaksud dalam Pasal 52.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1228,15 +1249,25 @@
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-14-tahun-1997/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar … - - setiap orang mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Mei 1997 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Mei 1997 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..84): [1, 2, 3, 4, 5, 7, 9, 11, 13, 14]…"
+   "CAKUPAN RENDAH: hanya 71% judul pasal di PDF yang terbaca (31 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..84): [2, 3, 4, 5, 7, 9, 13, 14, 15, 16]…"
   ],
   "publishMode": "QUARANTINE"
  }

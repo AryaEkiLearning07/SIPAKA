@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 29 Desember 2006 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2006 NOMOR 122 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, M. SAPTA MURTI, SH., MA., MKn PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 22 TAHUN 2006 TENTANG PERTANGGUNGJAWABAN ATAS PELAKSANAAN ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2004 I. UMUM Sesuai ketentuan Pasal 30 Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara, dan Pasal 17 Undang-Undang Nomor 28 Tahun 2003 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 (APBN TA 2004), keuangan negara dikelola secara tertib, taat pada perundang-undangan, transparan, dan bertanggung jawab dengan memperhatikan rasa keadilan dan kepatutan. Sementara itu, berdasarkan Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara, terhadap pengelolaan dan tanggung jawab keuangan negara harus diperiksa oleh Badan Pemeriksa Keuangan Republik Indonesia (BPK RI) yang bebas dan mandiri. Untuk itu,",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-22-tahun-2006",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
+  "bab": 8,
+  "pasal": 7,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -37,17 +39,143 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 tertuang dalam Laporan Keuangan Pemerintah Pusat Tahun Anggaran 2004 sebagaimana ditetapkan dalam",
+   "content": "Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 tertuang dalam Laporan Keuangan Pemerintah Pusat Tahun Anggaran 2004 sebagaimana ditetapkan dalam Lampiran Undang-Undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Laporan Keuangan sebagaimana dimaksud dalam Pasal 1, terdiri dari:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Laporan Realisasi APBN Tahun Anggaran 2004;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Neraca Pemerintah Pusat per 31 Desember 2004;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Laporan Arus Kas Tahun Anggaran 2004; dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Catatan atas Laporan Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "adalah Anggaran",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Realisasi anggaran Pendapatan Negara dan Hibah Tahun sebesar Rp403.366.686.180.649 (empat ratus tiga triliun tiga ratus enam puluh enam miliar enam ratus delapan puluh enam juta seratus delapan puluh ribu enam ratus empat puluh sembilan rupiah) dan realisasi Belanja Negara sebesar Rp427.176.670.904.575 (empat ratus dua puluh tujuh triliun seratus tujuh puluh enam miliar enam ratus tujuh puluh juta sembilan ratus empat ribu lima ratus tujuh puluh lima rupiah), sehingga terdapat Defisit Anggaran sebesar Rp23.809.984.723.926 (dua puluh triliun delapan ratus sembilan miliar sembilan ratus delapan puluh empat juta tujuh ratus dua puluh tiga ribu sembilan ratus dua puluh enam rupiah). tiga",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembiayaan . . . Pembiayaan atas Defisit Anggaran Tahun Anggaran 2004 sebagaimana dimaksud pada ayat (1) adalah sebesar Rp20.795.887.046.926 (dua puluh triliun tujuh ratus sembilan puluh lima miliar delapan ratus delapan puluh tujuh juta empat puluh enam ribu sembilan ratus dua puluh enam rupiah) sehingga terdapat Sisa Kurang Pembiayaan sebesar Rp3.014.097.677.000 (tiga triliun empat belas miliar sembilan puluh tujuh juta enam ratus tujuh puluh tujuh ribu rupiah). Anggaran (SIKPA)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2006/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sisa Anggaran Lebih (SAL) sampai dengan akhir Tahun Anggaran 2004 adalah sebesar Rp21.574.381.777.419 (dua puluh satu triliun lima ratus tujuh puluh empat miliar tiga ratus delapan puluh satu juta tujuh ratus tujuh puluh tujuh ribu empat ratus sembilan belas rupiah) yang berasal dari SAL sampai dengan akhir Tahun sebesar Rp24.588.479.454.419 (dua puluh empat triliun lima ratus delapan puluh delapan miliar empat ratus tujuh puluh sembilan juta empat ratus lima puluh empat ribu empat ratus sembilan belas rupiah) dikurangi dengan SIKPA sebesar Anggaran Rp3.014.097.677.000 (tiga triliun empat belas miliar sembilan puluh tujuh juta enam ratus tujuh puluh tujuh ribu rupiah). Anggaran Tahun 2003, yakni",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Aset jumlah Neraca Pemerintah Pusat per 31 Desember 2004 menggambarkan sebesar Rp851.880.822.430.464 (delapan ratus lima puluh satu triliun delapan ratus delapan puluh miliar delapan ratus dua puluh dua juta empat ratus tiga puluh ribu empat ratus enam puluh empat rupiah) dan Kewajiban sebesar Rp1.349.032.809.327.405 (seribu tiga ratus empat puluh sembilan triliun tiga puluh dua miliar delapan ratus sembilan juta tiga ratus dua puluh tujuh ribu empat ratus lima rupiah), sehingga Ekuitas Dana menjadi sebesar minus Rp497.151.986.896.941 (empat ratus sembilan puluh tujuh triliun seratus lima puluh satu miliar sembilan ratus delapan puluh enam juta delapan ratus sembilan puluh enam ribu sembilan ratus empat puluh satu rupiah). Pasal 5 . . .",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Laporan Arus Kas Tahun Anggaran 2004 menggambarkan jumlah arus kas bersih dari aktivitas operasi sebesar Rp30.451.771.854.000 (tiga puluh triliun empat ratus lima puluh satu miliar tujuh ratus tujuh puluh satu juta delapan ratus lima puluh empat ribu rupiah), arus kas bersih dari investasi aset non keuangan sebesar minus aktivitas Rp66.853.143.100.000 (enam puluh enam triliun delapan ratus lima puluh tiga miliar seratus empat puluh tiga juta seratus ribu rupiah), arus kas bersih dari aktivitas investasi pembiayaan sebesar Rp33.387.273.569.000 (tiga puluh tiga triliun tiga ratus delapan puluh tujuh miliar dua ratus tujuh puluh tiga juta lima ratus enam puluh sembilan ribu rupiah), dan arus kas bersih dari aktivitas non anggaran sebesar minus Rp3.552.066.133.188 (tiga triliun lima ratus lima puluh dua miliar enam puluh enam juta seratus tiga puluh tiga ribu seratus delapan puluh delapan rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Catatan atas Laporan Keuangan meliputi penjelasan atau daftar terinci atau analisis atas nilai suatu pos yang disajikan dalam Laporan Realisasi APBN, Neraca, dan Laporan Arus Kas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Pemerintah dapat menggunakan SAL sebagai dana talangan untuk menutup kekurangan kas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2006/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Undang-Undang diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini, dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 29 Desember 2006 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 29 Desember 2006 MENTERI HUKUM DAN HAK ASASI MANUSIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2006 NOMOR 122 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, M. SAPTA MURTI, SH., MA., MKn",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

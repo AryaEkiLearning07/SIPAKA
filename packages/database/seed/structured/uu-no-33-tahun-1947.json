@@ -24,18 +24,1171 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 38,
+  "pasal": 68,
+  "ayat_angka": 19,
+  "huruf": 0,
+  "pasal_di_pdf": 38,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Di perusahaan yang diwajibkan memberi tunjangan, majikan berwajib membayar ganti kerugian kepada buruh yang mendapat kecelakaan berhubung dengan hubungan kerja pada perusahaan itu, menurut yang ditetapkan dalam Undang-undang ini. (4)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyakit yang timbul karena hubungan kerja dipandang sebagai kecelakaan. (3) Jikalau buruh meninggal dunia karena akibat kecelakaan yang demikian itu, maka kewajiban membayar kerugian itu berlaku terhadap keluarga yang ditinggalkannya. Jikalau hak atas perusahaan yang diwajibkan memberi tunjangan itu beralih pada majikan lain, buruh dan keluarga buruh yang ditinggalkan tetap mempunyai hak-hak seperti yang ditetapkan dalam Undang-undang ini yang harus dipenuhi oleh majikan baru.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang diwajibkan memberi tunjangan yaitu perusahaan :",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "yang mempergunakan satu atau beberapa tenaga mesin;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "yang mempergunakan gas-gas yang telah dicairkan, dikompa atau yang jadi cair karena tekanan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "yang mempergunakan zat-zat baik padat, baik cair, maupun gas, yang amat tinggi menggigit, mudah meletus, mengandung panasnya atau mudah terbakar atau racun, menimbulkan penyakit atau dengan cara yang lain berbahaya atau dapat merusak kesehatan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "yang membangkitkan, mengobah, membagi-bagi, mengalirkan atau mengumpulkan tenaga listrik;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "yang mencari atau mengeluarkan barang galian dari tanah;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "yang menjalankan pengangkutan orang atau barangbarang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "yang menjalankan pekerjaan memuat dan membongkar barang-barang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "yang menjalankan pekerjaan mendirikan, mengubah, membetulkan atau membongkar bangun-bangunan, baik dalam atau di atas tanah, maupun dalam air, membuat saluran-saluran dalam tanah dan jalanjalan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "yang mengusahakan hutan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "yang mengysahakan siaran radio;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "yang mengusahakan pertanian;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "yang mengusahakan perkebunan;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-2/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "yang mengusahakan perikanan. Jikalau sesuatu macam perusahaan, belum termasuk dalam ayat (1), ternyata berbahaya bagi buruhnya, maka dengan Undang-undang macam perusahaan tersebut dapat diwajibkan memberi tunjangan. (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Yang dimaksudkan dengan pengertian perusahaan dalam Undang-undang ialah perusahaan-perusahaan, baik milik Negara maupun bukan dan jawatan-jawatan Negeri yang mempekerjakan seorang buruh atau lebih. ini",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Yang dimaksudkan dengan kata majikan dalam Undang-undang ini ialah tiap-tiap orang atau badan hukum yang mempekerjakan seorang buruh atau lebih di perusahaan yang diwajibkan memberi tunjangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Yang dimaksudkan dengan kata pengurus dalam Undang-undang ini ialah orang yang diwajibkan memimpin perusahaan yang diwajibkan memberi tunjangan, seluruhnya atau memimpin sebagian dari perusahaan itu yang berdiri sendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksudkan dengan kata buruh dalam Undang-undang ini ialah tiap-tiap orang yang bekerja pada majikan diperusahaan yang diwajibkan memberi tunjangan dengan mendapat upah, kecuali hal-hal tersebut dalam ayat (3) dari pasal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam Undang-undang ini dianggap sebagai buruh :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "magang, murid dan sebagainya yang bekerja pada perusahaan yang diwajibkan memberi tunjangan, juga dalam hal mereka tidak menerima upah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "mereka yang memborong pekerjaan yang biasa dikerjakan diperusahaan yang diwajibkan memberi tunjangan, kecuali jikalau mereka yang memborong itu sendiri menjalankan perusahaan yang diwajibkan memberi tunjangan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "mereka yang bekerja pada seorang yang memborong pekerjaan yang biasa dikerjakan di perusahaan yang diwajibkan memberi tunjangan; mereka itu dianggap bekerja di perusahaannya majikan yang memborongkan pekerjaan itu, kecuali jikalau perusahaan majikan yang memborong itu sendiri suatu perusahaan yang diwajibkan memberi itu dikerjakan; tunjangan, dalam mana pekerjaan yang diborong",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "orang-orang hukuman yang bekerja di perusahaan yang diwajibkan menerima tunjangan, akan tetapi mereka tidak berhak mendapat ganti-kerugian kecelakaan selama mereka itu menjalani hukumannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Bukan buruh menurut Undang-undang ini ialah :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pegawai-pegawai dan pekerja-pekerja Negeri atau dari badan-badan pemerintah didirikan atas Undangundang Pemerintah, yang dilindungi oleh peraturanperaturan Pemerintah, jikalau mereka dapat kecelakaan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "buruh yang dilindungi oleh Undang-undang kecelakaan yang berlaku di luar daerah Negara Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-6/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "buruh yang bekerja di rumahnya sendiri, untuk perusahaan yang diwajibkan memberi tunjangan dan dalam menjalankan pekerjaan itu tidak dipergunakan gas-gas yang dicairkan, dikompa atau gas-gas dalam keadaan cair karena tekanan, zat-zat baik yang padat, maupun yang cair atau yang berupa gas yang derajat panasnya tinggi, mudah terbakar atau memakan barang-barang yang keras, misalnya airkeras, mudah meletus, mengandung racun, menimbulkan penyakit atau karena cara lain berbahaya atau merusak kesehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksudkan dengan kata upah dalam Undang-undang ini ialah: a. tiap-tiap pembayaran berupa wang yang diterima oleh buruh sebagai ganti pekerjaannya;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-7/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perumahan, makan, bahan makanan dan pakaian dengan percuma, yang nilainya ditaksir menurut harga umum ditempat itu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Orang-orang yang dimaksudkan dalam pasal 6, ayat 2a, dalam Undang-undang ini dianggap menerima upah yang jumlahnya sama dengan upah yang terendah dari buruh yang bekerja di perusahaan itu yang mengerjakan pekerjaan sama atau hampir sama dengan pekerjaan yang dikerjakan oleh mereka.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Upah dari orang-orang yang dimaksudkan dalam pasal 6, ayat 2 b, dalam Undang-undang ini, dianggap sama dengan upah dari buruh yang bekerja pada perusahaan majikan atau perusahaan semacam itu sekurang-kurangnya selama satu tahun dan yang mengerjakan pekerjaan yang sama atau hampir sama dengan pekerjaan orang-orang itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-7/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Orang-orang hukuman yang dimaksudkan dalam pasal 6, ayat 2d, dalam Undang-undang ini dianggap menerima upah sama dengan upah dari buruh biasa yang bekerja di perusahaan itu atau perusahaan yang semacam itu, atau mengerjakan pekerjaan yang sama atau hampir sama dengan pekerjaan mereka.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksud dengan kata upah sehari dalam Undang-undang ini: a. b. c. jikalau upah itu ditetapkan harian, ialah upah yang harus dibayar untuk satu hari; jikalau upah itu ditetapkan mingguan, ialah upah yang harus dibayar untuk satu minggu dibagi 7; jikalau upah itu ditetapkan bulanan, ialah upah yang harus dibayar untuk satu bulan dibagi 30.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau upah itu ditentukan lain dari pada harian, mingguan atau bulanan, maka banyaknya upah itu dalam Undang-undang ini ditetapkan oleh pengawas-pengawas yang dimaksudkan dalam pasal 9 dengan mengingat pertimbangan majikan dan buruh. Jikalau dalam penetapan ini terdapat perselisihan paham, maka yang berkepentingan dalam waktu satu minggu dapat memajukan hal ini kepada Menteri Perburuhan untuk diberi putusan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jikalau buruh sesudah dapat kecelakaan masih menerima bagian-bagian dari upah yang dimaksudkan dalam pasal 7, ayat (1) b, maka selama bagian-bagian upah itu diterima oleh buruh, bagian-bagian itu tidak dipakai untuk menghitung banyaknya upah sehari guna menentukan besarnya ganti kerugian.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-8/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jikalau banyaknya upah lebih dari Rp. 20,- (dua puluh rupiah) sehari, maka kelebihannya tidak dipakai guna menetapkan besarnya ganti kerugian.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Dengan atau berdasarkan atas peraturan Pemerintah untuk menjalankan Undang-undang ini ditetapkan dokter-dokter penasehat dan pegawai-pegawai pengawas yang daerah jabatannya ditentukan pula. Bagian II. Macam dan besarnya ganti kerugian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Ganti kerugian yang dimaksudkan dalam pasal 1 ialah: a. biaya pengangkutan buruh yang mendapat kecelakaan kerumahnya atau kerumah sakit; b. biaya pengobatan dan perawatan buruh yang dapat kecelakaan, termasuk juga biaya pemberian obat-obat dan alat-alat pembalut sejak kecelakaan terjadi sampai berakhirnya keadaan sementara tidak mampu bekerja; c. biaya untuk mengubur buruh yang meninggal dunia karena kecelakaan banyaknya Rp. 125,- (seratus dua puluh lima rupiah); d. wang tunjangan yang ditentukan dalam pasal-pasal berikut ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan diwajibkan memberi wang tunjangan kepada buruh yang karena kecelakaan: sementara tidak mampu bekerja; a.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-11/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "wang tunjangan karena ini besarnya sama dengan upah sehari untuk tiap-tiap hari, terhitung mulai pada hari buruh tidak menerima upah lagi, baik penuh maupun sebagian, dan dibayar paling lama 120 hari. Jikalau sesudah liwat 120 hari buruh itu belum mampu bekerja, maka wang tunjangan demikian itu dikurangi menjadi 50% dari upah sehari untuk tiap-tiap hari dan dibayar selama buruh tidak mampu bekerja; Selama-lamanya tidak mampu bekerja sebagian, wang tunjangan karena ini ditetapkan sekian persen dari upah sehari untuk tiap-tiap hari, menurut daftar yang dilampirkan pada Undang-undang ini, dimulai setelah pembayaran wang tunjangan yang dimaksudkan dalam a berakhir dan dibayar selama buruh tidak mampu bekerja sebagian;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-11/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "bercacat badan selama-lamanya yang tidak disebut dalam daftar yang dilampirkan pada Undang-undang ini. Banyaknya persenan dari upah sehari itu ditetapkan oleh pegawai pengawas dengan persetujuan dokter penasehat dalam daerah kecelakaan itu terjadi. Jikalau terdapat perselisihan paham dalam hal menetapkan besarnya persenan itu, maka Menteri Perburuhan menentukannya dengan mengingat pertimbangannya Menteri Kesehatan tentang hal ini; selama lamanya tidak mampu bekerja sama sekali dan karena itu sekali-kali tidak dapat lagi mengerjakan sesuatu pekerjaan dengan mendapat upah yang bisa dikerjakannya sebelum buruh itu dapat kecelakaan. d. Wang tunjangan karena ini besarnya 50% dari upah sehari untuk tiap-tiap hari dan jumlah tersebut ditambah menjadi 70%, jikalau kecelakaan itu menyebabkan buruh terus-menerus memerlukan pertolongannya orang lain. Tunjangan itu dimulai setelah tunjangan yang dimaksudkan dalam a dari ayat ini berakhir dan dibayar selama buruh tidak mampu bekerja sama sekali.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Selama menurut pertimbangan dokter penasehat belum dapat ditentukan tentang hal tidak mampu bekerja sebagian atau sama sekali seperti yang dimaksudkan ayat (1) b, c dan d, maka berlakulah yang ditentukan dalam ayat (1) a.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pembayaran wang tunjangan yang dimaksudkan ayat (1) a, b, c dan d dilakukan pada tiap-tiap waktu buruh menerima upahnya, kecuali jikalau antara majikan dan buruh dibuat perjanjian lain dari pada itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jikalau buruh meninggal dunia karena kecelakaan, maka keluarga yang ditinggalkannya dapat wang tunjangan sebesar:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "30% dari upah sehari untuk tiap-tiap hari bagi janda atau janda-janda yang nafkah hidupnya semua atau sebagian besar dicarikan oleh buruh itu. Begitupun pula bagi janda laki-laki yang tidak mampu bekerja dan nafkah-hidupnya semua atau sebagian besar ditanggung oleh buruh tadi. Dalam hal terdapat lebih dari seorang janda, maka wang tunjangan itu dibagi rata dan sama banyaknya antara mereka;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "15% dari upah sehari untuk tiap-tiap hari bagi seorang anak yang sah atau disahkan, yang berumur dibawah 16 tahun dan belum kawin. Jikalau anak itu karena meninggalnya buruh menjadi yatim-piatu, maka banyaknya tunjangan tadi ditambah menjadi 20% dari upah buruh sehari untuk tiap-tiap hari;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "paling banyak 30% dari upah sehari untuk tiap-tiap hari bagi bapak dan ibu atau jikalau buruh itu tidak punya bapak dan ibu lagi kepada kakak dan nenek yang nafkah hidupnya seluruhnya atau sebagian besar oleh buruh itu;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "paling banyak 20% dari upah sehari untuk cucu yang tidak berorang tua lagi dan nafkah hidupnya seluruhnya atau sebagian besar dicarikan oleh buruh itu;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "paling banyak 30% dari upah sehari untuk mertua laki-laki dan mertua perempuan yang nafkah hidupnya seluruhnya atau sebagian besar dicarikan oleh buruh itu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah tunjangan-tunjangan yang dimaksudkan dalam ayat (1) a, b, c, d dan e besarnya paling banyak 60% dari upah sehari untuk tiap-tiap hari dan dijalankan seperti berikut : Wang tunjangan kepada anggauta keluarga yang dimaksudkan dalam ayat (1) e hanya dibayarkan, jikalau anggauta keluarga yang dimaksudkan dalam ayat (1) a, b, c dan d telah menerima wang tunjangan penuh; Wang tunjangan kepada anggauta keluarga yang dimaksudkan dalam ayat (1) d hanya dibayarkan, jikalau anggauta keluarga yang dimaksudkan dalam ayat (1) a, b dan c telah menerima wang tunjangan penuh dan wang tunjangan kepada anggauta keluarga yang dimaksudkan dalam ayat (1) c dibayarkan, jikalau anggauta keluarga yang dimaksudkan dalam ayat (1) a dan b telah menerima wang tunjangan penuh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jikalau jumlah tunjangan-tunjangan yang dimaksudkan dalam ayat (1) a dan b lebih dari 60% dari upah sehari, maka wang tunjangan bagi keluarga-keluarga itu akan dikurangi sehingga bagian masing-masing seimbang dengan jumlah yang ditetapkan untuk tiap-tiap golongan keluarga yang ditetapkan menurut ayat tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-12/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pembayaran tunjangan yang dimaksudkan dalam ayat (1) a, b, c, d dan e itu dilakukan tiap-tiap bulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan persetujuannya pegawai pengawas tunjangan berkala yang dimaksudkan dalam pasal 11 ayat (1) b, c dan d dan pasal 12 ayat (1) a, b, c d dan e boleh dirobah menjadi tunjangan yang a. jikalau dapat dijamin, bahwa buruh atau keluarga yang ditinggalkannya, setelah menerima tunjangan sekaligus tidak akan terlantar hidupnya; jikalau buruh atau keluarga yang ditinggalkannya meninggalkan daerah Negara Republik Indonesia. dibayar sekali gus: b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan berkala yang dimaksudkan dalam ayat (1) dari pasal ini dirobah menjadi tunjangan yang dibayar sekaligus : a. jikalau majikan yang diwajibkan memberi wang tunjangan itu meninggal dunia dan ahliwarisnya menerima harta peninggalannya dengan perjanjian harta peninggalan itu harus didaftarkan; jikalau majikan itu suatu badan hukum yang dibubarkan. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Besarnya tunjangan sekaligus yang dimaksudkan dalam ayat (1) dan (2) ialah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "48 kali dari tunjangan yang diterima tiap-tiap bulan, jikalau tunjangan berkala itu telah dibayar selama kurang dari 1 tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "40 kali dari tunjangan yang diterima tiap-tiap bulan, jikalau tunjangan berkala itu telah dibayar selama 1 tahun atau lebih, tetapi kurang dari 2 tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "32 kali dari tunjangan yang diterima tiap-tiap bulan, jikalau tunjangan berkala itu telah dibayar selama 2 tahun atau lebih, tetapi kurang dari 3 tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-33-tahun-1947/pasal-13/ayat-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "23 kali dari tunjangan yang diterima tiap-tiap bulan, jikalau tunjangan berkala itu telah dibayar selama 3 tahun atau lebih.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Jikalau janda, atau janda laki-laki dari buruh yang meninggal dunia karena kecelakaan, kawin lagi, maka setelah terdapat persetujuan dari pegawai pengawas, majikan boleh menghentikan pembayaran tunjangan yang dimaksudkan dalam pasal 12 a sesudah ia membayar kepada janda atau janda laki-laki itu wang tunjangan yang harus dibayar sekaligus sebesar 24 kali dari tunjangan yang diterima tiap-tiap bulan. Bagian III. Tentang pembebasan kewajiban membayar ganti kerugian, menunda pembayaran dan merobah ganti kerugian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-15/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan tidak diwajibkan memberi tunjangan kepada buruh atau seorang keluarga yang ditinggalkannya dalam hal-hal seperti berikut: a. jikalau kecelakaan yang menimpa buruh itu terjadinya disengaja olehnya; b. c. d. jikalau buruh yang ditimpa kecelakaan itu dengan tidak ada alasan yang sah menolak dirinya diperiksa atau diobati oleh dokter yang berhak yang ditentukan oleh majikan; jikalau buruh sebelumnya sembuh, menolak pertolongan tersebut di b dengan tidak ada alasan yang sah; jikalau buruh yang ditimpa kecelakaan pergi ketempat lain sehingga dokter yang berhak yang ditetapkan oleh majikan, tidak dapat memberi pertolongan yang dianggap perlu untuk mengembalikan kesehatannya buruh itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-15/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sebagai alasan yang sah yang dimaksudkan dalam b dan c dari ayat (1) ialah antara lain takut akan pembedahan yang berbahaya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-15/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Buruh yang ditimpa kecelakaan atau keluarga yang di tinggalkannya gugur haknya menerima tunjangan berkala selama mereka menjalani hukuman penjara yang selamanya 3 bulan atau lebih. Demikian pula selama mereka ditempatkan di rumah pendidikan anak-anak nakal yang didirikan oleh Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Majikan boleh menunda pembayaran tunjangan yang dimaksudkan dalam pasal 11, ayat (1) a, sampai paling lama lima hari terhitung mulai dari kecelakaan itu terjadi, jikalau buruh yang ditimpa kecelakaan dirawat tidak dengan perantaraan perusahaan atau jikalau belum didapat surat keterangan dokter yang berhak, yang menerangkan, bahwa buruh itu tidak dapat bekerja karena ditimpa kecelakaan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "(1) (2) (3) Jikalau buruh, dalam waktu kecelakaan terjadi, sedang dibawah pengaruh minuman keras atau pengaruh barangbarang lain yang memabokkan, maka dengan persetujuannya pegawai pengawas, majikan boleh mengurangi besarnya tunjangan dengan sebanyak-banyaknya 50%. Tentang putusan pegawai pengawas dalam hal ini, sebelum liwat 1 minggu, boleh diminta putusan yang lebih tinggi kepada Menteri Perburuhan. Jikalau buruh yang ditimpa kecelakaan dipekerjakan kembali dalam perusahaan dengan mendapat upah, maka majikan boleh mengurangi tunjangan yang dimaksudkan dalam pasal 11, ayat (1) a, b dan c sehingga jumlah upah sesudah ditimpa kecelakaan dan tunjangan itu tidak kurang dari upah yang diterima buruh pada waktu kecelakaan terjadi. Jikalau buruh atau keluarga yang ditinggalkannya mendapat wang ganti kerugian atau wang tunjangan atau mendapat pensiun janda dan pensiun piatu, karena buruh yang ditimpa kecelakaan itu, berhubung dengan perjanjian bekerja atau berhubung dengan sesuatu asuransi yang dimasuki oleh majikan, atau karena buruh itu berhubung dengan perjanjian bekerja menjadi anggauta dari sesuatu fonds, maka majikan berhak mengurangi tunjangan yang harus dibayar menurut yang ditetapkan oleh bagian dimuka ini dengan ganti kerugian atau tunjangan tersebut di atas. Pengurangan tunjangan demikian itu hanya dapat dijalankan setelah didapat persetujuan dari pegawai pengawas. Menteri Perburuhan berhak memberi putusan tentang hal ini, jikalau tidak dapat persetujuan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-18/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Baik buruh yang ditimpa kecelakaan, maupun majikan sebelum liwat 3 tahun setelah kecelakaan itu terjadi boleh memajukan permintaan kepada pegawai pengawas untuk menetapkan lagi jumlah wang tunjangan yang telah ditetapkan menurut ketentuan Bagian II, jikalau dalam keadaan selama-lamanya tidak mampu bekerja itu terdapat perobahan yang nyata. Dalam hal ini pegawai pengawas tidak akan memberi putusan sebelum dapat persetujuan dari dokter penasehat. Jikalau antara pegawai pengawas dan dokter penasehat ada perselisihan paham, maka hal itu diputus oleh Menteri Perburuhan. Jikalau tunjangan itu telah dibayarkan sekaligus, maka perobahan yang dimaksudkan dalam ayat (1) hanya dapat dijalankan, jikalau keadaan tidak mampu bekerja itu (2) bertambah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-18/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Perobahan yang dimaksudkan dalam pasal ini tidak mengenai keadaan bertambah tidak mampunya bekerja yang disengaja oleh buruh atau karena akibatnya kecelakaan baru. Bagian IV. Hal administrasi, pengawasan dan menjalankan perkara jikalau timbul perselisihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan atau pengurus, jikalau pengurus ditetapkan, diwajibkan melaporkan kepada pegawai pengawas atau instansi yang ditunjuk oleh Menteri Perburuhan tiaptiap kecelakaan yang menimpa seseorang buruh dan perusahaannya selekas-lekasnya, tidak lebih dari 2 kali 24 jam.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Disamping kewajiban yang ditentukan dalam ayat (1) tersebut di atas majikan atau pengurus, jikalau pengurus ditetapkan, diwajibkan memberitahukan kecelakaan itu dengan surat tercatat kepada pegawai pengawas dalam waktu 2 kali 24 jam.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-19/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Buruh yang ditimpa kecelakaan, keluarganya, kawan-kawannya, sekerja atau serekat sekerja boleh memberitahukan kecelakaan yang menimpa buruh itu kepada pegawai pengawas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-20/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Majikan atau pengurus perusahaan diwajibkan mengadakan daftar kecelakaan di perusahaan atau di bagian yang berdiri sendiri. Daftar ini harus dibuat menurut bentuk yang ditetapkan oleh Menteri Perburuhan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-20/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Majikan atau pengurus perusahaan diwajibkan mencatat dengan cara yang benar pembayaran wang ganti kerugian yang telah dijalankan dan perobahan-perobahan pembayaran wang ganti kerugian yang dimaksudkan dalam pasal 10, 11, 12, 13, 14 dan 15 dalam daftar tersebut dalam ayat (1) atau dalam daftar lain yang mengenai hal-hal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-20/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Majikan atau pengurus diwajibkan membuat daftar keluarga sebagai dimaksud dalam pasal 12 Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-21/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah kecelakaan terjadi, majikan atau pengurus perusahaan diwajibkan tunjangan berdasarkan ini untuk buruh yang ditimpa kecelakaan atau keluarga yang selekas-lekasnya membuat perhitungan banyaknya wang Undangundang ditinggalkannya. Jikalau buruh yang ditimpa kecelakaan meninggal dunia atau luka parah, maka majikan atau pengurus perusahaan harus memberitahukan hal ini selekas-lekasnya kepada keluarga buruh itu. (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-22",
+   "type": "PASAL",
+   "orderIndex": 22,
+   "label": "Pasal 22",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-22/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah menerima pemberitahuan yang dimaksudkan dalam pasal 19 dengan selekas-lekasnya pegawai pengawas menjalankan pengusutan di tempat kecelakaan tentang sebab-sebab kecelakaan dan akibat kecelakaan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-22/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Orang-orang yang diminta memberi keterangan atau memberi bantuan keahliannya oleh pegawai pengawas berhubung dengan pengusutan itu diwajibkan memenuhi permintaan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-22/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Majikan atau pengurus perusahaan diwajibkan memberikan kepada pegawai pengawas daftar kecelakaan yang dimaksudkan dalam pasal 20 dan semua daftar yang memuat keterangan-keterangan yang dibutuhkan untuk membuat perhitungan ganti kerugian untuk diperiksa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-22/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Sesudah pegawai pengawas mengadakan pemeriksaan ia diwajibkan mengusulkan kepada jawatan Pengawas Keselamatan Kerja, supaya diadakan tindakan-tindakan sehingga kecelakaan-kecelakaan tersebut dalam pasal 19 Undangundang ini jangan terulang lagi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-23",
+   "type": "PASAL",
+   "orderIndex": 23,
+   "label": "Pasal 23",
+   "content": "Perselisihan paham dan dalam menjalankan peraturan-peraturan yang ditetapkan dalam atau berdasarkan Undang-undang ini, kecuali pasal-pasal yang mengenai pelanggaran dan kejahatan sedapat mungkin dicegah dan diselesaikan oleh pegawai pengawas dengan jalan damai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-24",
+   "type": "PASAL",
+   "orderIndex": 24,
+   "label": "Pasal 24",
+   "content": "(1) Jikalau dalam suatu perselisihan paham tentang kewajiban memberi tunjangan diminta putusan hakim, dalam keadaan mendesak, dengan menunggu putusan itu, pegawai pengawas berhak mewajibkan majikan: a. memberi pertolongan dalam hal pengobatan dan perawatan; b. memberi biaya penguburan menurut yang ditetapkan dalam pasal 10c; c. memberi tunjangan untuk sementara kepada buruh atau keluarga yang ditinggalkannya yang besarnya ditetapkan oleh pegawai pengawas. (3)",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-24/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kewajiban yang dimaksudkan dalam sub c ayat 1, hanya boleh dituntut, jikalau antara kedua fihak telah didapat persetujuan tentang pemberian wang tunjangan dan perselisihan hanya mengenai besarnya wang tunjangan itu. Jikalau pemberian ganti kerugian telah ditetapkan dengan persetujuan hakim yang sudah dapat dijalankan, maka pembayaran untuk sementara yang ditetapkan oleh pegawai pengawas tersebut dalam ayat (1), diperhitungkan dengan ganti kerugian itu. Jikalau jumlah wang ganti kerugian yang dimaksudkan dalam ayat (3) kurang dari pada wang pembayaran untuk sementara yang telah dijalankan atau jikalau dengan putusan hakim yang sudah dapat dijalankan, ditetapkan bahwa ganti kerugian tidak diwajibkan, maka wang kelebihan pembayaran atau pembayaran untuk sementara itu dibayar kembali oleh Pemerintah kepada majikan. (4)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-25",
+   "type": "PASAL",
+   "orderIndex": 25,
+   "label": "Pasal 25",
+   "content": "Jikalau diantara kedua fihak telah ada persetujuan tentang hal besarnya wang tunjangan itu, akan tetapi sungguhpun demikian majikan tetap tidak membayar tunjangan yang telah ditetapkan itu pada waktu tersebut dalam pasal 11 ayat (3) dan pasal 12 ayat (4), maka pegawai pengawas berhak mewajibkan majikan seketika itu juga membayar tunjangan yang telah ditetapkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-26",
+   "type": "PASAL",
+   "orderIndex": 26,
+   "label": "Pasal 26",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-26/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hak menuntut pembayaran wang tunjangan yang berdasarkan Undang-undang ini gugur bagi buruh, setelah liwat 1 tahun sejak kecelakaan terjadi dan bagi keluarga yang ditinggalkannya, setelah liwat 1 tahun sejak ia menerima pemberitaan buruh itu meninggal dunia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-26/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Wang tunjangan itu tidak ditagih lagi, setelah liwat 1 tahun, dihitung mulai pada hari pertama sejak wang tunjangan dapat ditagih.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-26/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sungguhpun waktu yang ditetapkan dalam ayat (1) dan (2) telah liwat, pembayaran wang ganti kerugian itu dapat juga dilakukan, apabila yang berkepentingan memberi keterangan-keterangan yang dapat diterima oleh hakim, bahwa (yang berkepentingan), karena sebab-sebab di luar kesalahannya, tidak dapat menuntut hak-haknya dalam waktu yang ditetapkan dalam ayat (1) dan (2) itu. ia Bagian V. Aturan-aturan hukuman dan tanggung jawab berdasarkan Hukum Perdata.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-27",
+   "type": "PASAL",
+   "orderIndex": 27,
+   "label": "Pasal 27",
+   "content": "Barang siapa tidak memenuhi kewajiban yang ditetapkan dalam pasal 19, ayat (1) dan (2), pasal 20, 21, pasal 22 ayat (2) dan (3), pasal 24 ayat (1) dan pasal 25, dihukum dengan hukuman kurungan setinggi-tingginya 3 bulan atau dengan denda sebanyak-banyaknya Rp. 500,- (lima ratus rupiah), kecuali jikalau ia menurut atau berdasarkan Undangundang ini dibebaskan dari kewajiban itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-28",
+   "type": "PASAL",
+   "orderIndex": 28,
+   "label": "Pasal 28",
+   "content": "Dihukum dengan hukuman penjara setinggi-tingginya 4 bulan atau dengan denda sebanyak-banyaknya Rp. 800,- (delapan ratus rupiah):",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-28/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "barang siapa yang dengan sengaja membujuk seorang buruh yang ditimpa kecelakaan atau keluarga yang ditinggalkannya, supaya tidak memberitahukan kecelakaan itu kepada pegawai pengawas;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-28/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "barang siapa yang dengan sengaja membujuk seorang buruh yang ditimpa kecelakaan atau keluarga yang ditinggalkannya dengan jalan yang tersebut dalam Undang-undang Hukum Pidana pasal 55 ayat (1), pada 2e, supaya jangan menuntut hak-haknya yang diberikan oleh Undang-undang ini;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-28/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "barang siapa yang dengan sengaja memberi keterangan yang tidak benar kepada pegawai-pengawas tentang hal-hal yang berhubungan dengan sesuatu kecelakaan dan akibatnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-29",
+   "type": "PASAL",
+   "orderIndex": 29,
+   "label": "Pasal 29",
+   "content": "Perbuatan-perbuatan yang dapat dikenakan hukuman menurut pasal 27 dianggap pelanggaran dan yang dapat dikenakan hukuman menurut pasal 28 dianggap kejahatan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-30",
+   "type": "PASAL",
+   "orderIndex": 30,
+   "label": "Pasal 30",
+   "content": "(1) Jikalau perbuatan-perbuatan yang dapat dikenakan hukuman menurut pasal 27 dilakukan oleh badan hukum, maka yang dituntut dimuka pengadilan dan yang dikenakan hukuman ialah anggauta-anggauta pengurus yang berkedudukan di daerah Negara Republik Indonesia, atau, jikalau anggauta-anggauta itu tidak ada, wakil badan hukum itu yang berkedudukan di daerah Negara Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-30/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang telah ditetapkan dalam ayat (1) berlaku pula dalam hal-hal, jikalau badan hukum itu bertindak sebagai pengurus atau wakil dari badan hukum lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-31",
+   "type": "PASAL",
+   "orderIndex": 31,
+   "label": "Pasal 31",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-31/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang diwajibkan mengusut perbuatan-perbuatan yang dapat dikenakan hukuman menurut Undang-undang ini, selain dari pada pegawai-pegawai yang pada umumnya diwajibkan mengusut perbuatan-perbuatan yang dapat dikenakan hukuman, juga pegawai-pegawai yang ditentukan dengan peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-31/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pegawai-pegawai tersebut dalam ayat (1) berhak, jikalau perlu dengan bantuan pulisi, sewaktu-waktu masuk di tempat buruh bekerja dan bangunan-bangunan dari perusahaan yang dipakai sebagai tempat tinggal buruh atau dipakai untuk merawat buruh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-32",
+   "type": "PASAL",
+   "orderIndex": 32,
+   "label": "Pasal 32",
+   "content": "Tiap-tiap perjanjian yang dibuat untuk membebaskan majikan dari tanggung jawab atau mengurangi tanggung jawab majikan berhubung dengan berlakunya Undang-undang ini, tidak sah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-33",
+   "type": "PASAL",
+   "orderIndex": 33,
+   "label": "Pasal 33",
+   "content": "Majikan dibebaskan dari tanggungan membayar ganti kerugian kepada buruh yang ditimpa kecelakaan menurut Hukum Perdata, jikalau untuk kecelakaan itu telah dibayar ganti kerugian berdasarkan Undang-undang ini. Bagian VI. Aturan-aturan Penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-34",
+   "type": "PASAL",
+   "orderIndex": 34,
+   "label": "Pasal 34",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-34/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hak untuk mendapat ganti kerugian berdasarkan Undangundang ini tidak boleh diserahkan kepada orang lain digadaikan atau dibuat tanggungan pinjaman, pun tidak boleh disita untuk menjalankan putusan hakim atau sementara menanti putusan hakim ataupun untuk menjalankan faillissement.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-34/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah untuk membayar sesuatu ganti kerugian sewaktu-waktu dapat dicabut kembali. Segala perjanjian yang bertentangan dengan ini tidak sah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-35",
+   "type": "PASAL",
+   "orderIndex": 35,
+   "label": "Pasal 35",
+   "content": "Segala surat menyurat yang dibuat berhubung dengan dijalankannya Undang-undang ini bebas dari bea meterai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-36",
+   "type": "PASAL",
+   "orderIndex": 36,
+   "label": "Pasal 36",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-36/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan suatu peraturan Pemerintah, perusahaan-perusahaan yang diwajibkan ini, diwajibkan dengan membayar ganti kerugian berdasarkan Undang-undang peraturan Pemerintah itu untuk membayar iyuran guna mendirikan suatu fonds. Dalam hal-hal yang ditentukan dalam peraturan Pemerintah itu, ganti kerugian akan dibayar dari fonds tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-36/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Selama yang ditetapkan dalam ayat (1) belum dijalankan, ganti kerugian yang harus dibayar oleh majikan yang dinyatakan failliet atau karena sebab-sebab lain tidak mampu memberi tunjangan, dibayar oleh Negara kepada orang yang berhak menerimanya menurut peraturan-peraturan yang ditetapkan dengan peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-33-tahun-1947/pasal-36/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Karena pembayaran seperti termaksud dalam ayat (2) itu, maka segala hak-hak penuntutan fihak buruh yang bersangkutan terhadap majikan yang failliet atau tidak mampu membayar, dengan sendirinya pindah pada Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-37",
+   "type": "PASAL",
+   "orderIndex": 37,
+   "label": "Pasal 37",
+   "content": "Segala peraturan yang masih diperlukan untuk melakukan Undang-undang ini, ditetapkan dengan atau berdasarkan atas peraturan Pemerintah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-33-tahun-1947/pasal-38",
+   "type": "PASAL",
+   "orderIndex": 38,
+   "label": "Pasal 38",
+   "content": "Undang-undang ini disebut \"Undang-undang Kecelakaan 1947\" dan mulai berlaku pada tanggal 21 Juli 1947. Ditetapkan di Yogyakarta pada tanggal 18 Oktober 1947, PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Perburuhan, S.K. TRIMURTI. Diumumkan pada tanggal 18 Oktober 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

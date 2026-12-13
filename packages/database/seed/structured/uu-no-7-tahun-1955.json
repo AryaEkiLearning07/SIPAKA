@@ -2,7 +2,7 @@
  "slug": "uu-no-7-tahun-1955",
  "preamble": {
   "menimbang": [
-   "bahwa karena keadaan-keadaan yang mendesak pembentukan jabatan Gubernur Militer Ibu Kota perlu segera ditetapkan;"
+   "1. bahwa Republik Indonesia Pemerintah dengan mempergunakan haknya yang termaktub dalam pasal 139 Konstitusi Republik Indonesia Serikat telah menetapkan Undang- undang Darurat Republik Indonesia Serikat No. 6 tahun 1950 (Lembaran Negara Republik Indonesia Serikat tahun 1950 No. 7) tentang pembentukan jabatan Gubernur Militer Ibu Kota; Serikat 2. bahwa Pemerintah Republik Indonesia dengan mempergunakan haknya yang termaktub dalam pasal 96 Undang-undang Dasar Sementara Republik Indonesia telah menetapkan Undang-undang Darurat No. 33 tahun 1950 (Lembaran Negara tahun 1950 No. 66) untuk mencabut kembali Undang-undang Darurat Republik Indonesia Serikat No.6 tahun 1950 yang tersebut pada angka 1 di atas; 3. bahwa peraturan-peraturan yang termaktub dalam undang- tersebut perlu ditetapkan sebagai undang- undang darurat undang;"
   ],
   "mengingat": []
  },
@@ -28,17 +28,75 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-7-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No. 33 tahun 1950 untuk mencabut kembali Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, ditetapkan sebagai undang-undang, yang berbunyi sebagai berikut : Undang-undang Darurat No. 6 tahun 1950 tentang pembentukan jabatan Gubernur Militer Ibu Kota, seperti yang termuat dalam lampiran, dicabut kembali terhitung mulai tanggal 1 Nopember 1950.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-7-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-7-tahun-1955/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kekuasaan-kekuasaan dan kewajiban-kewajiban yang ada pada Gubernur Militer Ibu Kota diserahkan kepada instansi-instansi sipil, sekedar kekuasaan-kekuasaan dan kewajiban-kewajiban itu tidak bersifat militer seperti yang termaksud dalam ayat 2 pasal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-7-tahun-1955/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kekuasaan-kekuasan dan kewajiban-kewajiban yang bersifat militer diserahkan kepada instansi-instansi militer yang ditunjuk oleh Menteri Pertahanan untuk memegang \"Kekuasaan Militer\" (Militer Gezag) di daerah bekas Gewes Jakarta dan Daerah-daerah sekitarnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-7-tahun-1955/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan-peraturan dan instruksi-instruksi yang telah dikeluarkan oleh Gubernur Militer Ibu Kota, lagi pula \"Verordening Militer Gezag\" yang diterbitkan oleh pemegang \"Kekuasaan Militer\" di daerah bekas Gewes Jakarta dan Daerah-daerah di sekitarnya selain Gubernur Ibu Kota, dan yang pada waktu dicabut kembali Undang-undang Darurat No. 6 tahun 1950 masih berlaku, tetap berlaku sampai dirubah, ditambah atau dicabut oleh instansi yang berhak, sebagaimana termaksud dalam ayat 2 pasal 2. Undang-undang ini mulai berlaku pada hari diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-7-tahun-1955/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 29 Maret 1955. Presiden Republik Indonesia, ttd. SOEKARNO. Menteri Pertahanan, ttd. IWA KUSUMASUMANTRI. Menteri Dalam Negeri, ttd. SUNARYO. Diundangkan pada tanggal 3 Juni 1955. Menteri Kehakiman, ttd. DJODY GONDOKUSUMO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..11): [4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

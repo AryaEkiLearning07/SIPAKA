@@ -33,12 +33,100 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 17,
-  "ayat_angka": 11,
-  "huruf": 14
+  "bab": 7,
+  "pasal": 18,
+  "ayat_angka": 13,
+  "huruf": 19,
+  "pasal_di_pdf": 18,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-13-tahun-1985/bab-i",
+   "type": "BAB",
+   "orderIndex": 1,
+   "label": "BAB I",
+   "title": "KETENTUAN UMUM",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-13-tahun-1985/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam Undang-undang ini yang dimaksud dengan :",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Dokumen adalah kertas yang berisikan tulisan yang Menetapkan : UNDANG-UNDANG TENTANG BEA METERAI. mengandung arti dan maksud tentang perbuatan, keadaan atau kenyataan bagi seseorang dan/atau pihak-pihak yang berkepentingan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Benda meterai adalah meterai tempel dan kertas meterai yang dikeluarkan oleh Pemerintah Republik Indonesia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Tandatangan adalah tandatangan sebagaimana lazimnya dipergunakan, termasuk pula parap, teraan atau cap tandatangan atau cap parap, teraan cap nama atau tanda lainnya sebagai pengganti tanda-tangan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Pemeteraian-kemudian adalah suatu cara pelunasan Bea Meterai yang dilakukan oleh Pejabat Pos atas permintaan pemegang dokumen yang Bea Meterai-nya belum dilunasi sebagaimana mestinya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dengan nama Bea Meterai dikenakan pajak atas dokumen yang",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-13-tahun-1985/pasal-1/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Pejabat Pos adalah Pejabat Perusahaan Umum Pos dan Giro yang diserahi tugas melayani permintaan pemeteraian- kemudian.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-13-tahun-1985/bab-ii",
    "type": "BAB",
@@ -455,19 +543,19 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "uu-no-13-tahun-1985/pasal-16",
+     "canonicalPath": "uu-no-13-tahun-1985/pasal-18",
      "type": "PASAL",
-     "orderIndex": 16,
-     "label": "Pasal 16",
+     "orderIndex": 18,
+     "label": "Pasal 18",
      "content": "",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "uu-no-13-tahun-1985/pasal-18",
+     "canonicalPath": "uu-no-13-tahun-1985/pasal-16",
      "type": "PASAL",
-     "orderIndex": 18,
-     "label": "Pasal 18",
+     "orderIndex": 16,
+     "label": "Pasal 16",
      "content": "",
      "versionTag": "ORIGINAL",
      "children": []
@@ -495,12 +583,11 @@
   }
  ],
  "validation": {
-  "skor": 80,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..18): [1]",
-   "PASAL KOSONG: 4 (['uu-no-13-tahun-1985/pasal-10', 'uu-no-13-tahun-1985/pasal-9', 'uu-no-13-tahun-1985/pasal-16']…)"
+   "PASAL KOSONG: 4 (['uu-no-13-tahun-1985/pasal-10', 'uu-no-13-tahun-1985/pasal-9', 'uu-no-13-tahun-1985/pasal-18']…)"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

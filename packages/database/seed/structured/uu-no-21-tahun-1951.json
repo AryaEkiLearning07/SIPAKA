@@ -24,18 +24,92 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Centrale Verkooporganisatie van Ondernemingslandbouwproducten (C.V.0.), yang dibentuk dengan ordonantie Staatsblad 1947 No. 140 tanggal 4 Agustus tahun 1947 dibubarkan. Pada saat mulai berlakunya Undang-undang ini badan tersebut menurut hukum berada dalam keadaan penghapusan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ordonantie Staatsblad 1947 No. 140 tanggal 4 Agustus 1947, setelah diubah dan ditambah kemudian dengan ordonantie Staatsblad 1949 No. 78, dan peraturan pelaksanaannya yang berdasarkan peraturan tersebut terakhir (dalam Staatsblad 1949 No. 79) dicabut, dengan ketentuan, bahwa semua peraturan-peraturan ordonansi ordonansi tersebut di atas tetap berlaku selama dan seberapa jauh diperlukan , untuk penghapusan \"Centrale Verkooporganisatie van Ondernemingslandbouwproducten (C.V.0)\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pekerjaan penghapusan yang dimaksud dalam pasal 2 tersebut di atas diserahkan kepada suatu \"Panitia penghapusan C.V.O.\" yang dibentuk oleh Menteri Perekonomian, terdiri dari : seorang wakil dari Kementrian Perekonomian, seorang wakil dari Kementrian Keuangan dan seorang wakil dari \"Ondernemersbond voor Indonesii\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-21-tahun-1951/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Panitia Penghapusan C.V.0. dalam tiga bulan sesudah melakukan pembayaran penghabisan, memberikan perhitungan dan pertanggungan-jawab kepada Menteri Perekonomian dan Menteri Keuangan. berakhir penghapusan persetujuan Menteri Perekonomian dan Menteri Keuangan mengenai perhitungan dan pertanggungan- jawab yang diberikan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-21-tahun-1951/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pekerjaan dengan adanya Berakhirnya keadaan penghapusan ini akan diumumkan dalam Berita Negara Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini mulai berlaku pada hari pengundangannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-21-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. PERDANA MENTERI, SUKIMAN WIRJOSANDJOJO. MENTERI PEREKONOMIAN, WILOPO. Diundangkan pada tanggal 12 Nopember 1951. MENTERI KEHAKIMAN a.i., M.A. PELLAUPESSY.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

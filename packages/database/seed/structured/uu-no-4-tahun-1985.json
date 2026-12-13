@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 7 Maret 1985 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA ttd. SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1985 NOMOR 14 www.djpp.depkumham.go.id PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 4 TAHUN 1985 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1985/1986 UMUM Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1985/1986 adalah anggaran pendapatan dan belanja negara tahun kedua dalam rangka pelaksanaan REPELITA IV. Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1985/1986 mengikuti prioritas nasional sebagaimana ditetapkan di dalam Pola Umum Pelita Keempat, Ketetapan Majelis Permusyawaratan Rakyat Nomor II/MPR/1983 tentang Garis-garis Besar Haluan Negara. Prioritas diletakkan pada pembangunan di bidang ekonomi dengan titik berat pada sektor pertanian untuk melanjutkan usaha-usaha memantapkan swasembada pangan, dan meningkatkan industri yang dapat menghasilkan mesin-mesin industri sendiri, baik industri berat maupun industri ringan, yang akan terus dikembangkan dalam Pelita-pelita selanjutnya. Sejalan dengan prioritas pembangunan di bidang ekonomi, pembangunan di bidang politik, sosial budaya, pe",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-4-tahun-1985",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 5,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 8,
+  "pasal": 23,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -100,11 +102,278 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Perincian pendapatan sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut- turut dimuat dalam",
+     "content": "Perincian pendapatan sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut- turut dimuat dalam Lampiran I dan Lampiran II.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Tahun Anggaran 1985/1986 terdiri atas : Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Belanja Rutin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Belanja Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran Belanja Rutin sebagaimana dimaksud dalam ayat (1) huruf a menurut perkiraan berjumlah Rp 12.399.000.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggaran Belanja Pembangunan sebagaimana dimaksud dalam ayat (1) huruf b menurut perkiraan berjumlah Rp 10.647.000.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jumlah seluruh Anggaran Belanja Negara Tahun Anggaran 1985/1986 menurut perkiraan berjumlah Rp 23.046.000.000.000,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Perincian pengeluaran sebagaimana dimaksud dalam ayat (2) dan ayat (3) berturut- turut dimuat dalam Lampiran III dan Lampiran IV.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Perincian dalam Lampiran III sebagaimana dimaksud dalam ayat (5) memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada kegiatan ditetapkan denpn Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-2/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Perincian dalam Larnpiran IV sebagaimana dimaksud dalam ayat (5) memuat sektor dan sub sektor, sedangkan perincian lebih lanjut sampai pada proyek-proyek ditetapkan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "a. Anggaran Pendapatan Rutin; b. Anggaran Pendapatan Pembangunan; c. Anggaran Belanja Rutin; d. Anggaran Belanja Pembangunan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Kebijaksanaan Perkreditan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkembangan Lalu-Iintas Pembayaran Luar Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam laporan sebagaimana dimaksud dalam ayat (1) dan ayat (2) disusun prognosa untuk 6 (enam) bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Laporan sebagaimana dimaksud dalam ayat (1) dan ayat (2) dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Penyesuaian anggaran dengan perkembangan/perubahan keadaan dibahas bersama oleh Pemerintah dengan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kredit anggaran proyek-proyek pada Anggaran Belanja Pembangunan Tahun Anggaran 1985/1986 yang pada akhir Tahun Anggaran menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan kepada Tahun Anggaran 1986/1987 dengan menambahkannya kepada kredit anggaran Tahun Anggaran 1986/1987.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Saldo-anggaran-lebih Tahun Anggaran 1985/1986 ditambahkan kepada anggaran Tahun Anggaran 1986/1987 dan dipergunakan untuk membiayai Anggaran Belanja Pembangunan Tahun Anggaran 1986/1987.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) menyatakan pula bahwa sisa kredit anggaran yang ditambahkan itu dikurangkan dari kredit anggaran Tahun Anggaran 1985/1986.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Sisa kredit anggaran sebagaimana dimaksud dalam ayat (1) sebelum ditambahkan kepada Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1986/1987 terlebih dahulu diperiksa dan dinyatakan kebenarannya oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Peraturan Pemerintah sebagaimana dimaksud dalam ayat (1) disampaikan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan selambat-lambatnya pada akhir triwulan I Tahun Anggaran 1986/1987.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Selambat-lambatnya pada akhir Tahun Anggaran 1985/1986 oleh Pemerintah diajukan Rancangan Undang-undang tentang Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1985/1986 berdasarkan tambahan dan perubahan sebagai hasil penyesuaian sebagaimana dimaksud dalam Pasal 3 ayat (5) untuk mendapatkan persetujuan Dewan Perwakilan Rakyat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah Tahun Anggaran 1985/1986 berakhir dibuat perhitungan anggaran mengenai pelaksanaan anggaran yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1985/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perhitungan Anggaran Negara sebagaimana dimaksud dalam ayat (1) setelah diperiksa oleh Badan Pemeriksa Keuangan disampaikan oleh Pemerintah kepada Dewan Perwakilan Rakyat selambat-lambatnya 3 (tiga) tahun setelah Tahun Anggaran yang bersangkutan berakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ketentuan-ketentuan dalam Indische Comptabiliteitswet (Undang-undang Perbendaharaan) yang bertentangan dengan bentuk, susunan, dan isi Undang-undang ini dinyatakan tidak berlaku. Undang-undang ini mulai berlaku pada tanggal 1 April 1985.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1985/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 7 Maret 1985 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 7 Maret 1985 MENTERI/SEKRETARIS NEGARA ttd. SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1985 NOMOR 14",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

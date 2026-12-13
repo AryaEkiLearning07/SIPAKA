@@ -30,10 +30,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 18,
+  "bab": 19,
   "pasal": 101,
   "ayat_angka": 79,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 30,
+  "cakupan": 0.633
  },
  "nodes": [
   {
@@ -41,7 +43,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Indonesia Tahun 2003 Nomor 98, Tambahan Republik Lembaran Negara Republik Indonesia Nomor 4316) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -49,7 +51,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Mahkamah Konstitusi adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "content": "Ketentuan Pasal 1 angka 2 diubah dan ditambah 1 (satu) angka, yakni angka 4, sehingga Pasal 1 berbunyi sebagai berikut: Mahkamah Konstitusi adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1114,7 +1116,7 @@
      "type": "ANGKA",
      "orderIndex": 6,
      "label": "Angka 6",
-     "content": "menjatuhkan putusan secara objektif didasarkan dapat hukum yang dan fakta pada dipertanggungjawabkan.",
+     "content": "menjatuhkan putusan secara objektif didasarkan dapat hukum fakta yang dan pada dipertanggungjawabkan.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -1850,16 +1852,26 @@
    "type": "PASAL",
    "orderIndex": 87,
    "label": "Pasal 87",
-   "content": "Pada saat Undang-Undang ini mulai berlaku: a. hakim konstitusi yang saat ini menjabat sebagai Ketua atau Wakil Ketua Mahkamah Konstitusi tetap sebagai Ketua atau Wakil Ketua menjabat sampai dengan masa Mahkamah Konstitusi jabatannya ketentuan berdasarkan Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi; dan berakhir b. hakim konstitusi yang saat ini menjabat tetap menjabat sampai dengan diberhentikan berdasarkan ketentuan Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap orang mengetahuinya, memerintahkan Agar pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 20 Juli 2011 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 20 Juli 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 70 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA RI Asisten Deputi Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+   "content": "Pada saat Undang-Undang ini mulai berlaku: a. hakim konstitusi yang saat ini menjabat sebagai Ketua atau Wakil Ketua Mahkamah Konstitusi tetap sebagai Ketua atau Wakil Ketua menjabat sampai dengan masa Mahkamah Konstitusi jabatannya ketentuan berdasarkan Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi; dan berakhir b. hakim konstitusi yang saat ini menjabat tetap menjabat sampai dengan diberhentikan berdasarkan ketentuan Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-8-tahun-2011/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap orang mengetahuinya, memerintahkan Agar pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 20 Juli 2011 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 20 Juli 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 70 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA RI Asisten Deputi Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..87): [2, 3, 5, 9, 11, 12, 13, 14, 16, 17]…"
+   "CAKUPAN RENDAH: hanya 63% judul pasal di PDF yang terbaca (30 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..87): [2, 3, 5, 9, 12, 13, 14, 16, 17, 18]…"
   ],
   "publishMode": "QUARANTINE"
  }

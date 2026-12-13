@@ -32,7 +32,9 @@
   "bab": 31,
   "pasal": 156,
   "ayat_angka": 140,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 63,
+  "cakupan": 0.476
  },
  "nodes": [
   {
@@ -40,7 +42,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 38 Tahun 2004 tentang Jalan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 132, Tambahan Lembaran Negara Republik Indonesia Nomor 4444) yang telah diubah dengan Undang-Undang Nomor 11 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -48,7 +50,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Jalan adalah prasarana transportasi darat yang meliputi segala bagian Jalan, termasuk bangu.nan penghubung, bangunan pelengkap dan perlengkapannya yang diperuntukkan bagi lalu lintas, yang berada pada permukaan tanah, di atas perrnukaan tanah, di bawah permukaan tanah, dan/atau air, serta di atas permukaan air, kecuali jalan rel, jalan lori, dan jalan kabel. partisipatif. kebersamaan dan kemitraan; berkelanjutan; keadilan; Ketentuan Pasal 3 diubah sehingga Pasal 3 berbunyi sebagai berikut: Pasal 3... SK No 134233 A REPUELIK INDONESIA",
+     "content": "Ketentuan . . . SK No 134230A REPUBLIK INDONES -3 I Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut: Jalan adalah prasarana transportasi darat yang meliputi segala bagian Jalan, termasuk bangu.nan penghubung, bangunan pelengkap dan perlengkapannya yang diperuntukkan bagi lalu lintas, yang berada pada permukaan tanah, di atas perrnukaan tanah, di bawah permukaan tanah, dan/atau air, serta di atas permukaan air, kecuali jalan rel, jalan lori, dan jalan kabel. partisipatif. kebersamaan dan kemitraan; berkelanjutan; keadilan; Ketentuan Pasal 3 diubah sehingga Pasal 3 berbunyi sebagai berikut: Pasal 3... SK No 134233 A REPUELIK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -817,7 +819,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "",
+   "content": "Pada saat Undang-Undang ini mulai berlaku, Penyelenggaraan Jalan desa oleh Pemerintah Daerah kabupaten yang telah dilaksanakan berdasarkan Undang-Undang Nomor 38 Tahun 2004 tentang Jalan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 132, Tambahan Lembaran Negara Republik Indonesia Nomor 44441 tetap berlaku untuk jangka waktu paling lama 1 (satu) tahun terhitung sejak Undang-Undang ini mulai berlaku atau sampai dengan diterbitkannya peraturan pelaksanaan Undang-Undang ini. Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 134273 A BLIK INDONESIA _46 _ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 12 Jarrluari 2022 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal L2 Januari 2022 MENTERI HUKUM DAN HAKASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 12 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Perundang-undangan dan Hukum, Djaman SK No 134274 A FRES]DEN",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -3044,9 +3046,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 47% judul pasal di PDF yang terbaca (63 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..57): [2, 5, 7, 10, 12, 23, 24, 25, 26, 27]…"
   ],
   "publishMode": "QUARANTINE"

@@ -4,7 +4,9 @@
   "menimbang": [
    "bahwa dalam rangka pelaksanaan Undang-undang tentang Pokok- pokok Kesehatan dianggap perlu ditetapkan Undang-undang tentang Wabah;"
   ],
-  "mengingat": []
+  "mengingat": [
+   "; b. Undang-undang No. 1 tahun 1962 tentang Karantina Laut (Lembaran-Negara tahun 1962 No. 2) dan Undang-undang No. 2 tahun 1962 tentang Karantina Udara (Lembaran-Negara tahun 1962 No. 3); c. Pasal 5 ayat (1) dan pasal 20 ayat (1) Undang-undang Dasar; Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong Memutuskan : I. Mencabut : Epidemie Ordonnantie (Staatsblad 1911 No. 299); II."
+  ]
  },
  "penutup": "",
  "source": {
@@ -27,7 +29,9 @@
   "bab": 5,
   "pasal": 3,
   "ayat_angka": 4,
-  "huruf": 2
+  "huruf": 2,
+  "pasal_di_pdf": 10,
+  "cakupan": 0.3
  },
  "nodes": [
   {
@@ -168,9 +172,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 30% judul pasal di PDF yang terbaca (10 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..10): [1, 2, 3, 4, 5, 6, 8]"
   ],
   "publishMode": "QUARANTINE"

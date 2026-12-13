@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 6,
-  "pasal": 128,
-  "ayat_angka": 338,
-  "huruf": 232
+  "pasal": 129,
+  "ayat_angka": 347,
+  "huruf": 238,
+  "pasal_di_pdf": 114,
+  "cakupan": 0.518
  },
  "nodes": [
   {
@@ -40,7 +42,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan: Dalam Undang-Undang ini yang dimaksud dengan: Perbankan adalah segala sesuatu yang menyangkut tentang Bank, mencakup kelembagaan, kegiatan usaha, serta cara dan proses dalam melaksanakan kegiatan usahanya. Bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit atau pembiayaan dan dapat melakukan kegiatan usaha layanan jasa keuangan lainnya dalam rangka meningkatkan taraf hidup rakyat. Dalam Undang-Undang ini yang dimalsud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6845) diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan: Dalam Undang-Undang ini yang dimaksud dengan: Perbankan adalah segala sesuatu yang menyangkut tentang Bank, mencakup kelembagaan, kegiatan usaha, serta cara dan proses dalam melaksanakan kegiatan usahanya. Bank adalah badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit atau pembiayaan dan dapat melakukan kegiatan usaha layanan jasa keuangan lainnya dalam rangka meningkatkan taraf hidup rakyat. Dalam Undang-Undang ini yang dimalsud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -48,7 +50,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Sistem Keuangan adalah suatu kesatuan yang terdiri atas lembaga jasa keuangan, pas€rr keuangan, dan infrastruktur keuangan, termasuk sistem pembayaran, yang berinteraksi dalam memfasilitasi pengumpulan dana masyarakat dan pengalokasiannya untuk mendukung aktivitas perekonomian nasional, serta korporasi dan rumah tangga yang terhubung dengan lembaga jasa keuangan. Simpanan adalah simpanan sebagaimana dimaksud dalam undang-undang mengenai perbankan dan undang-undang mengenai perbankan syariah. Perbankan Syariah adalah segala sesuatu yang menyangkut tentang bank syariah dan unit usaha syariah, mencakup kelembagaan, kegiatan usaha, serta cara dan proses dalam melaksanakan kegiatan usaha.",
+     "content": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Sistem Keuangan adalah suatu kesatuan yang terdiri atas lembaga jasa keuangan, pas€rr keuangan, dan infrastruktur keuangan, termasuk sistem pembayaran, yang berinteraksi dalam memfasilitasi pengumpulan dana masyarakat dan pengalokasiannya untuk mendukung aktivitas perekonomian nasional, serta korporasi dan rumah tangga yang terhubung dengan lembaga jasa keuangan. Simpanan adalah simpanan sebagaimana dimaksud dalam undang-undang mengenai perbankan dan undang-undang mengenai perbankan syariah. Perbankan Syariah adalah segala sesuatu yang menyangkut tentang bank syariah dan unit usaha syariah, mencakup kelembagaan, kegiatan usaha, serta cara dan proses dalam melaksanakan kegiatan usaha.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1116,7 +1118,7 @@
      "type": "ANGKA",
      "orderIndex": 8,
      "label": "Angka 8",
-     "content": "Di antara . . . SK No294819A REPUBUK INDONESI,A Di antara angka 15 dan angka 16 dalam Pasal 7, disisipkan 3 (tiga) angkayalni angka 15a, angka 15b, dan angka 15c sehingga berbunyi sebagai berikut: 15a. Di antara Bab IV dan Bab V, disisipkan 1 (satu) bab, yakni Bab IVA sehingga berbunyi sebagai berikut: BAB IVA PENANGANAN BANK DALAM RESOLUSI SERTA PERUSAHAAN ASURANSI DAN PERUSAHAAN ASURANSI SYARIAH DALAM RESOLUSI SEBELUM KEPUTUSAN CARA PENANGANAN 15b. Di antara Pasal 2O dan Pasal 21 disisipkan 1 (satu) pasal, yakni Pasal 20A sehingga berbunyi sebagai berikut: Pasal 2OA",
+     "content": "Di antara . . . SK No294819A REPUBUK INDONESI,A Di antara angka 15 dan angka 16 dalam Pasal 7, disisipkan 3 (tiga) angkayalni angka 15a, angka 15b, dan angka 15c sehingga berbunyi sebagai berikut: 15a. Di antara Bab IV dan Bab V, disisipkan 1 (satu) bab, yakni Bab IVA sehingga berbunyi sebagai berikut: BAB IVA PENANGANAN BANK DALAM RESOLUSI SERTA PERUSAHAAN ASURANSI DAN PERUSAHAAN ASURANSI SYARIAH DALAM RESOLUSI SEBELUM KEPUTUSAN CARA PENANGANAN 15b. Di antara Pasal 2O dan Pasal 21 disisipkan 1 (satu) pasal, yakni Pasal 20A sehingga berbunyi sebagai berikut: Pasal 20A",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2359,6 +2361,253 @@
        "orderIndex": 3,
        "label": "Ayat (3)",
        "content": "Susunan keanggotaan dan tata pelaksanaan seleksi oleh Panitia sebagaimana dimaksud pada ayat (2) dalam Peraturan Fresiden. cara Seleksi diatur 7b. Ketentuan Pasal 12 diubah sehingga berbunyi sebagai berikut:",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Ketentuan mengenai persetujuan DPR atas rencana kerja dan anggaran tahunan untuk kegiatan operasional Lembaga Penjamin Simpanan sebagaimana dimaksud dalam Pasal 86 pada angka 25 dalam Pasal 7 mulai berlaku untuk tahun anggaran 2027.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Persetujuan DPR atas rencana kerja dan anggaran tahunan untuk kegiatan operasional l,embaga Penjamin Simpanan untuk tahun anggaran 2027 diberikan paling lambat tanggal 31 Desember 2O26.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Ketentuan mengenai pungutan yang dikecualikan dari pengenaan pajak penghasilan sebagaimana dimaksud dalam Pasal 37 ayat (3) pada angka 39 dalam Pasal 8 mulai berlaku terhadap pungutan Tahun 2027.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Penyelenggaraan program penjaminan polis berlaku paling lambat bulan Januari 2028.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Ketentuan mengenai tindakan yang dapat dilakukan oleh Lembaga Penjamin Simpanan dalam penyelamatan Perusahaan Asuransi dan Perusahaan Asuransi Syariah Dalam Resolusi sebagaimana diatur dalam:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Pasal 2OA ayat (l) huruf a pada angka 8 dalam Pasal 7;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pasal22Aayat(21huruf a dan Pasal 22Aayal (3) pada angka 9 dalam Pasal 7;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Pasal24A pada angka 10 dalam Pasal 7;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Pasal 26 ayat (1) huruf b, Pasal 26 ayat (1) huruf e, Pasal 26 ayat (1) huruf f pada angka 12 dalam Pasal 7;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Pasal27 pada angka 13 dalam Pasal 7;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "Pasal 28 pada angka 14 dalam Pasal 7; I. Pasal 29 pada angka 15 dalam Pasal 7; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-5/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "Pasal 30 . . . SK No294935A Pasal 30 pada angka 16 dalam Pasal 7, mulai berlaku pada tanggal 1 Januari 2030.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Pada saat Undang-Undang ini mulai berlaku:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-6/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "satuan tugas sebagaimana dimaksud dalam Pasal 247 h,arus dibentuk paling lama 1 (satu) tahun sejak Undang-Undang ini diundangkan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-6/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "satuan tugas untuk penanganan kegiatan usaha tanpa izin di sektor jasa keuangan yang sudah ada pada saat berlakunya Undang-Undang ini tetap menjalankan tugas sampai dengan dibentuknya satuan tugas sebagaimana dimaksud dalam Pasal 247.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Pada saat Undang-Undang ini mulai berlaku:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "bursa mineral dan komoditas strategis sebagaimana dimaksud dalam Pasal 132A dibentuk dan beroperasi terhitung sejak tanggd I Jawaari2O2T;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "tugas dan wewenang pengaturan dan pengawasan transaksi pada bursa mineral dan komoditas strategis dilakukan oleh Otoritas Jasa Keuangan terhitung sejak tanggal I Januai 2027 ;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "penahapan peralihan tugas dan wewenang pengaturan dan pengawasan transaksi pada bursa mineral dan komoditas strategis dari Badan Pengawas Perdagangan Berjangka Komoditi Indonesia ke Otoritas Jasa Keuangan diatur dalam Peraturan Otoritas Jasa Keuangan setelah berkonsultasi dengan DPR dan harus ditetapkan paling lambat 3 (tiga) bulan terhitung sejak Undang- Undang ini diundangkan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Kepala Eksekutif Pengawas Bursa Mineral dan Komoditas Strategis sebagaimana dimaksud dalam Pasal 1O ayat l4l huruf i pada angka 32 dalam Pasal 8 ditetapkan dan diangkat sesuai dengan ketentuan peraturan pemndang-undangan ; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-7/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Ketua Dewan Audit yang masih menjabat dinyatakan berhenti dengan diangkatnya Kepala Eksekutif Pengawas Bursa Mineral dan Komoditas Strategis sebagaimana dimaksud dalam Pasal 10 ayat (4) huruf I pada angka 32 dalam Pasal 8.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Pada. . . SK No294935A REFUBLIK INDONEST,A Pada saat Undang-Undang ini mulai berlaku:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-8/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "penyelenggara perdagangan aset keuangan digital termasuk aset kripto, pemegang saham, PSP, dan pihak utamanya yang telah memperoleh persetujuan atau perizinan dari pihak yang berwenang sebelum peralihan tugas pengaturan dan pengawasan aset keuangan digital termasuk aset kripto kepada Otoritas Jasa Keuangan, dan telah memperoleh persetujuan atau perizrnan dari Otoritas Jasa Keuangan pasca beralihnya kewenangan tugas pengaturan dan pengawasan aset keuangan digital termasuk aset kripto, diakui sebagai LJK Aset Kripto dan LJK AKD selain Aset Kripto, pemegang saham, PSP dan pihak utamanya sebagaimana dimaksud dalam Undang-Undang ini;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-8/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "LJK Aset Kripto dan LJK AKD selain Aset Kripto yang telah mendapatkan izin usaha sebelum berlakunya Undang Undang ini, dinyatakan telah memperoleh izin usaha berdasarkan Undang-Undang ini; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-8/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "bursa aset kripto dan bursa aset keuangan digital selain aset kripto sebagaimana dimaksud dalam Pasal 221A ayat (1) huruf b dan Pasal 221F wajib menyelenggarakan perdagangan dan mempertemukan penawaran jual dan beli aset kripto dan aset keuangan digital selain aset kripto pihak- pihak lain dengan tqiuan memperdagangkan aset kripto dan aset keuangan digital selain aset kripto di antara mereka dalam waktu 1 (satu) tahun setelah Undang-Undang ini ditetapkan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan pelaksanaan dari Undang-Undang Nomor 4 Tahun 2O23 tentar:g Pengembangan dan Penguatan Sektor Keuangan (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6845) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-11/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . SK No296527A PRES!DEN REPUBUK INDONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan dengan dalam Lembaran Negara Republik Undang-Undang ini Disahkan di Jakarta pada tanggal 17 Juni 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 17 Juni2O26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 62 Salinan sesuai dengan aslinya KE RIAN SEKRETARIAT NEGARA BLIK INDONESIA rundang-undangan dan trasi Hukum,. =r!, * IK S anna Djaman SK No294697A EIII=FII'trN REPUBLIK INOONESIA",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -3691,7 +3940,7 @@
        "type": "ANGKA",
        "orderIndex": 66,
        "label": "Angka 66",
-       "content": "Ketentuan Pasal l0OA pada angka 40 dalam Pasal 22 diubah, sehingga berbunyi sebagai berikut: Pasal lO0A",
+       "content": "Ketentuan Pasal l0OA pada angka 40 dalam Pasal 22 diubah, sehingga berbunyi sebagai berikut: Pasal 100A",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3700,7 +3949,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dalam hal Otoritas Jasa Keuangan menetapkan tidak melanjutkan ke tahap penyelidikan sebagaimana dimaksud pada ayat (l), Otoritas Jasa Keuangan berwenang menetapkan tindalan administratif berupa sanksi administratif dan/ atau perintah tertulis terhadap Pihak yang melakukan tindak pidana. 67.Di antara angka 4O dan angka 41 dalam PasaT 22 disisipkan 1 (satu) angka yakni angka 40a sehingga berbunyi: 40a.Di antara Pasal 1O0D dan Pasal 101 disisipkan 1 (satu) pasal, yakni Pasal 1O0E sehingga berbunyi sebagai berikut: Pasal 10OE Setelah pelimpahan perkara sebagaimana dimaksud pada ayat (2) dilakukan, penyidik Kepolisian Negara Republik Indonesia menindaklanjuti ke tahap penyelidikan. Transfer margin sslagaimana dimaksud pada ayal (2) memenuhi ketentuan paling sedikit: Penerbitan surat utang khusus sebagaimana dimaksud pada ayat (2) huruf b dilaksanakan dengan menetapkan strategi, kebijakan pengelolaan, dan pengendalian risiko, yang dikelola memenuhi prinsip profesional, akuntabel, dan pertimbangan bisnis yang sahih.",
+       "content": "Dalam hal Otoritas Jasa Keuangan menetapkan tidak melanjutkan ke tahap penyelidikan sebagaimana dimaksud pada ayat (l), Otoritas Jasa Keuangan berwenang menetapkan tindalan administratif berupa sanksi administratif dan/ atau perintah tertulis terhadap Pihak yang melakukan tindak pidana. 67.Di antara angka 4O dan angka 41 dalam PasaT 22 disisipkan 1 (satu) angka yakni angka 40a sehingga berbunyi: 40a.Di antara Pasal 1O0D dan Pasal 101 disisipkan 1 (satu) pasal, yakni Pasal 1O0E sehingga berbunyi sebagai berikut: Pasal 100E Setelah pelimpahan perkara sebagaimana dimaksud pada ayat (2) dilakukan, penyidik Kepolisian Negara Republik Indonesia menindaklanjuti ke tahap penyelidikan. Transfer margin sslagaimana dimaksud pada ayal (2) memenuhi ketentuan paling sedikit: Penerbitan surat utang khusus sebagaimana dimaksud pada ayat (2) huruf b dilaksanakan dengan menetapkan strategi, kebijakan pengelolaan, dan pengendalian risiko, yang dikelola memenuhi prinsip profesional, akuntabel, dan pertimbangan bisnis yang sahih.",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -4547,7 +4796,7 @@
        "type": "ANGKA",
        "orderIndex": 85,
        "label": "Angka 85",
-       "content": "Di antara . . . SK No294897A REPUBLIK INDONESI,A Di antara Pasal 91 dan Pasa1 92 disisipkan 1 (satu) pasal, yakni Pasal 91A sehingga berbunyi sebagai berikut: Pasal 9lA Ketentuan mengenai perpajakan penanganan Perusahaan Asuransi dan Perusahaan Asuransi Syariah Dalam Resolusi diatur dalam Peraturan Pemerintah.",
+       "content": "Di antara . . . SK No294897A REPUBLIK INDONESI,A Di antara Pasal 91 dan Pasa1 92 disisipkan 1 (satu) pasal, yakni Pasal 91A sehingga berbunyi sebagai berikut: Pasal 91A Ketentuan mengenai perpajakan penanganan Perusahaan Asuransi dan Perusahaan Asuransi Syariah Dalam Resolusi diatur dalam Peraturan Pemerintah.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5160,7 +5409,7 @@
        "type": "ANGKA",
        "orderIndex": 95,
        "label": "Angka 95",
-       "content": "Di antara Pasal 221 dan Pasal 222 disisipkan 6 (enam) pasal, yakni Pasd 221A, Pasal 2218, Pasal 221C, Pasal 221D, Pasal 2218, dan Pasal 221F sehingga berbunyi sebagai berikut: Pasal22lA",
+       "content": "Di antara Pasal 221 dan Pasal 222 disisipkan 6 (enam) pasal, yakni Pasd 221A, Pasal 2218, Pasal 221C, Pasal 221D, Pasal 2218, dan Pasal 221F sehingga berbunyi sebagai berikut: Pasal 221A",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5260,7 +5509,7 @@
        "type": "AYAT",
        "orderIndex": 14,
        "label": "Ayat (14)",
-       "content": "Ketentuan lebih lanjut mengenai IJK Aset Kripto sebagaimana dimaksud pada ayat (1) sampai dengan ayat (13) diatur dalam Peraturan Otoritas Jasa Keuangan. Pasal22lB",
+       "content": "Ketentuan lebih lanjut mengenai IJK Aset Kripto sebagaimana dimaksud pada ayat (1) sampai dengan ayat (13) diatur dalam Peraturan Otoritas Jasa Keuangan. Pasal 221B",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5786,7 +6035,7 @@
      "type": "PASAL",
      "orderIndex": 2788,
      "label": "Pasal 2788",
-     "content": "Ketentuan mengenai pelaksanaan penyelidikan di sektor jasa keuangan sebagaimana dimaksud dalam Pasal 278A dilaksanakan sesuai dengan Kitab Undang-Undang Hukum Acara Pidana. Bagial 11.6r\" Penyidikan Pasal278C",
+     "content": "Ketentuan mengenai pelaksanaan penyelidikan di sektor jasa keuangan sebagaimana dimaksud dalam Pasal 278A dilaksanakan sesuai dengan Kitab Undang-Undang Hukum Acara Pidana. Bagial 11.6r\" Penyidikan Pasal 278C",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -5794,7 +6043,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Penyidik tindak pidana di sektorjasa keuangan terdiri atas: Penyidik Pegawai Negeri Sipil sebagaimana dimaksud dalam Pasal 278C ayat (3) huruf b menyerahkan berkas perkara melalui penyidik Kepolisian Negara Republik Indonesia untuk kemudian secara bersama- sama menyerahkan berkas perkara kepada penuntut umum. Penyidik Pegawai Negeri Sipil yang dipekerjakan di Otoritas Jasa Keuangan hanya dapat ditarik dengan pemberitahuan paling singkat 6 (enam) bulan sebelum penarikan dan tidak sedang menangani perkara. Penyelesaian perkara di sektorjasa keuangan melalui keadilan restoratif dapat dilakukan pada tahap: huruf a dan huruf b, penyidik Otoritas Jasa Keuangan berkoordinasi dengan penyidik Kepolisian Negara Republik Indonesia. Pasal 278H Penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dilaksanakan sesuai dengan Kitab Undang-Undang Hukum Acara Pidana kecuali ditentukan lain dalam Undang-Undang ini dan peraturan pelaksanaannya. Penyelesaian Perkara di Sektor Jasa Keuangan Melalui Bagian Kedua Keadilan Restoratif Paragraf 1 Tahap Penyelidikan Pasal 278I Penyelidik tindak pidana di sektor jasa keuangan berwenang menetapkan dimulainya, tidak dilakukannya, atau dihentikannya penyelidikan atas perintah penyidik tindak pidana di sektor jasa keuangan terhadap tindak pidana di sektor jasa keuangan. (21 Sebelum menetapkan dimulainya penyidikan sebagaimana dimaksud pada ayat (1), penyelidik tindak pidana di sektor jasa keuangan melakukan penyelidikan terhadap dugaan tindak pidana di sektor jasa keuangan. Selain ganti rugi sebagaimana dimaksud dalam Pasal 2781 ayat (8), pihak yang diduga melakukan tindak pidana di sektor jasa keuangan dapat dikenai tindakan administratif berupa pemberian sanksi administratif oleh Otoritas Jasa Keuangan. (21 Sanksi administratif sebagaimana dimaksud pada ayat (1), meliputi: Penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana di bidang Pasar Modal pada tahap penyelidikan hanya dapat dilakukan oleh penyelidik Kepolisian Negara Republik Indonesia atas perintah penyidik Kepolisian Negara Republik Indonesia. (21 Dalam melakukan penilaian sebagaimana dimaksud dalam Pasal 278F ayat (2) di bidang Pasar Modal, penyelidik Kepolisian Negara Republik Indonesia mempertimbangkan minimal: Dalam hal penyidik tindak pidana di sektor jasa keuangan memutuskan suatu peristiwa merupakan tindak pidana, penyidik melakukan penyidikan. (21 Penyidik tindak pidana di sektor jasa keuangan berwenang menetapkan dimulainya, tidak dilakukannya, atau dihentikannya penyidikan terhadap tindak pidana di sektor jasa keuangan. Pada tahap penuntutan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Dalam hal penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimalsud dalam Pasal 278I sampai dengan Pasal 278M tidak dapat dilakukan, penerapan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan pada tahap pemeriksaan di sidang pengadilan melalui Putusan Pengadilan dan pelaksanaan Putusan Pengadilan. (2lPada. . . SK No2%933 A (21 Pada tahap pemeriksaan di sidang pengadilan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui:",
+       "content": "Penyidik tindak pidana di sektorjasa keuangan terdiri atas: Penyidik Pegawai Negeri Sipil sebagaimana dimaksud dalam Pasal 278C ayat (3) huruf b menyerahkan berkas perkara melalui penyidik Kepolisian Negara Republik Indonesia untuk kemudian secara bersama- sama menyerahkan berkas perkara kepada penuntut umum. Penyidik Pegawai Negeri Sipil yang dipekerjakan di Otoritas Jasa Keuangan hanya dapat ditarik dengan pemberitahuan paling singkat 6 (enam) bulan sebelum penarikan dan tidak sedang menangani perkara. Penyelesaian perkara di sektorjasa keuangan melalui keadilan restoratif dapat dilakukan pada tahap: huruf a dan huruf b, penyidik Otoritas Jasa Keuangan berkoordinasi dengan penyidik Kepolisian Negara Republik Indonesia. Pasal 278H Penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dilaksanakan sesuai dengan Kitab Undang-Undang Hukum Acara Pidana kecuali ditentukan lain dalam Undang-Undang ini dan peraturan pelaksanaannya. Penyelesaian Perkara di Sektor Jasa Keuangan Melalui Bagian Kedua Keadilan Restoratif Paragraf 1 Tahap Penyelidikan",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -5802,7 +6051,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "penyidik Kepolisian Negara Republik Indonesia; dan penyelidikan; peringatantertulis; nilai . . . SK No294929A REPUBLIK INDONESI,A -t29- nilai transaksi dari tindak pidana atau dampak tindak pidana; permohonan yang diajukan oleh tersangka atau keluarganya, dan/atau korban atau keluarganya; atau permohonan yang diajukan oleh terdakwa atau keluarganya, dan/ atau korban atau keluarganya; atau",
+         "content": "penyidik Kepolisian Negara Republik Indonesia; dan penyelidikan;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -5811,7 +6060,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "penyidik Otoritas Jasa Keuangan. (2)Penyidik. . . SK No294920A REPUBUK INDONESIA -t20- (21 Penyidik tindak pidana di sektor jasa keuangan sebagaimana dimaksud pada ayat (1) berwenang dan bertanggung jawab melakukan penyidikan tindak pidana di sektor jasa keuangan berdasarkan Kitab Undang-Undang Hukum Acara Pidana. penyidikan; pembatasan produk dan/atau layanan dan/ atau kegiatan usaha untuk sebagian atau seluruhnya; ada atau tidak adanya penyelesaian atas kerugian yang timbul akibat tindak pidana; penawaran dari penuntut umum kepada korban atau tersangka. (21 Penyelesaian perkara melalui keadilan restoratif pada tahap Penuntutan dilakukan melalui kesepakatan antara tersangka atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh pelaku, korban, dan penuntut umum. penawaran dari hakim kepada korban atau terdakwa.",
+         "content": "penyidik Otoritas Jasa Keuangan. (2)Penyidik. . . SK No294920A REPUBUK INDONESIA -t20- (21 Penyidik tindak pidana di sektor jasa keuangan sebagaimana dimaksud pada ayat (1) berwenang dan bertanggung jawab melakukan penyidikan tindak pidana di sektor jasa keuangan berdasarkan Kitab Undang-Undang Hukum Acara Pidana. penyidikan;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -5820,7 +6069,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "penuntutan; atau pembekuan produk dan/atau layanan dan/ atau kegiatan usaha untuk sebagian atau seluruhnya; akibat tindak pidana terhadap kegiatan penawaran dan/ atau perdagangan Efek secara keseluruhan; dan",
+         "content": "penuntutan; atau",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -5829,43 +6078,7 @@
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
-         "content": "pemeriksaan di sidang pengadilan. (21 Penyelesaian perkara sebagaimana dimaksud pada ayat (1) dapat diterapkan pada seluruh tindak pidana di sektor jasa keuangan setelah dilakukan penilaian terlebih dahulu oleh penyidik tindak pidana di sektor jasa keuangan. pemberhentianpengurus; dampak kerugian terhadap sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat. Paragraf 2 Tahap Penyidikan Pasal 278L",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-1/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "dendaadministratif;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-1/huruf-f",
-         "type": "HURUF",
-         "orderIndex": 6,
-         "label": "Huruf f",
-         "content": "pencabutan izin produk dan/ atau layanan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-1/huruf-g",
-         "type": "HURUF",
-         "orderIndex": 7,
-         "label": "Huruf g",
-         "content": "pencabutan izin usaha; dan/ atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-1/huruf-h",
-         "type": "HURUF",
-         "orderIndex": 8,
-         "label": "Huruf h",
-         "content": "sanksi administratif lain yang ditetapkan oleh Otoritas Jasa Keuangan. Pasal 278K",
+         "content": "pemeriksaan di sidang pengadilan. (21 Penyelesaian perkara sebagaimana dimaksud pada ayat (1) dapat diterapkan pada seluruh tindak pidana di sektor jasa keuangan setelah dilakukan penilaian terlebih dahulu oleh penyidik tindak pidana di sektor jasa keuangan.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -5876,7 +6089,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Penyidik Otoritas Jasa Keuangan sebagaimana dimalsud pada ayat (1) huruf b dapat berasal dari: Penyelesaian perkara sebagaimana dimaksud pada ayat (21dapat dikenakan terhadap tindak pidana yang memenuhi syarat sebagai berikut: Pada tahap penyelidikan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Pada tahap penyidikan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Dalam hal tercapai kesepakatan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimaksud pada ayat (2), tersangka atau keluarganya wajib melaksanakan kesepakatan termasuk membayar ganti rugi.",
+       "content": "Penyidik Otoritas Jasa Keuangan sebagaimana dimalsud pada ayat (1) huruf b dapat berasal dari: Penyelesaian perkara sebagaimana dimaksud pada ayat (21dapat dikenakan terhadap tindak pidana yang memenuhi syarat sebagai berikut:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -5884,7 +6097,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "penyidik Kepolisian Negara Republik Indonesia; tindak pidana yang pertama kali dilakukan; dan/atau permohonan . .. SK No294926A REPUBLIK INDONESI.A permohonan yang diajukan oleh pihak yang diduga melakukan tindak pidana atau keluarganya, dan/ atau korban tindak pidana atau keluarganya; atau permohonan yang diajukan oleh tersangka atau keluarganya, dan/ atau korban atau keluarganya; atau",
+         "content": "penyidik Kepolisian Negara Republik Indonesia; tindak pidana yang pertama kali dilakukan; dan/atau",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -5893,7 +6106,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "penyidik Pegawai Negeri Sipil; dan bukan merupakan pengulangan tindak pidana, kecuali terhadap tindak pidana yang putusannya berupa pidana denda atau tindak pidana yang dilakukan karena kealpaan. Pasal 278G... SK No294925A -t25- Pasal 278G Dalam hal penyidik Otoritas Jasa Keuangan melakukan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif pada tahap penyelidikan dan penyidikan sebagaimana dimaksud dalam Pasal 278F ayal penawaran dari penyelidik tindak pidana di sektorjasa keuangan, kepada korban atau pihak yang diduga melakukan tindak pidana. (41 Penyelidik tindak pidana di sektor jasa keuangan melakukan penilaian terhadap permohonan atau penawaran penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana sebagaimana dimaksud pada ayat (3) huruf a dan huruf b, serta menghitung nilai kerugian atas dugaan tindak pidana. penawaran dari penyidik tindak pidana di sektor jasa keuangan kepada korban atau tersangka.",
+         "content": "penyidik Pegawai Negeri Sipil; dan bukan merupakan pengulangan tindak pidana, kecuali terhadap tindak pidana yang putusannya berupa pidana denda atau tindak pidana yang dilakukan karena kealpaan. Pasal 278G... SK No294925A -t25- Pasal 278G Dalam hal penyidik Otoritas Jasa Keuangan melakukan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif pada tahap penyelidikan dan penyidikan sebagaimana dimaksud dalam Pasal 278F ayal",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -5913,44 +6126,16 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Penyidik Otoritas Jasa Keuangan yang berasal dari penyidik pegawai negeri sipil sebagaimana dimaksud pada ayat (3) huruf b diangkat oleh menteri yang menyelenggarakan urusan pemerintahan di bidang hukum. Dalam melakukan penilaian sebagaimana dimaksud pada ayat (4), penyelidik tindak pidana di sektor jasa keuangan mempertimbangkan minimal: Dalam . . . SK No294930A REPUBLIK INDONESTA Dalam melakukan penilaian terhadap permohonan penyelesaian perkara di sektorjasa keuangan melalui keadilan restoratif dan perhitungan nilai kerugian atas tindak pidana sebagaimana dimaksud pada ayat (4), penyidik tindak pidana di sektor jasa keuangan mempertimbangkan minimal: Kesepakatan . . . SK No294932A REPUBUK INDONESIA Kesepakatan sebagaimana dimaksud pada ayat (3) dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh tersangka dan penuntut umum.",
+       "content": "Penyidik Otoritas Jasa Keuangan yang berasal dari penyidik pegawai negeri sipil sebagaimana dimaksud pada ayat (3) huruf b diangkat oleh menteri yang menyelenggarakan urusan pemerintahan di bidang hukum.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-5/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "ada atau tidaknya penyelesaian atas kerugian yang timbul akibat tindak pidana; ada atau tidaknya penyelesaian atas kerugian yang timbul akibat tindak pidana;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-5/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "nilai transaksi dan/atau nilai kerugian atas dugaan tindak pidana; dan nilai transaksi dan/ atau nilai kerugian atas dugaan tindak pidana; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-5/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "dampak terhadap sektor jasa keuangan, IJK, dan/ atau kepentingan nasabah, pemodal atau investor, dan/ atau masyarakat. dampak terhadap sektor jasa keuangan, LJK, dan/ atau kepentingan nasabah, pemodal atau investor, dan/ atau masyarakat.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Pegawai Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (3) huruf c untuk dapat diangkat sebagai penyidik wajib memenuhi persyaratan diatur sesuai dengan Kitab Undang-Undang Hukum Acara Pidana dan peraturan pelaksanaannya. (71 Pegawai Otoritas Jasa Keuangan yang telah memenuhi persyaratan dan kualifrkasi sebagaimana dimaksud pada ayat (6) diusulkan sebagai penyidik Otoritas Jasa Keuangan kepada Kepolisian Negara Republik Indonesia. Penyelesaian perkara melalui keadilan restoratif pada tahap penyelidikan dilakukan melalui kesepakatan antara pihak yang diduga melakukan tindak pidana atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepalatan penyelesaian perkara dan ditandatangani oleh pihak yang diduga melakukan tindak pidana, korban, dan penyelidik tindak pidana di sektor jasa keuangan. (71 Dalam hal tercapai kesepakatan untuk penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimaksud pada ayat (6), pihak yang diduga melakukan tindak pidana atau keluarganya wajib melaksanakan kesepakatan termasuk membayar ganti rugi. Penyelesaian perkara melalui keadilan restoratif pada tahap penyidikan dilakukan melalui kesepakatan antara tersangka atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh pelaku, korban, dan penyidik tindak pidana di sektor jasa keuangan. Berdasarkan surat kesepakatan sebagaimana dimaksud pada ayat (5) penuntut umum menerbitkan surat ketetapan penghentian penuntutan. (71 Surat ketetapan penghentian penuntutan sebagaimana dimaksud pada ayat (6) dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari dan wajib disampaikan penuntut umum kepada penyidik Kepolisian Negara Republik Indonesia.",
+       "content": "Pegawai Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (3) huruf c untuk dapat diangkat sebagai penyidik wajib memenuhi persyaratan diatur sesuai dengan Kitab Undang-Undang Hukum Acara Pidana dan peraturan pelaksanaannya. (71 Pegawai Otoritas Jasa Keuangan yang telah memenuhi persyaratan dan kualifrkasi sebagaimana dimaksud pada ayat (6) diusulkan sebagai penyidik Otoritas Jasa Keuangan kepada Kepolisian Negara Republik Indonesia.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5959,7 +6144,7 @@
        "type": "AYAT",
        "orderIndex": 8,
        "label": "Ayat (8)",
-       "content": "Ketentuan mengenai persyaratan, pengangkatan, kualifrkasi, pendidikan, pelatihan, dan sertifikasi pegawai Otoritas Jasa Keuangan sebagai penyidik sebagaimana dimalsud pada ayat (6) diatur sesuai dengan Kitab Undang-Undang Hukum Acara Pidana dan peraturan pelaksanaannya. Ganti. . . SK No294927A -t27- Ganti rugi sebagaimana dimaksud pada ayat (7) merupakan hak dari pihak yang dirugikan. Ganti rugi sebagaimana dimaksud pada ayat (7) merupakan hak dari pihak yang dirugikan. Dalam hal perkara berasal dari penyidik Otoritas Jasa Keuangan, penyidik Kepolisian Negara Republik Indonesia wajib memberitahukan penetapan pengadilan sebagaimana dimaksud pada ayat (6) kepada penyidik Otoritas Jasa Keuangan dalam jangka waktu paling lama 3 (tiga) hari terhitung sejak penetapan pengadilan disampaikan kepada penyidik Kepolisian Negara Republik Indonesia.",
+       "content": "Ketentuan mengenai persyaratan, pengangkatan, kualifrkasi, pendidikan, pelatihan, dan sertifikasi pegawai Otoritas Jasa Keuangan sebagai penyidik sebagaimana dimalsud pada ayat (6) diatur sesuai dengan Kitab Undang-Undang Hukum Acara Pidana dan peraturan pelaksanaannya.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5968,7 +6153,7 @@
        "type": "AYAT",
        "orderIndex": 9,
        "label": "Ayat (9)",
-       "content": "Pengangkatan . . . SK No29492lA -t2t- Pengangkatan, pemindahan, pemberhentian, dan pelantikan penyidik Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (1) huruf b dilakukan atas dasar pertimbangan dan peraturan yang berlaku pada kementerian/lembaga asal penyidik Otoritas Jasa Keuangan. Dalam hat kesepakatan sebagaimana dimaksud pada ayat (71 telah dipenuhi seluruhnya oleh pihak yang diduga melakukan tindak pidana di sektor jasa keuangan atau keluarganya, penyelidik tindak pidana di sektor jasa keuangan menghentikan penyelidikan dan menerbitkan surat penghentian penyelidikan atas perintah penyidik di sektor jasa keuangan. (10)Surat penghentian penyelidikan sebagaimana dimaksud pada ayat (9) disampaikan oleh penyelidik Otoritas Jasa Keuangan kepada penyidik Otoritas Jasa Keuangan yang selanjutnya disampaikan kepada penyidik Kepolisian Negara Republik Indonesia untuk diberitahukan kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari. Dalam hal kesepakatan sebagaimana dimaksud pada ayat (71 telah dipenuhi seluruhnya oleh tersangka atau keluarganya, penyidik tindak pidana di sektor jasa keuangan menghentikan penyidikan dan menerbitkan surat penghentian penyidikan. Dalam hal tidak tercapai kesepakatan sebagaimana dimaksud pada ayat (3), penuntut umum berwenang melanjutkan proses penuntutan. Paragral 4 Tahap Pemeriksaan di Sidang Pengadilan Pasal 278N",
+       "content": "Pengangkatan . . . SK No29492lA -t2t- Pengangkatan, pemindahan, pemberhentian, dan pelantikan penyidik Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (1) huruf b dilakukan atas dasar pertimbangan dan peraturan yang berlaku pada kementerian/lembaga asal penyidik Otoritas Jasa Keuangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -5977,7 +6162,7 @@
        "type": "AYAT",
        "orderIndex": 10,
        "label": "Ayat (10)",
-       "content": "Penyidik Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (3) berwenang dan bertanggung jawab: Surat penghentian penyidikan sebagaimana dimaksud pada ayat (9) diberitahukan oleh penyidik Otoritas Jasa Keuangan melalui penyidik Kepolisian Negara Republik Indonesia kepada penuntut umurn dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari.",
+       "content": "Penyidik Otoritas Jasa Keuangan sebagaimana dimaksud pada ayat (3) berwenang dan bertanggung jawab:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -6114,7 +6299,7 @@
        "type": "AYAT",
        "orderIndex": 11,
        "label": "Ayat (11)",
-       "content": "Dalam rangka pelaksanaan penyidikan sebagaimana dimaksud pada ayat (10), penyidik tindak pidana di sektor jasa keuangan berwenang memperoleh keterangan dari Bank tentang keadaan keuangan pihak yang diduga melakukan atau terlibat dalam tindak pidana di bidang Pasar Modal pada Bank. Surat penghentian penyelidikan sebagaimana dimaksud pada ayat (9) disampaikan oleh penyelidik Kepolisian Negara Republik Indonesia kepada penyidik Kepolisian Negara Republik Indonesia untuk diberitahukan kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari. Surat. .. SK No29493lA REPUBUK INDONESI,A Surat penghentian penyidikan sebagaimana dimaksud pada ayat (9) diberitahukan oleh penyidik Kepolisian Negara Republik Indonesia kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari.",
+       "content": "Dalam rangka pelaksanaan penyidikan sebagaimana dimaksud pada ayat (10), penyidik tindak pidana di sektor jasa keuangan berwenang memperoleh keterangan dari Bank tentang keadaan keuangan pihak yang diduga melakukan atau terlibat dalam tindak pidana di bidang Pasar Modal pada Bank.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -6123,28 +6308,9 @@
        "type": "AYAT",
        "orderIndex": 12,
        "label": "Ayat (12)",
-       "content": "Dalam melaksanakan kewenangan dan tanggung jawabnya sebagaimana dimaksud pada ayat (10), penyidik Otoritas Jasa Keuangan mengacu pada Kitab Undang-Undang Hukum Acara Pidana. Dalam hal: Dalam hal tidak tercapai kesepakatan sebagaimana dimaksud pada ayat (7), penyidik tindak pidana di sektor jasa keuangan berwenang melanjutkan proses penyidikan. Paragraf 3 Tahap Penuntutan Pasal 278M",
+       "content": "Dalam melaksanakan kewenangan dan tanggung jawabnya sebagaimana dimaksud pada ayat (10), penyidik Otoritas Jasa Keuangan mengacu pada Kitab Undang-Undang Hukum Acara Pidana.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-12/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "penyelidik tindak pidana di sektor jasa keuangan tidak menyetujui permohonan penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana; atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-12/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "pihak yang mengajukan permohonan penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana tidak memenuhi sebeglan atau seluruh kesepakatan sebagaimana dimaksud padaayal(71, penyelidik tindak pidana di sektor jasa keuangan berwenang melanjutkan proses penyelidikan. Pasal 278J. . . SK No294928A -t2a- Pasal 278J",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-13",
@@ -6181,9 +6347,230 @@
        "content": "Penuntut umum wajib menindaklanjuti dan memutuskan tindak lanjut hasil penyidikan sesuai kewenangannya paling lama 90 (sembilan puluh) hari terhitung sejak diterimanya berkas perkara sebagaimana dimaksud pada ayat (1). Pasal 278E. . . SK No294924A REPUBUK INDONESIA -t24- Pasal 278E Penyidik Pegawai Negeri Sipil diharuskan bekerja sama dengan instansi terkait. BAB XXIIB PEI{YELESAIAN PERKARA DI SEKTOR JASA KEUANGAN MELALUI KEADILAN RESTORATIF Bagian Kesatu Umum Pasal 278F",
        "versionTag": "ORIGINAL",
        "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-2026/pasal-2781",
+     "type": "PASAL",
+     "orderIndex": 2781,
+     "label": "Pasal 2781",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyelidik tindak pidana di sektor jasa keuangan berwenang menetapkan dimulainya, tidak dilakukannya, atau dihentikannya penyelidikan atas perintah penyidik tindak pidana di sektor jasa keuangan terhadap tindak pidana di sektor jasa keuangan. (21 Sebelum menetapkan dimulainya penyidikan sebagaimana dimaksud pada ayat (1), penyelidik tindak pidana di sektor jasa keuangan melakukan penyelidikan terhadap dugaan tindak pidana di sektor jasa keuangan. Selain ganti rugi sebagaimana dimaksud dalam Pasal 2781 ayat (8), pihak yang diduga melakukan tindak pidana di sektor jasa keuangan dapat dikenai tindakan administratif berupa pemberian sanksi administratif oleh Otoritas Jasa Keuangan. (21 Sanksi administratif sebagaimana dimaksud pada ayat (1), meliputi: Penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana di bidang Pasar Modal pada tahap penyelidikan hanya dapat dilakukan oleh penyelidik Kepolisian Negara Republik Indonesia atas perintah penyidik Kepolisian Negara Republik Indonesia. (21 Dalam melakukan penilaian sebagaimana dimaksud dalam Pasal 278F ayat (2) di bidang Pasar Modal, penyelidik Kepolisian Negara Republik Indonesia mempertimbangkan minimal: Dalam hal penyidik tindak pidana di sektor jasa keuangan memutuskan suatu peristiwa merupakan tindak pidana, penyidik melakukan penyidikan. (21 Penyidik tindak pidana di sektor jasa keuangan berwenang menetapkan dimulainya, tidak dilakukannya, atau dihentikannya penyidikan terhadap tindak pidana di sektor jasa keuangan. Pada tahap penuntutan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Dalam hal penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimalsud dalam Pasal 278I sampai dengan Pasal 278M tidak dapat dilakukan, penerapan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan pada tahap pemeriksaan di sidang pengadilan melalui Putusan Pengadilan dan pelaksanaan Putusan Pengadilan. (2lPada. . . SK No2%933 A (21 Pada tahap pemeriksaan di sidang pengadilan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "peringatantertulis; nilai . . . SK No294929A REPUBLIK INDONESI,A -t29- nilai transaksi dari tindak pidana atau dampak tindak pidana; permohonan yang diajukan oleh tersangka atau keluarganya, dan/atau korban atau keluarganya; atau permohonan yang diajukan oleh terdakwa atau keluarganya, dan/ atau korban atau keluarganya; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pembatasan produk dan/atau layanan dan/ atau kegiatan usaha untuk sebagian atau seluruhnya; ada atau tidak adanya penyelesaian atas kerugian yang timbul akibat tindak pidana; penawaran dari penuntut umum kepada korban atau tersangka. (21 Penyelesaian perkara melalui keadilan restoratif pada tahap Penuntutan dilakukan melalui kesepakatan antara tersangka atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh pelaku, korban, dan penuntut umum. penawaran dari hakim kepada korban atau terdakwa.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "pembekuan produk dan/atau layanan dan/ atau kegiatan usaha untuk sebagian atau seluruhnya; akibat tindak pidana terhadap kegiatan penawaran dan/ atau perdagangan Efek secara keseluruhan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "pemberhentianpengurus; dampak kerugian terhadap sistem Pasar Modal atau kepentingan pemodal atau investor dan/atau masyarakat. Paragraf 2 Tahap Penyidikan Pasal 278L",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "dendaadministratif;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "pencabutan izin produk dan/ atau layanan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "pencabutan izin usaha; dan/ atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-1/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "sanksi administratif lain yang ditetapkan oleh Otoritas Jasa Keuangan. Pasal 278K",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
       },
       {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-4",
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pada tahap penyelidikan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Pada tahap penyidikan, penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif dapat dilakukan melalui: Dalam hal tercapai kesepakatan penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimaksud pada ayat (2), tersangka atau keluarganya wajib melaksanakan kesepakatan termasuk membayar ganti rugi.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "permohonan . .. SK No294926A REPUBLIK INDONESI.A permohonan yang diajukan oleh pihak yang diduga melakukan tindak pidana atau keluarganya, dan/ atau korban tindak pidana atau keluarganya; atau permohonan yang diajukan oleh tersangka atau keluarganya, dan/ atau korban atau keluarganya; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "penawaran dari penyelidik tindak pidana di sektorjasa keuangan, kepada korban atau pihak yang diduga melakukan tindak pidana. (41 Penyelidik tindak pidana di sektor jasa keuangan melakukan penilaian terhadap permohonan atau penawaran penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana sebagaimana dimaksud pada ayat (3) huruf a dan huruf b, serta menghitung nilai kerugian atas dugaan tindak pidana. penawaran dari penyidik tindak pidana di sektor jasa keuangan kepada korban atau tersangka.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Dalam melakukan penilaian sebagaimana dimaksud pada ayat (4), penyelidik tindak pidana di sektor jasa keuangan mempertimbangkan minimal: Dalam . . . SK No294930A REPUBLIK INDONESTA Dalam melakukan penilaian terhadap permohonan penyelesaian perkara di sektorjasa keuangan melalui keadilan restoratif dan perhitungan nilai kerugian atas tindak pidana sebagaimana dimaksud pada ayat (4), penyidik tindak pidana di sektor jasa keuangan mempertimbangkan minimal: Kesepakatan . . . SK No294932A REPUBUK INDONESIA Kesepakatan sebagaimana dimaksud pada ayat (3) dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh tersangka dan penuntut umum.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-5/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "ada atau tidaknya penyelesaian atas kerugian yang timbul akibat tindak pidana; ada atau tidaknya penyelesaian atas kerugian yang timbul akibat tindak pidana;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-5/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "nilai transaksi dan/atau nilai kerugian atas dugaan tindak pidana; dan nilai transaksi dan/ atau nilai kerugian atas dugaan tindak pidana; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-5/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "dampak terhadap sektor jasa keuangan, IJK, dan/ atau kepentingan nasabah, pemodal atau investor, dan/ atau masyarakat. dampak terhadap sektor jasa keuangan, LJK, dan/ atau kepentingan nasabah, pemodal atau investor, dan/ atau masyarakat.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Penyelesaian perkara melalui keadilan restoratif pada tahap penyelidikan dilakukan melalui kesepakatan antara pihak yang diduga melakukan tindak pidana atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepalatan penyelesaian perkara dan ditandatangani oleh pihak yang diduga melakukan tindak pidana, korban, dan penyelidik tindak pidana di sektor jasa keuangan. (71 Dalam hal tercapai kesepakatan untuk penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimaksud pada ayat (6), pihak yang diduga melakukan tindak pidana atau keluarganya wajib melaksanakan kesepakatan termasuk membayar ganti rugi. Penyelesaian perkara melalui keadilan restoratif pada tahap penyidikan dilakukan melalui kesepakatan antara tersangka atau keluarganya dengan korban tindak pidana atau keluarganya yang dibuktikan dengan surat kesepakatan penyelesaian perkara dan ditandatangani oleh pelaku, korban, dan penyidik tindak pidana di sektor jasa keuangan. Berdasarkan surat kesepakatan sebagaimana dimaksud pada ayat (5) penuntut umum menerbitkan surat ketetapan penghentian penuntutan. (71 Surat ketetapan penghentian penuntutan sebagaimana dimaksud pada ayat (6) dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari dan wajib disampaikan penuntut umum kepada penyidik Kepolisian Negara Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-8",
+       "type": "AYAT",
+       "orderIndex": 8,
+       "label": "Ayat (8)",
+       "content": "Ganti. . . SK No294927A -t27- Ganti rugi sebagaimana dimaksud pada ayat (7) merupakan hak dari pihak yang dirugikan. Ganti rugi sebagaimana dimaksud pada ayat (7) merupakan hak dari pihak yang dirugikan. Dalam hal perkara berasal dari penyidik Otoritas Jasa Keuangan, penyidik Kepolisian Negara Republik Indonesia wajib memberitahukan penetapan pengadilan sebagaimana dimaksud pada ayat (6) kepada penyidik Otoritas Jasa Keuangan dalam jangka waktu paling lama 3 (tiga) hari terhitung sejak penetapan pengadilan disampaikan kepada penyidik Kepolisian Negara Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-9",
+       "type": "AYAT",
+       "orderIndex": 9,
+       "label": "Ayat (9)",
+       "content": "Dalam hat kesepakatan sebagaimana dimaksud pada ayat (71 telah dipenuhi seluruhnya oleh pihak yang diduga melakukan tindak pidana di sektor jasa keuangan atau keluarganya, penyelidik tindak pidana di sektor jasa keuangan menghentikan penyelidikan dan menerbitkan surat penghentian penyelidikan atas perintah penyidik di sektor jasa keuangan. (10)Surat penghentian penyelidikan sebagaimana dimaksud pada ayat (9) disampaikan oleh penyelidik Otoritas Jasa Keuangan kepada penyidik Otoritas Jasa Keuangan yang selanjutnya disampaikan kepada penyidik Kepolisian Negara Republik Indonesia untuk diberitahukan kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari. Dalam hal kesepakatan sebagaimana dimaksud pada ayat (71 telah dipenuhi seluruhnya oleh tersangka atau keluarganya, penyidik tindak pidana di sektor jasa keuangan menghentikan penyidikan dan menerbitkan surat penghentian penyidikan. Dalam hal tidak tercapai kesepakatan sebagaimana dimaksud pada ayat (3), penuntut umum berwenang melanjutkan proses penuntutan. Paragral 4 Tahap Pemeriksaan di Sidang Pengadilan Pasal 278N",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-11",
+       "type": "AYAT",
+       "orderIndex": 11,
+       "label": "Ayat (11)",
+       "content": "Surat penghentian penyelidikan sebagaimana dimaksud pada ayat (9) disampaikan oleh penyelidik Kepolisian Negara Republik Indonesia kepada penyidik Kepolisian Negara Republik Indonesia untuk diberitahukan kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari. Surat. .. SK No29493lA REPUBUK INDONESI,A Surat penghentian penyidikan sebagaimana dimaksud pada ayat (9) diberitahukan oleh penyidik Kepolisian Negara Republik Indonesia kepada penuntut umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-12",
+       "type": "AYAT",
+       "orderIndex": 12,
+       "label": "Ayat (12)",
+       "content": "Dalam hal: Dalam hal tidak tercapai kesepakatan sebagaimana dimaksud pada ayat (7), penyidik tindak pidana di sektor jasa keuangan berwenang melanjutkan proses penyidikan. Paragraf 3 Tahap Penuntutan Pasal 278M",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-12/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "penyelidik tindak pidana di sektor jasa keuangan tidak menyetujui permohonan penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-12/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pihak yang mengajukan permohonan penyelesaian perkara melalui keadilan restoratif atas dugaan tindak pidana tidak memenuhi sebeglan atau seluruh kesepakatan sebagaimana dimaksud padaayal(71, penyelidik tindak pidana di sektor jasa keuangan berwenang melanjutkan proses penyelidikan. Pasal 278J. . . SK No294928A -t2a- Pasal 278J",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -6192,11 +6579,20 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2788/ayat-7",
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-7",
        "type": "AYAT",
        "orderIndex": 7,
        "label": "Ayat (7)",
        "content": "Dalam hal tercapai kesepakatan untuk penyelesaian perkara di sektor jasa keuangan melalui keadilan restoratif sebagaimana dimaksud pada ayat (6) tersangka atau keluarganya wajib melaksanakan kesepakatan termasuk membayar ganti rugi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-4-tahun-2026/pasal-2781/ayat-10",
+       "type": "AYAT",
+       "orderIndex": 10,
+       "label": "Ayat (10)",
+       "content": "Surat penghentian penyidikan sebagaimana dimaksud pada ayat (9) diberitahukan oleh penyidik Otoritas Jasa Keuangan melalui penyidik Kepolisian Negara Republik Indonesia kepada penuntut umurn dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) hari.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -6242,254 +6638,7 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "LJK Aset Kripto, LrK AKD selain Aset Kripto, dan/atau Setiap Orang yang melanggar ketentuan dalam Pasal 22lD dan Pasal 221F dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/ atau pidana denda paling banyak kategori VIIL Pasal II",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-1",
-       "type": "ANGKA",
-       "orderIndex": 1,
-       "label": "Angka 1",
-       "content": "Ketentuan mengenai persetujuan DPR atas rencana kerja dan anggaran tahunan untuk kegiatan operasional Lembaga Penjamin Simpanan sebagaimana dimaksud dalam Pasal 86 pada angka 25 dalam Pasal 7 mulai berlaku untuk tahun anggaran 2027.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-2",
-       "type": "ANGKA",
-       "orderIndex": 2,
-       "label": "Angka 2",
-       "content": "Persetujuan DPR atas rencana kerja dan anggaran tahunan untuk kegiatan operasional l,embaga Penjamin Simpanan untuk tahun anggaran 2027 diberikan paling lambat tanggal 31 Desember 2O26.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-3",
-       "type": "ANGKA",
-       "orderIndex": 3,
-       "label": "Angka 3",
-       "content": "Ketentuan mengenai pungutan yang dikecualikan dari pengenaan pajak penghasilan sebagaimana dimaksud dalam Pasal 37 ayat (3) pada angka 39 dalam Pasal 8 mulai berlaku terhadap pungutan Tahun 2027.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-4",
-       "type": "ANGKA",
-       "orderIndex": 4,
-       "label": "Angka 4",
-       "content": "Penyelenggaraan program penjaminan polis berlaku paling lambat bulan Januari 2028.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5",
-       "type": "ANGKA",
-       "orderIndex": 5,
-       "label": "Angka 5",
-       "content": "Ketentuan mengenai tindakan yang dapat dilakukan oleh Lembaga Penjamin Simpanan dalam penyelamatan Perusahaan Asuransi dan Perusahaan Asuransi Syariah Dalam Resolusi sebagaimana diatur dalam:",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "Pasal 2OA ayat (l) huruf a pada angka 8 dalam Pasal 7;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "Pasal22Aayat(21huruf a dan Pasal 22Aayal (3) pada angka 9 dalam Pasal 7;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "Pasal24A pada angka 10 dalam Pasal 7;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "Pasal 26 ayat (1) huruf b, Pasal 26 ayat (1) huruf e, Pasal 26 ayat (1) huruf f pada angka 12 dalam Pasal 7;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "Pasal27 pada angka 13 dalam Pasal 7;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-f",
-         "type": "HURUF",
-         "orderIndex": 6,
-         "label": "Huruf f",
-         "content": "Pasal 28 pada angka 14 dalam Pasal 7; I. Pasal 29 pada angka 15 dalam Pasal 7; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-5/huruf-h",
-         "type": "HURUF",
-         "orderIndex": 8,
-         "label": "Huruf h",
-         "content": "Pasal 30 . . . SK No294935A Pasal 30 pada angka 16 dalam Pasal 7, mulai berlaku pada tanggal 1 Januari 2030.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-6",
-       "type": "ANGKA",
-       "orderIndex": 6,
-       "label": "Angka 6",
-       "content": "Pada saat Undang-Undang ini mulai berlaku:",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-6/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "satuan tugas sebagaimana dimaksud dalam Pasal 247 h,arus dibentuk paling lama 1 (satu) tahun sejak Undang-Undang ini diundangkan; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-6/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "satuan tugas untuk penanganan kegiatan usaha tanpa izin di sektor jasa keuangan yang sudah ada pada saat berlakunya Undang-Undang ini tetap menjalankan tugas sampai dengan dibentuknya satuan tugas sebagaimana dimaksud dalam Pasal 247.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7",
-       "type": "ANGKA",
-       "orderIndex": 7,
-       "label": "Angka 7",
-       "content": "Pada saat Undang-Undang ini mulai berlaku:",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "bursa mineral dan komoditas strategis sebagaimana dimaksud dalam Pasal 132A dibentuk dan beroperasi terhitung sejak tanggd I Jawaari2O2T;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "tugas dan wewenang pengaturan dan pengawasan transaksi pada bursa mineral dan komoditas strategis dilakukan oleh Otoritas Jasa Keuangan terhitung sejak tanggal I Januai 2027 ;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "penahapan peralihan tugas dan wewenang pengaturan dan pengawasan transaksi pada bursa mineral dan komoditas strategis dari Badan Pengawas Perdagangan Berjangka Komoditi Indonesia ke Otoritas Jasa Keuangan diatur dalam Peraturan Otoritas Jasa Keuangan setelah berkonsultasi dengan DPR dan harus ditetapkan paling lambat 3 (tiga) bulan terhitung sejak Undang- Undang ini diundangkan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "Kepala Eksekutif Pengawas Bursa Mineral dan Komoditas Strategis sebagaimana dimaksud dalam Pasal 1O ayat l4l huruf i pada angka 32 dalam Pasal 8 ditetapkan dan diangkat sesuai dengan ketentuan peraturan pemndang-undangan ; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-7/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "Ketua Dewan Audit yang masih menjabat dinyatakan berhenti dengan diangkatnya Kepala Eksekutif Pengawas Bursa Mineral dan Komoditas Strategis sebagaimana dimaksud dalam Pasal 10 ayat (4) huruf I pada angka 32 dalam Pasal 8.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-8",
-       "type": "ANGKA",
-       "orderIndex": 8,
-       "label": "Angka 8",
-       "content": "Pada. . . SK No294935A REFUBLIK INDONEST,A Pada saat Undang-Undang ini mulai berlaku:",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-8/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "penyelenggara perdagangan aset keuangan digital termasuk aset kripto, pemegang saham, PSP, dan pihak utamanya yang telah memperoleh persetujuan atau perizinan dari pihak yang berwenang sebelum peralihan tugas pengaturan dan pengawasan aset keuangan digital termasuk aset kripto kepada Otoritas Jasa Keuangan, dan telah memperoleh persetujuan atau perizrnan dari Otoritas Jasa Keuangan pasca beralihnya kewenangan tugas pengaturan dan pengawasan aset keuangan digital termasuk aset kripto, diakui sebagai LJK Aset Kripto dan LJK AKD selain Aset Kripto, pemegang saham, PSP dan pihak utamanya sebagaimana dimaksud dalam Undang-Undang ini;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-8/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "LJK Aset Kripto dan LJK AKD selain Aset Kripto yang telah mendapatkan izin usaha sebelum berlakunya Undang Undang ini, dinyatakan telah memperoleh izin usaha berdasarkan Undang-Undang ini; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-8/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "bursa aset kripto dan bursa aset keuangan digital selain aset kripto sebagaimana dimaksud dalam Pasal 221A ayat (1) huruf b dan Pasal 221F wajib menyelenggarakan perdagangan dan mempertemukan penawaran jual dan beli aset kripto dan aset keuangan digital selain aset kripto pihak- pihak lain dengan tqiuan memperdagangkan aset kripto dan aset keuangan digital selain aset kripto di antara mereka dalam waktu 1 (satu) tahun setelah Undang-Undang ini ditetapkan.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-9",
-       "type": "ANGKA",
-       "orderIndex": 9,
-       "label": "Angka 9",
-       "content": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan pelaksanaan dari Undang-Undang Nomor 4 Tahun 2O23 tentar:g Pengembangan dan Penguatan Sektor Keuangan (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 6845) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "uu-no-4-tahun-2026/pasal-2780/angka-10",
-       "type": "ANGKA",
-       "orderIndex": 10,
-       "label": "Angka 10",
-       "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . SK No296527A PRES!DEN REPUBUK INDONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan dengan dalam Lembaran Negara Republik Undang-Undang ini Disahkan di Jakarta pada tanggal 17 Juni 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 17 Juni2O26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 62 Salinan sesuai dengan aslinya KE RIAN SEKRETARIAT NEGARA BLIK INDONESIA rundang-undangan dan trasi Hukum,. =r!, * IK S anna Djaman SK No294697A EIII=FII'trN REPUBLIK INOONESIA",
+       "content": "LJK Aset Kripto, LrK AKD selain Aset Kripto, dan/atau Setiap Orang yang melanggar ketentuan dalam Pasal 22lD dan Pasal 221F dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/ atau pidana denda paling banyak kategori VIIL",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -6499,9 +6648,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 51% judul pasal di PDF yang terbaca (114 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..2788): [3, 9, 15, 16, 19, 21, 22, 23, 24, 27]…"
   ],
   "publishMode": "QUARANTINE"

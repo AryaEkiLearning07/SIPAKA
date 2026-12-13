@@ -30,12 +30,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 22,
-  "pasal": 154,
+  "bab": 23,
+  "pasal": 156,
   "ayat_angka": 108,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 29,
+  "cakupan": 0.793
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-36-tahun-2008/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 50, Tambahan Lembaran Negara Republik Indonesia Nomor 3263) yang telah beberapa kali diubah dengan Undang-Undang: a. Nomor 7 Tahun 1991 (Lembaran Negara Republik Indonesia Tahun 1991 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 3459); b. Nomor 10 Tahun 1994 (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 60, Tambahan Lembaran Negara Republik Indonesia Nomor 3567); c. Nomor 17 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 3985); diubah ... diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-36-tahun-2008/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 substansi tetap dan Penjelasannya diubah sehingga rumusan Penjelasan Pasal 1 adalah sebagaimana tercantum dalam Penjelasan Pasal demi Pasal Angka 1 Undang-Undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2008/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 2 ayat (1) sampai dengan ayat (5) diubah dan di antara ayat (1) dan ayat (2) disisipkan 1 (satu) ayat, yakni ayat (1a) sehingga Pasal 2 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-36-tahun-2008/pasal-2",
    "type": "PASAL",
@@ -536,7 +566,7 @@
        "type": "HURUF",
        "orderIndex": 11,
        "label": "Huruf k",
-       "content": "penghasilan firma, dan kongsi, saham-saham, yang atau atas diterima diperoleh perusahaan modal ventura berupa bagian laba dari badan pasangan usaha yang didirikan dan menjalankan usaha atau kegiatan di Indonesia, dengan syarat badan pasangan usaha tersebut:",
+       "content": "penghasilan firma, dan kongsi, saham-saham, atas atau yang diterima diperoleh perusahaan modal ventura berupa bagian laba dari badan pasangan usaha yang didirikan dan menjalankan usaha atau kegiatan di Indonesia, dengan syarat badan pasangan usaha tersebut:",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1256,7 +1286,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "Penyusutan atas pengeluaran untuk pembelian, pendirian, penambahan, perbaikan, atau perubahan harta berwujud, kecuali tanah yang berstatus hak milik, hak guna bangunan, hak guna usaha, dan hak pakai, yang dimiliki dan digunakan untuk mendapatkan, menagih, dan memelihara penghasilan yang mempunyai masa manfaat lebih dari 1 (satu) tahun dilakukan dalam bagian-bagian yang sama besar selama masa manfaat yang telah ditentukan bagi harta tersebut. atas harta berwujud pengeluaran Penyusutan sebagaimana dimaksud pada ayat (1) selain bangunan, dapat juga dilakukan dalam bagian-bagian yang menurun selama masa manfaat, yang dihitung dengan cara menerapkan tarif penyusutan atas nilai sisa buku, dan pada akhir masa manfaat nilai sisa buku disusutkan sekaligus, dengan syarat dilakukan secara taat asas. dimulai Penyusutan dilakukannya pada pengeluaran, kecuali untuk harta yang masih dalam proses pengerjaan, penyusutannya dimulai pada bulan selesainya pengerjaan harta tersebut. bulan",
+   "content": "Penyusutan atas pengeluaran untuk pembelian, pendirian, penambahan, perbaikan, atau perubahan harta berwujud, kecuali tanah yang berstatus hak milik, hak guna bangunan, hak guna usaha, dan hak pakai, yang dimiliki dan digunakan untuk mendapatkan, menagih, dan memelihara penghasilan yang mempunyai masa manfaat lebih dari 1 (satu) tahun dilakukan dalam bagian-bagian yang sama besar selama masa manfaat yang telah ditentukan bagi harta tersebut. atas harta berwujud pengeluaran Penyusutan sebagaimana dimaksud pada ayat (1) selain bangunan, dapat juga dilakukan dalam bagian-bagian yang menurun selama masa manfaat, yang dihitung dengan cara menerapkan tarif penyusutan atas nilai sisa buku, dan pada akhir masa manfaat nilai sisa buku disusutkan sekaligus, dengan syarat dilakukan secara taat asas. dimulai Penyusutan dilakukannya pada pengeluaran, kecuali untuk harta yang masih dalam proses pengerjaan, penyusutannya dimulai pada bulan selesainya pengerjaan harta tersebut. bulan Pada saat Undang-Undang ini mulai berlaku:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -1382,6 +1412,24 @@
      "orderIndex": 11,
      "label": "Angka 11",
      "content": "Ketentuan Pasal 14 ayat (2), ayat (3), ayat (5), dan ayat (7) serta Penjelasan ayat (4) diubah sehingga Pasal 14 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2008/pasal-11/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Wajib Pajak yang tahun bukunya berakhir setelah tanggal 30 Juni 2001 wajib menghitung pajaknya berdasarkan ketentuan sebagaimana diatur dalam Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 17 Tahun 2000 tentang Perubahan Ketiga atas Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2008/pasal-11/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Wajib Pajak yang tahun bukunya berakhir setelah tanggal 30 Juni 2009 wajib menghitung pajaknya berdasarkan ketentuan sebagaimana diatur dalam Undang-Undang Nomor 7 Tahun 1983 sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang ini. Undang-Undang ini mulai berlaku pada tanggal 1 Januari 2009. Agar ... setiap Agar pengundangan Undang-Undang dalam Lembaran Negara Republik Indonesia. mengetahuinya, orang memerintahkan ini dengan penempatannya Disahkan di Jakarta pada tanggal 23 September 2008 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 23 September 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 133 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, SETIO SAPTO NUGROHO",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -2621,35 +2669,17 @@
    "type": "PASAL",
    "orderIndex": 35,
    "label": "Pasal 35",
-   "content": "Hal-hal yang belum cukup diatur dalam rangka pelaksanaan Undang-Undang ini diatur lebih lanjut dengan Peraturan Pemerintah. Pasal II Pada saat Undang-Undang ini mulai berlaku:",
+   "content": "Hal-hal yang belum cukup diatur dalam rangka pelaksanaan Undang-Undang ini diatur lebih lanjut dengan Peraturan Pemerintah.",
    "versionTag": "ORIGINAL",
-   "children": [
-    {
-     "canonicalPath": "uu-no-36-tahun-2008/pasal-35/angka-1",
-     "type": "ANGKA",
-     "orderIndex": 1,
-     "label": "Angka 1",
-     "content": "Wajib Pajak yang tahun bukunya berakhir setelah tanggal 30 Juni 2001 wajib menghitung pajaknya berdasarkan ketentuan sebagaimana diatur dalam Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 17 Tahun 2000 tentang Perubahan Ketiga atas Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "uu-no-36-tahun-2008/pasal-35/angka-2",
-     "type": "ANGKA",
-     "orderIndex": 2,
-     "label": "Angka 2",
-     "content": "Wajib Pajak yang tahun bukunya berakhir setelah tanggal 30 Juni 2009 wajib menghitung pajaknya berdasarkan ketentuan sebagaimana diatur dalam Undang-Undang Nomor 7 Tahun 1983 sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang ini. Undang-Undang ini mulai berlaku pada tanggal 1 Januari 2009. Agar ... setiap Agar pengundangan Undang-Undang dalam Lembaran Negara Republik Indonesia. mengetahuinya, orang memerintahkan ini dengan penempatannya Disahkan di Jakarta pada tanggal 23 September 2008 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 23 September 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 133 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, SETIO SAPTO NUGROHO",
-     "versionTag": "ORIGINAL",
-     "children": []
-    }
-   ]
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..35): [1, 5, 10, 12, 13, 15, 20, 27, 28, 30]…"
+   "CAKUPAN RENDAH: hanya 79% judul pasal di PDF yang terbaca (29 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..35): [5, 10, 12, 13, 15, 20, 27, 28, 30, 31]…"
   ],
   "publishMode": "QUARANTINE"
  }

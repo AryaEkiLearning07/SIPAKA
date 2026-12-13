@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-31-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat tentang perubahan Undang-undang Postspaarbank (Undang-undang Darurat No. 9 tahun 1950) ditetapkan sebagai Undang-undang, yang berbunyi sebagai berikut: Dalam Undang-undang Postspaarbank, sebagaimana teakhir telah diubah menurut Statsblad 1941 No. 295, diadakan perubahan sebagai berikut : a. Dalam Pasal 1 ayat 1 \"Batavia\" menjadi \"Jakarta\". Dalam Pasal I ayat-:2 \"Postspaarbank in Indonesia\" menjadi \"Bank Tabungah Pos\". b. Dalam Pasal 3 ayat 2 bilangan \"lima\"dijadikan \"tujuh\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-31-tahun-1953/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar … Agar supaya setiap orang dapat mengetahunya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Desember 1953. Presiden Republik Indonesia, ttd SOEKARNO. Menteri Perhubungan. ttd ROOSSENO. Diundangkan pada tanggal 28 Desember 1953 Menteri Kehakiman, ttd DJODY GONDOKUSUMO. LEMBARAN NEGARA NOMOR 81 TAHUN 1953",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

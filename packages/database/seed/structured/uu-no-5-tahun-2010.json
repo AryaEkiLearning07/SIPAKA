@@ -29,12 +29,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 11,
+  "bab": 5,
+  "pasal": 12,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 0.714
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-5-tahun-2010/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 22 Tahun 2002 tentang Grasi (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4234) diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-2010/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 2 ayat (2) dan ayat (3) diubah, sehingga seluruhnya berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-5-tahun-2010/pasal-2",
    "type": "PASAL",
@@ -158,18 +179,28 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Terhadap terpidana mati yang belum mengajukan permohonan grasi berdasarkan Undang-Undang Nomor 22 Tahun 2002 tentang Grasi, jangka waktu 1 (satu) tahun sebagaimana dimaksud dalam Pasal 7 ayat (2) dihitung sejak Undang-Undang ini mulai berlaku. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 20 Agustus 2010 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 23 Agustus 2010 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2010 NOMOR 100 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+     "content": "Terhadap terpidana mati yang belum mengajukan permohonan grasi berdasarkan Undang-Undang Nomor 22 Tahun 2002 tentang Grasi, jangka waktu 1 (satu) tahun sebagaimana dimaksud dalam Pasal 7 ayat (2) dihitung sejak Undang-Undang ini mulai berlaku.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-2010/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 20 Agustus 2010 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 23 Agustus 2010 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2010 NOMOR 100 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..10): [1, 3, 4, 5, 6, 8, 9]"
+   "CAKUPAN RENDAH: hanya 71% judul pasal di PDF yang terbaca (7 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [3, 4, 5, 6, 8, 9]"
   ],
   "publishMode": "QUARANTINE"
  }

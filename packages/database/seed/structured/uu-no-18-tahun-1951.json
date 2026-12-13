@@ -25,18 +25,93 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-18-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Undang-undang No. 15 tahun 1950 Republik Indonesia diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-18-tahun-1951/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pasal 1 berbunyi : \"Daerah-daerah yang meliputi daerah Kabupaten 1. Bantul, 2. Sleman, 3. Gunungkidul dan 4. Kulon-Progo serta Adikarto ditetapkan berturut-turut menjadi Kabupaten 1. Bantul, 2. Sleman, 3. Gunungkidul dan 4. Kulon-Progo yang berhak mengatur dan mengurus rumah-tangganya sendiri\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-1951/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pasal 2 ayat (1) berbunyi : \"(1) Pemerintahan daerah Kabupaten tersebut dalam pasal 1 di atas berturut-turut berkedudukan di ibu-tempat 1. Bantul, 2. Sleman, 3. Wonosari dan 4. Wates\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-1951/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dalam pasal 3 ayat (1) kalimat : \"5. Adikarto terdiri dari 20 orang\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-18-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-18-tahun-1951/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Para pegawai-daerah bekas Kabupaten Adikarto atas hukum beralih dan bekerja pada Kabupaten Kulon-Progo dengan syarat-syarat, ketentuan ketentuan dan tingkatan yang sama sebagaimana mereka telah bekerja selaku pegawai-daerah pada Kabupaten Adikarto, kecuali apabila terhadap kedudukan-hukum mereka sebelumnya telah diadakan ketentuan-ketentuan lain. (2) Segala kekuasaan dan kewajiban, pun juga segala urusan dan pelaksanaan lain- lainnya, yang menurut perundang-undangan yang berlaku sebelum penggabungan menurut Undang-undang ini berada dalam tangan Pemerintahan Kabupaten Adikarto beserta penjabat-penjabatnya, untuk selanjutnya diselenggarakan dan alat-alat Kabupaten Pemerintahan dipenuhi perlengkapan dan kekuasaannya. Kulon-Progo beserta oleh",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-18-tahun-1951/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dengan tidak mengurangi ketentuan-ketentuan yang tercantum dalam pasal 5 Undang-undang No. 15 tahun 1950 Republik Indonesia, maka segala milik, laba dan rugi, serta hak-hak dan kewajiban dari bekas Kabupaten Adikarto itu diserahkan kepada Kabupaten Kulon-Progo.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-18-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan, dengan pengertian bahwa tindakan-tindakan dari pihak yang berkuasa, yang telah diambil berhubungan dengan dan mendahului penggabungan daerah-daerah Kabupaten itu, dengan Undang-undang ini dinyatakan sah. supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 12 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diundangkan pada tanggal 15 Oktober 1951. MENTERI KEHAKIMAN a.i., MENTERI DALAM NEGERI, M.A. PELLAUPESSY.ISKAQ TJOKROHADISURJO. LN 1951/101",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

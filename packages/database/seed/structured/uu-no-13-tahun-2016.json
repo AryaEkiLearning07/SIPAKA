@@ -33,9 +33,11 @@
  },
  "stats": {
   "bab": 19,
-  "pasal": 158,
+  "pasal": 164,
   "ayat_angka": 112,
-  "huruf": 50
+  "huruf": 49,
+  "pasal_di_pdf": 173,
+  "cakupan": 0.948
  },
  "nodes": [
   {
@@ -382,7 +384,7 @@
      "type": "PASAL",
      "orderIndex": 11,
      "label": "Pasal 11",
-     "content": "REFU BLII( INDONESIA Pasal 1 1 Kecuali terbukti lain, pihak yang dianggap sebagai Inventor adalah seorang atau beberapa orang yang untuk pertama kali dinyatakan sebagai Inventor dalam permohonan.",
+     "content": "REFU BLII( INDONESIA Kecuali terbukti lain, pihak yang dianggap sebagai Inventor adalah seorang atau beberapa orang yang untuk pertama kali dinyatakan sebagai Inventor dalam permohonan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -632,7 +634,7 @@
      "type": "PASAL",
      "orderIndex": 25,
      "label": "Pasal 25",
-     "content": "Permohonan sebagaimana dimaksud dalam pasal 24, paling sedikit memuat: a. tanggal, bulan, dan tahun surat permohonan; b. nama, alamat lengkap, dan kewarganegaraan Inventor; c. nama, alamat lengkap, dan kewarganegaraan Pemohon dalam hal Pemohon adalah bukan badan hukum; d. nama dan alamat lengkap Pemohon dalam hal Pemohon adalah badan hukum; e. nama, dan alamat lengkap Kuasa dalam hal Permohonan diajukan melalui Kuasa; dan f. nama negara dan Tanggal penerimaan permohonan yang pertama kali dalam hal permohonan diajukan dengan Hak Prioritas. c. b. a. Permohonan sebagaimana dimaksud pada ayat (1) harus dilampiri persyaratan: judul Invensi; deskripsi tentang Invensi; klaim atau beberapa klaim Invensi; abstrak Invensi; gambar yang disebutkan dalam deskripsi yang diperlukan untuk memperjelas Invensi, jik; Permohonan dilampiri dengan gambar; surat kuasa dalam hal Permohonan diajukan melalui Kuasa; d. e. f. g. surat pernyataan kepemilikan Invensi oleh Inventor; h. surat pengalihan hak kepemilikan Invensi dalam hal Permohonan diajukan oleh pemohon yang bukan Inventor; dan i. surat bukti penyimpanan jasad renik dalam hal Permohonan terkait dengan jasad renik.",
+     "content": "Permohonan sebagaimana dimaksud dalam pasal 24, paling sedikit memuat: a. tanggal, bulan, dan tahun surat permohonan; b. nama, alamat lengkap, dan kewarganegaraan Inventor; c. nama, alamat lengkap, dan kewarganegaraan Pemohon dalam hal Pemohon adalah bukan badan hukum; d. nama dan alamat lengkap Pemohon dalam hal Pemohon adalah badan hukum; e. nama, dan alamat lengkap Kuasa dalam hal Permohonan diajukan melalui Kuasa; dan f. nama negara dan Tanggal penerimaan permohonan yang pertama kali dalam hal permohonan diajukan dengan Hak Prioritas. c. a. b. Permohonan sebagaimana dimaksud pada ayat (1) harus dilampiri persyaratan: judul Invensi; deskripsi tentang Invensi; klaim atau beberapa klaim Invensi; abstrak Invensi; gambar yang disebutkan dalam deskripsi yang diperlukan untuk memperjelas Invensi, jik; Permohonan dilampiri dengan gambar; surat kuasa dalam hal Permohonan diajukan melalui Kuasa; d. e. f. g. surat pernyataan kepemilikan Invensi oleh Inventor; h. surat pengalihan hak kepemilikan Invensi dalam hal Permohonan diajukan oleh pemohon yang bukan Inventor; dan i. surat bukti penyimpanan jasad renik dalam hal Permohonan terkait dengan jasad renik.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -704,11 +706,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dokumen prioritas yang telah disahkan oleh pejabat yang berwenang di negara yang bersangkutan sebagaimana dimaksud pada ayat (2) harus sudah disampaikan kepada Menteri paling lama 16 (enam belas) bulan terhitung sejak tanggal prioritas. (a) Jika syarat sebagaimana dimaksud pada ayat (l), ayat (2), dan ayat (3) tidak dipenuhi Pemohon, permohonan dianggap diajukan tanpa menggunakan Hak prioritas. Pasal 3 1 Ketentuan sebagaimana dimaksud dalam pasal 24 sarnpai dengan Pasal 28 berlaku secara mutatis mutand.is terhadap Permohonan yang menggunakan Hak prioritas.",
+       "content": "Dokumen prioritas yang telah disahkan oleh pejabat yang berwenang di negara yang bersangkutan sebagaimana dimaksud pada ayat (2) harus sudah disampaikan kepada Menteri paling lama 16 (enam belas) bulan terhitung sejak tanggal prioritas. (a) Jika syarat sebagaimana dimaksud pada ayat (l), ayat (2), dan ayat (3) tidak dipenuhi Pemohon, permohonan dianggap diajukan tanpa menggunakan Hak prioritas.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "Ketentuan sebagaimana dimaksud dalam pasal 24 sarnpai dengan Pasal 28 berlaku secara mutatis mutand.is terhadap Permohonan yang menggunakan Hak prioritas.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-13-tahun-2016/pasal-32",
@@ -1009,12 +1020,22 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Jika suatu Invensi berkaitan dengan kepentingan pertahanan dan keamanan negara, Menteri menetapkan Permohonan terhadap Invensi tersebut tidak diumumkan setelah berkonsultasi dengan instansi yang menyelenggarakan urusan pemerintahan di bidang pertahanan dan keamanan negara. Menteri memberitahukan secara tertulis kepada Pemohon atau Kuasanya mengenai penetapan Permohonan yang tidak diumumkan sebagaimana dimaksud pada ayat (1). Dokumen Permohonan yang tidak diumumkan yang dikonsultasikan dengan instansi pemerintah sebagaimana dimaksud pada ayat (1), dikecualikan dari ketentuan sebagaimana dimaksud dalam Pasal 45 ayat (1). Instansi pemerintah sebagaimana dimaksud pada ayat wajib menjaga kerahasiaan Invensi dan dokumen Permohonan yang dikonsultasikan. (4) (3) Bagian Kedua Pemeriksaan Substantif Pasal 5 1 (1) (21 (3) (4) Permohonan pemeriksaan substantif diajukan secara tertulis kepada Menteri dengan dikenai biaya. Permohonan pemeriksaan substantif sebagaimana dimaksud pada ayat (1) diajukan paling lama 36 (tiga puluh enam) bulan terhitung sejak Tanggal Penerimaan. Jika permohonan pemeriksaan substantif tidak diajukan dalam batas waktu sebagaimana dimaksud pada ayat (i) atau biaya untuk itu tidak dibayar, Permohonan dianggap ditarik kembali. Menteri memberitahukan secara tertulis Permohonan yang dianggap ditarik kembali sebagaimana dimaksud pada ayat (2) kepada Pemohon atau Kuasanya.",
+       "content": "Jika suatu Invensi berkaitan dengan kepentingan pertahanan dan keamanan negara, Menteri menetapkan Permohonan terhadap Invensi tersebut tidak diumumkan setelah berkonsultasi dengan instansi yang menyelenggarakan urusan pemerintahan di bidang pertahanan dan keamanan negara. Menteri memberitahukan secara tertulis kepada Pemohon atau Kuasanya mengenai penetapan Permohonan yang tidak diumumkan sebagaimana dimaksud pada ayat (1). Dokumen Permohonan yang tidak diumumkan yang dikonsultasikan dengan instansi pemerintah sebagaimana dimaksud pada ayat (1), dikecualikan dari ketentuan sebagaimana dimaksud dalam Pasal 45 ayat (1). Instansi pemerintah sebagaimana dimaksud pada ayat wajib menjaga kerahasiaan Invensi dan dokumen Permohonan yang dikonsultasikan. (4) (3) Bagian Kedua Pemeriksaan Substantif",
        "versionTag": "ORIGINAL",
        "children": []
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-51",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 51",
+     "content": "(1) (21 (3) (4) Permohonan pemeriksaan substantif diajukan secara tertulis kepada Menteri dengan dikenai biaya. Permohonan pemeriksaan substantif sebagaimana dimaksud pada ayat (1) diajukan paling lama 36 (tiga puluh enam) bulan terhitung sejak Tanggal Penerimaan. Jika permohonan pemeriksaan substantif tidak diajukan dalam batas waktu sebagaimana dimaksud pada ayat (i) atau biaya untuk itu tidak dibayar, Permohonan dianggap ditarik kembali. Menteri memberitahukan secara tertulis Permohonan yang dianggap ditarik kembali sebagaimana dimaksud pada ayat (2) kepada Pemohon atau Kuasanya.",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "uu-no-13-tahun-2016/pasal-50/ayat-5",
+       "canonicalPath": "uu-no-13-tahun-2016/pasal-51/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -1502,6 +1523,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-74",
+     "type": "PASAL",
+     "orderIndex": 74,
+     "label": "Pasal 74",
+     "content": "(1) Hak atas Paten dapat beralih atau dialihkan baik seluruhnya maupun sebagian karena: a. pewarisan; b. hibah; c. wasiat; d. wakaf; e. perjanjian tertulis; atau f. sebab lain yang dibenarkan berdasarkan ketentuan peraturan pemndang-undangan. (2\\ (3) (4t (s) Pengalihan hak atas Paten sebagaimana dimaksud pada ayat (1), harus disertai dokumen asli paten berikul hak lain yang berkaitan dengan paten. Segala bentuk pengalihan hak atas paten sebagaimana dimaksud pada ayat (1) harus dicatat dan diumumkan dengan dikenai biaya. Terhadap pengalihan hak atas paten yang tidak sesuai dengan ketentuan sebagaimana dimakiud pada ayat (1), ayat (21, dan ayat (3), segala hak dan kewajiban masih melekat pada Pemegang paten. Ketentuan mengenai syarat dan tata cara pencatatan pengalihan Paten diatur dengan peraturan pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "uu-no-13-tahun-2016/pasal-75",
      "type": "PASAL",
      "orderIndex": 75,
@@ -1515,7 +1545,16 @@
      "type": "PASAL",
      "orderIndex": 76,
      "label": "Pasal 76",
-     "content": "(1) (21 (3) Pemegang Paten berhak memberikan Lisensi kepada pihak lain berdasarkan perjanjian Lisensi baik eksklusif maupun non-eksklusif untuk melaksanakan perbuatan sebagaimana dimaksud dalam Pasal 19. Perjanjian Lisensi sebagaimana dimaksud pada ayat (1) dapat mencakup semua atau sebagian perbuatan sebagaimana dimaksud dalam Pasal 19. Perjanjian Lisensi sebagaimana dimaksud pada ayat (2) berlaku selama jangka waktu Lisensi diberikan dan berlaku di dalam wilayah Negara Kesatuan Republik Indonesia. Pasal77 Pemegang Paten sebagaimana dimaksud dalam pasal 76 berhak melaksanakan sendiri Patennya, kecuali diperj anjikan lain.",
+     "content": "(1) (21 (3) Pemegang Paten berhak memberikan Lisensi kepada pihak lain berdasarkan perjanjian Lisensi baik eksklusif maupun non-eksklusif untuk melaksanakan perbuatan sebagaimana dimaksud dalam Pasal 19. Perjanjian Lisensi sebagaimana dimaksud pada ayat (1) dapat mencakup semua atau sebagian perbuatan sebagaimana dimaksud dalam Pasal 19. Perjanjian Lisensi sebagaimana dimaksud pada ayat (2) berlaku selama jangka waktu Lisensi diberikan dan berlaku di dalam wilayah Negara Kesatuan Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-77",
+     "type": "PASAL",
+     "orderIndex": 77,
+     "label": "Pasal 77",
+     "content": "Pemegang Paten sebagaimana dimaksud dalam pasal 76 berhak melaksanakan sendiri Patennya, kecuali diperj anjikan lain.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1575,10 +1614,10 @@
      "children": []
     },
     {
-     "canonicalPath": "uu-no-13-tahun-2016/pasal-8l",
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-81",
      "type": "PASAL",
-     "orderIndex": 8.1,
-     "label": "Pasal 8l",
+     "orderIndex": 81,
+     "label": "Pasal 81",
      "content": "Lisensi-wajib bersifat non-eksklusif.",
      "versionTag": "ORIGINAL",
      "children": []
@@ -1746,7 +1785,16 @@
      "type": "PASAL",
      "orderIndex": 90,
      "label": "Pasal 90",
-     "content": "(1) (21 Menteri dapat menunda atau menolak pemberian Lisensi-wajib jika berdasarkan rekomendasi tim ahli dan keterangan Pemegang Paten, Paten dimaksud memerlukan waktu lebih lama dari 36 (tiga puluh enam) bulan untuk pelaksanaannya secara komersial di Indonesia. Keterangan Pemegang Paten sebagaimana dimaksud pada ayat (1) harus disertai dengan bukti bahwa jangka waktu selama 36 (tiga puluh enam) bulan belum cukup untuk melaksanakan Patennya secara komersial di Indonesia. Pasal 9 I (1) (2) Penundaan pemberian Lisensi-wajib sebagaimana dimaksud dalam Pasal 90 ayat (1) diberikan untuk jalg]<a waktu paling lama 12 (dua belas) bulan terhitung sejak tanggal pemberitahuan penundaan pemberian Lisensi-wajib oleh Me nteri. Menteri menetapkan keputusan mengabulkan atau menolak permohonan Lisensi-wajib dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak tanggat berakhirnya jangka waktu penundaan.",
+     "content": "(1) (21 Menteri dapat menunda atau menolak pemberian Lisensi-wajib jika berdasarkan rekomendasi tim ahli dan keterangan Pemegang Paten, Paten dimaksud memerlukan waktu lebih lama dari 36 (tiga puluh enam) bulan untuk pelaksanaannya secara komersial di Indonesia. Keterangan Pemegang Paten sebagaimana dimaksud pada ayat (1) harus disertai dengan bukti bahwa jangka waktu selama 36 (tiga puluh enam) bulan belum cukup untuk melaksanakan Patennya secara komersial di Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-91",
+     "type": "PASAL",
+     "orderIndex": 91,
+     "label": "Pasal 91",
+     "content": "(1) (2) Penundaan pemberian Lisensi-wajib sebagaimana dimaksud dalam Pasal 90 ayat (1) diberikan untuk jalg]<a waktu paling lama 12 (dua belas) bulan terhitung sejak tanggal pemberitahuan penundaan pemberian Lisensi-wajib oleh Me nteri. Menteri menetapkan keputusan mengabulkan atau menolak permohonan Lisensi-wajib dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak tanggat berakhirnya jangka waktu penundaan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1861,7 +1909,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "ketaatan atas lingkup Lisensi, yang ditetapkan dalam keputusan pemberian Lisensi_ wajib. Pasal 1O4 FRL-:iiL)lll.l l? F-F'LlL'l l. I1., Il\\lt-r (,I .lE li Il\\ _48_",
+         "content": "ketaatan atas lingkup Lisensi, yang ditetapkan dalam keputusan pemberian Lisensi_ wajib.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -1874,7 +1922,7 @@
      "type": "PASAL",
      "orderIndex": 104,
      "label": "Pasal 104",
-     "content": "(1) (21 Menteri wajib memberitahukan keputusan pembatalan Lisensiwajib sebagaimana dimaksud dalam' pasal 103 ayat (21 kepada: a. Pemegang Paten atau Kuasanya; dan b. penerima Lisensi-wajib atau Kuasanya. Pemberitahuan Keputusan Menteri mengenai pembatalan Lisensi-wajib sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling fma ]+ (empat belas) Hari terhitung sejak tanggal ditetapkannya Keputusan Menteri meng-nai pembataLan Lisensi-wajib.",
+     "content": "FRL-:iiL)lll.l l? F-F'LlL'l l. I1., Il\\lt-r (,I .lE li Il\\ _48_ (1) (21 Menteri wajib memberitahukan keputusan pembatalan Lisensiwajib sebagaimana dimaksud dalam' pasal 103 ayat (21 kepada: a. Pemegang Paten atau Kuasanya; dan b. penerima Lisensi-wajib atau Kuasanya. Pemberitahuan Keputusan Menteri mengenai pembatalan Lisensi-wajib sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling fma ]+ (empat belas) Hari terhitung sejak tanggal ditetapkannya Keputusan Menteri meng-nai pembataLan Lisensi-wajib.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1946,7 +1994,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "berkaitan dengan pertahanan dan keamanan negara; atau senjata api;",
+         "content": "berkaitan dengan pertahanan dan keamanan negara; atau",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -1955,22 +2003,22 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "kebutuhan sangat mendesak untuk kepentingan masyarakat. (21 (3) (4t Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud pada ayat (l) dilaksanakan secara terbatas, untuk memenuhi kebutuhan dalam negeri, dan bersifat non-komersial. Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud pada ayat (1) ditetapkan dengan peraturan Presiden. Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud,pada ayat (3) dilakukan untuk jangka waktu tertentu dan dapat diperpanjang setelah mendengar pertimbangan dari Menteri dan menteri terkait atiu pimpinan instansi yang bertanggung jawab di bidang terkait. Pasal ll0 Pelaksanaan paten oleh pemerintah sebagaimana dimaksud dalam Pasal 109 ayat (1) huruf a meliputi: amunisi;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "uu-no-13-tahun-2016/pasal-109/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "bahan *ntt*^u qft F!6.*@ REPU BLIK INDONESIA bahan peledak militer; intersepsi; penyadapan; pengintaian; perangkat penyandian dan perangkat dan/atau proses dan/atau peralatan pertahanan negara lainnya. analisis sandi; dan keamanan c. d. e. f. h.",
+         "content": "kebutuhan sangat mendesak untuk kepentingan masyarakat. (21 (3) (4t Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud pada ayat (l) dilaksanakan secara terbatas, untuk memenuhi kebutuhan dalam negeri, dan bersifat non-komersial. Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud pada ayat (1) ditetapkan dengan peraturan Presiden. Pelaksanaan Paten oleh pemerintah sebagaimana dimaksud,pada ayat (3) dilakukan untuk jangka waktu tertentu dan dapat diperpanjang setelah mendengar pertimbangan dari Menteri dan menteri terkait atiu pimpinan instansi yang bertanggung jawab di bidang terkait.",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-13-tahun-2016/pasal-110",
+     "type": "PASAL",
+     "orderIndex": 110,
+     "label": "Pasal 110",
+     "content": "Pelaksanaan paten oleh pemerintah sebagaimana dimaksud dalam Pasal 109 ayat (1) huruf a meliputi: a. senjata api; b. amunisi; c. bahan *ntt*^u qft F!6.*@ REPU BLIK INDONESIA bahan peledak militer; intersepsi; penyadapan; pengintaian; perangkat penyandian dan perangkat dan/atau proses dan/atau peralatan pertahanan negara lainnya. analisis sandi; dan keamanan c. d. e. f. h.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-13-tahun-2016/pasal-111",
@@ -3196,10 +3244,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..173): [28, 31, 51, 55, 60, 74, 77, 81, 84, 91]…"
+   "CAKUPAN RENDAH: hanya 94% judul pasal di PDF yang terbaca (173 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..173): [28, 55, 60, 84, 97, 103, 119, 130, 151]"
   ],
   "publishMode": "QUARANTINE"
  }

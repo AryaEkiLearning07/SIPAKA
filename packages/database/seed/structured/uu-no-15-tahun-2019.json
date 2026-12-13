@@ -32,10 +32,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 11,
-  "pasal": 53,
+  "bab": 13,
+  "pasal": 59,
   "ayat_angka": 8,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 17,
+  "cakupan": 0.765
  },
  "nodes": [
   {
@@ -43,7 +45,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 12 Tahun 2OIl tentang Pembentukan Peraturan Perundang- undangan (Lembaran Negara Republik Indonesia Tahun 2Oll Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 52341 diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -51,7 +53,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Pembentukan Peraturan Perundang-undangan adalah pembuatan Peraturan Perundang-undangan yang mencakup tahapan perencanaan, pen5rusunan, pembahasan, pengesahan atau penetapan, pengundangan.",
+     "content": "Ketentuan SK No 009087 A REPUBLIK INDONESIA Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Pembentukan Peraturan Perundang-undangan adalah pembuatan Peraturan Perundang-undangan yang mencakup tahapan perencanaan, pen5rusunan, pembahasan, pengesahan atau penetapan, pengundangan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -196,7 +198,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Penyusunan Prolegnas dilaksanakan oleh DPR, DPD, dan Pemerintah. Penyusunan Prolegnas antara DPR dan Pemerintah dikoordinasikan oleh DPR melalui alat kelengkapan DPR yang khusus menangani bidang legislasi.",
+     "content": "Penyusunan Prolegnas dilaksanakan oleh DPR, DPD, dan Pemerintah.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -205,7 +207,7 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Prolegnas ditetapkan untuk jangka menengah dan tahunan berdasarkan skala prioritas pembentukan Rancangan Undang-Undang. Penyusunan Prolegnas di lingkungan dikoordinasikan oleh alat kelengkapan DPR khusus menangani bidang legislasi. DPR yang",
+     "content": "Prolegnas ditetapkan untuk jangka menengah dan tahunan berdasarkan skala prioritas pembentukan Rancangan Undang-Undang.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -214,7 +216,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Penyusunan dan penetapan Prolegnas jangka menengah dilakukan pada awal masa keanggotaan DPR sebagai Prolegnas untuk jangka waktu 5 (lima) tahun. Penyusunan Prolegnas di lingkungan DPR sebagaimana dimaksud pada ayat (2) dilakukan dengan mempertimbangkan usulan dari fraksi, komisi, anggota DPR, DPD, dan/atau masyarakat.",
+     "content": "Penyusunan dan penetapan Prolegnas jangka menengah dilakukan pada awal masa keanggotaan DPR sebagai Prolegnas untuk jangka waktu 5 (lima) tahun.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -223,7 +225,7 @@
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Sebelum . SK No 009069 A REPUBLIK INDONESIA Sebelum men5rusun dan menetapkan Prolegnas jangka menengah sebagaimana dimaksud pada ayat (3), DPR, DPD, dan Pemerintah melakukan evaluasi terhadap Prolegnas jangka menengah masa keanggotaan DPR sebelumnya. Penyusunan Prolegnas di lingkungan Pemerintah dikoordinasikan oleh menteri atau kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang Pembentukan Peraturan Perundang-undangan.",
+     "content": "Sebelum . SK No 009069 A REPUBLIK INDONESIA Sebelum men5rusun dan menetapkan Prolegnas jangka menengah sebagaimana dimaksud pada ayat (3), DPR, DPD, dan Pemerintah melakukan evaluasi terhadap Prolegnas jangka menengah masa keanggotaan DPR sebelumnya.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -232,7 +234,7 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Prolegnas jangka menengah sebagaimana dimaksud pada ayat (3) dapat dievaluasi setiap akhir tahun bersamaan dengan penyusunan dan penetapan Prolegnas prioritas tahunan. Ketentuan... SK No 012671 A REPUBLIK INDONESTA. Ketentuan lebih lanjut mengenai tata cara pen5rusunan Prolegnas sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) diatur dengan Peraturan DPR.",
+     "content": "Prolegnas jangka menengah sebagaimana dimaksud pada ayat (3) dapat dievaluasi setiap akhir tahun bersamaan dengan penyusunan dan penetapan Prolegnas prioritas tahunan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -241,7 +243,7 @@
      "type": "AYAT",
      "orderIndex": 6,
      "label": "Ayat (6)",
-     "content": "Penyusunan dan penetapan Prolegnas prioritas tahunan sebagai pelaksanaan Prolegnas jangka menengah dilakukan setiap tahun sebelum penetapan Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara. Ketentuan lebih lanjut mengenai tata cara pen5rusunan Prolegnas di lingkungan Pemerintah sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Presiden.",
+     "content": "Penyusunan dan penetapan Prolegnas prioritas tahunan sebagai pelaksanaan Prolegnas jangka menengah dilakukan setiap tahun sebelum penetapan Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -250,12 +252,76 @@
      "type": "ANGKA",
      "orderIndex": 3,
      "label": "Angka 3",
-     "content": "Ketentuan ayat (4) Pasal 21 diubah sehingga Pasal 21 berbunyi sebagai berikut: Pasal 2 1",
+     "content": "Ketentuan ayat (4) Pasal 21 diubah sehingga Pasal 21 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-2019/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penyusunan Prolegnas antara DPR dan Pemerintah dikoordinasikan oleh DPR melalui alat kelengkapan DPR yang khusus menangani bidang legislasi.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "uu-no-15-tahun-2019/pasal-20/angka-4",
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyusunan Prolegnas di lingkungan dikoordinasikan oleh alat kelengkapan DPR khusus menangani bidang legislasi. DPR yang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penyusunan Prolegnas di lingkungan DPR sebagaimana dimaksud pada ayat (2) dilakukan dengan mempertimbangkan usulan dari fraksi, komisi, anggota DPR, DPD, dan/atau masyarakat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penyusunan Prolegnas di lingkungan Pemerintah dikoordinasikan oleh menteri atau kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang Pembentukan Peraturan Perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Ketentuan... SK No 012671 A REPUBLIK INDONESTA. Ketentuan lebih lanjut mengenai tata cara pen5rusunan Prolegnas sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) diatur dengan Peraturan DPR.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Ketentuan lebih lanjut mengenai tata cara pen5rusunan Prolegnas di lingkungan Pemerintah sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-2019/pasal-21/angka-4",
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
@@ -692,18 +758,28 @@
      "type": "ANGKA",
      "orderIndex": 18,
      "label": "Angka 18",
-     "content": "Di antara Pasal 99 dan Pasal 1OO disisipkan 1 (satu) pasal, yakni Pasal 99A sehingga berbunyi sebagai berikut: Pasal 99A Pada saat pembentukan kementerian atau lembaga yang menyelenggarakan urusan pemerintahan di bidang Pembentukan Peraturan Perundang-undangan belum terbentuk, tugas dan fungsi Pembentukan Peraturan Perundang-undangan tetap dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang hukum. Pasal II Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 012845 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 2 Oktober 2019 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 4 Oktober 2Ol9 PLT. MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA ttd TJAHJO KUMOLO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OI9 NOMOR 183 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARTAT NEGARA REPUBLIK INDONESIA Bidang Hukum dan undangan, vanna Djaman SK No 012536 A",
+     "content": "Di antara Pasal 99 dan Pasal 1OO disisipkan 1 (satu) pasal, yakni Pasal 99A sehingga berbunyi sebagai berikut: Pasal 99A Pada saat pembentukan kementerian atau lembaga yang menyelenggarakan urusan pemerintahan di bidang Pembentukan Peraturan Perundang-undangan belum terbentuk, tugas dan fungsi Pembentukan Peraturan Perundang-undangan tetap dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang hukum.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-2019/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 012845 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 2 Oktober 2019 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 4 Oktober 2Ol9 PLT. MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA ttd TJAHJO KUMOLO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OI9 NOMOR 183 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARTAT NEGARA REPUBLIK INDONESIA Bidang Hukum dan undangan, vanna Djaman SK No 012536 A",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..91): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 76% judul pasal di PDF yang terbaca (17 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..91): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

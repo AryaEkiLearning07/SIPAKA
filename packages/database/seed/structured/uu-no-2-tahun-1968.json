@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-2-tahun-1968/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "1 I 4 seluruhnya berbunyi sebagai berikut: Ke-1 pabrikan: a. b. pengusaha yang dalarn perusahaan atau pekeqaannya dalarn daerah pabean dengan bebas rnenghasilkan, mernasak barang atau menyuruh orang lain rnelakukan perbuatan itu; rnembuat. mengusahakan. memelihara atau pengusaha yang dalam perusahaan alau pekerjaannya dalam daerah pabean dengan bebas memasukkan barang-barang dari Luar Negeri ke dalarn daerah pebean Undang-undang ini mulai berlaku pada hari langgal diundangkan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-2-tahun-1968/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar supaya setiap orang dapat mengetahuinya, memenntahkan pengundangan Undang-undang penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan Di Jakarta, Pada Tanggal 22 Maret 1968. PRESIDEN REPUBLIK INDONESIA. Ttd. SOEHARTO Jenderal TN.I. Diundangkan Di Jakarta. Pada Tanggal 22 Maret 1968. SEKRETARIS NEGARA REPUBLIK INDONESIA. Ttd. ALAM SJ AH Mayor Jenderal TN.I. LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 14 TAHUN 1968 ini dengan 2/4",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

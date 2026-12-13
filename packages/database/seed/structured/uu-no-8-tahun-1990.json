@@ -34,7 +34,9 @@
   "bab": 8,
   "pasal": 16,
   "ayat_angka": 21,
-  "huruf": 12
+  "huruf": 12,
+  "pasal_di_pdf": 17,
+  "cakupan": 0.941
  },
  "nodes": [
   {
@@ -579,11 +581,12 @@
   }
  ],
  "validation": {
-  "skor": 95,
-  "keputusan": "PASS",
+  "skor": 55,
+  "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 94% judul pasal di PDF yang terbaca (17 di PDF) — kemungkinan terpotong",
    "PASAL KOSONG: 2 (['uu-no-8-tahun-1990/pasal-5', 'uu-no-8-tahun-1990/pasal-11'])"
   ],
-  "publishMode": "AUTO_PUBLISH"
+  "publishMode": "QUARANTINE"
  }
 }

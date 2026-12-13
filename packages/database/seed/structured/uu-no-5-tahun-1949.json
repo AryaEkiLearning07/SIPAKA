@@ -24,12 +24,69 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 6,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1) (2) (3) (4) Buat menentukan besarnya pajak pendapatan untuk tahun 1949, maka tarip B dan tarip C tersebut dalam pasal 27 ayat 1 huruf b serta tarip tersebut dalam pasal 30 ayat 2 dan 3 dari Undang-Undang Pajak Pendapatan 1932 diganti dengan tarip yang ditetapkan pada pasal 1 ayat 1 huruf-huruf B dan C dari Undang-Undang tanggal 18 Pebruari 1942 (Stbl. No. 53). Yang ditentukan dalam pasal 1 ayat 2 Undang-Undang tanggal 18 Pebruari 1942 (Stbl. No. 53) berlaku terhadap ketetapan pajak pendapatan tahun 1949. Buat ketetapan pajak pendapatan untuk tahun 1949, maka perkataan \"drie verden\" dalam pasal 73 ayat 1, pasal 73a ayat 1 dan pasal 75 ayat 1 dan Undang-Undang Pajak Pendapatan 1932 dibaca \"vijf en tachtig ten honderd\". Buat tahun pajak 1948/1949 maka ketetapan yang dimaksudkan dalam pasal 75 Undang-Undang Pajak Pendapatan 1932, menyimpang dari pada aturan yang telah ditetapkan, tidak dilakukan untuk wajib pajak yang dalam tahunitu, pendapatannya yang harus kena pajak, buat 90% atau lebih terdiri atas upah yang harus kena pajak upah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dari ketetapan pajak kekayaan untuk tahun 1949 dipungut lima puluh persen tambahan pokok pajak untuk Negeri. Dari ketetapan pajak perseroan untuk sesuatu masa yang berakhir pada suatu tanggal antara",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "tanggal 30 Juni 1948 dan tanggal 1 Juli 1949 dipungut empat ratus persen tambahan pokok pajak untuk Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dari ketetapan pajak untung perang yang berkenaan dengan tahun-kalender 1949 atau sebahagian dari itu, atau untuk sesuatu masa yang berakhir pada suatu tanggal antara tanggal 30 Juni 1948 dan tanggal 1 Juli 1949 dipungut delapan puluh persen tambahan pokok pajak untuk Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Yang ditetntukan dalam pasal 3 Undang-Undang tanggal 18 Pebruari 1942 (Stbl. 53) berlaku buat upah tersebut di pasal 9 ayat 1a Undang-Undang Pajak Upah, yaitu buat upah yang jumlahnya ditetapkan di dalam masa mulai dari tanggal 1 April 1949 sampai akhir tanggal 31 Desember 1949. Undang-Undang ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1949/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 30 September 1949. PRESIDEN REPUBLIK INDONESIA, SOEKARNO Menteri Keuangan, LOEKMAN HAKIM. Diumumkan pada tanggal 30 September 1949. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

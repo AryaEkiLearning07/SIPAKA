@@ -26,12 +26,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 8,
-  "pasal": 67,
+  "bab": 10,
+  "pasal": 68,
   "ayat_angka": 19,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 0.909
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-42-tahun-2014/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 17 Tahun tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568) diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-42-tahun-2014/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 74 ayat (3), ayat (4), ayat (5), dan ayat (6) dihapus, sehingga Pasal 74 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-42-tahun-2014/pasal-74",
    "type": "PASAL",
@@ -883,18 +904,28 @@
      "type": "ANGKA",
      "orderIndex": 9,
      "label": "Angka 9",
-     "content": "Di antara Pasal 425 dan Pasal 426 disisipkan 1 (satu) pasal, yakni Pasal 425A yang berbunyi sebagai berikut: Pasal 425A perundang-undangan Pada saat Undang-Undang ini mulai berlaku, ketentuan yang merupakan peraturan peraturan pelaksanaan dari Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568) dinyatakan tidak berlaku sepanjang bertentangan dengan Undang-Undang ini. Undang-Undang ini mulai berlaku pada tanggal diundangkan. Pasal II Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 15 Desember 2014 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 15 Desember 2014 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 383",
+     "content": "Di antara Pasal 425 dan Pasal 426 disisipkan 1 (satu) pasal, yakni Pasal 425A yang berbunyi sebagai berikut: Pasal 425A perundang-undangan Pada saat Undang-Undang ini mulai berlaku, ketentuan yang merupakan peraturan peraturan pelaksanaan dari Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568) dinyatakan tidak berlaku sepanjang bertentangan dengan Undang-Undang ini. Undang-Undang ini mulai berlaku pada tanggal diundangkan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-42-tahun-2014/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 15 Desember 2014 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 15 Desember 2014 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 383",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..152): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 90% judul pasal di PDF yang terbaca (11 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..152): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -24,18 +24,279 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 17,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dimaksudkan dengan bursa dalam arti Undang-undang ini ialah bursa-bursa perdagangan di Indonesia, yang didirikan untuk perdagangan uang dan effek-effek, termasuk semua pelelangan effek-effek. Pembukaan bursa dalam arti pasal 1 hanya dapat dilakukan dengan izin Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Bursa itu diawasi oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Untuk melaksanakan pengawasan dimaksud dalam ayat 1, Menteri Keuangan berhak mengadakan peraturan-peraturan tentang :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-15-tahun-1952/pasal-3/angka-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pembukaan dan penutupan bursa;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-15-tahun-1952/pasal-3/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pencatatan dan cara-cara berdagang dibursa.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Menteri Keuangan diberi kuasa mengambil tindakan-tindakan yang dipandangnya perlu guna kepentingan umum, guna kepentingan perdagangan uang dan effek-effek umumnya, atau guna kepentingan transaksi-transaksi dibursa khususnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-5/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ada suatu panitia penasehat soal-soal bursa, yang anggota-anggotanya diangkat oleh Menteri Keuangan. Dalam panitia itu duduk seorang wakil dari De Javasche Bank, sedangkan sekurang-kurangnya seperdua dari jumlah anggota-anggota itu harus terdiri dari anggota perserikatan perdagangan uang dan effek-effek yang akan didirikan oleh Menteri Keuangan dengan melaksanakan pasal 4. soal-soal bursa, mengatur sendiri caranya ia melakukan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-5/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Panitia penasehat pekerjaannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-5/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Menteri Keuangan tidak akan menetapkan peraturan-peraturan sebagai dimaksud dalam pasal 3 atau mengambil tindakan-tindakan sebagai dimaksud dalam pasal 4 sebelum mendengar panitia penasehat soal-soal bursa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-5/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Panitia penasehat soal-soal bursa berhak mengajukan usul-usul kepada Menteri Keuangan, jika dipandangnya berfaedah atau perlu guna kepentingan umum, guna kepentingan perdagangan uang dan effek-effek umumnya, atau guna kepentingan transaksi-transaksi dibursa khususnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Semua perjanjian-perjanjian atau peraturan-peraturan yang bertentangan dengan sesuatu ketetapan dari sesuatu peraturan yang dikeluarkan oleh Menteri Keuangan berdasarkan undang-undang ini, batal dengan sendirinya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pelanggaran sesuatu ketetapan dalam peraturan yang diadakan oleh Menteri Keuangan berdasarkan Undang-undang ini atau sesuatu ketetapan dalam Undang- undang ini menimbulkan suatu kejahatan dan dihukum : a. jika perbuatan itu dilakukan dengan sengaja, dengan hukuman penjara selama-lamanya satu tahun dan hukuman denda setinggi-tingginya lima ratus ribu rupiah, ataupun dengan salah satu dari kedua hukuman itu; jika perbuatan itu dilakukan karena kelalaian, dengan hukuman kurungan selama-lamanya enam bulan dan hukuman denda setinggi-tingginya seratus ribu rupiah, ataupun dengan salah satu dari kedua hukuman itu. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-7/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Benda-benda yang dipergunakan untuk melakukan perbuatan yang diancam dengan hukuman, atau terhadap mana perbuatan itu dilakukan, lagi pula benda-benda yang diperoleh karena perbuatan yang diancam dengan hukuman itu, dapat dinyatakan menjadi milik Negara apabila benda-benda itu kepunyaan yang terhukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Denda itu harus dibayar selama waktu yang ditentukan oleh penjabat, yang atas namanya pelaksanaan keputusan hakim itu dijalankan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Jika denda tidak dibayar dalam waktu yang ditentukan, maka denda itu atau sebagiannya yang tidak dibayar, dimintakan ganti rugi dari kekayaan siterhukum. Permintaan ganti rugi ini dilakukan dengan melaksanakan hukuman denda itu dengan cara yang ditetapkan dalam pelaksanaan hukuman membayar biaya sengketa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-8/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Apabila permintaan ganti rugi dari kekayaanpun tidak mungkin, maka denda atau permintaan ganti rugi, atau sebagiannya yang tidak dibayar, diganti dengan hukuman kurungan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1952/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Apabila sesuatu perbuatan yang diancam dengan hukuman menurut Undang- undang ini, dilakukan oleh atau atas nama sesuatu badan hukum, perseroan, perserikatan lain, atau yayasan, maka penuntutan hukuman dilakukan dan hukuman-hukuman dijatuhkan dan/atau tindakan-tindakan diambil: a. terhadap anggota-anggota pengurus badan hukum atau perserikatan lainnya, pesero-pesero dari perseroan, atau orang-orang yang sesungguhnya mengurus yayasan atau terhadap wakil-wakil dari badan hukum perseroan, perserikatan lainnya atau yayasan, yang ada di Indonesia apabila mereka yang dimaksudkan itu tidak berada di Indonesia. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Sesuatu perbuatan dilakukan oleh atau atas nama sesuatu badan hukum, perseroan, perserikatan lain-lain atau yayasan, apabila perbuatan itu dilakukan oleh orang-orang yang, baik karena hubungan jabatan maupun karena lain-lain hal, bertindak dalam lingkungan pekerjaan badan hukum, perseroan, perserikatan lain- lain atau yayasan itu, dengan tiada membeda-bedakan, apakah orang-orang itu melakukan perbuatan itu sendiri-sendiri, ataupun pada mereka bersama terdapat bagian-bagian dari pada perbuatan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Mereka yang tersebut dalam ayat 1 huruf a dan b tidak dijatuhi hukuman, apabila ternyata, bahwa perbuatan yang diancam dengan hukuman itu telah dilakukan oleh mereka diluar pengetahuan atau bantuannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Apa yang tersebut pada ayat l; berlaku pula terhadap badan hukum, perseroan, perserikatan lain-lain atau yayasan, pesero, pemelihara atau wakil dari suatu badan hukum, perseroan, perserikatan lain atau yayasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Yang bertanggung-jawab, baik sendiri, maupun untuk seluruhnya mengenai penglunasan dari pada segala beban uang, yang dikenakan kepada satu atau beberapa orang yang dimaksud dalam ayat satu huruf a dan b berhubung dengan dilakukannya sesuatu perbuatan oleh atau atas nama suatu badan hukum, perseroan, perserikatan lain-lain atau yayasan seperti dimaksud dalam ayat itu, adalah : badan hukum, oleh atau atas nama siapa perbuatan itu telah dilakukan, dengan kekayaannya, pesero-pesero dari pada perseroan dan anggota-anggota dari pada peserikatan lain-lain, oleh atau atas nama siapa perbuatan itu telah dilakukan, dengan kekayaan perseroan atau perserikatan itu, dan yang berhak atas yayasan oleh atau atas nama siapa perbuatan itu telah dilakukan, dengan kekayaan yayasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1952/pasal-9/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Apa yang ditentukan dalam pasal 8 ayat 1 dan 2 berlaku pula terhadap penglunasan permintaan ganti rugi atas kekayaan badan hukum, perseroan, perserikatan lain-lain dan yayasan atau kekayaan-kekayaan lain yang, dapat dikenakan permintaan ganti rugi itu. Undang-undang ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 8 September 1951. PASAL II. supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Agar Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 26 September 1952. Presiden Republik Indonesia, SOEKARNO. Menteri Keuangan, SUMITRO DJOJOHADIKUSUMO. Menteri Kehakiman, LOEKMAN WIRIADINATA. Diundangkan pada tanggal 3 Oktober 1952. Menteri Kehakiman, LOEKMAN WIRIADINATA. LN 1952/67",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['uu-no-15-tahun-1952/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

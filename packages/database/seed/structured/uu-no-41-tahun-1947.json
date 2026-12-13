@@ -24,18 +24,204 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 5,
+  "pasal": 12,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-41-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Undang-undang \"Reglement voor de Militaire strafgestichten\" (Stbl. 1934 No. 169) itu dapat disebut \"Peraturan Kepenjaraan Tentara\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-41-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dimana disebut \"het leger\", maka perkataan ini diganti dengan \"de angkatan darat\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam pasal 8 perkataan \"legersamenstelling\" diganti dengan \"de samenstelling van de angkatan darat\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-41-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dalam \"Reglement voor de militaire strafgestichten diadakan perubahan-perubahan seperti berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam pasal 1 ayat 2 sub a dan sub b diubah menjadi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "de militaire strafgevangenis tevens provoosthuis te Ambarawa;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "de militaire strafgevangenis tevens provoosthuis te Pamekasan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dimana terdapat perkataan \"Legercommandant\", maka perkataan itu diubah menjadi \"Menteri Pertahanan\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dimana terdapat perkataan \"militaire strafgevangenis tevens provoosthuis te Cimahi\", maka perkataan itu diubah menjadi \"militaire strafgevangenis tevens provoosthuis te Ambarawa\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Pasal 4 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Dalam pasal 6 ayat 1 perkataan \"Cimahi\" diganti dengan \"Ambarawa\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "a. Dalam pasal 19 ayat 1 sub a dan pasal 23 ayat 2 perkataan \"auditeur-militair\" diganti dengan \"jaksa tentara\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-6/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 19 ayat 1 sub a perkataan \"of wel zoolang de zaak in gerectelijk onderzoek is aan den commissaris belast met het nemen van informatien\" dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Dalam pasal 23 ayat 2 perkataan \"dan wel den commissaris belast met her nemen der informatien\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-3/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Dalam pasal 55 ayat 4 perkataan \"het leger\" diganti dengan \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-41-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dalam \"Voorschriften betreffende de gevallen waarin, en de wijze waarop vrijheidsstraffen opgelegd aan een militair, kunnen worden tenuitvoergelegd op een andere plaats, dan in een voor de uitvoering der straf bestemd gesticht\" (Stbl. 1934 No. 170) diadakan perubahan-perubahan seperti berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dimana terdapat perkataan \"Cimahi\" maka perkataan itu diubah menjadi \"Ambarawa of te Pamekasan\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-41-tahun-1947/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam pasal 5 perkataan \"krijgsraad\" diganti dengan \"Mahkamah Tentara (luar biasa)\". Undang-undang ini mulai berlaku pada hari diumumkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-41-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 27 Desember 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Muda Pertahanan, AROEDJI KARTAWINATA. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 27 Desember 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

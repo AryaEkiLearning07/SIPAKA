@@ -27,7 +27,9 @@
   "bab": 1,
   "pasal": 3,
   "ayat_angka": 6,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.2
  },
  "nodes": [
   {
@@ -124,9 +126,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 20% judul pasal di PDF yang terbaca (5 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..2): [1]"
   ],
   "publishMode": "QUARANTINE"

@@ -24,17 +24,240 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 14,
+  "ayat_angka": 8,
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 0.2
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-35-tahun-2004/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengubah beberapa ketentuan dalam Undang-Undang Nomor 28 Tahun 2003 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 139, Tambahan Lembaran Negara Nomor 4337) sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 3 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 3 menjadi sebagai berikut: “Pasal 3",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Pendapatan Negara dan Hibah Tahun Anggaran 2004 diperoleh dari sumber-sumber: huruf b diperkirakan sebesar Rp123.824.343.430.000,00 (seratus dua puluh tiga triliun delapan ratus dua puluh empat miliar tiga ratus empat puluh tiga juta empat ratus tiga puluh ribu rupiah). Penerimaan perpajakan sebagaimana dimaksud pada Pasal 3 ayat huruf a terdiri dari: huruf a diperkirakan sebesar Rp267.033.380.000.000,00 (dua ratus enam puluh tujuh triliun tiga puluh tiga miliar tiga ratus delapan puluh juta rupiah). huruf b diperkirakan sebesar Rp12.174.100.000.000,00 (dua belas triliun seratus tujuh puluh empat miliar seratus juta rupiah). Penerimaan negara bukan pajak sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf b terdiri dari: huruf a diperkirakan sebesar Rp92.407.639.441.000,00 (sembilan puluh dua triliun empat ratus tujuh miliar enam ratus tiga puluh sembilan juta empat ratus empat puluh satu ribu rupiah). Anggaran belanja negara tahun anggaran 2004 terdiri dari: huruf b diperkirakan sebesar Rp130.005.001.340.000,00 (seratus tiga puluh triliun lima miliar satu juta tiga ratus empat puluh ribu rupiah). (4) Jumlah anggaran belanja negara tahun anggaran 2004 sebagaimana dimaksud pada ayat (2) dan ayat (3) diperkirakan sebesar Rp430.041.174.842.000,00 (empat ratus tiga puluh triliun empat puluh satu miliar seratus tujuh puluh empat juta delapan ratus empat puluh dua ribu rupiah).” Anggaran belanja pemerintah pusat sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf a terdiri dari: Anggaran belanja untuk daerah sebagaimana dimaksud dalam Pasal 6 ayat (1) huruf b terdiri dari: Dana perimbangan sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a terdiri dari: Dana otonomi khusus dan penyesuaian sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b terdiri dari: Dengan jumlah anggaran pendapatan negara dan hibah tahun anggaran 2004 sebesar Rp403.769.529.330.000,00 (empat ratus tiga triliun tujuh ratus enam puluh sembilan miliar lima ratus dua puluh sembilan juta tiga ratus tiga puluh ribu rupiah) sebagaimana dimaksud dalam Pasal 3 ayat (5), lebih kecil dari jumlah anggaran belanja negara sebesar Rp430.041.174.842.000,00 (empat ratus tiga puluh triliun empat puluh satu miliar seratus tujuh puluh empat juta delapan ratus empat puluh dua ribu rupiah) sebagaimana dimaksud dalam Pasal 6 ayat (4), maka dalam tahun anggaran 2004 diperkirakan terdapat defisit anggaran sebesar … sebesar Rp26.271.645.512.000,00 (dua puluh enam triliun dua ratus tujuh puluh satu miliar enam ratus empat puluh lima juta lima ratus dua belas ribu rupiah), yang akan dibiayai dari pembiayaan defisit anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Penerimaan perpajakan; Pajak dalam negeri; Penerimaan sumber daya alam; Anggaran belanja pemerintah pusat; Pengeluaran … Pengeluaran rutin; Dana perimbangan; Dana bagi hasil; Dana otonomi khusus;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Penerimaan negara bukan pajak; Pajak perdagangan internasional. Bagian pemerintah atas laba badan usaha milik negara; Anggaran belanja untuk daerah. Pengeluaran pembangunan. Dana otonomi khusus dan penyesuaian. Dana alokasi umum; Dana penyesuaian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Penerimaan hibah. Penerimaan negara bukan pajak lainnya. Dana alokasi khusus.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penerimaan … Penerimaan perpajakan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp279.207.480.000.000,00 (dua ratus tujuh puluh sembilan triliun dua ratus tujuh miliar empat ratus delapan puluh juta rupiah). Penerimaan pajak dalam negeri sebagaimana dimaksud pada ayat Penerimaan sumber daya alam sebagaimana dimaksud pada ayat Anggaran belanja pemerintah pusat sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp300.036.173.502.000,00 (tiga ratus triliun tiga puluh enam miliar seratus tujuh puluh tiga juta lima ratus dua ribu rupiah). Pengeluaran rutin sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp228.088.404.400.000,00 (dua ratus dua puluh delapan triliun delapan puluh delapan miliar empat ratus empat juta empat ratus ribu rupiah). Dana perimbangan sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp123.149.623.397.000,00 (seratus dua puluh tiga triliun seratus empat puluh sembilan miliar enam ratus dua puluh tiga juta tiga ratus sembilan puluh tujuh ribu rupiah). Dana bagi hasil sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp37.368.366.053.000,00 (tiga puluh tujuh triliun tiga ratus enam puluh delapan miliar tiga ratus enam puluh enam juta lima puluh tiga ribu rupiah). Dana otonomi khusus sebagaimana dimaksud pada ayat (1) huruf a diperkirakan sebesar Rp1.642.617.943.000,00 (satu triliun enam ratus empat puluh dua miliar enam ratus tujuh belas juta sembilan ratus empat puluh tiga ribu rupiah). Pembiayaan defisit anggaran pendapatan dan belanja negara tahun anggaran 2004 sebagaimana dimaksud pada ayat (1) diperoleh dari sumber-sumber:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Perbankan dalam negeri sebesar Rp23.911.807.287.000,00 (dua puluh tiga triliun sembilan ratus sebelas miliar delapan ratus tujuh juta dua ratus delapan puluh tujuh ribu rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Privatisasi sebesar Rp5.000.000.000.000,00 (lima triliun rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Penjualan aset program restrukturisasi perbankan sebesar Rp12.913.306.000.000,00 (dua belas triliun sembilan ratus tiga belas miliar tiga ratus enam juta rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Surat utang negara (neto) sebesar Rp8.225.346.225.000,00 (delapan triliun dua ratus dua puluh lima miliar tiga ratus empat puluh enam juta dua ratus dua puluh lima ribu rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Pembiayaan luar negeri (neto) sebesar negatif Rp23.778.814.000.000,00 (dua puluh tiga triliun tujuh ratus tujuh puluh delapan miliar delapan ratus empat belas juta rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penerimaan negara bukan pajak sebagaimana dimaksud pada ayat Penerimaan … Penerimaan pajak perdagangan internasional sebagaimana dimaksud pada ayat Bagian pemerintah atas laba badan usaha milik negara sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp9.103.500.000.000,00 (sembilan triliun seratus tiga miliar lima ratus juta rupiah). Anggaran belanja untuk daerah sebagaimana dimaksud pada ayat Pengeluaran pembangunan sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp71.947.769.102.000,00 (tujuh puluh satu triliun sembilan ratus empat puluh tujuh miliar tujuh ratus enam puluh sembilan juta seratus dua ribu rupiah). Dana … Dana otonomi khusus dan penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp6.855.377.943.000,00 (enam triliun delapan ratus lima puluh lima miliar tiga ratus tujuh puluh tujuh juta sembilan ratus empat puluh tiga ribu rupiah).” Dana alokasi umum sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp82.130.926.144.000,00 (delapan puluh dua triliun seratus tiga puluh miliar sembilan ratus dua puluh enam juta seratus empat puluh empat ribu rupiah). Dana penyesuaian sebagaimana dimaksud pada ayat (1) huruf b diperkirakan sebesar Rp5.212.760.000.000,00 (lima triliun dua ratus dua belas miliar tujuh ratus enam puluh juta rupiah).” Rincian pembiayaan defisit Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2004 sebagaimana dimaksud pada ayat (2) dicantumkan dalam penjelasan ayat ini.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penerimaan hibah sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp737.705.900.000,00 (tujuh ratus tiga puluh tujuh miliar tujuh ratus lima juta sembilan ratus ribu rupiah). (5) Jumlah anggaran pendapatan negara dan hibah tahun anggaran 2004 sebagaimana dimaksud pada ayat (2), ayat (3), dan ayat (4) diperkirakan sebesar Rp403.769.529.330.000,00 (empat ratus tiga triliun tujuh ratus enam puluh sembilan miliar lima ratus dua puluh sembilan juta tiga ratus tiga puluh ribu rupiah).” Rincian penerimaan perpajakan tahun anggaran sebagaimana dimaksud pada ayat (2) dan ayat (3) dicantumkan dalam penjelasan ayat ini.” Penerimaan negara bukan pajak lainnya sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp22.313.203.989.000,00 (dua puluh dua triliun tiga ratus tiga belas miliar dua ratus tiga juta sembilan ratus delapan puluh sembilan ribu rupiah). Rincian pengeluaran rutin dan pengeluaran pembangunan tahun anggaran 2004 sebagaimana dimaksud pada ayat (2) dan ayat (3) ke dalam sektor dan subsektor dicantumkan dalam penjelasan ayat ini. Dana alokasi khusus sebagaimana dimaksud pada ayat (1) huruf c diperkirakan sebesar Rp3.650.331.200.000,00 (tiga triliun enam ratus lima puluh miliar tiga ratus tiga puluh satu juta dua ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 4 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 4 menjadi sebagai berikut: “Pasal 4",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketentuan Pasal 5 ayat (2), ayat (3), ayat (4), dan ayat (5) diubah, sehingga keseluruhan Pasal 5 menjadi sebagai berikut: “Pasal 5",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Rincian … Rincian penerimaan negara bukan pajak tahun anggaran 2004 sebagaimana dimaksud pada ayat (2), ayat (3), dan ayat (4) dicantumkan dalam penjelasan ayat ini.” Pembagian lebih lanjut dana perimbangan dilakukan sesuai dengan ketentuan dalam Undang-Undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Daerah.”",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Ketentuan Pasal 6 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 6 menjadi sebagai berikut: “Pasal 6",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Ketentuan Pasal 7 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 7 menjadi sebagai berikut: “Pasal 7",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Ketentuan Pasal 9 ayat (2) dan ayat (3) diubah, sehingga keseluruhan Pasal 9 menjadi sebagai berikut: “Pasal 9",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Ketentuan Pasal 10 ayat (2), ayat (3), dan ayat (4) diubah, sehingga keseluruhan Pasal 10 menjadi sebagai berikut: “Pasal 10",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Ketentuan … Ketentuan Pasal 11 diubah, sehingga secara keseluruhan Pasal 11 menjadi sebagai berikut: “Pasal 11",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-35-tahun-2004/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Ketentuan Pasal 12 diubah, sehingga keseluruhan Pasal 12 menjadi sebagai berikut: “Pasal 12",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-35-tahun-2004/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 Januari 2004. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang- Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 18 Oktober 2004 PRESIDEN REPUBLIK INDONESIA, ttd. MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 18 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 129 Salinan sesuai dengan aslinya, Deputi Sekretaris Kabinet Bidang Hukum dan Perundang-undangan ttd Lambock V. Nahattands",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 20% judul pasal di PDF yang terbaca (10 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

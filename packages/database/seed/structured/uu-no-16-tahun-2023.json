@@ -32,9 +32,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 55,
-  "ayat_angka": 68,
-  "huruf": 64
+  "pasal": 59,
+  "ayat_angka": 80,
+  "huruf": 65,
+  "pasal_di_pdf": 59,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -45,7 +47,118 @@
    "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-2023/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Landas Kontinen adalah dasar laut dan tanah di bawahnya dari area di bawah permukaan laut yang terletak di luar laut teritorial Indonesia, sepanjang kelanjutan alamiah wilayah daratan hingga pinggiran luar tepian kontinen, atau hingga suatu jarak 20O (dua ratus) mil laut dari garis pangkal dari mana lebar laut teritorial diukur, dalam hal pinggiran luar tepian kontinen tidak mencapai jarak tersebut, hingga paling jauh 350 (tiga ratus lima puluh) mil laut atau sampai dengan jarak 100 (seratus) mil laut dari garis kedalaman 2.500 (dua ribu lima ratus) meter, atau berdasarkan perjanjian internasional dengan negara yang pantainya berhadapan atau berdampingan dengan Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Tepian Kontinen adalah kelanjutan alamiah dari daratan Indonesia yang berada di bawah permukaan air, yang terdiri atas dasar laut dan tanah di bawahnya dari paparan, lereng, dan tanjakan kontinen yang tidak mencakup dasar samudera yang dalam dengan bukit-bukit samudera atau tanah di bawahnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Sumber Daya Alam adalah sumber daya alam yang terdapat di Landas Kontinen, baik yang bersifat hayati maupun nonhayati. 4.Penelitian... SK No 167050A",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Penelitian Ilmiah Kelautan adalah semua kegiatan yang berhubungan dengan usaha untuk memperoleh data dan informasi yang dilakukan untuk tujuan damai serta pelindungan dan pelestarian lingkungan laut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Pulau Buatan, Instalasi, dan Bangunan Lainnya adalah setiap daratan, instalasi, dan/atau bangunan yang dibangun di Landas Kontinen.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Dumping adalah kegiatan membuang, menempatkan, dan/atau memasukkan limbah dan/atau bahan dalam jumlah, konsentrasi, waktu, dan lokasi tertentu dengan persyaratan tertentu ke Landas Kontinen.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-7/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Setiap Orang adalah orang perseorangan atau badan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Konvensi adalah United Natiors Conuention on the Law of the Sea Tahun 1982, sebagaimana telah disahkan dengan Undang-Undang Nomor 17 Tahun 1985 tentang Pengesahan United Nations Conuention on tlrc Law of tlw Sea (Konvensi Perserikatan Bangsa-Bangsa tentang Hukum Laut).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Komisi Batas Landas Kontinen adalah komisi yang dibentuk berdasarkan Konvensi yang memiliki mandat untuk mengevaluasi dan memberikan rekomendasi terhadap pengajuan batas Landas Kontinen di luar 2O0 (dua ratus) mil laut dari garis pangkal yang disampaikan oleh negara pihak.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-1/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "Garis Pangkal Kepulauan adalah garis pangkal sebagaimana dimaksud dalam Pasal 47 Konvensi. BABII ... SK No 167051A REPUBIJK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-16-tahun-2023/bab-ii",
@@ -685,29 +798,66 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 18 dilaksanakan berdasarkan prinsip: a. tujuan damai; b. metode ilmiah yang baku dan tepat serta cara yang sesuai dengan Konvensi; c. kepentingan pengguna laut yang sah lainnya yang diatur dalam Konvensi tidak terganggu; serta keanekaragaman hayati di laut; dan d. pelindungan dan pelestarian fungsi lingkungan laut e. penguasaan dan peningkatan ilmu pengetahuan dan teknologi untuk memajukan daya saing dan kemandirian bangsa serta kesejahteraan seluruh ralcyat Indonesia dan kemanusiaan. SK No 167058 A Pasal 20... REPUBUK INDONESIA Pasal 2O",
+     "content": "Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 18 dilaksanakan berdasarkan prinsip: a. tujuan damai; b. metode ilmiah yang baku dan tepat serta cara yang sesuai dengan Konvensi; c. kepentingan pengguna laut yang sah lainnya yang diatur dalam Konvensi tidak terganggu; serta keanekaragaman hayati di laut; dan d. pelindungan dan pelestarian fungsi lingkungan laut e. penguasaan dan peningkatan ilmu pengetahuan dan teknologi untuk memajukan daya saing dan kemandirian bangsa serta kesejahteraan seluruh ralcyat Indonesia dan kemanusiaan. SK No 167058 A Pasal 20... REPUBUK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-2023/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-1",
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-20/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 19 dilalsanakan oleh orang perseorangan, lembaga penelitian dan pengembangan, perguruan tinggi, lembaga swadaya masyarakat, dan/ atau badan usaha. (21 Orang perseorangan, lembaga penelitian dan pengembangan, perguruan tinggi, lembaga swadaya masyarakat, dan/atau badan usaha sebagaimana dimaksud pada ayat (1) bekerja sama dengan pihak lain. Dalam hal Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 20 dilakukan oleh perguruan tinggi asing, lembaga penelitian dan pengembangan asing, badan usaha asing, dan/ atau warga negara asing wajib mendapatkan perizinan dari menteri/kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang penelitian, pengembangan, pengkajian, dan penerapan, serta invensi dan inovasi. (21 Penelitian Ilmiah Kelautan sebagaimana dimaksud pada ayat (1) harus bermitra kerja dengan penyelenggara penelitian dan pengembangan dalam negeri serta mengikutsertakan peneliti Indonesia.",
+       "content": "Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 19 dilalsanakan oleh orang perseorangan, lembaga penelitian dan pengembangan, perguruan tinggi, lembaga swadaya masyarakat, dan/ atau badan usaha. (21 Orang perseorangan, lembaga penelitian dan pengembangan, perguruan tinggi, lembaga swadaya masyarakat, dan/atau badan usaha sebagaimana dimaksud pada ayat (1) bekerja sama dengan pihak lain.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-3",
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-20/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Ketentuan lebih lanjut mengenai kerja sama dengan pihak lain sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Pemerintah. Pasal 2 I Pemberian perizinan sebagaimana dimaksud pada ayat (1) harus mendapat pertimbangan teknis dari kementerian/lembaga pemerintah nonkementerian terkait.",
+       "content": "Ketentuan lebih lanjut mengenai kerja sama dengan pihak lain sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-2023/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal Penelitian Ilmiah Kelautan sebagaimana dimaksud dalam Pasal 20 dilakukan oleh perguruan tinggi asing, lembaga penelitian dan pengembangan asing, badan usaha asing, dan/ atau warga negara asing wajib mendapatkan perizinan dari menteri/kepala lembaga yang menyelenggarakan urusan pemerintahan di bidang penelitian, pengembangan, pengkajian, dan penerapan, serta invensi dan inovasi. (21 Penelitian Ilmiah Kelautan sebagaimana dimaksud pada ayat (1) harus bermitra kerja dengan penyelenggara penelitian dan pengembangan dalam negeri serta mengikutsertakan peneliti Indonesia.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4",
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemberian perizinan sebagaimana dimaksud pada ayat (1) harus mendapat pertimbangan teknis dari kementerian/lembaga pemerintah nonkementerian terkait.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -715,7 +865,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-a",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -724,7 +874,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-b",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -733,7 +883,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-c",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -742,7 +892,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-d",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -751,7 +901,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-e",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -760,7 +910,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-4/huruf-f",
+         "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-4/huruf-f",
          "type": "HURUF",
          "orderIndex": 6,
          "label": "Huruf f",
@@ -771,7 +921,7 @@
        ]
       },
       {
-       "canonicalPath": "uu-no-16-tahun-2023/pasal-19/ayat-5",
+       "canonicalPath": "uu-no-16-tahun-2023/pasal-21/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -1734,11 +1884,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Setiap. . . SK No 167072 A SIDEN INDONES Setiap Orang selain perguruan tinggi asing, lembaga penelitian dan pengembangan asing, badan usaha asing, dan/atau warga negara asing yang membantu melakukan tindakan sebagaimana dimaksud pada ayat (1) dan ayat (2) dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah). Pasal 5O Penyelenggara Penelitian Ilmiah Kelautan yang tidak melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 22 huruf a, huruf c, dan huruf d dipidana penjara paling lama 8 (delapan) tahun dan pidana denda paling banyak Rp5O.000.000.000,00 (lima puluh miliar rupiah).",
+       "content": "Setiap. . . SK No 167072 A SIDEN INDONES Setiap Orang selain perguruan tinggi asing, lembaga penelitian dan pengembangan asing, badan usaha asing, dan/atau warga negara asing yang membantu melakukan tindakan sebagaimana dimaksud pada ayat (1) dan ayat (2) dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-2023/pasal-50",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 50",
+     "content": "Penyelenggara Penelitian Ilmiah Kelautan yang tidak melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 22 huruf a, huruf c, dan huruf d dipidana penjara paling lama 8 (delapan) tahun dan pidana denda paling banyak Rp5O.000.000.000,00 (lima puluh miliar rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-16-tahun-2023/pasal-51",
@@ -1876,11 +2035,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..59): [1, 20, 21, 50]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

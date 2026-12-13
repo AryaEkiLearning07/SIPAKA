@@ -24,18 +24,345 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 18,
+  "ayat_angka": 14,
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-40-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Nama \"Wetboek van Krijgstucht voor Nederlandsch-Indie (Stbl. 1934 No. 168) diubah menjadi \"Wetboek van Krijgstucht\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Kitab itu dapat disebut \"Kitab Undang-undang Hukum Disiplin Tentara\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-40-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dalam \"Wetboek van Krijgstucht\" diadakan perubahan-perubahan seperti berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam pasal-pasal 5 ayat 1 sub A ten 5e, 15 sub a, 17 ayat 1 dan 26 sub A ten 4e perkataan \"het leger\" diganti dengan \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "a. Dalam pasal 7 ayat 1 sub A dan C, sesudah perkataan \"woonverblijf\" ditambahkan perkataan \"hut of verblijf, schip\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 8 ayat 1 sub A diantara perkataan \"onderofficierskamer\" dan of\" ditambahkan perkataan \"hut\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Dalam pasal 9 ayat 1 sub A diantara perkataan \"woon verblijf\" dan \"ten\" ditambahkan perkataan \"hut of verblijf\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Dalam pasal 10 perkataan \"of diantara perkataan \"kantonnement\" dan \"bivak\" diganti dengan tanda, diantara perkataan \"bivak\" dan \"wijziging\" ditambah perkataan \"of in het schip\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "a. Dalam pasal-pasal 10, 34 ayat 1 sub 2 dan 75 perkataan \"door of namens den Gouverneur Generaal\" diganti dengan \"bij of krachtens peraturan pemerintah\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal-pasal 13 ayat 2, 20 ayat 2, 48 dan 73 ayat 1 perkataan \"door den Gouverneur Generaal\" diganti \"bij peraturan pemerintah\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Dalam pasal-pasal 34 ayat 1 sub 2, 34 ayat 3, 36 sub 2 dan pasal 56 perkataan \"door den Gouverneur Generaal of krachtens diens machtiging door den Legercommandant\" diganti dengan \"bij of krachten peraturan pemerintah\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "a. Dalam pasal 17 ayat 3 perkataan \"legeronderdeel\" diganti dengan \"onderdeel van de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 17 ayat 4 perkataan \"bij Regeeringsverordening\" diganti dengan \"bij peraturan pemerintah\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Kepala (nama) Afdeeling II dari § III diubah menjadi \"Bij een leger te velde en buiten hun basis opereerende deelen van de zeeluchtmacht\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Dalam pasal 24, 25 dan 26, diantara perkataan \"een leger te velde\" dan, zijn\" ditambahkan perkataan \"schip buitengaats en vliegtuig buiten basis\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "a. Pasal 34 ayat 1 sub 1 dibaca \"elken opperofficier van de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-7/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 34 ayat 1 sub 2, diantara perkataan \"regiment\" dan \"korps\" ditambah perkataan \"pangkalan\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "a. Dalam pasal 34 ayat 1 dalam bagian kalimat dimana perkataan \"Legercommandant\" disebut kedua kalinya dan dalam pasal 66 ayat 1 dan 3 perkataan \"legercommandant\" diganti dengan \"Panglima Besar\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-8/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 37 (2 kali), 42 ayat 1 dan pasal 71, perkataan \"Legercommandant\" diganti dengan \"Menteri Pertahanan\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Dalam pasal 35 :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-9/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "sesudah perkataan \"militairen commandant\" ditambahkan \"perkataan \"dan wel commandeerenden officier;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-9/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "sesudah perkataan \"garnizoen\" (2 kali) ditambahkan perkataan \"of aan boord van een oorlogsvaar of vliegtuig\";",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-9/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "perkataan \"garnizoensdienst\" diganti dengan \"garnizoensscheeps of luchtdienst\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "a. Pasal 36 sub 1 dibaca: \"elken hoofdofficier van den angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-10/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 36 No. 2 diantara perkataan \"batterij\" dan \"divisie marechausee\" ditambahkan perkataan \"oorlogsvaar of vliegtuig\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Dalam pasal 41 ayat 2 dan 62 ayat 2 perkataan \"den residentierechter, den landrechter, of ter plaatse diganti dengan \"eenen ter plaatse aanwezingen rechter, of\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Dalam pasal 48 perkataan \"verjaardag van het hoofd van den Staat of van Leden het Koninklijk huis of bij gelegenheid van andere\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "a. Dimana terdapat perkataan \"krijgsraad\" maka perkataan itu diubah menjadi \"pengadilan tentara (luar biasa) uitgezonderd de Mahkamah Tentara Agung\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-13/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dimana terdapat perkataan \"het Hoog Militair Gerechtshof\" atau \"het Hof\", maka perkataan itu diubah menjadi \"de Mahkamah Tentara Agung\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "a. Dalam pasal 66 a ayat 2 bagian kalimat \"en de secretaris\" dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-14/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pasal a ayat 3 dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Dalam pasal 67 ayat 2 perkataan \"van het Reglement op de Strafvordering\" diganti dengan \"betreffende de strafrectspleging van de Pengadilan Negeri\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-40-tahun-1947/pasal-2/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Diantara pasal 74 dan 75 diadakan satu pasal baru ialah pasal 74 a yang bunyinya seperti berikut : \"Die gedeelten van de Rechtspleging bij de Landmacht, welke nog van toepassing zijn op de militairen van de Angkatan Darat, zijnde de artikelen 4 tot en met 13, voorzoover zij betrekking hebben op de krijgstuchtelijke behandeling eener zaak, zijn mede toepasselijk op die van de Angkatan Laut en Angkatan Udara\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-40-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari mulai berlakunya Undang-undang tentang Perubahan Kitab Undang-undang Hukum Pidana Tentara. Ditetapkan di Yogyakarta pada tanggal 27 Desember 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Muda Pertahanan, AROEDJI KARTAWINATA. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 27 Desember 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

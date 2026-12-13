@@ -29,7 +29,9 @@
   "bab": 13,
   "pasal": 60,
   "ayat_angka": 27,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 25,
+  "cakupan": 0.52
  },
  "nodes": [
   {
@@ -295,7 +297,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar setiap pengundangan orang mengetahuinya, memerintahkan undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 September 1999 ttd BACHARUDDIN JUSUF HABIBIE Diundangkan di Jakarta pada tanggal 30 September 1999 MENTERI NEGARA SEKRETARIS NEGARA ttd MULADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 169",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -946,15 +948,16 @@
    "type": "PASAL",
    "orderIndex": 37,
    "label": "Pasal 37",
-   "content": "Manajemen Anggota Tentara Nasional Indonesia dan Anggota Kepolisian Negara Republik Indonesia, masing-masing diatur dengan Undang-undang tersendiri\". Pasal II Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar setiap pengundangan orang mengetahuinya, memerintahkan undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 September 1999 ttd BACHARUDDIN JUSUF HABIBIE Diundangkan di Jakarta pada tanggal 30 September 1999 MENTERI NEGARA SEKRETARIS NEGARA ttd MULADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1999 NOMOR 169",
+   "content": "Manajemen Anggota Tentara Nasional Indonesia dan Anggota Kepolisian Negara Republik Indonesia, masing-masing diatur dengan Undang-undang tersendiri\".",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 52% judul pasal di PDF yang terbaca (25 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..37): [5, 6, 7, 8, 9, 10, 14, 15, 16, 17]…"
   ],
   "publishMode": "QUARANTINE"

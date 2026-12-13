@@ -27,18 +27,288 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 6,
+  "pasal": 10,
+  "ayat_angka": 13,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Rencana Pembangunan Lima Tahun ditujukan untuk mempertinggi tingkat kehidupan rakyat dengan memperbesar produksi dan pendapatan dan merobah struktur ekonomi kolonial menjadi struktur ekonomi nasional dengan pembukaan kesempatan usaha di seluruh lapangan ekonomi dan sosial, sesuai dengan azas kekeluargaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Rencana Pembangunan Lima Tahun ini ditujukan ketiga sektor: a. sektor Pemerintah;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "sektor partikelir dan c. sektor masyarakat desa.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sektor-sektor ini juga akan meliputi pembangunan Nasional yang bersifat regional. Pembiayaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "a. Untuk keperluan pembangunan sektor Pemerintah dan untuk mempelopori sektor partikelir dan sektor masyarakat desa, dalam jangka waktu lima tahun Pemerintah menyediakan biaya sebesar Rp. 12.500 juta.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Selanjutnya Pemerintah mendorong, supaya pada sektor partikelir oleh partikelir sendiri dapat tercapai penanaman modal dan tenaga sebesar nilai Rp. 10.000 juta.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Pada sektor masyarakat desa, di mana sifat gotong-royong merupakan sumber tambahan yang penting, Pemerintah mendorong usaha masyarakat desa untuk mencapai nilai sebesar Rp. 7.500 juta.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sumber … Sumber pembiayaan sektor Pemerintah termaksud pada ayat 1 adalah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "anggaran Belanja (simpanan Pemerintah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "penjualan obligasi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pinjaman dan/atau bantuan lain dari dalam dan luar negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Biaya yang disediakan oleh Pemerintah akan dibagi untuk:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pertanian ...................................................",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Tenaga Listrik dan Pengairan .......................... c. Industri dan Pertambangan ...............................",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Pengangkutan dan Perhubungan.......................... 13 %; 25 %; 25 %; 25 %;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-2/ayat-3/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Pendidikan, Masalah-masalah Sosial dan Penerangan 12 %; Pelaksanaan .",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Koordinasi dalam perencanaan dan dari pelaksanaan pembangunan dilakukan atas nama Pemerintah oleh Dewan Ekonomi dan Pembangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan pembangunan disektor Pemerintah dilakukan oleh Kementerian-kementerian dan Pemerintah daerah-daerah otonom yang bersangkutan dan oleh Badan-badan yang khusus ditunjuk oleh Pemerintah untuk keperluan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pelaksanaan pembangunan di sektor partikelir dan di sektor masyarakat desa dilakukan oleh partikelir dan masyarakat desa sendiri dengan petunjuk, bantuan, bimbingan dan pengawasan kementerian atau Badan yang dikuasakan oleh Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pada waktu membicarakan Anggaran Belanja Negara, Pemerintah melaporkan secara berkala kepada Dewan Perwakilan Rakyat tentang;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "penilaian dan hasil-hasil dari Rencana Pembangunan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perobahan- … perobahan-perobahan yang dianggap perlu terhadap Rencana Pembangunan semula;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-85-tahun-1958/pasal-3/ayat-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "kebijaksanaan dalam lapangan ekonomi, sosial dan administratip yang bersangkutan dengan pelaksanaan Rencana Pembangunan. Rencana.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "\"Penjelasan atas Undang-undang tentang Rencana Pembangunan Lima Tahun 1956 - 1960\" yang dilampirkan pada Undang-undang ini dipergunakan sebagai pedoman bagi pelaksanaan \"Rencana Pembangunan Lima Tahun 1956 - 1960\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Undang-undang ini disebut \"Undang-undang Rencana Pembangunan Lima Tahun 1956 - 1960\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-85-tahun-1958/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1956. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik. Disahkan di Jakarta pada tanggal 27 Desember 1958. Presiden Republik Indonesia, ttd. SOEKARNO Menteri Keuangan, ttd. SUTIKNO SLAMET Perdana Menteri, ttd. DJUANDA Diundangkan, pada tanggal 31 Desember 1958. Menteri Kehakiman, ttd. G.A. MAENGKOM.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,17 +24,67 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 2,
+  "ayat_angka": 1,
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-16-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "tentang Peraturan-peraturan yang penurunan cukai tembakau\" (Undang-undang Darurat No. 22 tahun 1950), ditetapkan sebagai Undang-undang, dengan perubahan-perubahan dan tambahan-tambahan sehingga berbunyi sebagai berikut termaktub dalam \"Undang-undang Darurat Pasal tunggal. \"Tabaksaccijns-ordonnantie\" (Staatsblad 1932 No. 517), sebagai semula telah diubah dan ditambah, terakhir dengan ordonansi tanggal 1 September 1949 (Staatsblad No. 234), diubah lagi sebagai berikut : Pasal 7 dibaca : \"Pada pemasukan barang-barang yang dikenakan cukai, oleh lain orang dari pada importir, yang mempunyai surat idzin berusaha sebagai termaktub dalam pasal 19, berlaku sebagai harga eceran untuk menghitung cukai, harga penjualan ketika penyerahan barang-barang itu dinegeri ini, ditambah dengan bea-masuk, bea statistik dan pancang berat barang yang harus dibayar pada waktu pemasukan ditambah pula dengan seratus empat puluh persen mengenai rokok-rokok sigaret yang dibuat dengan mesin serta tembakau iris, seratus persen sekedar mengenai rokok-rokok sigaret lain dari pada yang dibuat dengan mesin tujuh puluh persen sekedar mengenai hasil-hasil tembakau yang lain\". Pasal 10 dibaca : \"(1) Cukainya berjumlah : a. untuk rokok-rokok sigaret yang dibuat dengan mesin dan tembakau iris lima puluh persen dari harga eceran; b. untuk rokok-rokok sigaret lain dari pada yang dibuat dengan mesin : empat puluh persen dari harga eceran; c. untuk hasil-hasil lain yang dikenai cukai : tiga puluh persen dari harga eceran.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-16-tahun-1951/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal keragu-raguan atau perbedaan pendapat apa hasil-hasil tembakau yang dikenakan cukai termasuk di bawah a. dari ayat di muka ini, atau di bawah b. atau",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-16-tahun-1951/pasal-1/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "dari ayat itu, diputuskan oleh Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-16-tahun-1951/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jikalau menurut pasal 31 penjualan diidzinkan dengan harga yang lebih tinggi dari harga eceran yang tersebut dipita yang dilekatkan menurut pasal 12, maka dengan tidak memperhatikan perbedaan pada ayat (1) harus dibayar cukai sebanyak lima puluh persen dari jumlah yang melampaui harga itu.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-16-tahun-1951/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan berlaku surut sampai 1 Juli 1950. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 September 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. MENTERI KEUANGAN, JUSUF WIBISONO. Diundangkan pada tanggal 22 September 1951. MENTERI KEHAKIMAN, a.i., M.A. PELLAUPESSY. CATATAN RALAT Dalam kepala Lembaran-Negara Nr 92 tahun 1951 pada garis ketiga tercetak \"Nr 32\" yang seharusnya dibaca \"Nr 22\". Sekretaris Kementerian Kehakiman, Mr. ABIMANJOE LN 1951/92",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

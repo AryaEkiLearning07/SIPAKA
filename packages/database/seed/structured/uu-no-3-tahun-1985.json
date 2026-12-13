@@ -24,17 +24,185 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 10,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-3-tahun-1985/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Nomor 3 Tahun 1975 tentang Partai Politik dan Golongan Karya, diubah sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Judul BAB II diganti dengan judul yang berbunyi sebagai berikut \"ASAS, TUJUAN, DAN PROGRAM\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 2 diganti dengan ketentuan yang berbunyi sebagai berikut : \"(1) Partai Politik dan Golongan Karya berasaskan Pancasila sebagai satu- satunya asas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Asas sebagaimana dimaksud dalam ayat (1) adalah asas dalam kehidupan bermasyarakat, berbangsa, dan bernegara.\" Presiden/Mandataris Majelis Permusyawaratan Rakyat dalam melaksanakan pengawasan terhadap pelaksanaan Pasal 4, Pasal 7 huruf a, dan Pasal 12 dapat meminta keterangan kepada Pengurus Tingkat Pusat Partai Pohtik dan Golongan Karya.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketentuan Pasal 3 diganti dengan ketentuan yang berbunyi sebagai berikut : \"Tujuan Partai Politik dan Golongan Karya adalah :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "mewujudkan cita-cita Bangsa sebagaimana dimaksud dalam Undang- Undang Dasar 1945;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "menciptakan masyarakat adil dan makmur yang merata spiritual dan materiil berdasarkan Pancasila dan Undang-Undang Dasar 1945 dalam wadah Negara Kesatuan Repubhk Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "mengembangkan kehidupan Demokrasi Pancasila.\"",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Di antara Pasal 3 dan Pasal 4 disisipkan ketentuan yang dijadikan Pasal 3a yang berbunyi sebagai berikut : \"Partai Politik dan Golongan Karya memperjuangkan tercapainya tujuan sebagaimana dimaksud dalam Pasal 3 melalui program-programnya dengan jiwa/semangat kekeluargaan, musyawarah, dan gotong royong.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Ketentuan Pasal 5 huruf b diganti dengan ketentuan yang berbunyi sebagai berikut : \"b. membina anggota-anggotanya menjadi Warganegara Republik Indonesia yang bermoral Pancasila, setia terhadap Undang-Undang Dasar 1945 dan sebagai salah satu wadah untuk mendidik kesadaran politik rakyat.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Ketentuan Pasal 7 huruf f diganti dengan ketentuan yang berbunyi sebagai berikut : \"f. ikut mensukseskan pelaksanaan Pemilihan Umum.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Ketentuan Pasal 8 ayat (1) diganti dengan ketentuan yang berbunyi sebagai berikut: \"(I) Yang dapat menjadi anggota Partai Pohtik dan Golongan Karya adalah Warganegara Republik Indonesia yang telah melalui penelitian/penyaringan oleh Pengurus Partai Politik dan Golongan Karya yang bersangkutan dan telah memenuhi persyaratan antara lain :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-7/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "telah berumur 17 (tujuh betas) tahun atau sudah/pemah kawin;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-7/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dapat membaca dan menulis;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-7/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "sanggup aktif mengikuti kegiatan sesuai dengan ketentuan yang ditetapkan oleh Partai Politik dan Golongan Karya.\" 8 .Ketentuan Pasal 13 diganti dengan ketentuan yang berbunyi sebagai berikut : \"(1) Dengan tidak mengurangi berlakunya ketentuan-ketentuan dalam semua Undang-undang yang berlaku, pengawasan terhadap Pasal 4, Pasal 7 huruf a, dan Pasal 12 dilakukan oleh Presiden/Mandataris Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Ketentuan Pasal 14 ayat (1) diganti dengan ketentuan yang berbunyi sebagai berikut : \"(1) Dengan kewenangan yang ada padanya, Presiden/Mandataris Majelis Permusyawaratan Rakyat dapat membekukan Pengurus Tingkat Pusat Partai Politik dan Golongan Karya yang ternyata melakukan tindakan- tindakan yang bertentangan dengan Pasal 4. Pasal 7 huruf a, dan Pasal 12.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-3-tahun-1985/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Ketentuan Pasal 15 diganti dengan ketentuan yang berbunyi sebagai berikut : \"Partai Politik dan Golongan Karya harus sudah selesai menyesuaikan diri dengan ketentuan-ketentuan Undang-undang ini termasuk perubahan-perubahannya, selambat-lambatnya satu tahun setelah tanggal mulai berlakunya Undang-undang ini.\" Undang-undang ini mulai berlaku pada tanggal diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-3-tahun-1985/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 19 Pebruari 1985 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 19 Pebruari 1985 MENTERI/SEKRETARIS NEGARA ttd. SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1985 NOMOR 12",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -26,12 +26,24 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 1,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 0.5
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-1974/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada tanggal diundangkan. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan peng undangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta, pada tanggal 26 Desember 1974 PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO JENDERAL TNI. Diundangkan di Jakarta pada tanggal 26 Desember 1974 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, S H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 64",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -26,17 +26,84 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 2,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-4-tahun-1971/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 54 Kitab Undang-undang Hukum Dagang (Stbl. 1847 : 23) diubah dan ditambah sehingga berbunyi sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1971/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hanya pemegang saham yang berhak mengeluarkan suara. Setiap pemegang saham sekurang-kurangnya berhak mengeluarkan satu suara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1971/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal modal perseroan terbagi dalam saham-saham dengan harga nominal yang sama, maka setiap pemegang saham berhak mengeluarkan suara sebanyak jumlah saham yang dimilikinya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1971/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal modal perseroan terbagi dalam saham-saham dengan harga nominal yang berbeda, maka setiap pemegang saham berhak mengeluarkan suara sebanyak kelipatan dari harga nominal saham yang terkecil dari perseroan terhadap keseluruhan jumlah harga nominal dari saham yang dimiliki pemegangnya. Sisa suara yang belum mencapai satu suara tidak diperhitungkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1971/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pembatasan … (4) Pembatasan mengenai banyaknya suara yang berhak dikeluarkan oleh pemegang saham dapat diatur dalam akta pendirian, dengan ketentuan bahwa seorang pemegang saham tidak dapat mengeluarkan lebih dari enam suara apabila modal perseroan terbagi dalam seratus saham atau lebih, dan tidak dapat mengeluarkan lebih dari tiga suara apabila modal perseroan terbagi dalam kurang dari seratus saham.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-4-tahun-1971/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Tidak seorang pengurus atau komisaris dibolehkan bertindak sebagai kuasa dalam pemungutan suara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1971/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 29 Maret 1971. Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta, pada tanggal 29 Maret 1971. Sekretaris Negara Republik Indonesia ALAMSJAH Letnan Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

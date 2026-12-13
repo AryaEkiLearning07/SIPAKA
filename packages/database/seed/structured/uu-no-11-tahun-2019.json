@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 12,
-  "pasal": 88,
-  "ayat_angka": 189,
-  "huruf": 114
+  "pasal": 91,
+  "ayat_angka": 191,
+  "huruf": 114,
+  "pasal_di_pdf": 100,
+  "cakupan": 0.91
  },
  "nodes": [
   {
@@ -507,11 +509,20 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "Rencana induk pernajuan Ilmu Pengetahuan dan Teknologi disusun dengan memperhatikan paling sedikit: a. manlaat bagi peningkatan kualitas hidup manusia, kesejahLeraan rakyat, kemandirian, daya saing bangsa, dan peradaban bangsa: b. potensi sumber daya alam; c. potensi sumber daya Ilmu Pengetahuan dan Teknologi; d. kebutuhan dan perkembangan Ilmu Pengetahuan ,1an Teknologi; e. sosial budaya Ilmu Pengetahuan dan Teknologi serta kearifan lokal yang tumbuh oi masyarakat; f, potensi dan perkembangan sosial ekonomi wilayah; g. perkembangan Ilmu Pengetahuan dan Teknologi; dan h. perkernbangan lingkungan strategis. Pasal 1 l SK No 0072?? A Pasal 1 1",
+     "content": "Rencana induk pernajuan Ilmu Pengetahuan dan Teknologi disusun dengan memperhatikan paling sedikit: a. manlaat bagi peningkatan kualitas hidup manusia, kesejahLeraan rakyat, kemandirian, daya saing bangsa, dan peradaban bangsa: b. potensi sumber daya alam; c. potensi sumber daya Ilmu Pengetahuan dan Teknologi; d. kebutuhan dan perkembangan Ilmu Pengetahuan ,1an Teknologi; e. sosial budaya Ilmu Pengetahuan dan Teknologi serta kearifan lokal yang tumbuh oi masyarakat; f, potensi dan perkembangan sosial ekonomi wilayah; g. perkembangan Ilmu Pengetahuan dan Teknologi; dan h. perkernbangan lingkungan strategis.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-2019/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "SK No 0072?? A",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1",
+       "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -519,7 +530,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1/huruf-a",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -528,7 +539,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1/huruf-b",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -537,7 +548,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1/huruf-c",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -546,7 +557,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1/huruf-d",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -555,7 +566,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-1/huruf-e",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-1/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -566,7 +577,7 @@
        ]
       },
       {
-       "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2",
+       "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -574,7 +585,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-a",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -583,7 +594,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-b",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -592,7 +603,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-c",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -601,7 +612,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-d",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -610,7 +621,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-e",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -619,7 +630,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-f",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-f",
          "type": "HURUF",
          "orderIndex": 6,
          "label": "Huruf f",
@@ -628,7 +639,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-2/huruf-g",
+         "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-2/huruf-g",
          "type": "HURUF",
          "orderIndex": 7,
          "label": "Huruf g",
@@ -639,7 +650,7 @@
        ]
       },
       {
-       "canonicalPath": "uu-no-11-tahun-2019/pasal-10/ayat-3",
+       "canonicalPath": "uu-no-11-tahun-2019/pasal-11/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -984,7 +995,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "Audit Teknolngi. SK No OO7227 A Pasal24 -t6-",
+         "content": "Audit Teknolngi. SK No OO7227 A",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -997,7 +1008,7 @@
      "type": "PASAL",
      "orderIndex": 24,
      "label": "Pasal 24",
-     "content": "",
+     "content": "-t6-",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -1739,7 +1750,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pemerintah Pusat menetapkan wajib serah dan wajib simpan atas seluruh data primer dan keluaran hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan. Hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan wajib digunakan sebagai landasan ilmiah dalam perumusan dan penetapan kebijakan pembangunan nasional.",
+       "content": "Pemerintah Pusat menetapkan wajib serah dan wajib simpan atas seluruh data primer dan keluaran hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1748,7 +1759,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Wajib serah dan wajib simpan sebagaimana dimaksud pada ayat (1) wajib dilakukan oleh: Ketentuan mengenai hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan yang wajib digunakan sebagai landasan ilmrah dalam perumusan dan penetapan kebijakan pembangunan nasional sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+       "content": "Wajib serah dan wajib simpan sebagaimana dimaksud pada ayat (1) wajib dilakukan oleh:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -1839,7 +1850,35 @@
        "type": "AYAT",
        "orderIndex": 9,
        "label": "Ayat (9)",
-       "content": "Ketentuan lebih lanjut mengenai wajib serah dan wajib sirnpan sebagaimana dimaksucl pada ayat (1) diatur dengan Peraturan Pemerintah. Bagian Ketiga Kebijakan Berlandaskan Ilmu Pengetahuan dan Teknologi Pasal 4 1",
+       "content": "Ketentuan lebih lanjut mengenai wajib serah dan wajib sirnpan sebagaimana dimaksucl pada ayat (1) diatur dengan Peraturan Pemerintah. Bagian Ketiga Kebijakan Berlandaskan Ilmu Pengetahuan dan Teknologi",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-2019/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-11-tahun-2019/pasal-41/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan wajib digunakan sebagai landasan ilmiah dalam perumusan dan penetapan kebijakan pembangunan nasional.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-11-tahun-2019/pasal-41/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketentuan mengenai hasil Penelitian, Pengembangan, Pengkajian, dan Penerapan yang wajib digunakan sebagai landasan ilmrah dalam perumusan dan penetapan kebijakan pembangunan nasional sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -3502,11 +3541,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Badan Usaha yang mengalokasikan sebagian pcndapatannya sebagaimana dimaksud pada ayat (1) dapat diberi insentif perpajakan, fasilitas kepabeanan, danlatau bantuan teknis Penelitian, Pengembangan, Pengkajian, dan Peaerapan, serta Invensi dan Inovasi Ilmu Perrgetahuan dan Teknologi sesuai dengan ketentuan peraturan perundang-undangan. Pasal 9O Ketentuan lebih lanjut mengenai peran dan tanggung jawab masyarakat sebagaimana dimaksud dalam Pasal 87, Pasal 88, dan Pasal 89 diatur dengan' Peraturan Pemerintah.",
+       "content": "Badan Usaha yang mengalokasikan sebagian pcndapatannya sebagaimana dimaksud pada ayat (1) dapat diberi insentif perpajakan, fasilitas kepabeanan, danlatau bantuan teknis Penelitian, Pengembangan, Pengkajian, dan Peaerapan, serta Invensi dan Inovasi Ilmu Perrgetahuan dan Teknologi sesuai dengan ketentuan peraturan perundang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-11-tahun-2019/pasal-90",
+     "type": "PASAL",
+     "orderIndex": 90,
+     "label": "Pasal 90",
+     "content": "Ketentuan lebih lanjut mengenai peran dan tanggung jawab masyarakat sebagaimana dimaksud dalam Pasal 87, Pasal 88, dan Pasal 89 diatur dengan' Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   },
@@ -3775,10 +3823,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..100): [11, 14, 26, 28, 38, 41, 47, 62, 72, 77]…"
+   "CAKUPAN RENDAH: hanya 91% judul pasal di PDF yang terbaca (100 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..100): [14, 26, 28, 38, 47, 62, 72, 77, 93]"
   ],
   "publishMode": "QUARANTINE"
  }

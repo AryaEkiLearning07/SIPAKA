@@ -26,12 +26,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 36,
+  "cakupan": 0.056
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-19-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tiga Konvensi Jenewa tahun 1958 mengenai Hukum Laut yang salinannya dilampirkan pada undang-undang ini, disetujui.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1961/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 6 September 1961. Pejabat Presiden Republik Indonesia, J. LEIMENA. Diundangkan di Jakarta pada tanggal 6 September 1961. Pejabat Sekretaris Negara, A.W. SURJOADININGRAT. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1961 NOMOR 276",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

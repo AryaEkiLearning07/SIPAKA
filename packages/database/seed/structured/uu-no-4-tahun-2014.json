@@ -31,10 +31,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
+  "bab": 5,
   "pasal": 35,
   "ayat_angka": 30,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 12,
+  "cakupan": 0.417
  },
  "nodes": [
   {
@@ -42,7 +44,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Peraturan Pemerintah Pengganti Undang- Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 4316), sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2011 tentang Perubahan Atas Undang- tentang Mahkamah Undang Nomor 24 Tahun 2003 Konstitusi (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 5226), diubah sebagai berikut: Dalam Peraturan Pemerintah Pengganti Undang- Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -50,7 +52,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Mahkamah Konstitusi adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+     "content": "Ketentuan . . . Ketentuan Pasal 1 angka 4 diubah dan ditambah 1 (satu) angka, yakni angka 5, sehingga Pasal 1 berbunyi sebagai berikut: Mahkamah Konstitusi adalah salah satu pelaku kekuasaan kehakiman sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -454,7 +456,7 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Dalam . . . Dalam jangka waktu paling lama 14 (empat belas) hari kerja sejak Mahkamah Konstitusi menerima Keputusan Presiden sebagaimana dimaksud dalam (4), Mahkamah Konstitusi Pasal 23 ayat memberitahukan kepada lembaga yang berwenang sebagaimana dimaksud dalam Pasal 18 ayat (1) mengenai hakim konstitusi yang diberhentikan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 23 ayat (1) huruf a, huruf b, huruf e, atau ayat (2). Dalam . . . Dalam menyusun Kode Etik dan Pedoman Perilaku Hakim Konstitusi sebagaimana dimaksud pada ayat (1), Mahkamah Konstitusi dan Komisi Yudisial dapat mengikutsertakan pihak lain yang berkompeten. Peraturan pelaksanaan dari Peraturan Pemerintah Pengganti Undang-Undang ini harus ditetapkan paling lama 3 (tiga) bulan terhitung sejak Peraturan Pemerintah Pengganti Undang-Undang ini diundangkan. belum ditetapkan, pembentukan Panel Ahli dan Majelis Kehormatan Hakim Konstitusi dilaksanakan oleh Komisi Yudisial. Pasal II Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Yogyakarta pada tanggal 17 Oktober 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 17 Oktober 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 167",
+     "content": "Dalam . . . Dalam jangka waktu paling lama 14 (empat belas) hari kerja sejak Mahkamah Konstitusi menerima Keputusan Presiden sebagaimana dimaksud dalam (4), Mahkamah Konstitusi Pasal 23 ayat memberitahukan kepada lembaga yang berwenang sebagaimana dimaksud dalam Pasal 18 ayat (1) mengenai hakim konstitusi yang diberhentikan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 23 ayat (1) huruf a, huruf b, huruf e, atau ayat (2). Dalam . . . Dalam menyusun Kode Etik dan Pedoman Perilaku Hakim Konstitusi sebagaimana dimaksud pada ayat (1), Mahkamah Konstitusi dan Komisi Yudisial dapat mengikutsertakan pihak lain yang berkompeten. Peraturan pelaksanaan dari Peraturan Pemerintah Pengganti Undang-Undang ini harus ditetapkan paling lama 3 (tiga) bulan terhitung sejak Peraturan Pemerintah Pengganti Undang-Undang ini diundangkan. belum ditetapkan, pembentukan Panel Ahli dan Majelis Kehormatan Hakim Konstitusi dilaksanakan oleh Komisi Yudisial.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -668,13 +670,23 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-2014/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Yogyakarta pada tanggal 17 Oktober 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 17 Oktober 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 167",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..26): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 41% judul pasal di PDF yang terbaca (12 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..26): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

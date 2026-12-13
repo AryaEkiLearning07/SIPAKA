@@ -25,12 +25,88 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 9,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 10,
+  "pasal": 23,
+  "ayat_angka": 38,
+  "huruf": 7,
+  "pasal_di_pdf": 22,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "uu-no-19-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan-peraturan yang termaktub dalam Undang-undang Darurat No.26 tahun 1957 tentang anggota Angkatan Perang berdasarkan ikatan dinas sukarela (Militer Sukarela) (Lembaran-Negara tahun 1957 No.83) ditetapkan sebagai undang-undang dengan perubahan-perubahan sehingga berbunyi sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksudkan dalam Undang-undang ini dengan",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Pemerintah, ialah Pemerintah Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Angkatan Perang, ialah Angkatan Perang Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Menteri, ialah Menteri Pertahanan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Warganegara, ialah warganegara Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Militer Sukarela, ialah warganegara yang menjadi anggota Angkatan Perang berdasarkan ikatan dinas sukarela. f. Ikatan dinas, ialah akibat perjanjian antara seseorang dengan Pemerintah yang menyebabkan seseorang menjadi Militer Sukarela atau kembali menjadi Militer Sukarela.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Militer Sukarela terdiri dari Perwira, Bintara, Prajurit, dari Angkatan Darat, Angkatan Laut dan Angkatan Udara menurut ketentuan undang-undang. BAB II …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-i",
    "type": "BAB",
@@ -49,7 +125,138 @@
    "title": "PENERIMAAN MENJADI MILITER SUKARELA",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seorang warganegara yang menyatakan keinginan untuk menjadi Militer Sukarela dapat diterima atas keputusan Menteri atau penjabat yang ditunjuk olehnya, apabila ia dinyatakan memenuhi syarat-syarat yang ditetapkan dengan atau atas kuasa Undang-undang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ia sedapat-dapatnya belum pernah kawin.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Terhadap seseorang yang tidak dapat diterima karena tidak memenuhi ketentuan-ketentuan tersebut dalam pasal 2, jika keadaan memerlukan dapat diadakan pengecualian oleh Menteri atau penjabat yang ditunjuk olehnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seseorang warganegara yang diterima menjadi Militer Sukarela diharuskan menanda-tangani surat ikatan dinas untuk waktu tertentu yang ditetapkan dengan Peraturan Pemerintah, sesudah mana berlaku baginya Hukum Pidana Tentara dan Hukum Disiplin Tentara dan ia termasuk kekuasaan Pengadilan Tentara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam masa ikatan dinas yang dimaksud pada ayat 1 di atas, tidak termasuk masa pendidikan pertama. Pasal 5. …",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seorang warganegara yang diterima menjadi Militer SukareIa diharuskan mengucapkan sumpah (janji) prajurit sesuai dengan agama/kepercayaannya masing-masing.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Isi sumpah (janji) prajurit & cara menyatakan sumpah (janji) tersebut diatur dengan Peraturan Pemerintah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-6/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengangkatan menjadi Perwira dilakukan oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengangkatan dalam kepangkatan lainnya dilakukan oleh atau atas nama Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-6/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Cara-cara pengangkatan seorang Militer Sukarela dalam dinas ketentaraan diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-iii",
@@ -59,7 +266,91 @@
    "title": "KETENTUAN-KETENTUAN TENTANG",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pangkat-pangkat Militer Sukarela dan keselarasan pangkat-pangkat diantara Angkatan Darat, Laut dan Udara diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penaikan dan/atau penurunan pangkat seorang Militer Sukarela diatur dengan Peraturan Pemerintah dengan ketentuan, bahwa seorang Militer Sukarela yang berpangkat Perwira dinaikkan pangkatnya oleh atau atas nama Presiden, sedangkan yang berpangkat lainnya dinaikkan dan diturunkan pangkatnya oleh atau atas nama Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-7/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Tiap- … Tiap-tiap anggota Militer Sukarela yang memenuhi syarat-syarat berhak untuk dinaikkan pangkatnya. Syarat-syarat tersebut diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Penempatan dalam jabatan dan pemberhentian, pemberhentian sementara serta pernyataan non-aktip dari jabatan dalam dinas ketentaraan terhadap seorang Militer Sukarela diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-7/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Pernyataan non-aktip dari dinas ketentaraan terhadap seorang Militer Sukarela diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seorang Militer Sukarela yang tidak menyatakan keinginannya untuk memperpanjang ikatan dinasnya menurut pasal 16 Undang-undang ini, dapat diharuskan oleh undang-undang tetap dalam dinas ketentaraan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam keadaan bahaya, seorang Militer Sukarela dapat diharuskan tetap dalam dinas ketentaraan sebagai Militer Sukarela, dengan penetapan Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-iv",
@@ -69,7 +360,119 @@
    "title": "KEWAJIBAN-KEWAJIBAN DAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Bagi seorang Militer Sukarela berlaku kewajiban-kewajiban seorang warganegara dengan tidak mengurangi kewajiban-kewajiban yang khusus berlaku baginya sebagai Militer Sukarela menurut Peraturan yang berlaku. Pasal 10. …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk seorang Militer Sukarela berlaku semua peraturan-peraturan yang berlaku buat pegawai Negeri pada umumnya dengan pengecualian-pengecualian, tambahan-tambahan atau pengurangan- pengurangan yang khusus menurut Undang-undang atau Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kepada seorang Militer Sukarela diberikan penghasilan dan hak-hak kesejahteraan hidup lainnya menurut ketentuan Peraturan Pemerintah. 2.Ketentuan-ketentuan Khusus.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Seorang atasan yang berwajib dapat melarang perkawinan seorang Militer Sukarela apabila atasan tersebut menganggap bahwasanya perkawinan itu dapat merugikan kepentingan ketentaraan. Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 Juni 1958 Presiden Republik Indonesia, ttd. SOEKARNO Diundangkan pada tanggal 1 Juni 1958. Menteri Kehakiman, ttd. G.A. MAENGKOM Menteri Pertahanan, ttd. DJUANDA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1958 NOMOR 60 MEMORI PENJELASAN MENGENAI USUL PENETAPAN UNDANG-UNDANG DARURAT No. 26 TAHUN 1957 TENTANG ANGGOTA ANGKATAN PERANG BERDASARKAN IKATAN DINAS SUKARELA (MILITER SUKARELA) (LEMBARAN NEGARA TAHUN 1957 No. 83), SEBAGAI UNDANG-UNDANG. Pemerintah insyaf, bahwa pada tingkat perkembangan Angkatan Perang menjelang tahun 1957 perlu diadakan ketentuan-ketentuan yang pokok mengenai anggota-anggota Angkatan Perang berdasarkan ikatan dinas sukarela, baik sebagai pelaksanaan sebagian daripada Undang-undang Pertahanan (Undang-undang No. 29 tahun 1954), maupun untuk merubah, memperbaharui atau mengganti ketentuan-ketentuan mengenai ikatan dinas, beserta akibat-akibatnya yang sampai pada waktu itu berlaku. Berhubung dengan itu, perlulah diadakan suatu landasan yang lebih lengkap, tegas dan lebih sesuai dengan sifat kesukarelaan daripada yang ada sekarang ini. Maka dari itu dan karena keadaan-keadaan yang mendesak, ketentuan-ketentuan yang termaksud di atas telah ditetapkan daam Undang-undang Darurat No. 26 tahun 1957 (Lembaran Negara tahun 1957 No. 83). Penjelasan pada Undang-undang Darurat tersebut berlaku sebagai penjelasan undang-undang ini. TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 1616 CATATAN Disetujui D.P.R. dalam rapat pleno terbuka ke-56 pada tanggal 23 Mei 1958 pada hari Jum'at, P. 242/1958",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-12/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Kepada seorang Militer Sukarela selama mengikuti pendidikan pertama diberikan penghasilan dan hak-hak yang dapat berlainan daripada ketentuan pasal 10 ayat 2 berdasarkan peraturan Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-12/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal seorang Militer Sukarela dalam masa pendidikan pertama, mendapat cacad atau meninggal dunia di dalam dan oleh karena dinas, baginya berlaku peraturan-peraturan yang berlaku untuk Militer Sukarela lainnya. Pasal 13. …",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Cara-cara mengeluarkan pendapat bagi perkumpulan-perkumpulan yang anggotanya terdiri dari anggota Angkatan Perang diatur dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-14/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemutusan tentang sengketa mengenai hukum tata-usaha dalam soal- soal kepegawaian militer diserahkan kepada Pengadilan Tata-usaha tersendiri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-14/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kekuasaan, susunan dan acara dari Pengadilan Tata-usaha termaksud pada ayat 1 di atas, diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-v",
@@ -79,7 +482,36 @@
    "title": "MEMPERPANJANG IKATAN DINAS",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-15/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Ikatan dinas seorang Militer Sukarela dapat diperpanjang atas permintaan sendiri menurut ketentuan-ketentuan yang diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-15/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ikatan dinas seorang Militer Sukarela diperpanjang dengan surat keputusan Menteri atau pejabat yang ditunjuk olehnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-vi",
@@ -89,7 +521,64 @@
    "title": "PEMBERHENTIAN DARI DINAS KETENTARAAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-16/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seorang Militer Sukarela diberhentikan dari dinas ketentaraan karena :",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-16/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Tidak … Tidak memperpanjang ikatan dinasnya setelah selesai ikatan dinas;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-16/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Hal-hal lain yang diatur dengan Peraturan Pemerintah.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-16/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Akibat-akibat pemberhentian tersebut pada ayat 1 di atas, kecuali pemberian pensiun, diatur dengan Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-16/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemberhentian seorang Militer Sukarela yang berpangkat Perwira dari dinas ketentaraan dilakukan oleh atau atas nama Presiden, sedangkan yang berpangkat lainnya diberhentikan dari dinas ketentaraan oleh atau atas nama Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-vii",
@@ -99,7 +588,82 @@
    "title": "KETENTUAN-KETENTUAN UNTUK",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "Seorang Militer Sukarela yang berpangkat Perwira, yang diberhentikan dengan hormat dari dinas ketentaraan, ditetapkan sebagai Perwira Cadangan dengan syarat-syarat dan kedudukan yang diatur dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "Seorang bekas Militer Sukarela wajib memegang rahasia Militer untuk seumur hidupnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-19/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Seorang Militer Sukarela yang diberhentikan dengan hormat dari Angkatan Perang;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-19/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Diperbolehkan … Diperbolehkan menggunakan sebutan pangkat yang ia punyai terakhir sebelum lepas dari ikatan keanggotaan sebagai Militer Sukarela, seizin Menteri Pertahanan atau penjabat yang ditunjuk olehnya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-19/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Diperbolehkan memakai semua tanda-tanda jasa, tanda-tanda kehormatan dan pakaian seragam dengan pangkatnya terakhir sebagai Militer Sukarela dengan pengecualian dan ketentuan khusus menurut Peraturan Pemerintah;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-19/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Dapat memperoleh perlakuan sosial dan perlakuan menurut protokol yang sesuai dengan pangkatnya yang terakhir sebagai Militer Sukarela.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Selama seorang bekas Militer Sukarela memakai pakaian seragam menurut ketentuan ayat 1 b pasal ini, ia dianggap berada dalam dinas ketentaraan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-viii",
@@ -109,7 +673,82 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Mereka yang diterima dalam dinas tentara sebelum 1 Januari 1953 dan pada saat mulai berlakunya undang-undang ini masih ada dalam dinas tersebut, dianggap sebagai Militer Sukarela menurut undang- undang ini, yang telah menunaikan ikatan dinas pertama sebagai yang dimaksud dalam pasal 4.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Mereka yang diterima dalam dinas tentara sebelum saat mulai berlakunya undang-undang ini akan tetapi sesudah 31 Desember 1952, sedang pada saat tersebut pertama masih ada dalam dinas tentara, dianggap sebagai Militer Sukarela menurut undang-undang ini, … ini, yang masing-masingnya terikat oleh ikatan dinas sebagai yang dimaksud dalam pasal 4 terhitung mulai saat penerimaannya sebagai anggota tentara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Mereka yang sebelum saat mulai berlakunya undang-undang ini diterima sebagai anggota Angkatan Perang dan melalui suatu pendidikan tertentu, yang pada saat tersebut masih ada dalam dinas ketentaraan, dianggap sebagai Militer Sukarela dengan pengertian. :",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Bahwa masing-masingnya sesudah masa pendidikan tersebut terikat oleh ikatan dinas untuk waktu yang ditetapkan khusus untuk penerimaannya sebagai anggota tentara, yang apabila kurang daripada masa ikatan dinas sebagai yang dimaksud dalam pasal 4 diperpanjang menjadi sama dengan masa ikatan dinas tersebut;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Bahwa pada akhir waktu yang dimaksud dalam sub a, masing- masing yang bersangkutan dianggap sebagai telah menunaikan ikatan dinas pertama sebagai dimaksud pada pasal 4.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1958/pasal-20/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Dengan tidak mengurangi ketentuan-ketentuan dalam undang-undang ini, bagi mereka tersebut dalam ayat-ayat 1, 2 dan 3 tetap berlaku ketentuan-ketentuan yang hingga kini berlaku baginya sebagai anggota tentara sampai diubah, ditambah atau diganti dengan ketentuan-ketentuan berdasarkan undang-undang ini. 2. Ketentuan-ketentuan mengenai anggota Angkatan Perang yang sebelum berlakunya undang-undang ini berhenti dari dinas tentara dengan hormat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Bagi anggota Angkatan Perang yang sebelum berlakunya undang-undang ini sudah diberhentikan dari dinas tentara dengan hormat, berlaku ketentuan-ketentuan dalam pasal 17, 18 dan 1 9.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-19-tahun-1958/bab-ix",
@@ -119,15 +758,23 @@
    "title": "KETENTUAN PENUTUP",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1958/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Undang-undang ini dapat disebut \"Undang-undang Militer Sukarela\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

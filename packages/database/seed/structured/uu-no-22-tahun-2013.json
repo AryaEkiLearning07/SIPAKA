@@ -10,7 +10,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 30 September 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 154 PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA NOMOR 22 TAHUN 2013 TENTANG PERTANGGUNGJAWABAN ATAS PELAKSANAAN ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2012 I. UMUM Dalam rangka mendukung terwujudnya tata kelola yang baik dalam penyelenggaraan negara, pengelolaan keuangan negara perlu diselenggarakan secara terbuka dan bertanggung jawab sesuai dengan aturan pokok yang telah ditetapkan dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. Sesuai dengan amanat Pasal 23E Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Pasal 30 Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara, dan Pasal 44 Undang-Undang Nomor 22 Tahun 2011 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2012, Pemerintah menyusun pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2012, berupa Laporan Keuangan Pemerintah Pusat (LKPP) yang terdiri atas: (i) Laporan Realisasi APBN, (ii) Neraca, (iii) Laporan Arus Kas, dan (iv) Catatan atas Laporan Keuangan. Laporan Realisasi APBN",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-22-tahun-2013",
@@ -28,10 +28,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 11,
+  "pasal": 21,
+  "ayat_angka": 16,
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -39,17 +41,446 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2012 tertuang dalam Laporan Keuangan Pemerintah Pusat Tahun 2012 sebagaimana ditetapkan dalam",
+   "content": "Pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2012 tertuang dalam Laporan Keuangan Pemerintah Pusat Tahun 2012 sebagaimana ditetapkan dalam Lampiran yang merupakan bagian tidak terpisahkan dari Undang-Undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 1, terdiri atas:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Laporan . . . 1. Laporan Realisasi APBN Tahun Anggaran 2012;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Neraca Pemerintah Pusat per 31 Desember 2012; 3. Laporan Arus Kas Tahun Anggaran 2012; dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Catatan atas Laporan Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Realisasi Pendapatan Negara dan Hibah Tahun Anggaran 2012 adalah sebesar Rp1.338.109.629.172.958 (satu kuadriliun tiga ratus tiga puluh delapan triliun seratus sembilan miliar enam ratus dua puluh sembilan juta seratus tujuh puluh dua ribu sembilan ratus lima puluh delapan rupiah) yang berarti 98,52 (sembilan puluh delapan koma lima puluh dua) persen dari APBN-P Tahun Anggaran 2012 sebesar Rp1.358.205.043.200.000 (satu kuadriliun tiga ratus lima puluh delapan triliun dua ratus lima miliar empat puluh tiga juta dua ratus ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Realisasi Belanja Negara Tahun Anggaran 2012 adalah sebesar Rp1.491.410.224.590.994 (satu kuadriliun empat ratus sembilan puluh satu triliun empat ratus sepuluh miliar dua ratus dua puluh empat juta lima ratus sembilan puluh ribu sembilan ratus sembilan puluh empat rupiah) yang berarti 96,33 (sembilan puluh enam koma tiga puluh tiga) persen dari APBN-P Tahun Anggaran 2012 sebesar Rp1.548.310.378.180.000 (satu kuadriliun lima ratus empat puluh delapan triliun tiga ratus sepuluh miliar tiga ratus tujuh puluh delapan juta seratus delapan puluh ribu rupiah). Anggaran",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Berdasarkan realisasi Pendapatan Negara dan Hibah sebagaimana dimaksud pada ayat (1) dan Belanja Negara (2), terjadi Defisit sebagaimana dimaksud pada ayat Anggaran sebesar Tahun Rp153.300.595.418.036 (seratus lima puluh tiga triliun tiga ratus miliar lima ratus sembilan puluh lima juta empat ratus delapan belas ribu tiga puluh enam rupiah) yang berarti 80,64 (delapan puluh koma enam puluh empat) persen dari APBN-P Tahun Anggaran 2012 sebesar Rp190.105.334.980.000 (seratus sembilan puluh triliun seratus lima miliar tiga ratus tiga puluh empat juta sembilan ratus delapan puluh ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pembiayaan . . . Pembiayaan untuk menutup Defisit Anggaran Tahun Anggaran 2012 sebagaimana dimaksud pada ayat (3) adalah sebesar Rp175.158.168.320.375 (seratus tujuh puluh lima triliun seratus lima puluh delapan miliar seratus enam puluh delapan juta tiga ratus dua puluh ribu tiga ratus tujuh puluh lima rupiah) yang berarti 92,14 (sembilan puluh dua koma empat belas) persen dari APBN-P Tahun Anggaran 2012 sebesar Rp190.105.334.980.000 (seratus sembilan puluh triliun seratus lima miliar tiga ratus tiga puluh empat juta sembilan ratus delapan puluh ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Berdasarkan Defisit Anggaran sebagaimana dimaksud pada ayat (3) dan Pembiayaan sebagaimana dimaksud pada ayat (4), terdapat Sisa Lebih Pembiayaan Anggaran (SiLPA) sebesar Rp21.857.572.902.339 (dua puluh satu triliun delapan ratus lima puluh tujuh miliar lima ratus tujuh puluh dua juta sembilan ratus dua ribu tiga ratus tiga puluh sembilan rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Saldo Anggaran Lebih (SAL) sampai dengan akhir Tahun Anggaran 2012 adalah sebesar Rp70.262.825.244.473 (tujuh puluh triliun dua ratus enam puluh dua miliar delapan ratus dua puluh lima juta dua ratus empat puluh empat ribu empat ratus tujuh puluh tiga rupiah) yang berasal dari:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "SAL sampai dengan akhir Tahun Anggaran 2011, yakni sebesar Rp105.089.371.724.754 (seratus lima triliun delapan puluh sembilan miliar tiga ratus tujuh puluh satu juta tujuh ratus dua puluh empat ribu tujuh ratus lima puluh empat rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "ditambah dengan SiLPA Tahun Anggaran 2012 sebesar Rp21.857.572.902.339 (dua puluh satu triliun delapan ratus lima puluh tujuh miliar lima ratus tujuh puluh dua juta sembilan ratus dua ribu tiga ratus tiga puluh sembilan rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "ditambah selisih kas lebih Tahun Anggaran 2011 sebesar Rp17.425.252.112 (tujuh belas miliar empat ratus dua puluh lima juta dua ratus lima puluh dua ribu seratus dua belas rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "ditambah . . . ditambah dengan koreksi atas SAL dan SiLPA sebesar minus Rp531.544.634.732 (lima ratus tiga puluh satu miliar lima ratus empat puluh empat juta enam ratus tiga puluh empat ribu tujuh ratus tiga puluh dua rupiah); dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-6/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "dikurangi dengan penggunaan atas SAL tahun 2011 sebesar Rp56.170.000.000.000 (lima puluh enam triliun seratus tujuh puluh miliar rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Koreksi SAL dan SiLPA sebesar minus Rp531.544.634.732 (lima ratus tiga puluh satu miliar lima ratus empat puluh empat juta enam ratus tiga puluh empat ribu tujuh ratus tiga puluh dua rupiah) sebagaimana dimaksud pada ayat (6) huruf d terdiri atas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Koreksi awal saldo Pelayanan Perbendaharaan Negara (KPPN) sebesar Rp16.492.481 (enam belas juta empat ratus sembilan puluh dua ribu empat ratus delapan puluh satu rupiah); Kantor Kas",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Koreksi saldo awal Kas pada Badan Layanan Umum (BLU) sebesar Rp185.511.299.379 (seratus delapan puluh lima miliar lima ratus sebelas juta dua ratus sembilan puluh sembilan ribu tiga ratus tujuh puluh sembilan rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Koreksi saldo awal Kas Hibah di Kementerian Negara/Lembaga sebesar Rp119.938.389.009 (seratus sembilan belas miliar sembilan ratus tiga puluh delapan juta tiga ratus delapan puluh sembilan ribu sembilan rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Penyesuaian pengembalian pendapatan lalu sebesar minus Rp305.501.981.845 (tiga ratus lima miliar lima ratus satu juta sembilan ratus delapan puluh satu ribu delapan ratus empat puluh lima rupiah); tahun",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Penyesuaian Rekening Retur sebesar minus Rp552.249 (lima ratus lima puluh dua ribu dua ratus empat puluh sembilan rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Penyesuaian Kas Hibah Langsung sebesar minus Rp1.336.463.035 (satu miliar tiga ratus tiga puluh enam juta empat ratus enam puluh tiga ribu tiga puluh lima rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Penyesuaian . . . Penyesuaian Kas KPPN sebesar minus Rp30.893.583.426 (tiga puluh miliar delapan ratus sembilan puluh tiga juta lima ratus delapan puluh tiga ribu empat ratus dua puluh enam rupiah); dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-7/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "Selisih kurs minus Rp499.278.235.046 sembilan puluh sembilan miliar dua ratus tujuh puluh delapan juta dua ratus tiga puluh lima ribu empat puluh enam rupiah). unrealized (empat sebesar ratus",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-3/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "Realisasi Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1) dan ayat (2), termasuk realisasi penerimaan minyak bumi dan gas alam yang dilaporkan berdasarkan asas neto.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Neraca Pemerintah Pusat per 31 Desember 2012 memberikan informasi keuangan sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "jumlah Aset sebesar Rp3.432.982.833.385.363 (tiga kuadriliun empat ratus tiga puluh dua triliun sembilan ratus delapan puluh dua miliar delapan ratus tiga puluh tiga juta tiga ratus delapan puluh lima ribu tiga ratus enam puluh tiga rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "jumlah Kewajiban sebesar Rp2.156.885.973.634.864 (dua kuadriliun seratus lima puluh enam triliun delapan ratus delapan puluh lima miliar sembilan ratus tujuh puluh tiga juta enam ratus tiga puluh empat ribu delapan ratus enam puluh empat rupiah); dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "jumlah Ekuitas Dana sebesar Rp1.276.096.859.750.499 (satu kuadriliun dua ratus tujuh puluh enam triliun sembilan puluh enam miliar delapan ratus lima puluh sembilan juta tujuh ratus lima puluh ribu empat ratus sembilan puluh sembilan rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Aset pada Neraca Pemerintah Pusat per 31 Desember 2012 telah mencakup pelaporan rekening-rekening kementerian negara/lembaga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam rangka meningkatkan pengelolaan dan keandalan penyajian aset, Pemerintah harus melakukan penertiban aset yang meliputi inventarisasi, penilaian, pemanfaatan, dan tetap pada seluruh kementerian negara/lembaga. legalitas aset Pasal 5 . . .",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Laporan Arus Kas Tahun Anggaran 2012 memberikan informasi keuangan sebagai berikut: a. jumlah arus kas bersih dari aktivitas operasi sebesar minus Rp8.874.066.987.571 (delapan triliun delapan ratus tujuh puluh empat miliar enam puluh enam juta sembilan ratus delapan puluh tujuh ribu lima ratus tujuh puluh satu rupiah); b. jumlah arus kas bersih dari aktivitas investasi aset non keuangan sebesar minus Rp144.426.528.430.465 (seratus empat puluh empat triliun empat ratus dua puluh enam miliar lima ratus dua puluh delapan juta empat ratus tiga puluh ribu empat ratus enam puluh lima rupiah); c. jumlah arus kas bersih dari aktivitas pembiayaan sebesar Rp175.158.168.320.375 (seratus tujuh puluh lima triliun seratus lima puluh delapan miliar seratus enam puluh delapan juta tiga ratus dua puluh ribu tiga ratus tujuh puluh lima rupiah); dan d. jumlah arus kas bersih dari aktivitas non anggaran sebesar minus Rp1.501.462.900.166 (satu triliun lima ratus satu miliar empat ratus enam puluh dua juta sembilan ratus ribu seratus enam puluh enam rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Catatan atas Laporan Keuangan meliputi penjelasan atau daftar terinci atau analisis atas nilai suatu pos yang disajikan dalam Laporan Realisasi APBN, Neraca, dan Laporan Arus Kas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2, dilampiri juga Ikhtisar Laporan Keuangan Perusahaan Negara, Badan Layanan Umum, dan Badan Lainnya, dan dilengkapi dengan Informasi Pendapatan dan Belanja secara Akrual.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "SAL dapat digunakan dalam hal realisasi anggaran pengeluaran melebihi realisasi anggaran penerimaan tahun anggaran berjalan, dan/atau terdapat pengembalian pendapatan tahun-tahun yang lalu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam . . . Dalam rangka meyakini keandalan angka SAL, Pemerintah melakukan penelusuran jumlah SAL dan mengembangkan sistem pengelolaan kas/rekening Bendahara Umum Negara (BUN).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal terjadi selisih lebih fisik kas SAL dari saldo buku SAL, selisih lebih tersebut ditetapkan menjadi penambah SAL awal tahun anggaran berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2, telah diperiksa oleh BPK dengan opini Wajar Dengan Pengecualian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah wajib dan bertanggung jawab untuk menindaklanjuti dan melakukan perbaikan-perbaikan sistem pengelolaan keuangan negara sesuai dengan temuan-temuan sebagaimana yang dimaksud dalam hasil pemeriksaan BPK.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah melakukan penilaian negara/lembaga kinerja berkaitan terhadap kementerian dengan perencanaan, pelaksanaan, dan pertanggungjawaban dalam disiplin anggaran, serta menerapkan sistem pemberian penghargaan kementerian negara/lembaga, termasuk satuan kerja pengguna anggaran di yang bersangkutan. negara/lembaga kementerian lingkungan kepada sanksi dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemberian penghargaan dan sanksi sebagaimana dimaksud pada ayat (2) dilaksanakan dalam bentuk penambahan atau pengurangan anggaran kementerian negara/lembaga pada tahun-tahun anggaran berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-22-tahun-2013/pasal-10/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "DPR dapat meminta BPK untuk menyampaikan laporan monitoring rangka pelaksanaan perbaikan-perbaikan sebagaimana dimaksud pada ayat (1). lanjut Pemerintah dalam tindak",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-22-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini, dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 30 September 2013 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 30 September 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 154",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

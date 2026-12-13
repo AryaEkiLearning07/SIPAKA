@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 1,
-  "pasal": 0,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 1,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -38,14 +40,24 @@
    "title": "II I",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-4-tahun-1975/pasal-111",
+     "type": "PASAL",
+     "orderIndex": 111,
+     "label": "Pasal 111",
+     "content": "Cukup jelas. Pasal IV Cukup jelas. T AJvlBAHAN LEMBARAN NEGARA REPUBL I K INDONES IA NOMOR 3063. ';:\" .",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..111): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
   ],
   "publishMode": "QUARANTINE"
  }

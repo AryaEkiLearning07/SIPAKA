@@ -25,18 +25,313 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 13,
+  "pasal": 19,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yayasan Dana Landreform yang didirikan dengan akte notaris tanggal 25 Agustus 1961 No. 110 dengan jaminan Pemerintah, dalam hal ini Departemen Urusan Pendapatan, Pembiayaan dan Pengawasan diberi kuasa untuk mengeluarkan Surat Hutang Landreform setinggi-tingginya 90% (sembilan puluh persen) dari seluruh jumlah ganti kerugian dari tanah-tanah yang dalam rangka pelaksanaan landreform diambil oleh Pemerintah berdasarkan ketentuan-ketentuan Undang-undang No. 56 Prp tahun 1960 (Lembaran-Negara tahun 1960 No. 174) jo Peraturan Pemerintah No. 224 tahun 1961 (Lembaran-Negara tahun 1961 No. 280);",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang berhak menerima Surat Hutang Landreform hanya lah para bekas pemilik dari tanah-tanah yang berdasarkan ketentuan Peraturan-peraturan tersebut pada ayat 1 pasal ini diambil oleh Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemberian Surat Hutang Landreform dimulai pada tanggal 24 September 1963 dan diadakan dalam lembaran atas unjuk dari Rp. 1.000,- (seribu rupiah), Rp. 5.000,- (lima ribu rupiah) dan Rp. 10.000,- (sepuluh ribu rupiah), menurut cara yang akan ditetapkan lebih lanjut oleh Menteri Pertanian dan Agraria (selanjutnya di dalam Undang-undang ini disebut Menteri). Pasal 2…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat Hutang Landreform berbunga 5% (lima persen) dalam satu tahun dan dibayar atas kupon tahunan pada waktu-waktu yang akan ditetapkan oleh Menteri, untuk pertama kalinya pada tanggal 14 September 1964.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kupon-kupon tahunan yang tidak diminta pembayarannya menjadi kedaluwarsa setelah lewat 5 (lima) tahun sesudah tanggal jatuhnya kupon-kupon tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika kelambatan di dalam meminta pembayaran kupon-kupon tahunan sebagai yang dimaksudkan dalam ayat 2 pasal ini disebabkan karena hal-hal di luar kemampuan yang berhak menerimanya, maka Menteri dapat memerintahkan dilakukannya pembayaran kupon-kupon tersebut, biarpun tenggang waktu 5 tahun itu sudah lampau.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat Hutang Landreform dilunaskan a pari setiap tahun, untuk pertama kali dalam tahun 1965 jika perlu dengan cara undian, paling lama dalam 12 (dua belas) tahun pada waktu-waktu dan menurut cara-cara yang akan ditetapkan oleh Menteri, dengan ketentuan bahwa pelunasan itu dapat dipercepat,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk setiap kali pelunasan sebagai yang dimaksudkan dalam ayat 1 pasal ini pada azasnya disediakan seperdua belas dari jumlah seluruh Surat Hutang Landreform, yang akan terdiri dari barang- barang modal dari Pemerintah guna pembangunan industri dan/atau uang tunai.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Hak… Hak untuk menagih Surat Hutang Landreform yang telah disediakan untuk dilunaskan menjadi hilang setelah lewat 5 (lima) tahun sesudah tanggal pelunasan Surat Hutang Landreform tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jika kelambatan di dalam mengambil pelunasan Surat Hutang Landreform sebagai yang dimaksudkan dalam ayat 3 pasal ini disebabkan karena hal-hal di luar kemampuan yang berhak menerimanya, maka Menteri dapat memerintahkan diberikannya pelunasan yang bersangkutan, biarpun tenggang waktu 5 tahun itu sudah lampau.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Surat Hutang Landreform tidak akan berbunga lagi setelah terundi untuk dilunaskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kesempatan untuk menukar Surat Hutang Landreform yang telah terundi dengan barang-barang modal sebagai mana dimaksudkan dalam pasal 3 ayat 2 diberikan pertama-tama kepada bekas pemilik tanah dan jika ia telah meninggal kepada ahli warisnya yang memegang Surat Hutang Landreform yang bersangkutan, secara bersama-sama atau sendiri-sendiri, dalam jumlah nominal yang sesuai, menurut cara yang akan ditetapkan oleh Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika bekas pemilik tanah atau ahli warisnya itu tidak mempergunakan kesempatan yang diberikan kepadanya untuk menukar Surat Hutang Landreform dengan barang-barang modal sebagaimana yang dimaksudkan pada ayat 1 pasal ini, maka kepada pemegang Surat Hutang Landreform lainnya diberikan kesempatan pula untuk melakukan penukaran itu jika ternyata bahwa barang- barang modal tersebut masih ada sisanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Oleh… Oleh Menteri ditetapkan jenis dan harga barang-barang modal yang dalam tahun yang bersangkutan disediakan untuk ditukar dengan Surat hutang Landreform.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Kupon-kupon tahunan dan pelunasan sebagai yang dimaksudkan dalam pasal 2, 3 dan 4 dapat ditukar dengan uang pada semua kantor Bank Koperasi Tani dan Nelayan dan Badan-badan lain di Indonesia yang akan ditunjuk oleh Menteri menurut cara yang akan ditetapkan olehnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat Hutang Landreform tidak dikenakan wajib-simpan pada salah satu Bank-Penyimpanan-Efek, sebagaimana dimaksudkan dalam pasal 7, \"Peraturan Devisen 1940\" (Staatsblad tahun 1940 No. 291).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Surat Hutang Landreform tidak diperkenankan dijadikan jaminan untuk mendapatkan kredit dari bank-bank atau lembaga-lembaga perkreditan lainnya, kecuali dengan izin Menteri, tetapi hanya untuk keperluan melanjutkan suatu perusahaan yang sudah mulai dibangun oleh yang mempunyai Surat Hutang Landreform itu dan mengalami kekurangan modal yang tidak dapat dipenuhi dengan jalan lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Dalam melaksanakan \"Ordonansi Pajak Perseroan 1925\" (Staatsblad tahun 1925 No. 319) dan \"Ordonansi Pajak Pendapatan 1944\" (Staatsblad tahun 1944 No. 17) sebagaimana telah diubah dan ditambah - terakhir dengan Undang-undang No. 13 Prp tahun 1959 dan Undang-undang No. 16 Prp tahun 1959 - maka: a. Surat… a. Surat Hutang Landreform bagi pemegang pertama dianggap tetap mempunyai nilai pari; b. berhubung dengan ketentuan pada huruf a, kerugian yang oleh pemegang pertama diderita karena penjualan atau pengoperan Surat Hutang Landreform yang dipunyainya tidak diperhatikan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat Hutang Landreform ditanda-tangani oleh Menteri, selaku Ketua Dewan Pengawas Yayasan Dana Landreform dan Ketua Dewan Pengurus Yayasan tersebut serta didaftarkan oleh Badan Pemeriksa Keuangan atau menurut cara lain yang disetujui oleh Badan Pemeriksa Keuangan, sebelum dikeluarkan. Dari pendaftaran tersebut diberikan bukti pendaftaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tentang Surat Hutang Landreform yang dikeluarkan, dibuat perhitungannya yang diberitahukan kepada Dewan Perwakilan Rakyat Gotong Royong setelah diperiksa dan disetujui oleh Badan Pemeriksa Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-6-tahun-1964/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Surat Hutang Landreform yang sudah diterima kembali karena pelunasan dan kupon yang sudah dibayar, setelah dibuat tidak berlaku dikirimkan oleh Menteri kepada Badan Pemeriksa Keuangan untuk dimusnakan sehingga tidak dapat digunakan lagi dalam peredaran. Pasal 9…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Semua pengeluaran yang berhubungan dengan penyelenggaraan Surat Hutang Landreform, termasuk pembayaran bunga dan pelunasannya, dibebankan pada Anggaran Yayasan Dana Landreform dengan jaminan Pemerintah, dalam hal ini Departemen Urusan Pendapatan, Pembiayaan dan Pengawasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Segala surat pendaftaran, kwitansi-kwitansi, pemastian-pemastian perjanjian dan lain-lain yang dibuat untuk menjalankan Undang-undang ini bebas dari materai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Untuk Surat Hutang Landreform dan kupon bunga yang hilang atau musnah dapat dibeli gantinya menurut peraturan yang ditetapkan oleh Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Hal-hal yang belum diatur guna pelaksanaan Undang-undang ini ditetapkan oleh Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-6-tahun-1964/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 22 Juni 1963. Agar... Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 16 Juni 1964. Pd. PRESIDEN REPUBLIK INDONESIA, ttd Dr. J. LEIMENA. Diundangkan di Jakarta pada tanggal 16 Juni 1964. WAKIL SEKRETARIS NEGARA, ttd SANTOSO S.H. Brig. Jend. T.N.I. LEMBARAN NEGARA TAHUN 1964 NOMOR 61",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

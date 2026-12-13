@@ -24,18 +24,287 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 17,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dengan tidak mengurangi peraturan yang akan ditetapkan selanjutnya dalam Undang-undang tentang Uang Republik Indonesia, maka sebagai dasar nilai ditentukan sepuluh rupiah uang Republik Indonesia sama dengan emas murni seberat lima Gram.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sebagai dasar penukaran, lima puluh rupiah uang Jepang disamakan dengan satu rupiah Uang Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam daerah di luar Jawa dan Madura dasar penukaran ditetapkan seratus rupiah uang Jepang sama dengan satu rupiah uang Republik Indonesia. Menteri Keuangan berhak mengubah dasar penukaran itu, jika dianggap perlu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penukaran uang Jepang dengan uang Republik Indonesia hanya dilakukan dengan perantaraan Bank yang dimaksud dalam pasal 1a Undang-undang tentang kewajiban menyimpan yang dalam Bank. (Undang-undang No. 18 tahun 1946).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk sementara yang ditukar dengan Uang Republik Indonesia oleh Bank tersebut ialah hanya uang Jepang yang telah disimpan dalam Bank menurut pasal 1a Undang-undang termaksud dalam ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sebagai pengganti uang tunai yang masih dapat dipakai menurut pasal 1 a Undang-undang termaksud dalam ayat 1, maka kepada segenap penduduk diberikan satu rupiah uang Republik Indonesia seorang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Apabila dipandang perlu, Menteri Keuangan diperbolehkan menambah jumlah uang, yang diberikan kepada tiap-tiap penduduk asal saja penambahan itu tidak melebihi lima sen seorang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Menurut peraturan yang dibuat oleh Menteri Keuangan pengambilan kembali simpanan yang dapat dibatasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pembayaran segala macam hutang yang belum dibayar lunas pada waktu berlakunya uang Republik Indonesia dilakukan dengan dasar perhitungan sebagai berikut :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Satu rupiah uang sah sebelum uang Republik berlaku disamakan dengan satu rupiah uang Republik Indonesia, jika hutang terjadi sebelum tanggal 1 bulan Januari 1943.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dua puluh rupiah uang sah sebelum uang Republik Indonesia berlaku disamakan dengan satu rupiah uang Republik Indonesia, jika hutang terjadi pada tanggal 1 bulan Januari 1944 atau sesudahnya tetapi sebelum pada tanggal 1 bulan Januari 1946.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Lima puluh rupiah uang sah sebelum uang Republik berlaku disamakan dengan satu rupiah yang Republik Indonesia, jika hutang terjadi pada tanggal 1 bulan Januari 1946 atau sesudahnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembayaran hutang termaksud dalam huruf a dan b ayat 1 tidak boleh dilakukan dengan uang Jepang sesudah Undang-undang ini berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Menteri Keuangan dapat mengadakan peraturan khusus untuk hutang-hutang pajak atau hutang-hutang lain kepada negeri, asa saja tidak memberatkan orang-orang yang berhutang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pembayaran hutang, berdasarkan perjanjian sewa harta tetap, yang juga berlaku sesudah waktu termaksud dalam pasal 8 untuk sebagian dikecualikan dari penetapan dalam pasal 4; besarnya bagian hutang tersebut untuk masa yang akan datang, ditetapkan lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Menyimpang dari pasal 4 ayat 1 sub c, upah untuk bulan Oktober 1946 yang pada hari berlakunya Undang-undang ini belum dibayar, pembayarannya dengan uang Republik ditetapkan mengingat pedoman upah Menteri Sosial. Penetapan upah selanjutnya harus disesuaikan pula dengan pedoman tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Aturan tersebut dalam ayat 1 tidak mengenai pegawai/ pekerja Negeri. Hal itu diatur oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Menteri Kemakmuran dapat menetapkan harga setinggi-tingginya dari barang-barang yang dipandang perlu olehnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penetapan harga, termaksud dalam ayat 1 dapat disertai ancaman penjara setinggi-tingginya setahun dan/atau denda setinggi-tingginya 10.000 rupiah uang Republik. hukuman",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Uang Republik Indonesia mulai berlaku pada waktu yang ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Uang yang berlaku sebelum ada uang Republik, tidak berlaku lagi sebagai alat pembayaran yang sah mulai hari yang untuk tiap-tiap daerah ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-19-tahun-1946/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Buat daerah-daerah di Jawa dan Madura yang diduduki Tentara Asing Menteri Keuangan dapat menyimpang dari pasal 3 ayat 3.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-19-tahun-1946/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Undang-undang ini mulai berlaku pada hari diumumkannya. Ditetapkan di Yogyakarta pada tanggal 25 Oktober 1946. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan SAFROEDIN PRAWIRANEGARA. Diumumkan pada tanggal 26 Oktober 1946. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

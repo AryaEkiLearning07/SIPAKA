@@ -11,7 +11,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta, pada tanggal 29 Maret 1971. Sekretaris Negara Republik Indonesia, ALAMSJAH Letnan Jenderal T.N.I. PRESIDEN REPUBLIK INDONESIA - 7 - PENJELASAN ATAS UNDANG-UNDANG REPUBLIK INDONESIA No. 5 TAHUN 1971 TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 1971/1972. UMUM Sebagai Anggaran Pendapatan dan Belanja Negara tahun ketiga di mana rencana tahunan Pembangunan Lima Tahun I 1969/1970 - 1973/1974 mendapatkan manifestasinya dalam Anggaran Pembangunan yang sejauh mungkin disusun berdasarkan prinsip planning, programming dan budgeting, Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1971/1972 tetap mengikuti skala prioritas Nasional seperti yang tercantum dalam Ketetapan Majelis Permusyawaratan Rakyat Sementara No. XXIII/MPRS/1966. Sejalan dengan itu, maka bidang pertanian, khususnya sektor produksi pangan dan ekspor, tetap merupakan titik sentral kegiatan pembangunan. Dalam pada itu, secara simultan diusahakan pula pembangunan daripada kegiatan-kegiatan yang menunjang bidang pertanian tersebut sehingga dapatlah diharapkan bahwa proses pembangunan akan berkembang dengan lebih cepat. Sebagaimana diketahui Anggaran Pendapatan dan Belanja Negara adala",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-5-tahun-1971",
@@ -29,10 +29,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 9,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -57,11 +59,169 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "dan (3) diatas berturut-turut dimuat dalam",
+     "content": "dan (3) diatas berturut-turut dimuat dalam Lampiran I dan II Undang-undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggaran Belanja Negara tahun Anggaran 1971/1972 terdiri atas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-5-tahun-1971/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Anggaran Belanja Rutin dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-5-tahun-1971/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Anggaran Belanja Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran Belanja Rutin dimaksud pada ayat (1) sub a menurut perkiraan bejumlah Rp. 343.342.885.500,00.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Anggaran Belanja Pembangunan dimaksud pada ayat (1) sub b menurut perkiraan bejumlah Rp. 241.867.500.000,00. (4) Jumlah seluruh Anggaran Belanja Negara tahun Anggaran 1971/1972 menurut perkiraan adalah Rp. 585.210.385.500,00. (5) Perincian pengeluaran dimaksud pada ayat (2) dan (3) diatas berturut-turut dimuat dalam Lampiran III dan IV Undang-undang ini. (6) Perincian dalam Lampiran III dimaksud dalam ayat (5) pasal ini hanya sampai pada pos-posnya, sedang perincian lebih lanjut sampai pada mata anggaran yang disusun untuk Lembaga-lembaga Negara / Departemen-departemen / Lembaga-lembaga Non Departemen ditentukan menurut ketentuan dalam Undang-undang Perbendaharaan (Indische Comptabiliteitswet). (7) Perincian dalam Lainpiran IV dimaksud dalam ayat (5) pasal ini adalah memuat bidang dan sektor, sedang perincian lebih lanjut sampai pada proyek-proyek ditentukan dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1) Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai: a. Anggaran Pendapatan Rutin, b. Anggaran Pendapatan Pembangunan, c. Anggaran Belanja Rutin, d. anggaran … d. Anggaran Belanja Pembangunan. (2) Pada pertengahan Tahun Anggaran dibuat laporan realisasi mengenai: a. Kebijaksanaan perkreditan, b. Perkembangan lalu-lintas pembayaran luar negeri.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam laporan dimaksud pada ayat (1) dan (2) pasal ini, disusun pula prognosa untuk enam bulan berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Laporan dimaksud dalam ayat (1) dan (2) pasal ini dibahas bersama antara Pemerintah dengan Dewan Perwakilan Rakyat. (5) Penyesuaian anggaran dengan perkembangan/perubahan, keadaan dibahas bersama antara Pemerintah dan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kredit anggaran proyek-proyek pada Anggaran Pembangunan tahun 1970/1971 yang pada akhir tahun anggaran menunjukkan sisa, dengan Peraturan Pemerintah dipindahkan kepada tahun anggaran 1971/1972 dengan menambahkannya kepada kredit anggaran 1971/1972. (2) Saldo-anggaran-lebih tahun 1970/1971 ditambahkan kepada dan dipergunakan untuk membiayai Anggaran Pembangunan tahun 1971/1972. (3) Peraturan Pemerintah yang dimaksud dalam ayat (1) pasal ini menyatakan pula bahwa sisa kredit anggaran yang ditambahkan itu, dikurangkan dari kredit anggaran tahun 1970/1971. (4) Sisa kredit anggaran yang dimaksud pada ayat (1) pasal ini, sebelum ditambahkan kepada Anggaran Pendapatan dan Belanja Negara tahun Anggaran 1971/1972, terlebih dahulu diperiksa dan dinyatakan kebenarannya oleh Menteri Keuangan. (5) Peraturan Pemerintah yang dimaksud dalam ayat (1) pasal ini, dikirimkan kepada Dewan Perwakilan Rakyat dan Badan Pemeriksa Keuangan selambat-lambatnya pada akhir triwulan I tahun anggaran yang bersangkutan. Pasal 5 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketentuan-ketentuan dalam Pasal 4 ayat (1), (2). (3), (4) dan (5) berlaku pula bagi anggaran tahun 1971/1972 ke-anggaran tahun 1972/1973.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Selambat-lambatnya pada akhir tahun anggaran 1971/1972 oleh Pemerintah diajukan rancangan Undang-undang tentang Tambahan dan Perubahan atas Anggaran Pendapatan dan Belanja Negara tahun Anggaran 1971/1972 berdasarkan tambahan dan perubahan sebagai hasil penyesuaian dimaksud dalam Pasal 3 ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-5-tahun-1971/pasal-6/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "untuk mendapatkan pengesahan dari Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "(1) Setelah tahun anggaran 1971/1972 berakhir, dibuat perhitungan anggaran mengenai pelaksanaan anggaran. (2) Perhitungan anggaran dimaksud dalam ayat (1) pasal ini setelah diteliti oleh Badan Pemeriksa Keuangan disampaikan oleh Pemerintah kepada Dewan Perwakilan Rakyat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Ketentuan-ketentuan dalam Undang-undang Perbendaharaan (Indische Comptabiliteitswet) yang bertentangan dengan bentuk, susunan dan isi Undang-undang ini, dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-5-tahun-1971/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Undang-undang ini mulai berlaku pada tanggal I April 1971. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 29 Maret 1971. Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta, pada tanggal 29 Maret 1971. Sekretaris Negara Republik Indonesia, ALAMSJAH Letnan Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

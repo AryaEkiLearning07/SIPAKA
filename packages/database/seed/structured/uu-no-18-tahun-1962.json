@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta, pada tanggal 31 Desember 1962. Sekretaris Negara, TTD MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1962 NOMOR 98",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "uu-no-18-tahun-1962",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -35,7 +37,34 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Pendapatan Negara Routinte diubah/ditambah seperti terperici dalam",
+   "content": "Pendapatan Negara Routinte diubah/ditambah seperti terperici dalam Lampiran I Undang-undang ini. Pasal 2 …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-18-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Belanja Negara Routine diubah/ditambah seperti terperinci dalam Lampiran II Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-18-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketentuan dalam Undang-undang perbendaharaan Negara (I.C.W.) yang bertentangan dengan bentuk dan susunan Undang-undang ini, tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-18-tahun-1962/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1961 Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan undang-undang ini dengan Penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta, Pada tanggal 31 Desember 1962. Presiden Republik Indonesia, TTD SUKARNO. Diundangkan di Jakarta, pada tanggal 31 Desember 1962. Sekretaris Negara, TTD MOHD. ICHSAN. LEMBARAN NEGARA TAHUN 1962 NOMOR 98",
    "versionTag": "ORIGINAL",
    "children": []
   }

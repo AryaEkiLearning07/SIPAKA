@@ -25,18 +25,47 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 2,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-31-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Permohonan Joesph Cornelis de Groot, lahir pada tanggal 18 Februari tahun 1885 di s'Gravenhage, Negeri Belanda, bertempat tinggal di Semanggi-Kidul Surakarta, untuk menjadi Warga Negara Indonesia dikabulkan, dengan pengertian, bahwa ia memperoleh kewargaan negara pada hari ia dihadapan Pengadilan Negeri dari daerah tempat kedudukannya bersumpah atau berjanji setia kepada Negara Indonesia, sebagai termaktub dalam pasal 5 ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-31-tahun-1948/pasal-1/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "Undang-undang tentang Warga Negara dan Penduduk Negara Indonesia. Undang-undang ini mulai berlaku pada hari diumumkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-31-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogakarta, pada tanggal 30 Oktober 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Kehakiman, SOESANTO TIRTOPRODJO, Diumumkan pada tanggal 30 Oktober 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

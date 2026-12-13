@@ -29,18 +29,101 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 7,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua Perusahaan Minyak di Indonesia diwajibkan ikut-serta memenuhi kebutuhan dalam negeri akan hasil-hasil pengolahan minyak bumi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Bagian masing-masing perusahaan dalam minyak bumi dan hasil hasilnya seperti tersebut dalam pasal 1 ditetapkan menurut sistim prorata penghasilan minyak mentah dari masing- masing Perusahaan Minyak.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-15-tahun-1962/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perusahaan-perusahaan yang mempunyai penyulingan sendiri wajib menerima dan mengolah minyak mentah dari perusahaan-perusahaan yang tidak mempunyai penyulingan, sepanjang minyak mentah itu menjadi bagiannya untuk memenuhi kewajibannya menurut Undang- undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-15-tahun-1962/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal perusahaan-perusahaan bersangkutan tidak dapat memenuhi kewajibannya sendiri sebagai tersebut dalam pasal 1 dan 2, maka perusahaan-perusahaan tersebut diwajibkan menyediakan gantinya sesuai dengan kewajibannya dengan mengutamakan pembelian minyak bumi dan hasil-hasilnya dari Perusahaan- perusahaan Minyak Negara dengan membayar nilainya dalam valuta asing. Pasal 4. …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Menteri Perindustrian Dasar/Pertambangan mengambil tindakan-tindakan pelaksanaan agar supaya tiap Perusahaan Minyak memenuhi kewajibanya seperti dimaksud dalam pasal 1, 2 dan 3.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hasil yang belum cukup diatur dalam Undang-undang ini akan ditetapkan lebih lanjut dengan Peraturan Pemerintah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Menteri Perindustrian Dasar/Pertambangan berhak untuk mengambil tindakan-tindakan seperlunya baik dalam rangka mewujudkan pelaksanaan kewajiban-kewajiban Perusahaan-perusahaan Minyak maupun dalam rangka pengamanan pelaksanaan kewajiban yang dimaksud dalam Undang-undang ini, jikalau menurut pendapatnya Perusahaan Minyak dalam cara melakukan kewajiban-kewajibannya tersebut merugikan kepentingan-kepentingan nasional atau menghambat perkembangan industri minyak yang sehat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-15-tahun-1962/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 12 Mei 1962. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta, pada tanggal 2 Nopember 1962. Pejabat Presiden Republik Indonesia, TTD DJUANDA Diundangkan di Jakarta pada tanggal 2 Nopember 1962 Pejabat Sekretaris Negara, TTD A.W. SURJOADININGRAT. LEMBARAN NEGARA TAHUN 1962 NOMOR 80",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

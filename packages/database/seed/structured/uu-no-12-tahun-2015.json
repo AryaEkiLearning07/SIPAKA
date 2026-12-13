@@ -1,7 +1,12 @@
 {
  "slug": "uu-no-12-tahun-2015",
  "preamble": {
-  "menimbang": [],
+  "menimbang": [
+   "bahwa sesuai dengan ketentuan Pasal 30 ayat (1) Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara dan Pasal 4 ayat (2) Undang-Undang Nomor 15 Tahun 2004 tentang Pemeriksaan Pengelolaan dan Tanggung Jawab Keuangan Negara, terhadap pelaksanaan APBN Tahun Anggaran 2014 telah dilakukan pemeriksaan oleh Badan Pemeriksa Keuangan (BPK); www.peraturan.go.id 2015, No.219 -2-",
+   "bahwa sesuai ketentuan Pasal 3 ayat (2), Pasal 30, dan Pasal 32 Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara, dan Pasal 36 Undang-Undang Nomor 23 Tahun 2013 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014, pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2014 harus ditetapkan dengan UndangUndang;",
+   "bahwa pembahasan Undang-Undang tentang Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014 dilakukan Dewan Perwakilan Rakyat (DPR) bersama Pemerintah dan dengan memperhatikan pertimbangan Dewan Perwakilan Daerah (DPD) sesuai Surat Keputusan Dewan Perwakilan Daerah Nomor 36/DPD RI/IV/2014-2015 tanggal 9 Juli 2015;",
+   "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Undang-Undang tentang Pertanggungjawaban atas Pelaksanaan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014;"
+  ],
   "mengingat": []
  },
  "penutup": "",
@@ -16,24 +21,309 @@
    "relasiMencabut": [],
    "scrapedAt": "2026-10-05T16:44:48.556280+00:00"
   },
-  "sha256": "e4750eeaf25b8c1c24b1fab9784c5fc13965f9fc4e50ffcd515618ddb2957333",
+  "sha256": "d824286432492ec7817393dda1cb66f4c764211d5e3e4c3ab5a8d611293b8d23",
   "penerbit": "JDIH BPK (peraturan.bpk.go.id)",
   "metode": "pdfminer.six + parser generik",
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 11,
+  "pasal": 18,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2014 tertuang dalam Laporan Keuangan Pemerintah Pusat Tahun 2014 sebagaimana ditetapkan dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Undang- Undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 1, terdiri atas: 1. Laporan Realisasi APBN Tahun Anggaran 2014;",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Neraca Pemerintah Pusat per 31 Desember 2014; 3. Laporan Arus Kas Tahun Anggaran 2014; dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Catatan atas Laporan Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Realisasi Pendapatan Negara dan Hibah Tahun",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Anggaran adalah sebesar Rp1.550.490.813.616.979 (satu kuadriliun lima ratus lima puluh triliun empat ratus sembilan puluh miliar delapan ratus tiga belas juta enam ratus enam belas ribu sembilan ratus tujuh puluh sembilan rupiah) yang berarti 94,81 (sembilan puluh empat koma delapan satu) persen dari APBN-P Tahun Anggaran sebesar Rp1.635.378.485.045.000 (satu kuadriliun enam ratus tiga puluh lima triliun tiga ratus tujuh puluh delapan miliar empat ratus delapan puluh lima juta empat puluh lima ribu rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Realisasi Belanja Negara Tahun Anggaran 2014 adalah sebesar Rp1.777.182.855.786.411 (satu kuadriliun tujuh ratus tujuh puluh tujuh triliun seratus delapan puluh dua miliar delapan ratus lima puluh lima juta tujuh ratus delapan puluh enam ribu empat ratus sebelas rupiah) yang berarti 94,69 (sembilan puluh empat koma enam sembilan) persen dari APBN-P Tahun Anggaran 2014 sebesar Rp1.876.872.758.707.000 (satu kuadriliun delapan ratus tujuh puluh enam triliun delapan ratus tujuh puluh dua miliar tujuh ratus lima puluh delapan juta tujuh ratus tujuh ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Berdasarkan realisasi Pendapatan Negara dan Hibah sebagaimana dimaksud pada ayat (1) dan Belanja Negara sebagaimana dimaksud pada ayat (2), terjadi Defisit Anggaran Tahun Anggaran 2014 sebesar Rp226.692.042.169.432 (dua ratus dua puluh enam triliun enam ratus sembilan puluh dua miliar empat 2015, No.219 puluh dua juta seratus enam puluh sembilan ribu empat ratus tiga puluh dua rupiah) yang berarti 93,87 (sembilan puluh tiga koma delapan tujuh) persen dari APBN-P Tahun Anggaran 2014 sebesar Rp241.494.273.662.000 (dua ratus empat puluh satu triliun empat ratus sembilan puluh empat miliar dua ratus tujuh puluh tiga juta enam ratus enam puluh dua ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pembiayaan untuk menutup Defisit Anggaran Tahun Anggaran 2014 sebagaimana dimaksud pada ayat (3) adalah sebesar Rp248.892.825.676.520 (dua ratus empat puluh delapan triliun delapan ratus sembilan puluh dua miliar delapan ratus dua puluh lima juta enam ratus tujuh puluh enam ribu lima ratus dua puluh rupiah) yang berarti 103,06 (seratus tiga koma nol enam) persen dari APBN-P Tahun Anggaran 2014 sebesar Rp 241.494.273.662.000 (dua ratus empat puluh satu triliun empat ratus sembilan puluh empat miliar dua ratus tujuh puluh tiga juta enam ratus enam puluh dua ribu rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Berdasarkan Defisit Anggaran sebagaimana dimaksud pada ayat (3) dan Pembiayaan sebagaimana dimaksud pada ayat (4), terdapat Sisa Lebih Pembiayaan Anggaran (SiLPA) sebesar Rp22.200.783.507.088 (dua puluh dua triliun dua ratus miliar tujuh ratus delapan puluh tiga juta lima ratus tujuh ribu delapan puluh delapan rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Saldo Anggaran Lebih (SAL) sampai dengan akhir Tahun Anggaran adalah sebesar Rp86.136.993.583.586 (delapan puluh enam triliun seratus tiga puluh enam miliar sembilan ratus sembilan puluh tiga juta lima ratus delapan puluh tiga ribu lima ratus delapan puluh enam rupiah) yang berasal dari: a. SAL sampai dengan akhir Tahun Anggaran 2013, yakni sebesar Rp66.594.149.777.346 (enam puluh enam triliun lima ratus sembilan puluh empat miliar seratus empat puluh sembilan juta tujuh ratus tujuh puluh tujuh ribu tiga ratus empat puluh enam rupiah); b. ditambah dengan SiLPA Tahun Anggaran 2014 sebesar Rp22.200.783.507.088 (dua puluh dua triliun dua ratus miliar tujuh ratus delapan puluh tiga juta lima ratus tujuh ribu delapan puluh delapan rupiah); c. ditambah selisih kas lebih Tahun Anggaran 2013 sebesar Rp2.258.130.896 (dua miliar dua ratus lima puluh delapan juta seratus tiga puluh ribu delapan ratus sembilan puluh enam rupiah); dan d. ditambah dengan koreksi dan penyesuaian atas SAL dan SiLPA sebesar minus Rp2.660.197.831.744 (dua triliun enam ratus enam puluh miliar seratus sembilan puluh tujuh juta delapan ratus tiga puluh satu ribu tujuh ratus empat puluh empat rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Koreksi dan penyesuaian atas SAL dan SiLPA sebesar minus Rp2.660.197.831.744 (dua triliun enam ratus enam puluh miliar seratus sembilan puluh tujuh juta delapan ratus tiga puluh satu ribu tujuh ratus empat puluh empat rupiah) sebagaimana dimaksud pada ayat (6) huruf d terdiri atas: a. Koreksi saldo awal Kas di Kantor Pelayanan Perbendaharaan Negara (KPPN) sebesar minus Rp6.175.091.483 (enam miliar seratus tujuh puluh lima juta sembilan puluh satu ribu empat ratus delapan puluh tiga rupiah);",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-7/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Koreksi saldo awal Kas pada Badan Layanan Umum (BLU) sebesar minus Rp10.266.475.988 (sepuluh miliar dua ratus enam puluh enam juta empat ratus tujuh puluh lima ribu sembilan ratus delapan puluh delapan rupiah); 2015, No.219 c. Penyesuaian catatan SAL sebesar Rp17.684.542.811 (tujuh belas miliar enam ratus delapan puluh empat juta lima ratus empat puluh dua ribu delapan ratus sebelas rupiah); d. Penyesuaian pengembalian pendapatan tahun lalu sebesar minus Rp61.260.251.519 (enam puluh satu miliar dua ratus enam puluh juta dua ratus lima puluh satu ribu lima ratus sembilan belas rupiah); e. Penyesuaian Kas Hibah Langsung sebesar minus Rp974.989.900 (sembilan ratus tujuh puluh empat juta sembilan ratus delapan puluh sembilan ribu sembilan ratus rupiah); f. Penyesuaian saldo Kas KPPN sebesar Rp2.000.001 (dua juta satu rupiah); g. Selisih kurs unrealized sebesar minus Rp2.599.207.565.511 (dua triliun lima ratus sembilan puluh sembilan miliar dua ratus tujuh juta lima ratus enam puluh lima ribu lima ratus sebelas rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-7/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "Koreksi pembulatan sebesar minus Rp155 (seratus lima puluh lima rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-8",
+     "type": "AYAT",
+     "orderIndex": 8,
+     "label": "Ayat (8)",
+     "content": "Realisasi Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1) dan ayat (2), termasuk realisasi penerimaan minyak bumi dan gas alam yang dilaporkan berdasarkan asas neto.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Neraca Pemerintah Pusat per 31 Desember 2014",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "memberikan informasi keuangan sebagai berikut: a. jumlah Aset sebesar Rp3.910.922.331.111.792 (tiga kuadriliun sembilan ratus sepuluh triliun sembilan ratus dua puluh dua miliar tiga ratus tiga puluh satu juta seratus sebelas ribu tujuh ratus sembilan puluh dua rupiah); b. jumlah Kewajiban sebesar Rp2.898.383.597.986.114 (dua kuadriliun delapan ratus sembilan puluh delapan triliun tiga ratus delapan puluh tiga miliar lima ratus sembilan puluh tujuh juta sembilan ratus delapan puluh enam ribu seratus empat belas rupiah); dan c. jumlah Ekuitas Dana sebesar Rp1.012.538.733.125.678 (satu kuadriliun dua belas triliun lima ratus tiga puluh delapan miliar tujuh ratus tiga puluh tiga juta seratus dua puluh lima ribu enam ratus tujuh puluh delapan rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Aset pada Neraca Pemerintah Pusat per 31 Desember 2014 telah mencakup pelaporan rekening-rekening Kementerian Negara/ Lembaga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam rangka meningkatkan pengelolaan dan keandalan penyajian aset, Pemerintah melakukan penertiban aset yang meliputi inventarisasi, penilaian, pemanfaatan, dan legalitas aset tetap pada seluruh Kementerian Negara/Lembaga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Laporan Arus Kas Tahun Anggaran 2014 memberikan informasi keuangan sebagai berikut: a. jumlah arus kas bersih dari aktivitas operasi sebesar minus Rp80.075.491.013.141 (delapan puluh triliun tujuh puluh lima miliar empat ratus sembilan puluh satu juta tiga belas ribu seratus empat puluh satu rupiah); b. jumlah arus kas bersih dari aktivitas investasi aset non keuangan sebesar minus Rp146.616.551.156.291 (seratus empat puluh enam triliun enam ratus enam belas miliar lima ratus lima puluh satu juta seratus lima puluh enam ribu dua ratus sembilan puluh satu rupiah); 2015, No.219 c. jumlah arus kas bersih dari aktivitas pembiayaan sebesar Rp248.892.825.676.520 (dua ratus empat puluh delapan triliun delapan ratus sembilan puluh dua miliar delapan ratus dua puluh lima juta enam ratus tujuh puluh enam ribu lima ratus dua puluh rupiah); dan d. jumlah arus kas bersih dari aktivitas non anggaran sebesar Rp3.353.789.742.647 (tiga triliun tiga ratus lima puluh tiga miliar tujuh ratus delapan puluh sembilan juta tujuh ratus empat puluh dua ribu enam ratus empat puluh tujuh rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Catatan atas Laporan Keuangan meliputi penjelasan atau daftar terinci atau analisis atas nilai suatu pos yang disajikan dalam Laporan Realisasi APBN, Neraca, dan Laporan Arus Kas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2, dilampiri juga Ikhtisar Laporan Keuangan Perusahaan Negara, Badan Layanan Umum, dan Badan Lainnya, dan dilengkapi dengan informasi pendapatan dan belanja secara akrual.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "SAL dapat digunakan dalam hal realisasi anggaran pengeluaran melebihi realisasi anggaran penerimaan tahun anggaran berjalan, dan/atau terdapat pengembalian pendapatan tahun-tahun yang lalu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 2, telah diperiksa oleh BPK dengan opini Wajar Dengan Pengecualian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah menindaklanjuti rekomendasi BPK dalam Laporan Hasil Pemeriksaan secara efektif dan komprehensif sesuai dengan ketentuan peraturan perundang – undangan yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah melakukan perbaikan atas kelemahan dalam sistem pengendalian intern dalam pengelolaan keuangan negara untuk tujuan meningkatkan akurasi, keandalan dan akuntabilitas pelaporan keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemerintah menerapkan sistem pemberian penghargaan dan sanksi kepada Kementerian Negara/Lembaga berdasarkan penilaian kinerja atas perencanaan, pelaksanaan, dan pertanggungjawaban atas pelaksanaan anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-10/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pemberian penghargaan dan sanksi sebagaimana dimaksud pada ayat (3) dapat dilaksanakan dalam bentuk penambahan atau pengurangan alokasi anggaran pada tahun-tahun anggaran berikutnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-2015/pasal-10/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "DPR dapat meminta BPK untuk menyampaikan laporan monitoring tindak lanjut Pemerintah dalam rangka pelaksanaan perbaikan sebagaimana dimaksud pada ayat (2).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-2015/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Undang-Undang ini mulai berlaku pada tanggal diundangkan. 2015, No.219 Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini, dengan penempatannya dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 1 Oktober 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 1 Oktober 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 2015, No.219 VII. Penutup Demikianlah laporan pertanggungjawaban pengelolaan SBN ini dibuat dalam rangka pemenuhan amanat sebagaimana dituangkan pada pasal 16 Undang- Undang Nomor 24 Tahun 2002 tentang Surat Utang Negara dan pasal 27 Undang-Undang Nomor 19 Tahun 2008 tentang Surat Berharga Syariah Negara, dan dilampirkan sebagai bagian dari pertanggungjawaban pelaksanaan APBN. Besar harapan Pemerintah agar masyarakat juga dapat mengetahui secara jelas dan transparan informasi terkait dengan pengelolaan Surat Utang Negara, sesuai komitmen Pemerintah untuk mengelola sektor keuangan yang transparan, profesional dan bertanggung jawab. PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

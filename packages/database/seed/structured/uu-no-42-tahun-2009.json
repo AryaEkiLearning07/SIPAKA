@@ -32,7 +32,9 @@
   "bab": 9,
   "pasal": 103,
   "ayat_angka": 71,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 19,
+  "cakupan": 0.474
  },
  "nodes": [
   {
@@ -40,7 +42,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 3264) yang telah beberapa kali diubah dengan Undang-Undang: a. Nomor 11 Tahun 1994 (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 61, Tambahan Lembaran Negara Republik Indonesia Nomor 3568); b. Nomor 18 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 128, Tambahan Lembaran Negara Republik Indonesia Nomor 3986), diubah sebagai berikut: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -48,7 +50,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan, dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan landas kontinen yang di dalamnya berlaku Undang-Undang yang mengatur mengenai kepabeanan.",
+     "content": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Daerah Pabean adalah wilayah Republik Indonesia yang meliputi wilayah darat, perairan, dan ruang udara di atasnya, serta tempat-tempat tertentu di Zona Ekonomi Eksklusif dan landas kontinen yang di dalamnya berlaku Undang-Undang yang mengatur mengenai kepabeanan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1032,7 +1034,7 @@
      "type": "AYAT",
      "orderIndex": 8,
      "label": "Ayat (8)",
-     "content": "Pengkreditan Pajak Masukan sebagaimana dimaksud tidak dapat diberlakukan bagi pada ayat pengeluaran untuk: (2)",
+     "content": "Pengkreditan Pajak Masukan sebagaimana dimaksud tidak dapat diberlakukan bagi (2) pada ayat pengeluaran untuk:",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -1707,9 +1709,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 47% judul pasal di PDF yang terbaca (19 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..13): [2, 3, 6, 10]"
   ],
   "publishMode": "QUARANTINE"

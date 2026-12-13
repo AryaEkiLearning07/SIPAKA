@@ -31,18 +31,250 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 15,
+  "ayat_angka": 1,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tentang jumlah gaji Perdana Menteri, Wakil-wakil Perdana menteri, Menteri dan Menteri-Muda.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perdana ... Perdana Menteri Republik Indonesia - untuk selanjutnya dalam Undang-undang ini disebut Perdana Menteri - mendapat gaji sejumlah Rp. 3.500,- (tiga ribu lima ratus rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Wakil Perdana Menteri Republik Indonesia - untuk selanjutnya dalam undang-undang ini disebut Wakil Perdana Menteri -mendapat gaji sejumlah Rp. 3.250,-(tiga ribu dua ratus lima puluh rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Menteri Republik Indonesia - untuk selanjutnya dalam Undang-undang ini disebut Menteri - mendapat gaji sejumlah Rp. 3.000,- (tiga ribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Menteri-Muda Republik Indonesia - untuk selanjutnya dalam Undang-undang ini disebut Menteri-Muda - mendapat gaji sejumlah Rp. 3.000,- (tiga ribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Tentang tunjangan-kemahalan dan tunjangan-keluarga. Di atas gaji termaksud dalam pasal 1 di atas, kepada Perdana Menteri, Wakil-wakil Perdana Menteri, Menteri dan Menteri-Muda diberikan tunjangan kemahalan dan tunjangan-keluarga menurut peraturan-peraturan yang ditetapkan untuk pegawai Negeri Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Tentang rumah kediaman dan alat kendaraan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "a. Untuk ... a. Untuk Perdana Menteri, Wakil-wakil Perdana Menteri, Menteri dan Menteri-Muda disediakan sebuah rumah jabatan dan sebuah kendaraan mobil dengan pengemudinya. Ongkos pemakaian untuk keperluan dinas serta perawatan dan pemeliharaan mobil itu semuanya ditanggung oleh Negara.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-12-tahun-1959/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Rumah jabatan untuk Perdana Menteri dan Menteri Luar Negeri diperlengkapi dengan perabot rumah (Meubilair) jabatan tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepada Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda diberikan tunjangan yang jumlahnya tergantung dari besarnya rumah dan pekarangannya. Dasar-dasar untuk menutupi ongkos-ongkos pelayanan dan pemeliharaan itu, ditentukan oleh Menteri Keuangan dan Menteri Pekerjaan Umum dan Tenaga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Tentang tunjangan-jabatan Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada Perdana Menteri diberikan tunjangan-jabatan sejumlah Rp. 1.500,- (seribu lima ratus rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepada Wakil Perdana Menteri diberikan tunjangan-jabatan sejumlah Rp. 1.250,- (seribu dua ratus lima puluh rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Kepada Menteri/Menteri-Muda diberikan tunjangan-jabatan sejumlah Rp. 1.000,- (seribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jika Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda merangkap pemimpin suatu Kementerian, maka selama merangkap kepadanya diberikan tambahan tunjanganjabatan sejumlah Rp. 1.000,- (seribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Jika ... Jika Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri Muda terpaksa mengeluarkan ongkos representasi yang selayaknya tidak dapat dicukupi dari jumlah tunjangan-jabatan yang diberikan, dapatlah yang berkepentingan mengajukan pertelaan pengeluaran ongkos-ongkos itu kepada Menteri Keuangan untuk mendapat penggantinya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Tentang biaya perjalanan dinas Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Ongkos perjalanan dan ongkos penginapan untuk dinas bagi Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda, diganti menurut Peraturan Perjalanan Dinas yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perdana Menteri, Wakil Perdana Menteri, Menteri dan Menteri-Muda tidak terbatas dalam memilih alat-alat perjalanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Tentang penggantian biaya pemeriksaan, pengobatan dan perawatan kedokteran. Peraturan tentang penggantian biaya pemeriksaan, pengobatan dan perawatan kedokteran yang berlaku bagi pegawai Negeri, berlaku juga bagi Anggota Kabinet.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Tentang tunjangan kecelakaan. Bagi ... Bagi Perdana Menteri, Wakil Perdana Menteri, Menteri atau Menteri-Muda yang dalam atau oleh karena menjalankan kewajibannya mendapat kecelakaan, berlaku peraturan-peraturan tentang pemberian tunjangan yang berlaku untuk pegawai Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Tentang biaya kematian dan tunjangan kematian.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila Perdana Menteri, Wakil Perdana Menteri, Menteri atau Menteri-Muda meninggal dunia pada waktu menjalankan kewajibannya atau pada waktu mengadakan perjalanan kunjungan, peninjauan atau pemeriksaan, di dalam atau di luar Negeri, maka biaya pengafanan, pengangkutan dan pemakaman jenazahnya ditanggung oleh Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-12-tahun-1959/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila Perdana Menteri, Wakil Perdana Menteri, Menteri atau Menteri-Muda meninggal dunia, maka kepada akhli-warisnya dibayarkan penghasilan bersih untuk bulan dalam mana ia itu meninggal dunia, di samping tunjangan kematian 11/2 (satu setengah) kali gaji bulanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-12-tahun-1959/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan. Agar ... Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Disahkan di Jakarta pada tanggal 26 Mei 1959. Pejabat Presiden Republik Indonesia, ttd SARTONO. Perdana Menteri, ttd DJUANDA. Diundangkan pada tanggal 9 Juni 1959, Menteri Kehakiman, ttd G. A. MAENGKOM. Menteri Keuangan, ttd SOETIKNO SLAMET. LEMBARAN NEGARA TAHUN 1959 NOMOR 35",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

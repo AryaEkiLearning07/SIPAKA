@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Bagian-anggaran Perusahaan Negara I.B.W. yakni : Bagian I.B.W. XVII : Perusahaan Reproduksi dan Percetakan dari Di rektorat Topografi Angkatan Darat dari Anggaran Negara Republik Indonesia untuk tahun 1963 ditetapkan seperti dimuat dalam daftar-daftar lampiran gabungan Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1963. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran- Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 4 September 1963 Presiden Republik Indonesia, TTD SUKARNO. Diundangkan di Jakarta pada tanggal 4 September 1963. Sekretaris Negara, TTD A.W. SURJOADININGRAT (S.H.). LEMBARAN NEGARA TAHUN 1963 NOMOR 92",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

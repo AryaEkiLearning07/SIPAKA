@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 2,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-4-tahun-1949/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua angka-angka dan perkataan-perkataan yang menunjukkan jumlah uang dalam Aturan Bea Meterai 1921, sebelum diubah dengan Undang-undang No. 16 tahun 1948, dilipatkan limapuluh kali. Undang-undang ini mulai berlaku pada tanggal 1 Oktober 1949.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-4-tahun-1949/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ditetapkan di Yogyakarta. pada tanggal 30 September 1949. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Keuangan, LOEKMAN HAKIM. Diumumkan pada tanggal 30 September 1949. Sekretaris Negara, A.G. PRINGGODIGDO. PENJELASAN. UNDANG-UNDANG No. 4 TAHUN 1949. TENTANG PERUBAHAN ATURAN BEA METERAI 1921. Terasa sekali, bahwa pemungutan bea meterai tidak sesuai lagi dengan harga-harga barang. Sebagai contoh diambilnya bea meterai untuk surat penerimaan uang (kwitansi) lebih dari R. 10,- (sepuluh rupiah). Mengingat, bahwa harga makanan dan kuwe-kuwe yang sederhana hampir semuanya lebih dari R. 10,- maka hampir semua kwitansi harus dikenakan bea meterai yang jumlahnya pada waktu ini R. 0,50. Jumlah ini merupakan jumlah yang terrendah dari bea meterai dan ditetapkan dengan Undang-undang No. 16/1948. Sebelumnya bea meterai untuk kwitansi besarnya R. 0,15. Tetapi walaupun telah dinaikkan jumlah R. 0,50 tadi sudah tidak sesuai lagi dengan keadaan harga-harga. Untuk agak mendekati harga-harga barang, maka angka-angka yang menunjukkan jumlah uang, bea, denda, batas-batas yang menetapkan dikenakan atau tidaknya bea, dilipatkan lima puluh kali. Untuk mempertahankan perimbangan antara besarnya bea dan batas-batas yang menetapkan dikenakannya bea maka yang diambil sebagai dasar ialah angka-angka sebelum perubahan dengan Undang-undang No. 16/1948. Mengingat dasar penghidupan sekarang, maka dilipatkannya bea meterai lima puluh kali ini tidak akan terasa berat untuk penduduk. Dengan perubahan ini bea yang besarnya seimbang dengan jumlah pokok dari mana bea harus dipungut, seperti bea meterai dagang dan bea meterai modal, tidak berubah besarnya. Dalam hal ini yang dinaikkan hanya jumlah bea yang terrendah yang harus dibayar.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

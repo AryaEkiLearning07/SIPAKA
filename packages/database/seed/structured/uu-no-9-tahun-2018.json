@@ -35,9 +35,11 @@
  },
  "stats": {
   "bab": 12,
-  "pasal": 67,
-  "ayat_angka": 119,
-  "huruf": 93
+  "pasal": 73,
+  "ayat_angka": 121,
+  "huruf": 93,
+  "pasal_di_pdf": 73,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -618,7 +620,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Tarif atas jenis pNBp yang berasal dari pengelolaan Kekayaan Negara Dipisahkan sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf ; disusun dengan mempertimbangkan: Tarif atas jenis pNBp yang berasal dari pengelolaan Barang Milik Negara sebagairnana dimaksud dalam Pasal 4 ayat (1) huruf d disusun dengan mempertimbangkan nilai guna aset tertinggi d.r, terbaik, serta kebijakan pemerintah. diatur dengan peraturan pemerintah danTaiau Peraturan Menteri. Bagian Keenam Pengelolaan Dana Pasal 1 1 Tarif atas jenis PNBp yang berasal dari pengelolaan Dana sebagaimana dimaksud dalam pasal a ayat (l) huruf e disusun dengan mempertimbangkan hasil dan manfaat terbaik serta kebijakan pemerintah. Ql Tanf atas jenis PNBp yang berasal dari pengelolaan Dana sebagaimana dimaksud pada ayat (t; diatur dengan Peraturan Menteri. Bagian Ketujuh Hak Negara Lainnya",
+       "content": "Tarif atas jenis pNBp yang berasal dari pengelolaan Kekayaan Negara Dipisahkan sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf ; disusun dengan mempertimbangkan:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -653,18 +655,56 @@
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
-         "content": "kebijakan Pemerintah. (21 lqif atas jenis PNBP yang berasal dari pengeloraan Kekayaan Negara Dipisahkan sebagaimana dimaksud q\"9\" ayat (1) diatur dengan Undang-Undang dan/atau dalam rapat umum pemegang saham. Bagian Kelima Pengelolaan Barang Milik Negara Pasal 1O",
+         "content": "kebijakan Pemerintah. (21 lqif atas jenis PNBP yang berasal dari pengeloraan Kekayaan Negara Dipisahkan sebagaimana dimaksud q\"9\" ayat (1) diatur dengan Undang-Undang dan/atau dalam rapat umum pemegang saham. Bagian Kelima Pengelolaan Barang Milik Negara",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Tarif atas jenis pNBp yang berasal dari pengelolaan Barang Milik Negara sebagairnana dimaksud dalam Pasal 4 ayat (1) huruf d disusun dengan mempertimbangkan nilai guna aset tertinggi d.r, terbaik, serta kebijakan pemerintah. diatur dengan peraturan pemerintah danTaiau Peraturan Menteri. Bagian Keenam Pengelolaan Dana",
+       "versionTag": "ORIGINAL",
+       "children": []
       },
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-9/ayat-2",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-10/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
        "content": "Tarif PRES I DEN REPUBLIK INDONESIA Tarif atas jenis PNBp yang berasal dari pengelolaan Barang Milik Negara sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Tarif atas jenis PNBp yang berasal dari pengelolaan Dana sebagaimana dimaksud dalam pasal a ayat (l) huruf e disusun dengan mempertimbangkan hasil dan manfaat terbaik serta kebijakan pemerintah. Ql Tanf atas jenis PNBp yang berasal dari pengelolaan Dana sebagaimana dimaksud pada ayat (t; diatur dengan Peraturan Menteri. Bagian Ketujuh Hak Negara Lainnya",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -952,6 +992,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Seluruh PNBP dikelola dalam sistem anggaran pendapatan dan belanja negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "uu-no-9-tahun-2018/pasal-21",
      "type": "PASAL",
      "orderIndex": 21,
@@ -1029,11 +1078,20 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Rencana PNBP sebagaimana dimaksud pada ayat (21 dan ayat (3) dituangkan dalam rancangan anggaran pendapatan dan belanja negara dan/atau rancangan anggaran pendapatan dan belanja negara perubahan. Pasal 24 ... PRES I DEN REPUBLIK INDONESIA Pasal24 Ketentuan lebih lanjut mengenai perencanaan sebagaimana dimaksud dalam pasar 22 danpasal 23 diatur dengan Peraturan Pemerintah. Bagian Ketiga Pelaksanaan Paragraf I Umum",
+       "content": "Rencana PNBP sebagaimana dimaksud pada ayat (21 dan ayat (3) dituangkan dalam rancangan anggaran pendapatan dan belanja negara dan/atau rancangan anggaran pendapatan dan belanja negara perubahan. Pasal 24 ... PRES I DEN REPUBLIK INDONESIA",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Ketentuan lebih lanjut mengenai perencanaan sebagaimana dimaksud dalam pasar 22 danpasal 23 diatur dengan Peraturan Pemerintah. Bagian Ketiga Pelaksanaan Paragraf I Umum",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-9-tahun-2018/pasal-25",
@@ -1096,11 +1154,20 @@
      "type": "PASAL",
      "orderIndex": 29,
      "label": "Pasal 29",
-     "content": "Seluruh PNBP wajib disetor ke Kas Negara. Pasal 3O",
+     "content": "Seluruh PNBP wajib disetor ke Kas Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-29/ayat-1",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-30/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1109,7 +1176,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-29/ayat-2",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-30/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -1118,7 +1185,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-29/ayat-3",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-30/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -1127,7 +1194,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-29/ayat-4",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-30/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -1839,15 +1906,15 @@
      ]
     },
     {
-     "canonicalPath": "uu-no-9-tahun-2018/pasal-5l",
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-51",
      "type": "PASAL",
-     "orderIndex": 5.1,
-     "label": "Pasal 5l",
+     "orderIndex": 51,
+     "label": "Pasal 51",
      "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-5l/ayat-1",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-51/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1856,7 +1923,7 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-9-tahun-2018/pasal-5l/ayat-2",
+       "canonicalPath": "uu-no-9-tahun-2018/pasal-51/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -1864,7 +1931,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "uu-no-9-tahun-2018/pasal-5l/ayat-2/huruf-a",
+         "canonicalPath": "uu-no-9-tahun-2018/pasal-51/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1873,7 +1940,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-9-tahun-2018/pasal-5l/ayat-2/huruf-b",
+         "canonicalPath": "uu-no-9-tahun-2018/pasal-51/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1882,7 +1949,7 @@
          "children": []
         },
         {
-         "canonicalPath": "uu-no-9-tahun-2018/pasal-5l/ayat-2/huruf-c",
+         "canonicalPath": "uu-no-9-tahun-2018/pasal-51/ayat-2/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -2729,6 +2796,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "uu-no-9-tahun-2018/pasal-70",
+     "type": "PASAL",
+     "orderIndex": 70,
+     "label": "Pasal 70",
+     "content": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaks€rnaan dari Undang-Undang Nomor 20 Tahun L997 tentang Penerimaan Negara gukan pajak (Lembaran Negara Republik Indonesia Tahun Lggr Nomor 43 dan Tambahan Lembaran Negara Repubtik Indonesia Nomor 36871, dinyatakan masih tetap berlaku sepanjang !td.-k bertentangan dengan ketentuan dalam Undangl Undang ini atau belum diganti berdasarkan Undan[_ Undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "uu-no-9-tahun-2018/pasal-71",
      "type": "PASAL",
      "orderIndex": 71,
@@ -2759,11 +2835,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..73): [10, 11, 20, 24, 30, 51, 70]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

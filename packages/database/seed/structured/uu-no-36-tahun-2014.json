@@ -33,9 +33,11 @@
  },
  "stats": {
   "bab": 15,
-  "pasal": 80,
-  "ayat_angka": 80,
-  "huruf": 36
+  "pasal": 86,
+  "ayat_angka": 82,
+  "huruf": 39,
+  "pasal_di_pdf": 96,
+  "cakupan": 0.896
  },
  "nodes": [
   {
@@ -478,11 +480,20 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Mahasiswa (6) (7) (1) (2) (3) R EP UBLIK IN DONES IA _18_ Mahasiswa pendidikan profesi sebagaimana dimaksud pada ayat (1) yang lulus Uji Kompetensi memperoleh Sertifikat Profesi yang diterbitkan oleh Perguruan Tinggi. Ketentuan lebih lanjut mengenai tata cara pelaksanaan Uji Kompetensi diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang pendidikan. Bagian Ketiga Pendayagunaan Pasal22 Pendayagunaan Tenaga Kesehatan dilakukan oleh Pemerintah, Pemerintah Daerah, dan/atau masyarakat sesuai dengan tugas dan fungsi masing-masing berdasarkan ketentuan Peraturan Perundang- Undangan. Pendayagunaan sebagaimana dimaksud pada ayat (1) terdiri atas pendayagunaan Tenaga Kesehatan di dalam negeri dan luar negeri. Pendayagunaan Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan aspek pemerataan, pemanfaatan, dan pengembangan.",
+       "content": "Mahasiswa (6) (7) (1) (2) (3) R EP UBLIK IN DONES IA _18_ Mahasiswa pendidikan profesi sebagaimana dimaksud pada ayat (1) yang lulus Uji Kompetensi memperoleh Sertifikat Profesi yang diterbitkan oleh Perguruan Tinggi. Ketentuan lebih lanjut mengenai tata cara pelaksanaan Uji Kompetensi diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang pendidikan. Bagian Ketiga Pendayagunaan",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Pendayagunaan Tenaga Kesehatan dilakukan oleh Pemerintah, Pemerintah Daerah, dan/atau masyarakat sesuai dengan tugas dan fungsi masing-masing berdasarkan ketentuan Peraturan Perundang- Undangan. Pendayagunaan sebagaimana dimaksud pada ayat (1) terdiri atas pendayagunaan Tenaga Kesehatan di dalam negeri dan luar negeri. Pendayagunaan Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan aspek pemerataan, pemanfaatan, dan pengembangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "uu-no-36-tahun-2014/pasal-23",
@@ -673,12 +684,22 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dalam R EP UBL IK IN D ON ES I,A. aa Dalam rangka pengembangan Tenaga Kesehatan, kepala daerah dan pimpinan Fasilitas Pelayanan Kesehatan bertanggung j awab atas pemberian kesempatan yang sama kepada Tenaga Kesehatan dengan mempertimbangkan penilaian kinerja. Pasal 3 1 Ketentuan Iebih lanjut mengenai penyelenggara pelatihan Tenaga Kesehatan, program dan tenaga pelatih sebagaimana dimaksud pada ayat (1) dan ayat",
+       "content": "Dalam R EP UBL IK IN D ON ES I,A. aa Dalam rangka pengembangan Tenaga Kesehatan, kepala daerah dan pimpinan Fasilitas Pelayanan Kesehatan bertanggung j awab atas pemberian kesempatan yang sama kepada Tenaga Kesehatan dengan mempertimbangkan penilaian kinerja.",
        "versionTag": "ORIGINAL",
        "children": []
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "uu-no-36-tahun-2014/pasal-30/ayat-1",
+       "canonicalPath": "uu-no-36-tahun-2014/pasal-31/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -687,7 +708,16 @@
        "children": []
       },
       {
-       "canonicalPath": "uu-no-36-tahun-2014/pasal-30/ayat-2",
+       "canonicalPath": "uu-no-36-tahun-2014/pasal-31/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan Iebih lanjut mengenai penyelenggara pelatihan Tenaga Kesehatan, program dan tenaga pelatih sebagaimana dimaksud pada ayat (1) dan ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-36-tahun-2014/pasal-31/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -1147,11 +1177,20 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Setiap duQ s-*, REPUBLIK IN D ONES IA. - 32' (21 (s) (t) (2t (3) Setiap jenis Tenaga Kesehatan hanya membentuk 1 (satu) Organisasi Profesi. dapat Profesi sebagaimana Pembentukan Organisasi dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan Peraturan Perundang-undangan. Pasal 5 1 Untuk mengembangkan cabang disiplin ilmu dan standar pendidikan Tenaga Kesehatan, setiap Organisasi Profesi dapat membentuk Kolegium masing-masing Tenaga Kesehatan. Kolegium masing-masing Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) merupakan badan otonom di dalam Organisasi Profesi. Kolegium masing-masing Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) bertanggung jawab kepada Organisasi Profesi.",
+       "content": "Setiap duQ s-*, REPUBLIK IN D ONES IA. - 32' (21 (s) (t) (2t (3) Setiap jenis Tenaga Kesehatan hanya membentuk 1 (satu) Organisasi Profesi. dapat Profesi sebagaimana Pembentukan Organisasi dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan Peraturan Perundang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-51",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 51",
+     "content": "Untuk mengembangkan cabang disiplin ilmu dan standar pendidikan Tenaga Kesehatan, setiap Organisasi Profesi dapat membentuk Kolegium masing-masing Tenaga Kesehatan. Kolegium masing-masing Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) merupakan badan otonom di dalam Organisasi Profesi. Kolegium masing-masing Tenaga Kesehatan sebagaimana dimaksud pada ayat (1) bertanggung jawab kepada Organisasi Profesi.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   },
@@ -1635,7 +1674,16 @@
      "type": "PASAL",
      "orderIndex": 70,
      "label": "Pasal 70",
-     "content": "(1) (2) (3) (4) Setiap Tenaga Kesehatan yang melaksanakan pelayanan kesehatan perseorangan wajib membuat rekam medis Penerima Pelayanan Kesehatan. Rekam medis Penerima Peiayanan Kesehatan sebagaimana dimaksud pada ayat (1) harus segera dilengkapi setelah Penerima Pelayanan Kesehatan selesai menerima pelayanan kesehatan. Setiap rekam medis Penerima Pelayanan Kesehatan harus dibubuhi nama, waktu, dan tanda tangan atau paraf Tenaga Kesehatan yang memberikan pelayanan atau tindakan. Rekam medis Penerima Pelayanan Kesehatan sebagaimana dimaksud pada ayat (3) harr.s disimpan dan dijaga kerahasiaannya oleh Tenaga Kesehatan dan pimpinan Fasilitas Pelayanan Kesehatan. Pasal 7 1 R EP UBLIK IND ON ES IA Pasal 7 I (1) (2t Rekam medis Penerima Pelayanan Kesehatan sebagaimana dimaksud dalam Pasal 70 merupakan milik Fasilitas Pelayanan Kesehatan. Dalam ha1 dibutuhkan, Penerima Pelayanan Kesehatan dapat meminta resume rekam medis kepada Fasilitas Pelayanan Kesehatan.",
+     "content": "(1) (2) (3) (4) Setiap Tenaga Kesehatan yang melaksanakan pelayanan kesehatan perseorangan wajib membuat rekam medis Penerima Pelayanan Kesehatan. Rekam medis Penerima Peiayanan Kesehatan sebagaimana dimaksud pada ayat (1) harus segera dilengkapi setelah Penerima Pelayanan Kesehatan selesai menerima pelayanan kesehatan. Setiap rekam medis Penerima Pelayanan Kesehatan harus dibubuhi nama, waktu, dan tanda tangan atau paraf Tenaga Kesehatan yang memberikan pelayanan atau tindakan. Rekam medis Penerima Pelayanan Kesehatan sebagaimana dimaksud pada ayat (3) harr.s disimpan dan dijaga kerahasiaannya oleh Tenaga Kesehatan dan pimpinan Fasilitas Pelayanan Kesehatan. Pasal 7 1 R EP UBLIK IND ON ES IA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-71",
+     "type": "PASAL",
+     "orderIndex": 71,
+     "label": "Pasal 71",
+     "content": "(1) (2t Rekam medis Penerima Pelayanan Kesehatan sebagaimana dimaksud dalam Pasal 70 merupakan milik Fasilitas Pelayanan Kesehatan. Dalam ha1 dibutuhkan, Penerima Pelayanan Kesehatan dapat meminta resume rekam medis kepada Fasilitas Pelayanan Kesehatan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1740,7 +1788,55 @@
    "title": "PEMBINAAN DAN PENGAWASAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-81",
+     "type": "PASAL",
+     "orderIndex": 81,
+     "label": "Pasal 81",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-36-tahun-2014/pasal-81/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pembinaan dan pengawasan sebagaimana dimaksud dalam Pasal 80 diarahkan untuk:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "uu-no-36-tahun-2014/pasal-81/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "meningkatkan mutu pelayanan kesehatan yang diberikan oleh Tenaga Kesehatan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-36-tahun-2014/pasal-81/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "melindungi Penerirna Pelayanan Kesehatan dan masyarakat atas tindakan yang dilakukan Tenaga Kesehatan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "uu-no-36-tahun-2014/pasal-81/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "memberikan REPUBLIK INDONESIA memberikan kepastian hukum bagi masyarakat dan Tenaga Kesehatan. (21 Ketentuan lebih lanjut mengenai pembinaan dan pengawasan sebagaimana dimaksud pada ayat ( 1) diatur dengan Peraturan Pemerintah.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "uu-no-36-tahun-2014/bab-xiii",
@@ -1961,6 +2057,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "uu-no-36-tahun-2014/pasal-91",
+     "type": "PASAL",
+     "orderIndex": 91,
+     "label": "Pasal 91",
+     "content": "Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang mengatur mengenai Tenaga Kesehatan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "uu-no-36-tahun-2014/pasal-92",
      "type": "PASAL",
      "orderIndex": 92,
@@ -2009,10 +2114,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..96): [2, 4, 6, 8, 18, 21, 22, 25, 28, 31]…"
+   "CAKUPAN RENDAH: hanya 89% judul pasal di PDF yang terbaca (96 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..96): [2, 4, 6, 8, 18, 21, 25, 28, 65, 80]"
   ],
   "publishMode": "QUARANTINE"
  }

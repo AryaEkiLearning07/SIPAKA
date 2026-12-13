@@ -24,18 +24,445 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 4,
+  "pasal": 26,
+  "ayat_angka": 16,
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-39-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Nama Wetboek van Militair Strafrecht voor NederlandschIndie (Stbl. 1934 No. 167) diubah menjadi \"Wetboek van Militair Strafrecht\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Kitab itu dapat disebut \"Kitab Undang-undang Hukum Pidana Tentara\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-39-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jikalau dalam sesuatu pasal dalam \"Wetboek van Militair Strafrecht\" ditulis perkataan \"Nederland\" atau \"Nederlandsch-Indie, maka perkataan itu diubah menjadi \"Indonesia\" dan perkataan \"Nederlandsch (e) (en)\" atau \"Nederlandsch-Indisch(e) (en)\" atau \"Nederlandsch(e) (en) of Nederlandsch-Indisch(e) (en) \" dengan \"Indonesisch(e) (en).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-39-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dalam \"Wetboek van Militair Strafrecht\" diadakan perubahan-perubahan seperti berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dimana terdapat perkataan \"bij de wet\", \"bijalgemeenen maatregel van bestuur\" atau \"bij ordonanntie\", baikpun ketiga kata-kata itu disebut berturut-turut, maupun disebut masing-masing tersendiri, maka kata-kata itu terhadap hal-hal yang pada saat berlakunya Undang- undang ini belum diadakan peraturannya, harus dibaca \"bij Undang-undang\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dimana terdapat perkataan \"krijgsmacht\", harus dibaca \"bij Angkatan Perang\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "a. Dalam pasal 8 ayat 2 perkataan \"door den Gouverneur Generaal\" diubah menjadi \"bij peraturan pemerintah\"",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 53 ayat 3, pasal 55 dan pasal 58 perkataan \"Gouvernuerl General\" diganti dengan \"Menteri Pertahanan\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Perkataan \"Legercommandant\" dalam :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pasal-pasal 12 ayat 2, 21, 22 ayat 2, 27 dan 31 diganti dengan \"Menteri Pertahanan\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pasal 22 ayat 1 diganti dengan \"Menteri Pertahanan en aan den Panglima Besar\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Dalam pasal 19 perkataan \"advocaat fiscal voor de Landen Zeemacht\" diganti dengan \"Jaksa Tentara Agung\" dan perkataan \"het Hoog Militair Gerechtshof\" diganti dengan \"Mahkamah Tentara Agung\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "a. Dalam pasal 28 perkataan \"het leger\" diubah menjadi \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-6/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 49 ayat 1 sub 3 perkataan \"het Hoog Militair Gerechtshof en van den krijgsraad\" diganti dengan \"eene pengadilan tentara (luar biasa)\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Dalam pasal 28 sub 1 perkataan \"onderofficier\" diubah menjadi \"officier en of onderofficier\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Ayat 2 dari pasal 44 dihapuskan; tanda ayat \"(1)\" dihapuskan pula.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Pasal 45 diubah sehingga berbunyi sebagai berikut : Onder \"angkatan perang\" wordt verstaan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-9/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "de \"angkatan darat\" en de daarbij behoorende dienstplichtigen met inbegrip van het reserve-personeel;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-9/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "de \"angkatan laut\" en de daarbij behoorende dienstplichtigen met inbegrip van het reserve-personeel;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-9/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "de \"angkatan udara\" en de daarbij behoorende dienstplichtigen met inbegrip van het reserve-personeel;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-9/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "in tijd van oorlog zij die op wettige wijze zijn opgeroepen om mede te werken tot de verdediging of tot de bewaring van rust en orde.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "a. Dalam pasal 46 ayat 1 perkataan \"het leger\" diganti dengan \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-10/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 46 ayat 1 sub 1 perkataan \"daaronder begrepen de dienstplichtigen bij het Nederlandsche leger, die met hunne toestemming in Nederlandschleger, die met hunne toestemming in NederlandschIndie dienen\" dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Dalam pasal 47 dan 48 perkataan \"het leger\" diganti dengan \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "a. Pasal 49 ayat 1 sub 1 dibaca sebagai berikut; \"de tot eenigen militairen dienst gebruikt wordende gewezen militairen\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-12/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pasal 49 ayat 1 ditambah dengan sub 4 dan sub 5 seperti berikut : \"4e. Zij, die een titulairen militairen rang bekleeden, hetzij bij of krachtens Undang-undang, hetzij tijdens keadaan bahaya bij of krachtens peraturan Dewan Pertahanan Negera verleend' op grond van artikel 7 lid 2 Undang-undang Keadaan Bahaya, zoolang en voorzoover in de uitoefening van de werkzaamheden op grond waarvan zij hun titulairen rang hebben herkregen; 5e. Zij, die lid zijn van een organisatie, die met de angkatan darat, laut of udara is gelijkgesteld of als zoodanig wordt beschouwd : tijdens keadaan bahaya bij of krachtens peraturan Dewan Pertahanan Negara op grond van artikel 7 lid 2 Undang-undang Keadaan Bahaya\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-12/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bij or krachtens Undang-undang;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Pasal 51 ayat 2 diubah menjadi berikut : \"Naar gelang van het onderdeel zij zich bevinden, worden zij geacht tot de angkatan darat, laut of udara te behooren\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "a. Pasal 53 ayat 2 dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-14/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Pasal 53 ayat 3 menjadi pasal 53 ayat 2 dan dibaca seperti berikut : \"De onderline rang-en standsverhouding van de militairen onder artikel 49 lid 1 ten 5e genoemd tot de overige militairen wordt geregeld door den Menteri Pertahanan\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "a. Pasal 54 ayat 1, ditambah sehingga berbunyi seperti berikut : \"Onder onderofficieren worden verstaan de militairen, die eenige militairen rang bekleeden bij de angkatan darat beneden dien van Letnan klas 2, bij de angkatan laut beneden dien van Letnan Laut klas 2, bij de angkatan udara beneden dien van opsir muda udara 2 Kadet Udara 2\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-15/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Perkataan \"of matroos\" dalam pasal 54 ayat 2 dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "a. Pasal 57 ditambah dengan ayat 2 yang berbunyi seperti berikut : \"Onder oorlogsvliegtuig wordt verstaan elk ten behoeve der angkatan udara gebezigd vliegtuig, waarover een militair der angkatan udara het bevel voert\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-16/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 57 ayat 1 (baru) dua perkataan \"zeemacht masing-masing diganti dengan \"angkatan laut\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "a. Dalam pasal 61 perkataan \"oorlogsvaartuig\" dibaca \"oorlogsvaar of vliegtuig\".",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-17/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dalam pasal 67 ayat 1 sub 1, pasal 109 sub 2, pasal 113 ayat 2, pasal 114 ayat 2, pasal 115 ayat 2, pasal 118 ayat 3 dan pasal 135 ayat 3 sub 2 perkataan \"vaartuig\" diubah menjadi \"vaar of vliegtuig\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-17/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Dalam pasal 89 sub 2 perkataan \"vaartuigen\" diubah menjadi \"vaar of vliegtuig\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Dalam pasal 67 ayat 1 sub 1 perkataan \"het leger of de zeemacht\" diubah menjadi \"de angkatan perang\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Dalam pasal 73 sub 1, pasal 76 ayat 2, pasal 83 ayat 1 dan ayat 2 dan pasal 84 ayat 1 perkataan \"het leger of de vloot diubah menjadi \"angkatan darat, laut of udara\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Dalam pasal 103 ayat 5 dan pasal 104 sub 2 perkataan \"zeegevaar\" diubah menjadi \"zee of luchtgevaar\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Pasal 118 ayat 4 diubah menjadi seperti berikut : \"Met gelijke straffen, worden gestraft de officier van de wacht aan boord van een oorlogsvaar of vliegtuig of de militair die hem tijdelijk vervangt, de machinist, de marconist, hoofd der wacht aan boord van een oorlog svaar of vliegtuig en de bevelhebber van eenige wacht, ronde of patrouille of van eenige met de uitoefening van den veiligheidsdients in tijd van oorlog belast troepenafdeeling, die als zoodanig gelijke handelingen pleegt\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Dalam pasal 124 ayat 1 bagian kalimat yang berbunyi \"Koning of door of namens den Gouverneur-Generaal\" diubah menjadi \"President\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Dalam pasal 135 ayat 2 angka-angka \"104-108\" diubah menjadi \"104, 106, 107 en 108\" dan ayat 3 sub 1 angkaangka \"104-106\" diubah menjadi \"104- en 106\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "uu-no-39-tahun-1947/pasal-3/angka-24",
+     "type": "ANGKA",
+     "orderIndex": 24,
+     "label": "Angka 24",
+     "content": "Pasal 136 ayat 1 sub 2 dibaca sebagai berikut : \"hij, die de Indonesische vlag of den Indonesiche wimpel of een militair vaandel of militairen standaard beschimpt\". Undang-undang ini mulai berlaku pada tanggal 8 Juni 1946, hari berlakunya Undang-undang tentang Pengadilan Tentara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uu-no-39-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 27 Desember 1947. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Muda Pertahanan, AROEDJI KARTAWINATA. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 27 Desember 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

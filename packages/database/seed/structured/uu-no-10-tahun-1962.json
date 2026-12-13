@@ -4,9 +4,7 @@
   "menimbang": [
    "bahwa bagian-bagian Perusahaan Negara berdasarkan Undang- undang Perusahaan Indonesia dari anggaran Negara Republik Indonesia untuk tahun 1962 perlu ditetapkan dengan Undang-undang;"
   ],
-  "mengingat": [
-   "a. Pasal 23 dan pasal II Aturan Peralihan Undang-undang Dasar Republik Indonesia ; b. Undang-undang Perusahaan Indonesia (Lembaran-Negara tahun 1927 No. 419) ; c. Undang-undang No. 21 Prp tahun 1960 tentang Bank Pembangunan Indonesia ; Dengan persetujuan Dewan Perwakilan Rakyat Gotong Royong; MEMUTUSKAN :"
-  ]
+  "mengingat": []
  },
  "penutup": "",
  "source": {
@@ -26,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "uu-no-10-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Anggaran bagian-bagian perusahaan Negara berdasarkan Undang-undang Perusahaan Indonesia (U.P.I.) yakni ; - - - Bagian U.P.I. IV : Perusahaan Percetakan Negara ; Bagian U.P.I. XVI : Jawatan Kereta Api; Bagian U.P.I. XVII : Perusahaan Reproduksi dari Jawatan Topografi dari anggaran Republik Indonesia untuk tahun 1962 ditetapkan seperti dimuat dalam daftar-daftar lampiran Undang- undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pembiayaan anggaran perusahaan-perusahaan berdasarkan Undang- undang Perusahaan Indonesia tersebut dalam pasal 1 yang mengenai penanaman modal dilakukan oleh Bank Pembangunan Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "uu-no-10-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Undang-undang ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1962. Agar … Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Disahkan di Jakarta. pada tanggal 18 Juni 1962. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 18 Juni 1962. Sekretaris Negara, ttd MOHD.ICHSAN. LEMBARAN NEGARA TAHUN 1962 NOMOR 28",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",
