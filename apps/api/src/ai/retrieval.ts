@@ -1,4 +1,5 @@
 import { prisma } from '@sipaka/database';
+import { hierarchyOf } from '../hierarchy';
 
 export interface LegalSource {
   id: string; // "S1"
@@ -7,6 +8,8 @@ export interface LegalSource {
   instrumentSlug: string | null;
   canonicalPath: string;
   status: string;
+  /** jenis peraturan (UU, PP, PERPRES, ...) */
+  instrumentType: string;
   text: string;
 }
 
@@ -85,7 +88,7 @@ type Row = {
   provision: {
     label: string;
     canonicalPath: string;
-    legalInstrument: { title: string; slug: string | null; status: string; number: number; year: number };
+    legalInstrument: { title: string; slug: string | null; status: string; number: number; year: number; type: string };
   };
 };
 
@@ -95,7 +98,7 @@ const SELECT = {
     select: {
       label: true,
       canonicalPath: true,
-      legalInstrument: { select: { title: true, slug: true, status: true, number: true, year: true } },
+      legalInstrument: { select: { title: true, slug: true, status: true, number: true, year: true, type: true } },
     },
   },
 } as const;
@@ -215,6 +218,7 @@ export async function retrieveSources(question: string, opts?: { canonicalPath?:
     instrumentSlug: row.provision.legalInstrument.slug,
     canonicalPath: row.provision.canonicalPath,
     status: row.provision.legalInstrument.status,
+    instrumentType: row.provision.legalInstrument.type,
     text: row.content.length > SNIPPET_LEN ? `${row.content.slice(0, SNIPPET_LEN)}…` : row.content,
   }));
 
@@ -227,6 +231,7 @@ export async function retrieveSources(question: string, opts?: { canonicalPath?:
       instrumentSlug: null,
       canonicalPath: opts.canonicalPath || '',
       status: 'BERLAKU',
+      instrumentType: '',
       text: opts.content.trim().slice(0, SNIPPET_LEN),
     });
     sources.forEach((s, i) => (s.id = `S${i + 1}`));
@@ -241,7 +246,7 @@ export function formatSourcesBlock(sources: LegalSource[]): string {
     sources
       .map(
         (s) =>
-          `[${s.id}] ${s.instrumentTitle ? s.instrumentTitle + ' - ' : ''}${s.label} (status UU: ${s.status})\n${s.text}`
+          `[${s.id}] ${s.instrumentTitle ? s.instrumentTitle + ' - ' : ''}${s.label} (status UU: ${s.status}; tingkat: ${s.instrumentType ? (hierarchyOf(s.instrumentType).level ? `${hierarchyOf(s.instrumentType).level}/7 - ` : '') + hierarchyOf(s.instrumentType).label : 'tidak diketahui'})\n${s.text}`
       )
       .join('\n\n')
   );

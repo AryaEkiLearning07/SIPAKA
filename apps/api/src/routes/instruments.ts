@@ -1,3 +1,4 @@
+import { hierarchyOf } from '../hierarchy';
 import { FastifyInstance } from 'fastify';
 import { prisma } from '@sipaka/database';
 import { LawReconstructor } from '@sipaka/legal-engine';
@@ -164,6 +165,8 @@ export function registerInstrumentRoutes(server: FastifyInstance): void {
             id: `uu-${inst.number}-${inst.year}`,
             slug: inst.slug,
             type: inst.type,
+            hierarkiTingkat: hierarchyOf(inst.type).level,
+            hierarkiLabel: hierarchyOf(inst.type).label,
             number: inst.number,
             year: inst.year,
             title: cleanLegalText(inst.title),

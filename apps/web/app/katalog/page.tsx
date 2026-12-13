@@ -39,6 +39,7 @@ interface LawItem {
   /** AUTO_PUBLISH | QUARANTINE | AUDITED — QUARANTINE = teks hasil mesin belum lolos verifikasi */
   publishMode?: string | null;
   confidenceScore?: number | null;
+  hierarkiTingkat?: number;
 }
 
 /** Pembersih teks hukum dari entitas XML/HTML, newline, dan sufiks portal pihak ketiga */
@@ -103,6 +104,7 @@ function normaliseLaws(data: Record<string, unknown>[]): LawItem[] {
     totalArticles: item.totalArticles as number | undefined,
     publishMode: (item.publishMode as string | null | undefined) ?? null,
     confidenceScore: (item.confidenceScore as number | null | undefined) ?? null,
+    hierarkiTingkat: typeof item.hierarkiTingkat === 'number' ? item.hierarkiTingkat : undefined,
   }));
 }
 
@@ -1127,7 +1129,8 @@ function CatalogContent() {
 
                   {/* Meta satu baris */}
                   <p className="mt-2.5 text-[11.5px] text-slate-500 flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                    {law.promulgatedAt && <span>Diundangkan {law.promulgatedAt}</span>}
+                    {law.hierarkiTingkat ? <span title="Tingkat dalam hierarki peraturan perundang-undangan (UU 12/2011 Pasal 7)" className="font-semibold text-slate-600">Tingkat {law.hierarkiTingkat}/7</span> : null}
+                    {law.promulgatedAt && <>{law.hierarkiTingkat ? <span aria-hidden>·</span> : null}<span>Diundangkan {law.promulgatedAt}</span></>}
                     {law.lnNumber && <><span aria-hidden>·</span><span>{law.lnNumber.replace('LNRI No. ', 'LN ')}</span></>}
                     {law.totalArticles && law.totalArticles > 0 ? <><span aria-hidden>·</span><span>{law.totalArticles.toLocaleString('id-ID')} pasal</span></> : null}
                     {fieldName && <><span aria-hidden>·</span><span>{fieldName}</span></>}
