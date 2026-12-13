@@ -1,0 +1,12 @@
+.git
+**/node_modules
+**/.next
+**/.turbo
+backups
+docs
+bpmn
+sipaka_db.sql
+init-db
+*.log
+packages/database/seed/relations_cache
+packages/database/seed/structured
