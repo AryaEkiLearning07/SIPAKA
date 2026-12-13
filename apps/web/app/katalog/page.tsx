@@ -176,6 +176,7 @@ function CatalogContent() {
   const initialQuery = searchParams.get('q') || '';
 
   const [query, setQuery] = useState(initialQuery);
+  const [filterOpen, setFilterOpen] = useState(false); // mobile: filter dilipat agar hasil langsung terlihat
   const [selectedType, setSelectedType] = useState<string>('SEMUA');
   const [selectedStatus, setSelectedStatus] = useState<string>('SEMUA');
   const [selectedConsolidation, setSelectedConsolidation] = useState<string>('SEMUA');
@@ -642,18 +643,21 @@ function CatalogContent() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Sidebar Filter */}
           <aside className="lg:col-span-3 bg-white rounded-2xl border border-slate-200 p-5 shadow-xs space-y-4">
-            <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-              <div className="flex items-center gap-2 text-xs font-bold text-slate-800 uppercase tracking-wider font-mono">
+            <div className="flex items-center justify-between lg:pb-3 lg:border-b lg:border-slate-100">
+              <button type="button" onClick={() => setFilterOpen((v) => !v)} aria-expanded={filterOpen}
+                className="flex items-center gap-2 text-xs font-bold text-slate-800 uppercase tracking-wider font-mono cursor-pointer lg:cursor-default w-full lg:w-auto">
                 <SlidersHorizontal className="w-4 h-4 text-[#94191C]" />
-                Filter
-              </div>
+                Filter{isFiltered ? ' (aktif)' : ''}
+                <span className="lg:hidden ml-auto text-[10px] text-slate-500 normal-case font-sans">{filterOpen ? 'Sembunyikan' : 'Tampilkan'}</span>
+              </button>
               {isFiltered && (
-                <button onClick={resetAllFilters} className="text-[11px] font-semibold text-[#94191C] hover:text-[#861619] flex items-center gap-1 cursor-pointer">
+                <button onClick={resetAllFilters} className="text-[11px] font-semibold text-[#94191C] hover:text-[#861619] flex items-center gap-1 cursor-pointer ml-3 shrink-0">
                   <RotateCcw className="w-3 h-3" />Reset
                 </button>
               )}
             </div>
 
+            <div className={`${filterOpen ? 'block' : 'hidden'} lg:block space-y-4`}>
             {/* 1. Bentuk & Hierarki Peraturan */}
             <div className="border border-slate-200 rounded-xl overflow-hidden bg-white shadow-2xs">
               <button
@@ -949,6 +953,7 @@ function CatalogContent() {
                 </div>
               )}
             </div>
+                      </div>
           </aside>
 
           {/* List Hasil */}

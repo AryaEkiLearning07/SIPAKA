@@ -54,7 +54,7 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
                 <span className="text-slate-500 font-normal">({p.meta.shortTitle})</span>
               )}
             </h1>
-            <p className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 min-w-0">
+            <div className="text-xs text-slate-500 flex items-center gap-1.5 mt-0.5 min-w-0">
               <VersionMenu meta={p.meta} years={p.years} selected={p.selectedTimeline} onSelect={p.setSelectedTimeline} />
               <span className={`inline-block w-2 h-2 rounded-full shrink-0 ${p.meta?.status === 'BERLAKU' ? 'bg-emerald-500' : p.meta?.status === 'DICABUT' ? 'bg-rose-500' : p.meta?.status === 'TIDAK_BERLAKU_SEBAGIAN' ? 'bg-orange-500' : 'bg-amber-500'}`} />
               <span className="font-medium text-slate-600 truncate">
@@ -65,7 +65,7 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
                   Telah diubah {p.meta.amendments.length} kali
                 </span>
               )}
-            </p>
+            </div>
           </div>
         </div>
 

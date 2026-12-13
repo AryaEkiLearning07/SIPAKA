@@ -46,7 +46,7 @@ export default function VersionMenu({ meta, years, selected, onSelect }: Props) 
   const viewingOld = !!current && !current.isCurrent;
 
   return (
-    <div ref={ref} className="relative inline-block">
+    <span ref={ref} className="relative inline-block">
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}
@@ -99,6 +99,6 @@ export default function VersionMenu({ meta, years, selected, onSelect }: Props) 
           </ul>
         </div>
       )}
-    </div>
+    </span>
   );
 }
