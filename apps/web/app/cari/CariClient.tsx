@@ -87,8 +87,9 @@ export default function CariClient() {
     setTimeout(() => setFlash(null), 2200);
   };
   const statusBadge = (s: string) => {
-    const k = s === 'DICABUT' ? 'DICABUT' : s === 'DIUBAH' ? 'DIUBAH' : 'UTUH';
-    return <span className={`text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded border ${CHANGE_STYLE[k].badge}`}>{s === 'BERLAKU' ? 'Berlaku' : s === 'DIUBAH' ? 'Telah diubah' : s === 'DICABUT' ? 'Dicabut' : s}</span>;
+    const k = s === 'DICABUT' ? 'DICABUT' : s === 'DIUBAH' || s === 'TIDAK_BERLAKU_SEBAGIAN' ? 'DIUBAH' : 'UTUH';
+    const label = s === 'BERLAKU' ? 'Berlaku' : s === 'DIUBAH' ? 'Telah diubah' : s === 'DICABUT' ? 'Dicabut' : s === 'TIDAK_BERLAKU_SEBAGIAN' ? 'Dicabut sebagian' : s;
+    return <span className={`text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded border ${CHANGE_STYLE[k].badge}`}>{label}</span>;
   };
 
   return (

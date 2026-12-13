@@ -63,13 +63,15 @@ const OUTPUT_FORMAT = `BATAS PANJANG (WAJIB, jawaban yang melebihi batas diangga
 - Dilarang: kalimat pembuka seperti "Berdasarkan sumber yang tersedia...", penjelasan tentang cara kerja sistem, pengulangan pertanyaan pengguna, dan peringatan berulang. Satu peringatan ringkas cukup.
 - Jangan mengutip pasal yang tidak menjawab inti pertanyaan, walau ada di SUMBER.
 
+KALIBRASI KEYAKINAN (wajib jujur): TINGGI hanya bila jawaban menyebut isi norma yang SPESIFIK dan terbaca di SUMBER (mis. unsur, angka pidana, tenggat) yang langsung menjawab pertanyaan. SEDANG bila norma yang relevan ada tetapi bagian penting yang ditanyakan (mis. besaran sanksi) tidak terbaca di SUMBER. RENDAH bila SUMBER tidak memuat norma yang ditanyakan. Dilarang menulis jawaban kabur seperti "sesuai ketentuan yang berlaku" sebagai pengganti isi; bila isinya tidak ada di SUMBER, katakan terus terang bagian mana yang tidak ditemukan dan beri keyakinan SEDANG atau RENDAH.
+
 FORMAT KELUARAN: Jawab HANYA dengan JSON valid (tanpa blok markdown) berstruktur:
 {
   "jawaban": "inti jawaban sesuai batas di atas; boleh **tebal** seperlunya; sertakan penanda sumber seperti [S1]",
   "poin": [{"judul": "judul 2-4 kata", "isi": "uraian singkat dengan penanda [S#] bila mengutip"}],
   "sumberDipakai": ["S1","S2"],
   "tindakLanjut": ["maks 2"],
-  "tingkatKeyakinan": "TINGGI | SEDANG | RENDAH (RENDAH bila SUMBER tidak memadai)"
+  "tingkatKeyakinan": "TINGGI | SEDANG | RENDAH"
 }`;
 
 export function buildSystemPrompt(mode: AiWorkMode): string {
