@@ -167,9 +167,12 @@ async function ingest(slug: string, force: boolean, rich: ReturnType<typeof load
     else { instType = 'UU'; typeLabel = 'Peraturan'; }
   }
 
+  const isUud = slug === 'uud-1945';
+  if (isUud) { instType = 'UUD1945' as InstrumentType; nomor = 0; tahun = 1945; typeLabel = 'Undang-Undang Dasar'; }
+
   // Jika tahun terpotong (misal 3 digit '201') atau 0, pulihkan dari metadata judul dokumen
   const srcTitle = typeof doc.source?.url === 'object' ? (doc.source.url as any)?.judul : (doc.source as any)?.judul;
-  if (tahun < 1900 || tahun > 2030) {
+  if (!isUud && (tahun < 1900 || tahun > 2030)) {
     const mYear = (srcTitle || '').match(/Tahun\s+(\d{4})/i) || (doc.source?.url ? String(doc.source.url).match(/(\d{4})/i) : null);
     if (mYear) tahun = parseInt(mYear[1], 10);
     else if (tahun >= 200 && tahun <= 203) tahun = tahun * 10 + 5; // Estimasi aman dekade
@@ -185,7 +188,7 @@ async function ingest(slug: string, force: boolean, rich: ReturnType<typeof load
       judul = `${typeLabel} Nomor ${nomor} Tahun ${tahun}`;
     }
   }
-  const shortTitle = `${instType} No. ${nomor} Tahun ${tahun}`;
+  const shortTitle = isUud ? 'UUD 1945' : `${instType} No. ${nomor} Tahun ${tahun}`;
   const lnNumber  = meta.lnNumber  ? parseInt(meta.lnNumber, 10)  : null;
   const tlnNumber = meta.tlnNumber ? parseInt(meta.tlnNumber, 10) : null;
   const enactedAt = meta.enactedAt ? new Date(meta.enactedAt) : new Date(`${tahun}-01-01`);

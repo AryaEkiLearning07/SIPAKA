@@ -1,0 +1,3435 @@
+{
+ "slug": "uud-1945",
+ "preamble": null,
+ "penutup": null,
+ "source": {
+  "url": "https://jdih.bkn.go.id/common/dokumen/UUD NEGARA RI 1945.pdf",
+  "pembanding": "https://jdih.kemenkeu.go.id/api/download/9d9e91bd-e9f0-4e8c-86f1-c6841cf834f3/UUD1945dlmsatunaskah.pdf",
+  "penerbit": "Sekretariat Jenderal MPR RI (salinan JDIH BKN & JDIH Kemenkeu)",
+  "metode": "pdftotext + parser UUD + silang dua salinan",
+  "status": "KONSOLIDASI_SATU_NASKAH_NON_RESMI"
+ },
+ "stats": {
+  "bab": 23,
+  "pasal": 77,
+  "ayat_angka": 170,
+  "huruf": 0,
+  "pasal_cocok_dua_salinan": 77,
+  "pasal_beda": 0
+ },
+ "nodes": [
+  {
+   "canonicalPath": "uud-1945/pembukaan",
+   "type": "BAB",
+   "orderIndex": 0,
+   "label": "PEMBUKAAN",
+   "title": "Pembukaan (Preambule)",
+   "content": "(Preambule) Bahwa sesungguhnya kemerdekaan itu ialah hak segala bangsa dan oleh sebab itu, maka penjajahan di atas dunia harus dihapuskan, karena tidak sesuai dengan peri-kemanusiaan dan peri-keadilan. Dan perjuangan pergerakan kemerdekaan Indonesia telah sampailah kepada saat yang berbahagia dengan selamat sentausa mengantarkan rakyat Indonesia ke depan pintu gerbang kemerdekaan Negara Indonesia, yang merdeka, bersatu, berdaulat, adil dan makmur. Atas berkat rakhmat Allah Yang Maha Kuasa dan dengan didorongkan oleh keinginan luhur, supaya berkehidupan kebangsaan yang bebas, maka rakyat Indonesia menyatakan dengan ini kemerdekaannya. Kemudian dari pada itu untuk membentuk suatu Pemerintah Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, maka disusunlah Kemerdekaan Kebangsaan Indonesia itu dalam suatu Undang-undang Dasar Negara Indonesia, yang terbentuk dalam suatu susunan Negara Republik Indonesia yang berkedaulatan rakyat dengan berdasarkan kepada Ketuhanan Yang Maha Esa, Kemanusiaan Yang Adil dan Beradab, Persatuan Indonesia dan Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam Permusyawaratan/Perwakilan, serta dengan mewujudkan suatu Keadilan sosial bagi seluruh rakyat Indonesia. Undang-undang DASAR",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": []
+  },
+  {
+   "canonicalPath": "uud-1945/bab-i",
+   "type": "BAB",
+   "orderIndex": 1,
+   "label": "BAB I",
+   "title": "BENTUK DAN KEDAULATAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-i/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-i/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-i/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang Undang Dasar.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-i/pasal-1/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Negara Indonesia adalah negara hukum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "MAJELIS PERMUSYAWARATAN RAKYAT",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-ii/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat terdiri atas anggota Dewan Perwakilan Rakyat dan anggota Dewan Perwakilan Daerah yang dipilih melalui pemilihan umum dan diatur lebih lanjut dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat bersidang sedikitnya sekali dalam lima tahun di ibu kota negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-2/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Segala putusan Majelis Permusyawaratan Rakyat ditetapkan dengan suara yang terbanyak.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-ii/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat berwenang mengubah dan menetapkan Undang-undang Dasar.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat melantik Presiden dan/atau Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga",
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ii/pasal-3/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat hanya dapat memberhentikan Presiden dan/atau Wakil Presiden dalam masa jabatannya menurut Undang-undang Dasar.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga",
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KEKUASAAN PEMERINTAHAN NEGARA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden Republik Indonesia memegang kekuasaan pemerintahan menurut Undang-undang Dasar.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dalam melakukan kewajibannya Presiden dibantu oleh satu orang Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden berhak mengajukan rancangan undang-undang kepada Dewan Perwakilan Rakyat",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Presiden menetapkan peraturan pemerintah untuk menjalankan undang undang sebagaimana mestinya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Calon Presiden dan calon Wakil Presiden harus seorang warga negara Indonesia sejak kelahirannya dan tidak pernah menerima kewarganegaraan lain karena kehendaknya sendiri, tidak pernah mengkhianati negara, serta mampu secara rohani dan jasmani untuk melaksanakan tugas dan kewajiban sebagai Presiden dan Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Syarat-syarat untuk menjadi Presiden dan Wakil Presiden diatur lebih lanjut dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-6a",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 6A",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6a/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6a/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Pasangan calon Presiden dan Wakil Presiden diusulkan oleh partai politik atau gabungan partai politik peserta pemilihan umum sebelum pelaksanaan pemilihan umum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6a/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Pasangan calon Presiden dan Wakil Presiden yang mendapatkan suara lebih dari lima puluh persen dari jumlah suara dalam pemilihan umum dengan sedikitnya dua puluh persen suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi di Indonesia, dilantik menjadi Presiden dan Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6a/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Dalam hal tidak ada pasangan calon Presiden dan Wakil Presiden terpilih dua pasangan calon yang memperoleh suara terbanyak pertama dan kedua dalam pemilihan umum dipilih oleh rakyat secara langsung dan pasangan yang memperoleh suara rakyat terbanyak dilantik sebagai Presiden dan Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-6a/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Tata cara pelaksanaan pemilihan Presiden dan Wakil Presiden lebih lanjut diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 7",
+     "title": null,
+     "content": "Presiden dan Wakil Presiden memegang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Pertama"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-7a",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 7A",
+     "title": null,
+     "content": "Presiden dan/atau Wakil Presiden dapat diberhentikan dalam masa jabatannya oleh Majelis Permusyawaratan Rakyat atas usul Dewan Perwakilan Rakyat, baik apabila terbukti telah melakukan pelanggaran hukum berupa pengkhianatan terhadap negara, korupsi, penyuapan, tindak pidana berat lainnya, atau perbuatan tercela maupun apabila terbukti tidak lagi memenuhi syarat sebagai Presiden dan/atau Wakil Presiden.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Ketiga"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-7b",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 7B",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Usul pemberhentian Presiden dan/atau Wakil Presiden dapat diajukan oleh Dewan Perwakilan Rakyat kepada Majelis Permusyawaratan Rakyat hanya dengan terlebih dahulu mengajukan permintaan kepada Mahkamah Konstitusi untuk memeriksa, mengadili, dan memutus pendapat Dewan Perwakilan Rakyat bahwa Presiden dan/atau Wakil Presiden telah melakukan pelanggaran hukum berupa pengkhianatan terhadap negara, korupsi, penyuapan, tindak pidana berat lainnya, atau perbuatan tercela dan/atau pendapat bahwa Presiden dan/atau Wakil Presiden tidak lagi memenuhi syarat sebagai Presiden dan/atau Wakil Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Pendapat Dewan Perwakilan Rakyat bahwa Presiden dan/atau Wakil Presiden telah melakukan pelanggaran hukum tersebut ataupun telah tidak lagi memenuhi syarat sebagai Presiden dan/atau Wakil Presiden adalah dalam rangka pelaksanaan fungsi pengawasan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Pengajuan permintaan Dewan Perwakilan Rakyat kepada Mahkamah Konstitusi hanya dapat dilakukan dengan dukungan sekurang-kurangnya 2/3 dari jumlah anggota Dewan Perwakilan Rakyat yang hadir dalam sidang paripurna yang dihadiri oleh sekurang-kurangnya 2/3 dari jumlah anggota Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Mahkamah Konstitusi wajib memeriksa, mengadili, dan memutus dengan seadil-adilnya terhadap pendapat Dewan Perwakilan Rakyat tersebut paling lama sembilan puluh hari setelah permintaan Dewan Perwakilan Rakyat itu diterima oleh Mahkamah Konstitusi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Apabila Mahkamah Konstitusi memutuskan bahwa Presiden dan/atau Wakil Presiden terbukti melakukan pelanggaran hukum berupa pengkhianatan terhadap negara, korupsi, penyuapan, tindak pidana berat lainnya, atau perbuatan tercela dan/atau terbukti bahwa Presiden dan/atau Wakil Presiden tidak lagi memenuhi syarat sebagai Presiden dan/atau Wakil Presiden, Dewan Perwakilan Rakyat menyelenggarakan sidang paripurna untuk meneruskan usul pemberhentian Presiden dan/atau Wakil Presiden kepada Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "title": null,
+       "content": "Majelis Permusyawaratan Rakyat wajib menyelenggarakan sidang untuk memutuskan usul Dewan Perwakilan Rakyat tersebut paling lambat tiga puluh hari sejak Majelis Permusyawaratan Rakyat menerima usul tersebut.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-7b/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "title": null,
+       "content": "Keputusan Majelis Permusyawaratan Rakyat atas usul pemberhentian Presiden dan/atau Wakil Presiden harus diambil dalam rapat paripurna Majelis Permusyawaratan Rakyat yang dihadiri oleh sekurang-kurangnya 3/4 dari jumlah anggota dan disetujui oleh sekurang-kurangnya 2/3 dari jumlah anggota yang hadir, setelah Presiden dan/atau Wakil Presiden diberi kesempatan menyampaikan penjelasan dalam rapat paripurna Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-7c",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 7C",
+     "title": null,
+     "content": "Presiden tidak dapat membekukan dan/atau membubarkan Dewan Perwakilan Rakyat.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Ketiga"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 8",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Jika Presiden mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya, ia digantikan oleh Wakil Presiden sampai habis masa jabatannya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dalam hal terjadi kekosongan Wakil Presiden, selambat-lambatnya dalam waktu enam puluh hari, Majelis Permusyawaratan Rakyat menyelenggarakan sidang untuk memilih Wakil Presiden dari dua calon yang diusulkan oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-8/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Jika Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan atau tidak dapat melakukan kewajibannya dalam masa jabatannya secara bersamaan, pelaksana tugas kepresidenan adalah Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama. Selambat-lambatnya tigapuluh hari setelah itu, Majelis Permusyawaratan Rakyat menyelenggarakan sidang untuk memilih Presiden dan Wakil Presiden dari dua pasangan calon Presiden dan Wakil Presiden yang diusulkan oleh partai polotik yang psangan calon Presiden dan Wakil Presidennya meraih suara terbanyak pertama dan kedua dalam pemilihan umum sebelumnya, sampai akhir masa jabatannya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 9",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Sebelum memangku jabatannya, Presiden dan Wakil Presiden bersumpah menurut agama, atau berjanji dengan sungguh-sungguh dihadapan Majelis Permusyawaratan Rakyat atau Dewan Perwakilan Rakyat sebagai berikut : Sumpah Presiden (Wakil Presiden): \" Demi Allah, saya bersumpah akan memenuhi kewajiban Presiden Republik Indonesia (Wakil Presiden Republik Indonesia) dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-undang Dasar dan menjalankan segala undang-undang dan peraturannya dengan seluruslurusnya serta berbakti, kepada Nusa dan Bangsa\". Janji Presiden (Wakil Presiden) : \"Saya berjanji dengan sungguh-sungguh akan memenuhi kewajiban Presiden Republik Indonesia (Wakil Presiden Republik Indonesia) dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-undang Dasar dan menjalankan segala undang-undang dan peraturannya dengan selurus lurusnya serta berbakti kepada Nusa dan Bangsa\" .",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Jika Majelis Permusyawaratan Rakyat atau Dewan Perwakilan Rakyat tidak dapat mengadakan sidang, Presiden dan Wakil Presiden bersumpah menurut agama, atau berjanji dengan sungguh-sungguh di hadapan pimpinan Majelis Permusyawaratan Rakyat dengan disaksikan oleh pimpinan Mahkamah Agung.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 10",
+     "title": null,
+     "content": "Presiden memegang kekuasaan yang tertinggi atas Angkatan Darat, Angkatan Laut dan Angkatan Udara.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 11",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden dengan persetujuan Dewan Perwakilan Rakyat menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Presiden dalam membuat perjanjian internasional lainnya yang menimbulkan akibat yang luas dan mendasar bagi kehidupan rakyat yang terkait dengan beban keuangan negara, dan/atau mengharuskan perubahan atau pembentukan undang-undang harus dengan persetujuan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-11/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut tentang perjanjian internasional diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 12",
+     "title": null,
+     "content": "Presiden menyatakan keadaan bahaya. Syarat-syarat dan akibatnya keadaan bahaya ditetapkan dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 13",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-13/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden mengangkat duta dan konsul.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-13/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dalam hal mengangkat duta, Presiden memperhatikan pertimbangan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-13/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Presiden menerima penempatan duta negara lain dengan menperhatikan pertimbangan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 14",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-14/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-iii/pasal-14/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 15",
+     "title": null,
+     "content": "Presiden memberi gelar, tanda jasa, dan lain-lain tanda kehormatan yang diatur dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Pertama"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-iii/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 16",
+     "title": null,
+     "content": "Presiden membentuk suatu dewan pertimbangan yang bertugas memberikan nasihat dan pertimbangan kepada Presiden, yang selanjutanya diatur dalam undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-iv",
+   "type": "BAB",
+   "orderIndex": 4,
+   "label": "BAB IV",
+   "title": "DEWAN PERTIMBANGAN AGUNG Dihapus.",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Keempat"
+   ],
+   "children": []
+  },
+  {
+   "canonicalPath": "uud-1945/bab-v",
+   "type": "BAB",
+   "orderIndex": 5,
+   "label": "BAB V",
+   "title": "KEMENTERIAN NEGARA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-v/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 17",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-v/pasal-17/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Presiden dibantu oleh menteri-menteri negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-v/pasal-17/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Menteri-menteri itu diangkat dan diberhentikan oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-v/pasal-17/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Setiap menteri membidangi urusan tertentu dalam pemerintahan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-v/pasal-17/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Pembentukan, pengubahan, dan pembubaran kementerian negara diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-vi",
+   "type": "BAB",
+   "orderIndex": 6,
+   "label": "BAB VI",
+   "title": "PEMERINTAH DAERAH",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-vi/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 18",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota, yang tiap-tiap provinsi, kabupaten, dan kota itu mempunyai pemerintahan daerah, yang diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Pemerintahan daerah provinsi, daerah kabupaten, dan kota mengatur dan mengurus sendiri urusan pemerintahan menurut asas otonomi dan tugas pembantuan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Pemerintahan daerah provinsi, daerah kabupaten, dan kota memiliki Dewan Perwakilan Rakyat Daerah yang anggota-anggotanya dipilih melalui pemilihan umum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Gubernur, Bupati dan Walikota masing-masing sebagai Kepala Pemerintah Daerah Provinsi, Kabupaten dan Kota dipilih secara demokratis.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Pemerintah daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan Pemerintah Pusat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "title": null,
+       "content": "Pemerintahan daerah berhak menetapkan peraturan daerah dan peraturan peraturan lain untuk melaksanakan otonomi dan tugas pembantuan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "title": null,
+       "content": "Susunan dan tata cara penyelenggaraan pemerintahan daerah diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vi/pasal-18a",
+     "type": "PASAL",
+     "orderIndex": 23,
+     "label": "Pasal 18A",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18a/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Hubungan wewenang antara pemerintah pusat dan pemerintah daerah provinsi, kabupaten, dan kota atau antara provinsi dan kabupaten dan kota, diatur dengan Undang-undang dengan memperhatikan kekhususan dan keragaman daerah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18a/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Hubungan keuangan, pelayanan umum, pemanfatan sumber daya alam dan sumber daya lainnya antara pemerintah pusat dan pemerintahan daerah diatur dan dilaksanakan secara adil dan selaras berdasarkan undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vi/pasal-18b",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 18B",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18b/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan Undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vi/pasal-18b/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat serta hak-hak tradisonalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip Negara Kesatuan Republik Indonesia, yang diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-vii",
+   "type": "BAB",
+   "orderIndex": 7,
+   "label": "BAB VII",
+   "title": "DEWAN PERWAKILAN RAKYAT",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 25,
+     "label": "Pasal 19",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-19/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Anggota Dewan Perwakilan Rakyat dipilih melalui pemilihan umum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Susunan Dewan Perwakilan rakyat diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-19/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Dewan Perwakilan Rakyat bersidang sedikitnya sekali dalam setahun.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 26,
+     "label": "Pasal 20",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Jika rancangan undang-undang itu tidak mendapat persetujuan bersama, rancangan undang-undang itu tidak boleh diajukan lagi dalam persidangan Dewan Perwakilan Rakyat masa itu.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Presiden mengesahkan rancangan undang-undang yang telah disetujui bersama untuk menjadi undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Pertama"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Dalam hal rancangan undang-undang yang telah disetujui bersama tersebut tidak disahkan oleh Presiden dalam waktu tiga puluh hari semenjak rancangan undang-undang tersebut disetujui, rancangan undang-undang tersebut sah menjadi undang-undang dan wajib diundangkan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-20a",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 20A",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20a/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Dewan Perwakilan Rakyat memiliki fungsi legislasi, fungsi anggaran dan fungsi pengawasan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20a/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dalam melaksanakan fungsinya, selain hak yang diatur dalam pasal-pasal lain Undang-undang Dasar ini, Dewan Perwakilan Rakyat mempunyai hak interpelasi, hak angket, dan hak menyatakan pendapat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20a/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Selain hak yang diatur dalam pasal-pasal lain Undang-undang Dasar ini, Dewan Perwakilan Rakyat mempunyai hak mengajukan pertanyaan, menyampaikan usul dan pendapat, serta hak imunitas.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-20a/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut tentang hak Dewan Perwakilan Rakyat dan hak anggota Dewan Perwakilan Rakyat diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 28,
+     "label": "Pasal 21",
+     "title": null,
+     "content": "Anggota Dewan Perwakilan Rakyat berhak mengajukan usul rancangan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Pertama"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 29,
+     "label": "Pasal 22",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-22/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Dalam hal ihwal kegentingan yang memaksa, Presiden berhak menetapkan peraturan pemerintah sebagai pengganti undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-22/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Peraturan pemerintah itu harus mendapat persetujuan Dewan Perwakilan Rakyat dalam persidangan yang berikut.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-vii/pasal-22/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Jika tidak mendapat persetujuan, maka peraturan pemerintah itu harus dicabut.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-22a",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 22A",
+     "title": null,
+     "content": "Ketentuan lebih lanjut tentang tata cara pembentukan undang-undang diatur dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-vii/pasal-22b",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 22B",
+     "title": null,
+     "content": "Anggota Dewan Perwakilan Rakyat dapat diberhentikan dari jabatannya, yang syarat-syarat dan tata caranya diatur dalam undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-viia",
+   "type": "BAB",
+   "orderIndex": 8,
+   "label": "BAB VIIA",
+   "title": "DEWAN PERWAKILAN DAERAH",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Ketiga"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-viia/pasal-22c",
+     "type": "PASAL",
+     "orderIndex": 32,
+     "label": "Pasal 22C",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22c/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Anggota Dewan Perwakilan Daerah dipilih dari setiap provinsi melalui pemilihan umum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22c/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Anggota Dewan Perwakilan Daerah dari setiap provinsi jumlahnya sama dan jumlah seluruh anggota Dewan Perwakilan Daerah itu tidak lebih dari sepertiga jumlah anggota Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22c/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Dewan Perwakilan Daerah bersidang sedikitnya sekali dalam setahun.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22c/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Susunan dan kedudukan Dewan Perwakilan Daerah diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viia/pasal-22d",
+     "type": "PASAL",
+     "orderIndex": 33,
+     "label": "Pasal 22D",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22d/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Dewan Perwakilan Daerah dapat mengajukan kepada Dewan Perwakilan Rakyat rancangan undang-undang yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta yang berkaitan dengan perimbangan keuangan pusat dan daerah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22d/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dewan Perwakilan Daerah ikut membahas rancangan undang-undang yang berkaitan dengan otonomi daerah hubungan pusat dan daerah pembentukan, pemekaran, dan penggabungan daerah pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta perimbangan keuangan pusat dan daerah serta memberikan pertimbangan kepada Dewan Perwakilan Rakyat atas rancangan undang-undang anggaran pendapatan dan belanja negara dan rancangan undang-undang yang berkaitan dengan pajak, pendidikan, dan agama.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22d/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Dewan Perwakilan Daerah dapat melakukan pengawasan atas pelaksanaan undang-undang mengenai : otonomi daerah, pembentukan, pemekaran dan penggabungan daerah, hubungan pusat dan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, pelaksanaan anggaran pendapatan dan belanja negara, pajak, pendidikan, dan agama serta menyampaikan hasil pengawasannya itu kepada Dewan Perwakilan Rakyat sebagai bahan pertimbangan untuk ditindaklanjuti.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22d/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Anggota Dewan Perwakilan Daerah dapat diberhentikan dari jabatannya, yang syarat-syarat dan tata caranya diatur dalam undang-undang. BAB VIIB PEMILIHAN UMUM",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viia/pasal-22e",
+     "type": "PASAL",
+     "orderIndex": 34,
+     "label": "Pasal 22E",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Pemilihan umum dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil setiap lima tahun sekali.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Pemilihan umum diselenggarakan untuk memilih anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Presiden dan Wakil Presiden dan Dewan Perwakilan Rakyat Daerah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Rakyat dan anggota Dewan Perwakilan Rakyat Daerah adalah partai politik.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Peserta pemilihan umum untuk memilih anggota Dewan Perwakilan Daerah adalah perseorangan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Pemilihan umum diselenggarakan oleh suatu komisi pemilihan umum yang bersifat nasional, tetap, dan mandiri.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viia/pasal-22e/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut tentang pemilihan umum diatur dengan undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-viii",
+   "type": "BAB",
+   "orderIndex": 9,
+   "label": "BAB VIII",
+   "title": "HAL KEUANGAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-viii/pasal-23",
+     "type": "PASAL",
+     "orderIndex": 35,
+     "label": "Pasal 23",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viii/pasal-23/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Anggaran pendapatan dan belanja negara sebagai wujud dari pengelolaan keuangan negara ditetapkan setiap tahun dengan undang-undang dan dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar besarnya kemakmuran rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viii/pasal-23/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Rancangan undang-undang anggaran pendapatan dan belanja negara diajukan oleh Presiden untuk dibahas bersama Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viii/pasal-23/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Apabila Dewan Perwakilan Rakyat tidak menyetujui rancangan anggaran pendapatan dan belanja negara yang diusulkan oleh Presiden, Pemerintah menjalankan Anggaran Pendapatan dan Belanja Negara tahun yang lalu.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viii/pasal-23a",
+     "type": "PASAL",
+     "orderIndex": 36,
+     "label": "Pasal 23A",
+     "title": null,
+     "content": "Pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Ketiga"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viii/pasal-23b",
+     "type": "PASAL",
+     "orderIndex": 37,
+     "label": "Pasal 23B",
+     "title": null,
+     "content": "Macam dan harga mata uang ditetapkan dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viii/pasal-23c",
+     "type": "PASAL",
+     "orderIndex": 38,
+     "label": "Pasal 23C",
+     "title": null,
+     "content": "Hal-hal lain mengenai keuangan negara diatur dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Ketiga"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viii/pasal-23d",
+     "type": "PASAL",
+     "orderIndex": 39,
+     "label": "Pasal 23D",
+     "title": null,
+     "content": "Negara memiliki suatu bank sentral yang susunan, kedudukan, kewenangan, tanggung jawab, dan independensinya diatur dengan undang undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-viiia",
+   "type": "BAB",
+   "orderIndex": 10,
+   "label": "BAB VIIIA",
+   "title": "BADAN PEMERIKSA KEUANGAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Ketiga"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-viiia/pasal-23e",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 23E",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23e/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan yang bebas dan mandiri.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23e/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Hasil pemeriksaan keuangan negara diserahkan kepada Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah, sesuai dengan kewenangannya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23e/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Hasil pemeriksaan tersebut ditindaklanjuti oleh lembaga perwakilan dan/atau badan sesuai dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viiia/pasal-23f",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 23F",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23f/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Anggota Badan Pemeriksa Keuangan dipilih oleh Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan Dewan Perwakilan Daerah dan diresmikan oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23f/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Pimpinan Badan Pemeriksa Keuangan dipilih dari dan oleh anggota.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-viiia/pasal-23g",
+     "type": "PASAL",
+     "orderIndex": 42,
+     "label": "Pasal 23G",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23g/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Badan Pemeriksa Keuangan berkedudukan di ibu kota negara, dan memiliki perwakilan di setiap provinsi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-viiia/pasal-23g/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut mengenai Badan Pemeriksa Keuangan diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-ix",
+   "type": "BAB",
+   "orderIndex": 11,
+   "label": "BAB IX",
+   "title": "KEKUASAAN KEHAKIMAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-ix/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 43,
+     "label": "Pasal 24",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Kekuasaan kehakiman merupakan kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Kekuasaan kehakiman dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, lingkungan peradilan agama, lingkungan peradilan militer, lingkungan peradilan tata usaha negara, dan oleh sebuah Mahkamah Konstitusi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Badan-badan lain yang fungsinya berkaitan dengan kekuasaan kehakiman diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-ix/pasal-24a",
+     "type": "PASAL",
+     "orderIndex": 44,
+     "label": "Pasal 24A",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24a/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Mahkamah Agung berwenang mengadili pada tingkat kasasi, menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, dan mempunyai wewenang lainnya yang diberikan oleh undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24a/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Hakim agung harus memiliki integritas dan kepribadian yang tidak tercela, adil, profesional, dan berpengalaman di bidang hukum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24a/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Calon hakim agung diusulkan Komisi Yudisial kepada Dewan Perwakilan Rakyat untuk mendapatkan persetujuan dan selanjutnya ditetapkan sebagai hakim agung oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24a/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Ketua dan wakil ketua Mahkamah Agung dipilih dari dan oleh hakim agung.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24a/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Susunan, kedudukan, keanggotaan, dan hukum acara Mahkamah Agung serta badan peradilan di bawahnya diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-ix/pasal-24b",
+     "type": "PASAL",
+     "orderIndex": 45,
+     "label": "Pasal 24B",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24b/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Komisi Yudisial bersifat mandiri yang berwenang mengusulkan pengangkatan hakim agung dan mempunyai wewenang lain dalam rangka menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24b/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Anggota Komisi Yudisial harus mempunyai pengetahuan dan pengalaman di bidang hukum serta memiliki integritas dan kepribadian yang tidak tercela.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24b/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Anggota Komisi Yudisial diangkat dan diberhentikan oleh Presiden dengan persetujuan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24b/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Susunan, kedudukan, dan keanggotaan Komisi Yudisial diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-ix/pasal-24c",
+     "type": "PASAL",
+     "orderIndex": 46,
+     "label": "Pasal 24C",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Mahkamah Konstitusi berwenang mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang-undang terhadap Undang-undang Dasar, memutus sengketa kewenangan lembaga negara yang kewenangannya diberikan oleh Undang-undang Dasar, memutus pembubaran partai politik, dan memutus perselisihan tentang hasil pemilihan umum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Mahkamah Konstitusi wajib memberikan putusan atas pendapat Dewan Perwakilan Rakyat mengenai dugaan pelanggaran oleh Presiden dan/atau Wakil Presiden menurut Undang-undang Dasar.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Mahkamah Konstitusi mempunyai sembilan orang anggota hakim konstitusi yang ditetapkan oleh Presiden, yang diajukan masing-masing tiga orang oleh Mahkamah Agung, tiga orang oleh Dewan Perwakilan Rakyat, dan tiga orang oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Ketua dan Wakil Ketua Mahkamah Konstitusi dipilih dari dan oleh hakim konstitusi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Hakim konstitusi harus memiliki integritas dan kepribadian yang tidak tercela, adil, negarawan yang menguasai konstitusi dan ketatanegaraan, serta tidak merangkap sebagai pejabat negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-ix/pasal-24c/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "title": null,
+       "content": "Pengangkatan dan pemberhentian hakim konstitusi, hukum acara serta ketentuan lainnya tentang Mahkamah Konstitusi diatur dengan undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Ketiga"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-ix/pasal-25",
+     "type": "PASAL",
+     "orderIndex": 47,
+     "label": "Pasal 25",
+     "title": null,
+     "content": "Syarat-syarat untuk menjadi dan untuk diperhentikan sebagai hakim ditetapkan dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-ixa",
+   "type": "BAB",
+   "orderIndex": 12,
+   "label": "BAB IXA",
+   "title": "WILAYAH NEGARA Negara Kesatuan Republik Indonesia adalah sebuah negara kepulauan yang berciri Nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang.",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Kedua"
+   ],
+   "children": []
+  },
+  {
+   "canonicalPath": "uud-1945/bab-x",
+   "type": "BAB",
+   "orderIndex": 13,
+   "label": "BAB X",
+   "title": "WARGA NEGARA DAN PENDUDUK",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Kedua"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-x/pasal-26",
+     "type": "PASAL",
+     "orderIndex": 48,
+     "label": "Pasal 26",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-26/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Yang menjadi warga negara ialah orang-orang bangsa Indonesia asli dan orang-orang bangsa lain yang disahkan dengan undang-undang sebagai warga negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-26/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Penduduk ialah warga negara Indonesia dan orang asing yang bertempat tinggal di Indonesia.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-26/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Hal-hal mengenai warga negara dan penduduk diatur dengan undang undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-x/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 49,
+     "label": "Pasal 27",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-27/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan dan wajib menjunjung hukum dan pemerintahan itu dengan tidak ada kecualinya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-27/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Tiap-tiap warga negara berhak atas pekerjaan dan penghidupan yang layak bagi kemanusiaan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-x/pasal-27/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-x/pasal-28",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 28",
+     "title": null,
+     "content": "Kemerdekaan berserikat dan berkumpul, mengeluarkan pikiran dengan lisan dan tulisan dan sebagainya ditetapkan dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xa",
+   "type": "BAB",
+   "orderIndex": 14,
+   "label": "BAB XA",
+   "title": "HAK ASASI MANUSIA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Kedua"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28a",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 28A",
+     "title": null,
+     "content": "Setiap orang berhak untuk hidup serta berhak mempertahankan hidup dan kehidupannya.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28b",
+     "type": "PASAL",
+     "orderIndex": 52,
+     "label": "Pasal 28B",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28b/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang berhak membentuk keluarga dan melanjutkan keturunan melalui perkawinan yang sah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28b/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap anak berhak atas kelangsungan hidup, tumbuh, dan berkembang serta berhak atas perlindungan dari kekerasan dan diskriminasi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28c",
+     "type": "PASAL",
+     "orderIndex": 53,
+     "label": "Pasal 28C",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28c/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang berhak mengembangkan diri melalui pemenuhan kebutuhan dasarnya, berhak mendapat pendidikan dan memperoleh manfaat dari ilmu pengetahuan dan teknologi, seni dan budaya, demi meningkatkan kualitas hidupnya dan demi kesejahteraan umat manusia.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28c/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang berhak untuk memajukan dirinya dalam memperjuangkan haknya secara kolektif untuk membangun masyarakat, bangsa dan negaranya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28d",
+     "type": "PASAL",
+     "orderIndex": 54,
+     "label": "Pasal 28D",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28d/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang berhak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama dihadapan hukum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28d/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang berhak untuk bekerja serta mendapat imbalan dan perlakuan yang adil dan layak dalam hubungan kerja.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28d/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28d/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Setiap orang berhak atas status kewarganegaraan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28e",
+     "type": "PASAL",
+     "orderIndex": 55,
+     "label": "Pasal 28E",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28e/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang bebas memeluk agama dan beribadat menurut agamanya, memilih pendidikan dan pengajaran, memilih pekerjaan, memilih kewarganegaraan, memilih tempat tinggal diwilayah negara dan meninggalkannya, serta berhak kembali.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28e/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang atas kebebasan meyakini kepercayaan, menyatakan pikiran dan sikap, sesuai dengan hati nuraninya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28e/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Setiap orang berhak atas kebebasan berserikat, berkumpul, dan mengeluarkan pendapat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28f",
+     "type": "PASAL",
+     "orderIndex": 56,
+     "label": "Pasal 28F",
+     "title": null,
+     "content": "Setiap orang berhak untuk berkomunikasi dan memperoleh informasi untuk mengembangkan pribadi dan lingkungan sosialnya, serta berhak untuk mencari, memperoleh, memiliki, menyimpan, mengolah, dan menyampaikan informasi dengan menggunakan segala jenis saluran yang tersedia.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28g",
+     "type": "PASAL",
+     "orderIndex": 57,
+     "label": "Pasal 28G",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28g/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang berhak atas perlindungan diri pribadi, keluarga, kehormatan, martabat, dan harta benda yang dibawah kekuasaannya, serta berhak atas rasa aman dan perlindungan dari ancaman ketakutan untuk berbuat atau tidak berbuat sesuatu yang merupakan hak asasi.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28g/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang berhak untuk bebas dari penyiksaan dan perlakuan yang merendahkan derajat martabat manusia dan berhak memperoleh suaka politik dari negara lain.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28h",
+     "type": "PASAL",
+     "orderIndex": 58,
+     "label": "Pasal 28H",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28h/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang berhak hidup sejahtera lahir dan batin, bertempat tinggal, dan medapatkan lingkungan hidup baik dan sehat serta berhak memperoleh pelayanan kesehatan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28h/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang mendapat kemudahan dan perlakuan khusus untuk memperoleh kesempatan dan manfaat yang sama guna mencapai persamaan dan keadilan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28h/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Setiap orang berhak atas jaminan sosial yang memungkinkan pengembangan dirinya secara utuh sebagai manusia yang bermartabat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28h/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Setiap orang berhak mempunyai hak milik pribadi dan hak milik tersebut tidak boleh diambil alih secara sewenang-wenang oleh siapa pun.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28i",
+     "type": "PASAL",
+     "orderIndex": 59,
+     "label": "Pasal 28I",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28i/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Hak untuk hidup, hak untuk tidak disiksa, hak kemerdekaan pikiran dan hati nurani, hak beragama, hak untuk tidak diperbudak, hak untuk diakui sebagai pribadi dihadapan hukum, dan hak untuk tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28i/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap orang berhak bebas atas perlakuan yang bersifat diskriminatif atas dasar apa pun dan berhak mendapatkan perlindungan terhadap perlakuan yang bersifat diskriminatif itu.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28i/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28i/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Perlindungan, pemajuan, penegakan, dan pemenuhan hak asasi manusia adalah tanggung jawab negara, terutama pemerintah.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28i/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Untuk menegakan dan melindungi hak assi manusia sesuai dengan prinsip negara hukum yang demokratis, maka pelaksanaan hak asasi manusia dijamin, diatur, dan dituangkan dalam peraturan perundangan-undangan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xa/pasal-28j",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 28J",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28j/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap orang wajib menghormati hak asasi manusia orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xa/pasal-28j/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Dalam menjalankan hak dan kebebasannya, setiap orang wajib tunduk kepada pembatasan yang ditetapkan dengan undang-undang dengan maksud semata-mata untuk menjamin pengakuan serta penghormatan atas hak kebebasan orang lain dan untuk memenuhi tuntutan yang adil sesuai dengan pertimbangan moral, nilai-nilai agama, keamanan, dan ketertiban umum dalam suatu masyarakat demokratis.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xi",
+   "type": "BAB",
+   "orderIndex": 15,
+   "label": "BAB XI",
+   "title": "AGAMA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xi/pasal-29",
+     "type": "PASAL",
+     "orderIndex": 61,
+     "label": "Pasal 29",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xi/pasal-29/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Negara berdasar atas Ketuhanan Yang Maha Esa.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xi/pasal-29/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xii",
+   "type": "BAB",
+   "orderIndex": 16,
+   "label": "BAB XII",
+   "title": "PERTAHANAN DAN KEAMANAN NEGARA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Kedua"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xii/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 62,
+     "label": "Pasal 30",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xii/pasal-30/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xii/pasal-30/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisian Negara Indonesia Republik Indonesia, sebagai kekuatan utama, dan rakyat, sebagai kekuatan pendukung.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xii/pasal-30/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Tentara Nasional Indonesia terdiri atas Angkatan Darat, Angkatan Laut dan Angkatan Udara sebagai alat negara bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xii/pasal-30/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Kepolisian Negara Republik Indonesia sebagai alat negara yang menjaga kemanan dan ketertiban masyarakat bertugas melindungi, mengayomi, melayani masyarakat, serta menegakkan hukum.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xii/pasal-30/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Susunan dan kedudukan Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, hubungan kewenangan Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia di dalam menjalankan tugasnya, syarat-syarat keikutsertaan warga negara dalam usaha pertahanan dan keamanan diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Kedua"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xiii",
+   "type": "BAB",
+   "orderIndex": 17,
+   "label": "BAB XIII",
+   "title": "PENDIDIKAN DAN KEBUDAYAAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Keempat"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xiii/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 63,
+     "label": "Pasal 31",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-31/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Setiap warga negara berhak mendapat pendidikan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-31/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-31/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Pemerintah mengusahakan dan menyelenggarakan satu sistem pendidikan nasional, yang meningkatkan keimanan dan ketakwaan serta akhlak mulia dalam rangka mencerdaskan kehidupan bangsa, yang diatur dengan undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-31/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Negara memprioritaskan anggaran pendidikan sekurang-kurangnya dua puluh persen dari anggaran pendapatan dan belanja negara serta dari aggaran pendapatan dan belanja daerah untuk memenuhi kebutuhan penyelenggaraan pendidikan nasional.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-31/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Pemerintah memajukan ilmu pengetahuan dan tekhnologi dengan menjunjung tinggi nilai-nilai agama dan persatuan bangsa untuk kemajuan peradaban serta kesejahteraan umat manusia.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xiii/pasal-32",
+     "type": "PASAL",
+     "orderIndex": 64,
+     "label": "Pasal 32",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-32/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dalam mengembangkan nilai-nilai budayanya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiii/pasal-32/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xiv",
+   "type": "BAB",
+   "orderIndex": 18,
+   "label": "BAB XIV",
+   "title": "PEREKONOMIAN NASIONAL DAN KESEJAHTERAAN SOSIAL",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Keempat"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xiv/pasal-33",
+     "type": "PASAL",
+     "orderIndex": 65,
+     "label": "Pasal 33",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-33/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-33/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Cabang-cabang produksi yang penting bagi negara dan yang menguasai hajat hidup orang banyak dikuasai oleh negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-33/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-33/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Perekonomian nasional diselenggarakan berdasar atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-33/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut mengenai pelaksanaan pasal ini diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xiv/pasal-34",
+     "type": "PASAL",
+     "orderIndex": 66,
+     "label": "Pasal 34",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-34/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Fakir miskin dan anak-anak terlantar dipelihara oleh negara.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-34/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Negara mengembangkan sistim jaminan sosial bagi seluruah rakyat dan memberdayakan masyarakat yang lemah dan tidak mampu sesuai dengan martabat kemanusiaan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-34/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Negara bertanggungjawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xiv/pasal-34/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Ketentuan lebih lanjut mengenai pelaksanaan pasal ini diatur dalam undang-undang.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xv",
+   "type": "BAB",
+   "orderIndex": 19,
+   "label": "BAB XV",
+   "title": "BENDERA, BAHASA, DAN LAMBANG NEGARA , SERTA LAGU KEBANGSAAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [
+    "Perubahan Kedua"
+   ],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xv/pasal-35",
+     "type": "PASAL",
+     "orderIndex": 67,
+     "label": "Pasal 35",
+     "title": null,
+     "content": "Bendera Negara Indonesia ialah Sang Merah Putih.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xv/pasal-36",
+     "type": "PASAL",
+     "orderIndex": 68,
+     "label": "Pasal 36",
+     "title": null,
+     "content": "Bahasa Negara ialah Bahasa Indonesia.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xv/pasal-36a",
+     "type": "PASAL",
+     "orderIndex": 69,
+     "label": "Pasal 36A",
+     "title": null,
+     "content": "Lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xv/pasal-36b",
+     "type": "PASAL",
+     "orderIndex": 70,
+     "label": "Pasal 36B",
+     "title": null,
+     "content": "Lagu Kebangsaan ialah Indonesia Raya.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/bab-xv/pasal-36c",
+     "type": "PASAL",
+     "orderIndex": 71,
+     "label": "Pasal 36C",
+     "title": null,
+     "content": "Ketentuan lebih lanjut mengenai Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan diatur dengan undang-undang.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Kedua"
+     ],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/bab-xvi",
+   "type": "BAB",
+   "orderIndex": 20,
+   "label": "BAB XVI",
+   "title": "PERUBAHAN Undang-undang DASAR",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/bab-xvi/pasal-37",
+     "type": "PASAL",
+     "orderIndex": 72,
+     "label": "Pasal 37",
+     "title": null,
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [],
+     "children": [
+      {
+       "canonicalPath": "uud-1945/bab-xvi/pasal-37/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "title": null,
+       "content": "Usul perubahan pasal-pasal Undang-undang Dasar dapat diagendakan dalam sidang Majelis Permusyawaratan Rakyat apabila diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xvi/pasal-37/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "title": null,
+       "content": "Setiap usul perubahan pasal-pasal Undang-undang Dasar diajukan secara tertulis dan ditunjukkan dengan jelas bagian yang diusulkan untuk diubah beserta alasannya.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xvi/pasal-37/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "title": null,
+       "content": "Untuk mengubah pasal-pasal Undang-undang Dasar, sidang Majelis Permusyawaratan Rakyat dihadiri sekurang-kurangnya 2/3 dari jumlah anggota Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xvi/pasal-37/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "title": null,
+       "content": "Putusan untuk mengubah pasal-pasal Undang-undang Dasar dilakukan dengan persetujuan sekurang-kurangnya limapuluh persen ditambah satu anggota dari seluruh anggota Majelis Permusyawaratan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      },
+      {
+       "canonicalPath": "uud-1945/bab-xvi/pasal-37/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "title": null,
+       "content": "Khusus mengenai bentuk negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.",
+       "versionTag": "ORIGINAL",
+       "diubahOleh": [
+        "Perubahan Keempat"
+       ],
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/aturan-peralihan",
+   "type": "BAB",
+   "orderIndex": 21,
+   "label": "ATURAN PERALIHAN",
+   "title": null,
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/aturan-peralihan/pasal-i",
+     "type": "PASAL",
+     "orderIndex": 73,
+     "label": "Pasal I",
+     "title": null,
+     "content": "Segala peraturan perundang-undangan yang ada masih tetap berlaku selama belum diadakan yang baru menurut Undang-undang Dasar ini.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/aturan-peralihan/pasal-ii",
+     "type": "PASAL",
+     "orderIndex": 74,
+     "label": "Pasal II",
+     "title": null,
+     "content": "Semua lembaga negara yang ada masih tetap berfungsi sepanjang untuk melaksanakan ketentuan Undang-undang Dasar dan belum diadakan yang baru menurut Undang-undang Dasar ini.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/aturan-peralihan/pasal-iii",
+     "type": "PASAL",
+     "orderIndex": 75,
+     "label": "Pasal III",
+     "title": null,
+     "content": "Mahkamah Konstitusi dibentuk selambat-lambatnya pada 17 Agustus 2003 dan sebelum dibentuk segala kewenangannya dilakukan oleh Mahkamah Agung.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "uud-1945/aturan-tambahan",
+   "type": "BAB",
+   "orderIndex": 22,
+   "label": "ATURAN TAMBAHAN",
+   "title": null,
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "diubahOleh": [],
+   "children": [
+    {
+     "canonicalPath": "uud-1945/aturan-tambahan/pasal-i",
+     "type": "PASAL",
+     "orderIndex": 76,
+     "label": "Pasal I",
+     "title": null,
+     "content": "Majelis Permusyawaratan Rakyat ditugasi untuk melakukan peninjauan terhadap materi dan status hukum Ketetapan Majelis Permusyawaratan Rakyat Sementara dan Ketetapan Majelis Permusyawaratan Rakyat untuk diambil putusan pada sidang Majelis Permusyawaratan Rakyat tahun 2003.",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    },
+    {
+     "canonicalPath": "uud-1945/aturan-tambahan/pasal-ii",
+     "type": "PASAL",
+     "orderIndex": 77,
+     "label": "Pasal II",
+     "title": null,
+     "content": "Dengan ditetapkannya perubahan Undang-undang Dasar ini, Undang Undang Dasar Negara Republik Indonesia Tahun 1945 terdiri atas Pembukaan dan pasal-pasal. _________",
+     "versionTag": "ORIGINAL",
+     "diubahOleh": [
+      "Perubahan Keempat"
+     ],
+     "children": []
+    }
+   ]
+  }
+ ],
+ "validation": {
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
+ }
+}

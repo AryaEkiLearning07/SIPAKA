@@ -6,6 +6,7 @@ import { InstrumentMeta, InstrumentRelationsData } from '../../reader-types';
 
 /** Kop Lembaran Negara + Konsiderans (Menimbang/Mengingat) + Penetapan. */
 export default function NaskahKop({ meta, fontType, relations = null }: { meta: InstrumentMeta | null; fontType: 'serif' | 'sans'; relations?: InstrumentRelationsData | null }) {
+  const isUud = meta?.type === 'UUD1945';
   const displaySubject = React.useMemo(() => {
     if (!meta?.title) return 'INFORMASI DAN TRANSAKSI ELEKTRONIK';
     const cleaned = meta.title
@@ -96,6 +97,18 @@ export default function NaskahKop({ meta, fontType, relations = null }: { meta: 
         )}
       </div>
 
+      {isUud ? (
+        <div className="text-center pb-8 border-b-2 border-slate-900 mb-10 space-y-2">
+          <img src="/garuda.svg" alt="Lambang Negara Republik Indonesia Garuda Pancasila" className="w-28 h-28 mx-auto mb-4 object-contain select-none" />
+          <h3 className="font-sans font-extrabold text-lg sm:text-xl uppercase tracking-tight text-slate-900">
+            Undang-Undang Dasar Negara Republik Indonesia Tahun 1945
+          </h3>
+          <p className="font-sans text-xs text-slate-600">
+            Naskah dalam satu naskah (Sekretariat Jenderal MPR). Tanda * sampai **** menunjukkan perubahan pertama sampai keempat.
+          </p>
+        </div>
+      ) : (
+      <>
       {/* Kop Naskah Republik Indonesia (100% Sesuai Naskah PDF Lembaran Negara Asli) */}
       <div className="text-center pb-8 border-b-2 border-slate-900 mb-10 space-y-2">
         <img
@@ -175,6 +188,8 @@ export default function NaskahKop({ meta, fontType, relations = null }: { meta: 
                       </p>
                     </div>
                   </div>
+      </>
+      )}
     </>
   );
 }

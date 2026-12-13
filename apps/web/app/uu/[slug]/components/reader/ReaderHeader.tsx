@@ -49,8 +49,8 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
           </Link>
           <div className="min-w-0">
             <h1 className="font-sans font-bold text-sm text-slate-900 leading-tight truncate flex items-center gap-2">
-              {p.meta ? `${TYPE_SHORT[p.meta.type] ?? p.meta.type} No. ${p.meta.number} Tahun ${p.meta.year}` : 'Memuat Peraturan…'}
-              {p.meta?.shortTitle && (
+              {p.meta ? (p.meta.type === 'UUD1945' ? 'Undang-Undang Dasar 1945' : `${TYPE_SHORT[p.meta.type] ?? p.meta.type} No. ${p.meta.number} Tahun ${p.meta.year}`) : 'Memuat Peraturan…'}
+              {p.meta?.shortTitle && p.meta.type !== 'UUD1945' && (
                 <span className="text-slate-500 font-normal">({p.meta.shortTitle})</span>
               )}
             </h1>
