@@ -309,7 +309,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
             {!currentDoc ? (
               <div className="flex items-center justify-center w-full my-auto">
                 <span className="text-sm font-medium text-slate-500 animate-pulse bg-white px-6 py-4 rounded-2xl border border-slate-200 shadow-xs">
-                  Merekonstruksi naskah konsolidasi deterministik…
+                  Memuat naskah…
                 </span>
               </div>
             ) : (
@@ -324,31 +324,36 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                         <div className="flex items-center justify-between gap-2 flex-wrap">
                           <div className="flex items-center gap-2">
                             <span className="px-2.5 py-1 rounded-md bg-[#94191C] text-white text-[11px] font-mono font-bold uppercase tracking-wider">
-                              Instrumen Regulasi Amandemen
+                              Peraturan Perubahan
                             </span>
                             <span className="text-xs font-semibold text-amber-900">
                               {meta?.type} No. {meta?.number} Tahun {meta?.year}
                             </span>
                           </div>
-                          <span className="text-[11px] font-mono font-bold text-emerald-800 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 flex items-center gap-1">
-                            <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                            <span>Hukum Positif Terintegrasi</span>
+                          <span className={`text-[11px] font-bold px-2 py-0.5 rounded border ${
+                            amenderOps.length > 0
+                              ? 'text-emerald-800 bg-emerald-50 border-emerald-200'
+                              : 'text-slate-600 bg-slate-50 border-slate-200'
+                          }`}>
+                            {amenderOps.length > 0
+                              ? `${amenderOps.length} perubahan pasal tercatat`
+                              : 'Rincian perubahan per pasal belum tersedia'}
                           </span>
                         </div>
 
                         <div className="space-y-2">
                           <h3 className="font-sans font-bold text-lg text-slate-900 leading-snug">
-                            Naskah Telah Dikonsolidasikan ke Dalam Undang-Undang Pokok (Induk)
+                            Peraturan ini hanya memuat perubahan, bukan naskah utuh
                           </h3>
-                          <p className="text-xs text-slate-700 leading-relaxed text-justify">
-                            {meta?.type} Nomor {meta?.number} Tahun {meta?.year} merupakan regulasi perubahan materiil yang mengubah, menambah, atau mencabut norma-norma tertentu. Berdasarkan tata perundang-undangan Republik Indonesia, naskah hukum positif yang berlaku dibaca secara utuh pada naskah konsolidasi Undang-Undang Pokok:
+                          <p className="text-xs text-slate-700 leading-relaxed">
+                            {meta?.type} {meta?.number}/{meta?.year} berisi perintah mengubah, menambah, atau mencabut pasal pada peraturan lain. Untuk membaca bunyi pasal setelah perubahan, buka peraturan yang diubah di bawah ini.
                           </p>
                         </div>
 
                         <div className="p-4 bg-white rounded-xl border border-amber-200/90 shadow-2xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                           <div>
                             <span className="text-[10px] font-mono font-bold uppercase tracking-wider text-slate-500 block">
-                              Undang-Undang Pokok yang Diubah:
+                              Peraturan yang diubah:
                             </span>
                             <h4 className="font-sans font-bold text-sm text-slate-900 mt-0.5">
                               {/^(?:UU|Undang-Undang|PP|Perpres|Perppu)\b/i.test(parentTarget.title)
@@ -363,7 +368,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                             href={`/uu/${parentTarget.slug}?point=${meta?.year}`}
                             className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white font-bold text-xs shadow-sm hover:shadow transition-all shrink-0 cursor-pointer"
                           >
-                            <span>Buka Naskah Konsolidasi ({meta?.year})</span>
+                            <span>Buka peraturan ini</span>
                             <ArrowRight className="w-4 h-4" />
                           </Link>
                         </div>
@@ -371,7 +376,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                         <div className="p-4 bg-white/90 rounded-xl border border-slate-200/80 space-y-3 text-xs">
                           <div className="flex items-center justify-between gap-2">
                             <span className="font-mono text-[10px] font-bold uppercase text-slate-500 tracking-wider">
-                              Pasal &amp; Bunyi Perubahan yang Diterapkan ({amenderOps.length})
+                              Perubahan per pasal ({amenderOps.length})
                             </span>
                           </div>
 
@@ -427,7 +432,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                             </div>
                           ) : (
                             <p className="text-slate-600 leading-relaxed">
-                              Peraturan ini mengubah ketentuan pada {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year}. Klik tombol <strong>Buka Naskah Konsolidasi</strong> di atas untuk melihat pasal yang telah dikonsolidasikan.
+                              Peraturan ini mengubah {parentTarget.type} No. {parentTarget.number} Tahun {parentTarget.year}. Daftar perubahan per pasal belum tersedia di SIPAKA; rujuk dokumen resmi (PDF sumber) untuk bunyi lengkapnya.
                             </p>
                           )}
                         </div>

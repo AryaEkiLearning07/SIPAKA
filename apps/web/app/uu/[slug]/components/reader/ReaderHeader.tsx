@@ -192,9 +192,8 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
 
           {p.meta?.amendments && p.meta.amendments.length > 0 && (
             <div className="text-[11px] font-mono text-slate-500 flex items-center gap-1.5 shrink-0 sm:ml-auto">
-              <span>Status Naskah:</span>
               <strong className="text-slate-700">
-                {p.meta.amendments.length} Amandemen Telah Dikonsolidasi
+                Diubah oleh {p.meta.amendments.length} peraturan
               </strong>
             </div>
           )}
