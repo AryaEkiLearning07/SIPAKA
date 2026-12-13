@@ -74,11 +74,25 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--slugs", nargs="*")
     ap.add_argument("--delay", type=float, default=1.5)
+    ap.add_argument("--type", help="periksa SEMUA peraturan bertipe ini (mis. UU) yang punya URL unduh resmi")
+    ap.add_argument("--csv", help="tulis hasil ke berkas CSV (resumable: slug yang sudah ada dilewati)")
     a = ap.parse_args()
-    slugs = a.slugs or CORE
     db = conn(); cur = db.cursor()
+    if a.type:
+        cur.execute("select distinct i.slug from legal_instruments i join source_documents s on s.legalInstrumentId=i.id "
+                    "where i.type=%s and s.originalUrl like %s order by i.year desc, i.number desc", (a.type, "%/Download/%"))
+        slugs = [r[0] for r in cur.fetchall()]
+    else:
+        slugs = a.slugs or CORE
+    sudah = set()
+    if a.csv and os.path.exists(a.csv):
+        sudah = {l.split(",")[0] for l in open(a.csv, encoding="utf-8").read().splitlines()[1:]}
+    elif a.csv:
+        open(a.csv, "w", encoding="utf-8").write("slug,pdf,db,cakupan_persen,hilang,ekstra,catatan\n")
     print(f"{'slug':<24}{'pdf':>5}{'db':>5}{'cakupan':>9}{'hilang':>8}{'ekstra':>8}  catatan")
     for slug in slugs:
+        if slug in sudah:
+            continue
         cur.execute("select s.originalUrl from source_documents s join legal_instruments i on i.id=s.legalInstrumentId "
                     "where i.slug=%s and s.originalUrl like %s limit 1", (slug, "%/Download/%"))
         r = cur.fetchone()
@@ -100,7 +114,10 @@ def main():
         inter = labels & dbl
         cov = f"{100*len(inter)//len(labels)}%" if labels else "-"
         miss = sorted(labels - dbl, key=key); extra = sorted(dbl - labels, key=key)
-        print(f"{slug:<24}{len(labels):>5}{len(dbl):>5}{cov:>9}{len(miss):>8}{len(extra):>8}  {note}")
+        print(f"{slug:<24}{len(labels):>5}{len(dbl):>5}{cov:>9}{len(miss):>8}{len(extra):>8}  {note}", flush=True)
+        if a.csv:
+            pct = (100 * len(inter) // len(labels)) if labels else ""
+            open(a.csv, "a", encoding="utf-8").write(f"{slug},{len(labels)},{len(dbl)},{pct},{len(miss)},{len(extra)},{note}\n")
         if miss: print(f"    hilang di DB (contoh): {', '.join(miss[:8])}")
 
 if __name__ == "__main__":

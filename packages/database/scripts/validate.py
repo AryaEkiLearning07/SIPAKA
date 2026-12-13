@@ -101,6 +101,15 @@ def validate(doc: dict) -> dict:
         elif top.get("type") == "PASAL":
             walk_pasal(top)
 
+    # Kelengkapan terhadap PDF sumber (dihitung parser). Menangkap dokumen yang terpotong
+    # walau nomor pasalnya berurutan (mis. hanya Pasal 1-6 dari 155 -> dulu lolos skor 100).
+    cakupan = (doc.get("stats") or {}).get("cakupan")
+    if cakupan is not None and cakupan < 0.95:
+        issues.append(
+            f"CAKUPAN RENDAH: hanya {int(cakupan*100)}% judul pasal di PDF yang terbaca "
+            f"({(doc.get('stats') or {}).get('pasal_di_pdf')} di PDF) — kemungkinan terpotong"
+        )
+
     cek_urutan(pasal_nums, "PASAL", issues)
     if bab_nums:
         cek_urutan(bab_nums, "BAB", issues)
@@ -121,10 +130,12 @@ def validate(doc: dict) -> dict:
             skor -= 5
         elif it.startswith("PASAL KOSONG"):
             skor -= 5
+        elif it.startswith("CAKUPAN RENDAH"):
+            skor -= 40
 
     skor = max(0, min(100, skor))
     tanpa_cacat_struktur = not any(
-        it.startswith(("PASAL GAP", "PASAL DUPLIKAT", "BAB GAP", "BAB DUPLIKAT", "CANONICALPATH DUPLIKAT")) for it in issues
+        it.startswith(("PASAL GAP", "PASAL DUPLIKAT", "BAB GAP", "BAB DUPLIKAT", "CANONICALPATH DUPLIKAT", "CAKUPAN RENDAH")) for it in issues
     )
     keputusan = "PASS" if (tanpa_cacat_struktur and skor >= 85) else "QUARANTINE"
 

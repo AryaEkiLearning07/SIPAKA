@@ -2,6 +2,7 @@
 
 import React, { useState, useMemo, useEffect, useCallback, useRef } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { AlertTriangle, ArrowRight, CheckCircle2, Download, FileText } from 'lucide-react';
 import { ConsolidatedLawDocument } from '@sipaka/types';
 import { OpsRow } from './reader-types';
@@ -31,6 +32,13 @@ export interface LawWorkspaceClientProps {
 
 export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
   const { slug, focusPath } = props;
+  const router = useRouter();
+  // Penanda asal pengalihan dari peraturan perubahan (dibaca di klien agar tidak memicu Suspense)
+  const [dariSlug, setDariSlug] = useState<string | null>(null);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    setDariSlug(q.get('dari'));
+  }, [slug]);
 
   const [meta, setMeta] = useState<InstrumentMeta | null>(props.initialMeta);
   const [apiError, setApiError] = useState<string | null>(props.initialApiError);
@@ -246,9 +254,15 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
   // Resolusi target induk jika dokumen adalah instrumen amandemen
   const parentTarget = useMemo(() => {
     if (!relations?.outgoing?.length) return null;
-    const amenderRel = relations.outgoing.find((o) => o.jenis === 'MENGUBAH');
+    const mengubah = relations.outgoing.filter((o) => o.jenis === 'MENGUBAH');
+    // Judul perubahan menyebut induknya: "Perubahan ... atas Undang-Undang Nomor 12 Tahun 2011"
+    const m = (meta?.title ?? '').match(/atas\s+(?:Undang-Undang|Peraturan\s+Pemerintah|Peraturan\s+Presiden)[^\d]{0,30}(?:Nomor\s+)?(\d+)\s+Tahun\s+(\d{4})/i);
+    const cocok = m
+      ? mengubah.find((o) => String(o.target?.number) === m[1] && String(o.target?.year) === m[2])
+      : undefined;
+    const amenderRel = cocok ?? mengubah[0];
     return amenderRel?.target ?? relations.outgoing[0]?.target ?? null;
-  }, [relations]);
+  }, [relations, meta?.title]);
 
   // Operasi perubahan yang dilakukan oleh UU pengubah ini terhadap UU Pokok
   useEffect(() => {
@@ -268,6 +282,18 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
     })();
     return () => { cancelled = true; };
   }, [parentTarget?.slug, slug, meta?.year]);
+
+  // Peraturan perubahan murni (tanpa naskah sendiri): langsung buka naskah konsolidasi peraturan yang diubah.
+  // ?asli=1 mematikan pengalihan (untuk melihat halaman peraturan perubahan itu sendiri).
+  const adalahPerubahanMurni =
+    !!currentDoc && currentDoc.nodes.length === 0 && !!parentTarget?.slug &&
+    !!relations?.outgoing?.some((o) => o.jenis === 'MENGUBAH');
+  useEffect(() => {
+    if (!adalahPerubahanMurni || !parentTarget?.slug) return;
+    const q = new URLSearchParams(window.location.search);
+    if (q.get('asli') || q.get('dari')) return;
+    router.replace(`/uu/${parentTarget.slug}?point=${meta?.year ?? ''}&dari=${encodeURIComponent(slug)}`);
+  }, [adalahPerubahanMurni, parentTarget?.slug, meta?.year, slug, router]);
 
   // ---------- Guard: error / loading ----------
   if (apiError && !meta && !currentDoc) {
@@ -314,6 +340,14 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
               </div>
             ) : (
               <div className="max-w-4xl w-full bg-white shadow-xl rounded-2xl border border-slate-200/90 px-4 sm:px-12 lg:px-20 py-8 sm:py-16 text-slate-800 mb-12">
+                {dariSlug && (
+                  <div className="mb-6 text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 flex items-center justify-between gap-3 flex-wrap">
+                    <span>Anda dialihkan dari peraturan perubahan. Yang tampil adalah naskah peraturan yang diubah.</span>
+                    <Link href={`/uu/${dariSlug}?asli=1`} className="font-semibold text-[#94191C] hover:underline shrink-0">
+                      Lihat peraturan perubahannya
+                    </Link>
+                  </div>
+                )}
                 <NaskahKop meta={meta} fontType={fontType} relations={relations} />
 
                 {currentDoc.nodes.length === 0 ? (

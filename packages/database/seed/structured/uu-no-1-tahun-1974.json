@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 13,
-  "pasal": 66,
+  "pasal": 67,
   "ayat_angka": 100,
-  "huruf": 11
+  "huruf": 11,
+  "pasal_di_pdf": 67,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -375,6 +377,15 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "uu-no-1-tahun-1974/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Perkawinan dapat dicegah, apabila ada pihak yang tidak memenuhi syarat-syarat untuk melangsungkan perkawinan. Pasal 14 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "uu-no-1-tahun-1974/pasal-14",
      "type": "PASAL",
@@ -1811,11 +1822,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..67): [13]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

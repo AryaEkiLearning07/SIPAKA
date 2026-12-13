@@ -75,29 +75,65 @@ def butir(block: str, pola_item: str) -> list:
 
 
 def temukan_awal_body(teks: str) -> int:
-    """Awal batang tubuh: 'Menetapkan' / 'MEMUTUSKAN'; fallback BAB pertama."""
-    for kunci in ("Menetapkan", "MEMUTUSKAN"):
-        i = teks.rfind(kunci)
-        if i >= 0:
-            return i
+    """Awal batang tubuh: kemunculan PERTAMA 'MEMUTUSKAN' / 'Menetapkan' sebagai judul sendiri
+    (bukan kata di dalam kalimat atau di bagian Penjelasan); fallback BAB pertama."""
+    for pola in (r"^\s*MEMUTUSKAN\s*:?\s*$", r"^\s*Menetapkan\s*:?", r"^\s*MEMUTUSKAN"):
+        m = re.search(pola, teks, re.MULTILINE)
+        if m:
+            return m.start()
     m = re.search(r"BAB\s+[IVXLCDM]+\s*$", teks, re.MULTILINE)
     return m.start() if m else 0
 
 
 def temukan_akhir_body(teks: str, awal: int) -> int:
-    """Akhir batang tubuh: sebelum Penjelasan/Lampiran bila ada."""
+    """Akhir batang tubuh: judul 'PENJELASAN' / 'LAMPIRAN' yang berdiri sendiri SETELAH
+    blok pengesahan ('Diundangkan di'). Kata 'Lampiran' di dalam kalimat pasal diabaikan."""
+    m_pengesahan = re.search(r"Diundangkan\s+di", teks[awal:])
+    mulai = awal + (m_pengesahan.start() if m_pengesahan else 0)
     kandidat = []
-    for kunci in ("PENJELASAN", "Lampiran", "LAMPIRAN"):
-        m = re.search(kunci, teks[awal:])
+    for pola in (r"^\s*PENJELASAN\s*$", r"^\s*LAMPIRAN\b[^\n]{0,40}$"):
+        m = re.search(pola, teks[mulai:], re.MULTILINE)
         if m:
-            kandidat.append(awal + m.start())
+            kandidat.append(mulai + m.start())
     return min(kandidat) if kandidat else len(teks)
+
+
+_RE_JUDUL_OCR = re.compile(r"^Pasal\s*([0-9OIl]+(?:\s[0-9OIl])*)\s*([A-Za-z]?)\s*$")
+
+
+def norm_judul_pasal(baris: str) -> str:
+    """Perbaiki salah baca OCR HANYA pada baris judul pasal ("Pasal  7O" -> "Pasal 70",
+    "Pasal 5l" -> "Pasal 51", "Pasal  2 I" -> "Pasal 21"). Isi pasal tidak disentuh."""
+    m = _RE_JUDUL_OCR.match(baris)
+    if not m:
+        return baris
+    angka = m.group(1).replace(" ", "").replace("O", "0").replace("I", "1").replace("l", "1")
+    if not angka.isdigit():
+        return baris
+    return f"Pasal {int(angka)}{m.group(2)}"
+
+
+def pilih_batang_tubuh(teks: str):
+    """Pilih (awal, akhir) batang tubuh: dari semua kandidat judul 'Menetapkan:'/'MEMUTUSKAN'
+    pilih yang rentangnya memuat judul pasal terbanyak. Menangani UU penetapan Perppu
+    (isi sebenarnya ada pada Perppu yang dilampirkan) tanpa tersesat ke bagian Penjelasan."""
+    kand = [m.start() for m in re.finditer(r"^\s*(?:MEMUTUSKAN\s*:?\s*$|Menetapkan\s*(?::|$))", teks, re.MULTILINE)]
+    if not kand:
+        a = temukan_awal_body(teks)
+        return a, temukan_akhir_body(teks, a)
+    judul = re.compile(r"^\s*Pasal\s+\d+\s*[A-Za-z]?\s*$", re.MULTILINE)
+    terbaik = None
+    for a in kand:
+        z = temukan_akhir_body(teks, a)
+        n = len(judul.findall(teks[a:z]))
+        if terbaik is None or n > terbaik[0]:
+            terbaik = (n, a, z)
+    return terbaik[1], terbaik[2]
 
 
 def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
     teks = extract_text(pdf_path)
-    awal = temukan_awal_body(teks)
-    akhir = temukan_akhir_body(teks, awal)
+    awal, akhir = pilih_batang_tubuh(teks)
 
     # Konsiderans (Menimbang/Mengingat): blok SEBELUM batang tubuh
     preamble = {"menimbang": [], "mengingat": []}
@@ -142,7 +178,7 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
         return normalisasi(" ".join(kandidat))
 
     for ln in lines:
-        s = ln.strip()
+        s = norm_judul_pasal(ln.strip())
         m = re_buku.match(s)
         if m:
             roman = m.group(1).upper()
@@ -269,6 +305,26 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
     n_ayat = sum(len(p["children"]) for b in nodes for p in b["children"])
     n_huruf = sum(len(a["children"]) for b in nodes for p in b["children"] for a in p["children"])
 
+    # Pagar kelengkapan: bandingkan pasal yang berhasil diparse dengan SEMUA judul pasal
+    # yang terlihat di teks PDF (termasuk Penjelasan). Mencegah dokumen terpotong lolos.
+    def _label_pasal(txt: str):
+        m2 = re.match(r"^Pasal\s+(\d+)([A-Za-z]?)$", txt)
+        return f"{int(m2.group(1))}{m2.group(2).upper()}" if m2 else None
+
+    di_pdf = {x for x in (_label_pasal(norm_judul_pasal(l.strip())) for l in teks.split("\n")) if x}
+    di_tree = set()
+
+    def _kumpul(ns):
+        for nd in ns:
+            if nd["type"] == "PASAL":
+                x = _label_pasal(nd["label"])
+                if x:
+                    di_tree.add(x)
+            _kumpul(nd.get("children", []))
+
+    _kumpul(nodes)
+    cakupan = round(len(di_tree & di_pdf) / len(di_pdf), 3) if di_pdf else None
+
     return {
         "slug": slug,
         "preamble": preamble,
@@ -281,7 +337,8 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
             "metode": "pdfminer.six + parser generik",
             "status": "PARSED_AUTO_MENUNGGU_KURASI",
         },
-        "stats": {"bab": n_bab, "pasal": n_pasal, "ayat_angka": n_ayat, "huruf": n_huruf},
+        "stats": {"bab": n_bab, "pasal": n_pasal, "ayat_angka": n_ayat, "huruf": n_huruf,
+                  "pasal_di_pdf": len(di_pdf), "cakupan": cakupan},
         "nodes": nodes,
     }
 
