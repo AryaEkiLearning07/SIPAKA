@@ -1,10 +1,11 @@
 'use client';
 
+import StatusBanner from './StatusBanner';
 import React from 'react';
-import { InstrumentMeta } from '../../reader-types';
+import { InstrumentMeta, InstrumentRelationsData } from '../../reader-types';
 
 /** Kop Lembaran Negara + Konsiderans (Menimbang/Mengingat) + Penetapan. */
-export default function NaskahKop({ meta, fontType }: { meta: InstrumentMeta | null; fontType: 'serif' | 'sans' }) {
+export default function NaskahKop({ meta, fontType, relations = null }: { meta: InstrumentMeta | null; fontType: 'serif' | 'sans'; relations?: InstrumentRelationsData | null }) {
   const displaySubject = React.useMemo(() => {
     if (!meta?.title) return 'INFORMASI DAN TRANSAKSI ELEKTRONIK';
     const cleaned = meta.title
@@ -35,6 +36,8 @@ export default function NaskahKop({ meta, fontType }: { meta: InstrumentMeta | n
         <span>LEMBARAN NEGARA REPUBLIK INDONESIA</span>
         <span>NASKAH KONSOLIDASI NON-RESMI · SIPAKA</span>
       </div>
+
+      <StatusBanner meta={meta} relations={relations} />
 
       {meta?.publishMode === 'QUARANTINE' && (
         <div role="alert" className="mb-4 p-3.5 rounded-xl bg-orange-50 border border-orange-300 text-xs text-orange-950 space-y-1">

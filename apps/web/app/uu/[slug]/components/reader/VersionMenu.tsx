@@ -58,7 +58,7 @@ export default function VersionMenu({ meta, years, selected, onSelect }: Props) 
         title="Pilih versi peraturan"
       >
         <History className="w-3 h-3" />
-        <span className="max-w-[9.5rem] sm:max-w-none truncate">{viewingOld ? current.label : 'Berlaku saat ini'}</span>
+        <span className="max-w-[9.5rem] sm:max-w-none truncate">{viewingOld ? current.label : meta.status === 'DICABUT' ? 'Versi terakhir (dicabut)' : 'Berlaku saat ini'}</span>
         <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
       </button>
 
@@ -86,7 +86,7 @@ export default function VersionMenu({ meta, years, selected, onSelect }: Props) 
                     <span className="min-w-0 flex-1">
                       <span className="flex items-center gap-1.5 flex-wrap">
                         <span className="text-xs font-bold text-slate-900">{it.label}</span>
-                        {it.isCurrent && <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-emerald-200">BERLAKU SAAT INI</span>}
+                        {it.isCurrent && meta.status !== 'DICABUT' && <span className="text-[9px] font-mono font-bold px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-emerald-200">BERLAKU SAAT INI</span>}
                       </span>
                       <span className="block text-[10.5px] text-slate-500 mt-0.5">
                         {it.isOriginal ? `Naskah awal, tahun ${it.year}` : it.since ? `Berlaku sejak ${fmt(it.since)}` : `Tahun ${it.year}`}

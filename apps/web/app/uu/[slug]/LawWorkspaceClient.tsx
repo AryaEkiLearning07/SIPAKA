@@ -314,7 +314,7 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
               </div>
             ) : (
               <div className="max-w-4xl w-full bg-white shadow-xl rounded-2xl border border-slate-200/90 px-4 sm:px-12 lg:px-20 py-8 sm:py-16 text-slate-800 mb-12">
-                <NaskahKop meta={meta} fontType={fontType} />
+                <NaskahKop meta={meta} fontType={fontType} relations={relations} />
 
                 {currentDoc.nodes.length === 0 ? (
                   <div className="my-10 space-y-6">

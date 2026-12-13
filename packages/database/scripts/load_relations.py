@@ -26,7 +26,8 @@ import pymysql
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / "seed" / "relations_cache"
 # slug seed BPK -> slug di database bila berbeda (data kurasi manual)
-ALIAS = {"uu-no-11-tahun-2008": "ite"}
+ALIAS = {"uu-no-11-tahun-2008": "ite", "uu-no-1-tahun-2023": "uu-1-2023", "uu-no-1-tahun-2024": "uu-1-2024",
+         "uu-no-19-tahun-2016": "uu-19-2016", "uu-no-8-tahun-1999": "uu-8-1999"}
 for env in [ROOT / ".env", ROOT.parent.parent / ".env", ROOT.parent.parent / "apps" / "api" / ".env"]:
     if env.is_file():
         for line in env.read_text(encoding="utf-8").splitlines():
@@ -116,7 +117,7 @@ def main():
                 want_status(other, "DICABUT")
         for x in r.get("mencabutSebagian", []):
             add(me, resolve(x["slug"]), "Mencabut sebagian", r["detailsId"], x["pasalTerdampak"])
-        if (r.get("statusBpk") or "").lower() == "dicabut":
+        if (r.get("statusBpk") or "").lower() in ("dicabut", "tidak berlaku"):
             want_status(me, "DICABUT")
 
     from collections import Counter

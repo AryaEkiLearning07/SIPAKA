@@ -86,7 +86,7 @@ async function callGemini(
   if (!apiKey) return null;
 
   // Model utama dari env; bila ditarik Google (404) otomatis dicoba alias "-latest".
-  const models = Array.from(new Set([process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest']));
+  const models = Array.from(new Set([process.env.GEMINI_MODEL?.trim() || 'gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.5-flash']));
   const urlFor = (m: string) => `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(m)}:generateContent`;
 
   const contents = [
@@ -113,15 +113,21 @@ async function callGemini(
       },
     });
     let res: Response | null = null;
-    for (const m of models) {
-      res = await fetch(urlFor(m), {
-        method: 'POST',
-        // API key lewat header, bukan query string, agar tidak bocor ke log URL.
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
-        signal: controller.signal,
-        body: reqBody,
-      });
-      if (res.ok || res.status !== 404) break;
+    // 404 (model ditarik), 429/500/503 (kelebihan beban) -> pindah model; satu putaran ulang dengan jeda singkat.
+    const RETRYABLE = new Set([404, 429, 500, 502, 503, 504]);
+    outer: for (let round = 0; round < 2; round++) {
+      for (const m of models) {
+        res = await fetch(urlFor(m), {
+          method: 'POST',
+          // API key lewat header, bukan query string, agar tidak bocor ke log URL.
+          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
+          signal: controller.signal,
+          body: reqBody,
+        });
+        if (res.ok || !RETRYABLE.has(res.status)) break outer;
+        console.warn(`[AI] ${m} HTTP ${res.status}, mencoba model/putaran berikutnya`);
+      }
+      await new Promise((r) => setTimeout(r, 1500));
     }
     if (!res) return null;
     if (!res.ok) {

@@ -60,8 +60,25 @@ export function parseExplicitRefs(text: string): { pasal: string[]; uu: Array<{ 
   return { pasal: Array.from(new Set(pasal)), uu, titleHints };
 }
 
+/** "uu-11-2008/pasal-45/ayat-1" -> "Pasal 45 ayat (1)"; untuk pasal biasa tetap memakai label aslinya. */
+function fullLabel(path: string, label: string): string {
+  const segs = path.split('/').slice(1);
+  if (segs.length < 2) return label;
+  return segs
+    .map((seg) => {
+      const m = seg.match(/^(bab|pasal|ayat|huruf|angka)-(.+)$/i);
+      if (!m) return seg;
+      const k = m[1].toLowerCase();
+      if (k === 'ayat') return `ayat (${m[2].toUpperCase()})`;
+      if (k === 'huruf') return `huruf ${m[2].toLowerCase()}`;
+      if (k === 'angka') return `angka ${m[2]}`;
+      return `${k === 'bab' ? 'BAB' : 'Pasal'} ${m[2].toUpperCase()}`;
+    })
+    .join(' ');
+}
+
 const SNIPPET_LEN = 700;
-const MAX_SOURCES = 6;
+const MAX_SOURCES = 8;
 
 type Row = {
   content: string;
@@ -162,13 +179,38 @@ export async function retrieveSources(question: string, opts?: { canonicalPath?:
     // DB tidak tersedia: kembalikan apa yang sudah terkumpul
   }
 
+  // (3) Pertanyaan tentang pidana/sanksi: ketentuan pidana biasanya ada di pasal lain yang MENYEBUT pasal larangan
+  // ("setiap orang yang memenuhi unsur dalam Pasal 27A ... dipidana ..."). Tarik pasal itu dari UU yang sama.
+  try {
+    if (/pidana|ancam|sanksi|hukuman|denda|penjara|dipenjara|kurungan/i.test(question) && found.size > 0) {
+      const top = Array.from(found.values()).sort((a, b) => b.score - a.score).slice(0, 12);
+      for (const t of top) {
+        const slug = t.row.provision.legalInstrument.slug;
+        const m = t.row.provision.label.match(/^Pasal\s+(\d+[A-Za-z]?)$/);
+        if (!slug || !m) continue;
+        const rows = (await prisma.provisionRevision.findMany({
+          where: {
+            effectiveUntil: null,
+            provision: { type: { in: ['PASAL', 'AYAT'] }, legalInstrument: { slug } },
+            AND: [{ OR: Array.from(new Set([m[1], m[1].replace(/[A-Za-z]$/, '')])).map((n) => ({ content: { contains: `Pasal ${n}` } })) }, { OR: [{ content: { contains: 'dipidana' } }, { content: { contains: 'pidana penjara' } }] }],
+          },
+          take: 2,
+          select: SELECT,
+        })) as unknown as Row[];
+        rows.forEach((r) => add(r, 28));
+      }
+    }
+  } catch {
+    // abaikan: sumber utama tetap dipakai
+  }
+
   const ranked = Array.from(found.values())
     .sort((a, b) => b.score - a.score)
     .slice(0, MAX_SOURCES);
 
   const sources: LegalSource[] = ranked.map(({ row }, i) => ({
     id: `S${i + 1}`,
-    label: row.provision.label,
+    label: fullLabel(row.provision.canonicalPath, row.provision.label),
     instrumentTitle: row.provision.legalInstrument.title,
     instrumentSlug: row.provision.legalInstrument.slug,
     canonicalPath: row.provision.canonicalPath,

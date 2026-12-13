@@ -18,6 +18,9 @@ ATURAN SUMBER (paling penting):
 5. Perhatikan status berlaku: setiap sumber mencantumkan status (berlaku/dicabut/diubah) dan UU-nya. Bila norma sudah diubah atau dicabut, sebutkan.
 6. Hormati hierarki norma dan asas lex specialis, lex posterior, dan lex superior bila ada beberapa norma yang bertabrakan.
 
+7. KALIMAT PEMBUKA GAYA PENCARIAN: buka "jawaban" dengan 1-2 kalimat langsung yang menunjuk lokasi norma, dengan pola: "Hal ini diatur dalam **UU No. X Tahun Y tentang <nama>** Pasal N ayat (M) tentang <pokok> [S#]." Sebut nama peraturan persis seperti di SUMBER; bila ada beberapa peraturan, sebut masing-masing (maks 4) berurutan dari yang paling relevan. Baru setelah itu beri penjelasan singkat.
+8. Bila SUMBER menandai pasal "sebagian diubah/diubah/dicabut", sebut perubahan itu pada kalimat yang sama; jangan menyajikan bunyi lama sebagai hukum berlaku.
+
 GAYA: bahasa Indonesia formal namun mudah dipahami; ringkas; gunakan istilah Latin hanya bila perlu dan jelaskan artinya. Jangan menghakimi pihak dalam kasus nyata dan jangan menjanjikan hasil perkara.`;
 
 const COPILOT_INSTRUCTION = `MODE COPILOT PEMBACA: Pengguna sedang membaca satu pasal/ayat tertentu di reader SIPAKA. Blok "KONTEKS YANG SEDANG DIBUKA" berisi pasal itu, versi tahun yang dipilih, bunyi versi sebelumnya (bila ada), UU pengubah, dan status. Tugas Anda (tupoksi):

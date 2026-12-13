@@ -53,7 +53,8 @@ export function demoFamily(): Family {
 }
 
 /** Cache keluarga peraturan dalam memori (data pilot statis antar-request). */
-const familyCache = new Map<string, Family>();
+const familyCache = new Map<string, Family & { cachedAt?: number }>();
+const FAMILY_TTL_MS = 60_000;
 
 export function labelOf(inst: { type: string; number: number; year: number }): string {
   return `${inst.type} No. ${inst.number} Tahun ${inst.year}`;
@@ -62,7 +63,7 @@ export function labelOf(inst: { type: string; number: number; year: number }): s
 /** Ambil keluarga peraturan dari DB dan rakit payload untuk mesin konsolidasi. */
 async function loadFamilyFromDb(slug: string): Promise<Family> {
   const cached = familyCache.get(slug);
-  if (cached) return cached;
+  if (cached && Date.now() - (cached.cachedAt ?? 0) < FAMILY_TTL_MS) return cached;
 
   const instrument = await prisma.legalInstrument.findUnique({
     where: { slug },
@@ -174,7 +175,7 @@ async function loadFamilyFromDb(slug: string): Promise<Family> {
     }),
   }));
 
-  const family: Family = { source: 'database', instrument, baseDocument, changeSets };
+  const family: Family & { cachedAt?: number } = { source: 'database', instrument, baseDocument, changeSets, cachedAt: Date.now() };
   familyCache.set(slug, family);
   return family;
 }
