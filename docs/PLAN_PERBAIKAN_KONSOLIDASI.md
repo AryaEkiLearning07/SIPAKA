@@ -46,21 +46,21 @@ Perubahan implisit (lex posterior, bertentangan tanpa dicabut) tidak ditampilkan
 
 ### T0 — Fondasi AI & rilis (SEDANG)
 - [x] Kunci AI Studio dimuat lewat `apps/api/.env`; model `gemini-3.5-flash-lite` (cadangan `gemini-flash-lite-latest`); log kegagalan AI; terbukti aktif.
-- [ ] Set kunci di server (`.env` server) + restart `api`. Isi data produksi (3 skrip) setelah backup — butuh persetujuan eksplisit.
+- [x] Kunci terpasang di server; data produksi (sumber 660, rujukan 13.303) terisi setelah backup. AI live (provider gemini).
 - [ ] Rotasi kunci bila pernah terlihat di luar pemilik.
 
 ### T1 — Keamanan tampilan data
-- [ ] Peraturan KARANTINA: lencana "Teks belum terverifikasi", tidak tampil sebagai naskah konsolidasi; di katalog bisa difilter/ditandai.
-- [ ] Katalog: urutan awal UU populer/inti dulu, hitungan Perda benar, perbaiki key ganda.
-- [ ] Status keberlakuan dihitung dari relasi MENCABUT/MENGUBAH (bukan default BERLAKU).
+- [x] (selesai) Peraturan KARANTINA: lencana "Teks belum terverifikasi", tidak tampil sebagai naskah konsolidasi; di katalog bisa difilter/ditandai.
+- [x] (selesai) Katalog: urutan awal UU populer/inti dulu, hitungan Perda benar, perbaiki key ganda.
+- [x] Status keberlakuan dihitung dari relasi resmi BPK (UU, PP; Perpres menyusul). Server: 159 dicabut, 137 diubah, 19 dicabut sebagian.
 
 ### T2 — Versi & pembaca
-- [ ] Header: dropdown versi di belakang nama UU (default = berlaku sekarang, label "berlaku sejak …"); tiap versi membuka bacaan tahun itu.
-- [ ] Konsistensi warna di seluruh halaman (naskah, sidebar, katalog, peta); mobile diuji penuh.
+- [x] (selesai) Header: dropdown versi di belakang nama UU (default = berlaku sekarang, label "berlaku sejak …"); tiap versi membuka bacaan tahun itu.
+- [~] Konsistensi warna di seluruh halaman (naskah, sidebar, katalog, peta); mobile diuji penuh.
 
 ### T3 — Model perubahan & skema
 - [ ] Tambah jenis operasi 3, 6, 7, 9; kolom alasan perubahan (hanya dari Penjelasan/NA bersumber); tabel sumber pendukung (NA/DIM/risalah, wajib URL).
-- [ ] Relasi resmi dari BPK (mengubah/diubah oleh/mencabut/dicabut oleh) untuk 118 UU "Perubahan" sebagai kerangka rantai amandemen.
+- [x] Relasi resmi dari BPK (mengubah/diubah oleh/mencabut/dicabut oleh) untuk 118 UU "Perubahan" sebagai kerangka rantai amandemen.
 
 ### T4 — Parser amandemen + verifikasi (UU tingkat A dulu, 5–8 UU)
 - [ ] Parser perintah ("Pasal I angka N … diubah sehingga berbunyi / disisipkan / dihapus") → operasi.
@@ -68,8 +68,8 @@ Perubahan implisit (lex posterior, bertentangan tanpa dicabut) tidak ditampilkan
 - [ ] Kurator membaca 100% UU pengubah terhadap PDF resmi → lencana "Terverifikasi kurator". Tingkat B otomatis ("Hasil mesin"); tingkat C katalog + tautan PDF.
 
 ### T5 — Sidebar kanan: paket perubahan
-- [ ] Klik bagian → tampil khusus bagian itu: jenis, bagian (bab/pasal/ayat), UU pengubah + klausul, tanggal, alasan (bila bersumber).
-- [ ] "Perubahan satu paket" (mis. Pasal I angka 2–3 → Pasal 27, 27A, 27B) ditampilkan bersama.
+- [x] Klik bagian → tampil khusus bagian itu: jenis, bagian (bab/pasal/ayat), UU pengubah + klausul, tanggal, alasan (bila bersumber).
+- [x] "Perubahan satu paket" (mis. Pasal I angka 2–3 → Pasal 27, 27A, 27B) ditampilkan bersama.
 - [ ] Bila satu bagian dipengaruhi >1 perubahan: urutan kronologis per bagian.
 
 ### T6 — Dampak 3 tingkat (semua bersumber)
@@ -78,7 +78,7 @@ Perubahan implisit (lex posterior, bertentangan tanpa dicabut) tidak ditampilkan
 3. **Perlu ditinjau** — turunan yang mungkin terpengaruh; peringatan, bukan klaim.
 
 ### T7 — Pencarian & AI (search engine hukum)
-- [ ] `/cari`: jawaban singkat di atas dengan nama UU sebagai tautan ("Diatur dalam [UU …] Pasal X ayat Y tentang …"); referensi & katalog di bawah.
+- [x] `/cari`: jawaban singkat di atas dengan nama UU sebagai tautan ("Diatur dalam [UU …] Pasal X ayat Y tentang …"); referensi & katalog di bawah.
 - [ ] Mode kasus: narasi kasus → peraturan relevan + analisis (IRAC) bersitasi.
 - [ ] Retrieval lebih baik (full-text → embedding), versi-sadar-waktu ("pada tanggal X").
 - [ ] Mode pengguna (mahasiswa / dosen-peneliti / praktisi); copilot di reader dengan konteks pasal.
@@ -91,3 +91,8 @@ Perubahan implisit (lex posterior, bertentangan tanpa dicabut) tidak ditampilkan
 
 ## Urutan eksekusi
 T0 → T1 → T2 → T3 → T5 → T4 (paralel kurasi) → T6 → T7 → T8. Demo besok memakai UU ITE sebagai contoh lengkap.
+
+## Temuan data yang butuh kurasi (dicatat 2026-12-13)
+- **UU ITE (kurasi manual lama)**: teks Pasal 45 ayat (4) di database tampak terpotong (tanpa kalimat pembuka, angka pidana tidak cocok dengan UU 1/2024). Harus diverifikasi terhadap PDF resmi sebelum dipakai AI/demo. Ini bagian T4.
+- 132 (UU) dan ~2.200 (PP, server) rujukan BPK belum terpetakan karena peraturannya belum ada di katalog database; bukan galat.
+- Belum dikerjakan: parser instruksi amandemen (T4), validator teks karantina, jenis perubahan frasa/penggantian/MA (T3), dampak tingkat 2-3 (T6), set uji AI, naskah akademik/risalah (hanya label).
