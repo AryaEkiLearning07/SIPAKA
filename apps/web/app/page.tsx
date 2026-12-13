@@ -16,6 +16,8 @@ const API_BASE = process.env.NEXT_PUBLIC_API_URL || '';
 export default function HomePage() {
   const router = useRouter();
   const [searchKeyword, setSearchKeyword] = useState('');
+  const [heroTab, setHeroTab] = useState<'cari' | 'kasus'>('cari');
+  const [caseText, setCaseText] = useState('');
   const [currentUser, setCurrentUser] = useState<{ id: string; name: string; email: string; role: string } | null>(null);
   const [laws, setLaws] = useState<any[]>([]);
 
@@ -49,6 +51,12 @@ export default function HomePage() {
     }
   };
 
+  const handleCaseSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const t = caseText.trim();
+    if (t) router.push(`/cari?q=${encodeURIComponent(t)}&mode=ai`);
+  };
+
   return (
     <div className="flex-1 flex flex-col bg-slate-50 font-sans text-slate-800">
       {/* ── Hero Section (Bersih, Elegan, Terfokus pada Pencarian) ───── */}
@@ -61,7 +69,7 @@ export default function HomePage() {
 
           <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-30">
             {/* Headline Utama */}
-            <h1 className="font-sans text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-white leading-[1.15]">
+            <h1 className="font-sans text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-white leading-[1.15]">
               Sistem Informasi Pelacakan{' '}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-200 via-amber-300 to-amber-100 drop-shadow-sm">
                 Amandemen, Konsolidasi &amp; Advokasi
@@ -69,20 +77,49 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-3.5 text-sm sm:text-base leading-relaxed text-white/90 max-w-2xl mx-auto font-sans font-light">
-              Membaca naskah konsolidasi undang-undang Indonesia pada versi tahun mana pun secara deterministik.
-              Disajikan rapi layaknya dokumen naskah hukum asli dengan penanda warna amandemen yang bersih.
+              Baca undang-undang Indonesia dalam versi yang berlaku, lihat apa yang berubah, kapan, dan oleh peraturan
+              mana, lengkap dengan sumbernya. Perubahan ditandai warna agar mudah dibaca.
             </p>
 
-            {/* Hero Search Box Cerdas dengan Autocomplete & Typo Tolerance */}
+            {/* Dua pintu masuk: cari peraturan (tanpa AI) atau jelaskan kasus (AI) */}
             <div className="mt-6 max-w-2xl mx-auto relative z-40">
-              <SearchAutocompleteDropdown
-                value={searchKeyword}
-                onChange={setSearchKeyword}
-                onSubmit={handleHeroSearch}
-                laws={laws}
-                placeholder="Cari undang-undang, nomor, tahun, atau topik hukum… (mis. KUHP, ITE, Cipta Kerja)"
-                showQuickPills={true}
-              />
+              <div role="tablist" className="inline-flex p-1 rounded-full bg-white/10 border border-white/20 mb-3">
+                {([['cari', 'Cari Peraturan'], ['kasus', 'Analisis Kasus']] as const).map(([k, label]) => (
+                  <button key={k} role="tab" aria-selected={heroTab === k} type="button" onClick={() => setHeroTab(k)}
+                    className={`px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold cursor-pointer transition-colors ${heroTab === k ? 'bg-white text-[#94191C]' : 'text-white/85 hover:text-white'}`}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+
+              {heroTab === 'cari' ? (
+                <>
+                  <SearchAutocompleteDropdown
+                    value={searchKeyword}
+                    onChange={setSearchKeyword}
+                    onSubmit={handleHeroSearch}
+                    laws={laws}
+                    placeholder="Nama, nomor, atau topik peraturan… (mis. UU ITE, PP 35/2021, KUHP)"
+                    showQuickPills={true}
+                  />
+                  <p className="mt-2 text-[11.5px] text-white/70">Langsung ke daftar peraturan dan pasal, tanpa ringkasan AI.</p>
+                </>
+              ) : (
+                <form onSubmit={handleCaseSubmit} className="text-left">
+                  <textarea
+                    value={caseText}
+                    onChange={(e) => setCaseText(e.target.value)}
+                    rows={4}
+                    maxLength={1500}
+                    placeholder="Ceritakan kasus atau pertanyaan Anda secara singkat. Contoh: &quot;Saya dituduh mencuri di grup WhatsApp RT padahal tidak. Apa yang bisa saya lakukan?&quot;"
+                    className="w-full rounded-2xl border border-white/25 bg-white text-slate-900 placeholder:text-slate-400 text-sm sm:text-[15px] leading-relaxed p-4 focus:outline-none focus:ring-2 focus:ring-amber-300"
+                  />
+                  <div className="mt-2 flex items-center justify-between gap-3 flex-wrap">
+                    <p className="text-[11.5px] text-white/70 max-w-sm">Samarkan data pribadi (nama, NIK, alamat). Jawaban bersumber dari pasal di basis data, bersifat edukatif, bukan nasihat hukum.</p>
+                    <button type="submit" disabled={!caseText.trim()} className="px-5 py-2.5 rounded-full bg-amber-300 text-[#2B0B06] text-sm font-extrabold hover:bg-amber-200 disabled:opacity-50 cursor-pointer">Analisis</button>
+                  </div>
+                </form>
+              )}
             </div>
           </div>
         </section>

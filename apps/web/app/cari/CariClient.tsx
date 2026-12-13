@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import { classifyQuery } from '../utils/query-intent';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { Search, Sparkles, ArrowRight, AlertTriangle, MessageSquare, FileText, Scale, Loader2 } from 'lucide-react';
@@ -41,6 +42,9 @@ export default function CariClient() {
   const router = useRouter();
   const sp = useSearchParams();
   const q = (sp.get('q') ?? '').trim();
+  const modeParam = sp.get('mode');
+  const intent = classifyQuery(q, modeParam);
+  const askAi = intent === 'ASK';
   const [input, setInput] = useState(q);
   const [ai, setAi] = useState<AiResult | null>(null);
   const [aiState, setAiState] = useState<'idle' | 'loading' | 'error'>('idle');
@@ -57,25 +61,26 @@ export default function CariClient() {
   useEffect(() => {
     if (!q) return;
     let off = false;
-    setAi(null); setAiState('loading'); setAiMsg(''); setInsts([]); setHits([]); setLoadingRef(true);
+    setAi(null); setAiState(askAi ? 'loading' : 'idle'); setAiMsg(''); setInsts([]); setHits([]); setLoadingRef(true);
 
-    fetch(`${API_BASE}/api/v1/ai/chat`, {
+    if (askAi) fetch(`${API_BASE}/api/v1/ai/chat`, {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'include',
-      body: JSON.stringify({ mode: 'DISKUSI', message: q }),
+      body: JSON.stringify({ mode: modeParam === 'ai' ? 'ANALISIS' : 'DISKUSI', message: q }),
     })
       .then(async (r) => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.message || `HTTP ${r.status}`); return j; })
       .then((j) => { if (!off) { setAi({ answer: j.answer, sources: j.sources ?? [], provider: j.provider, disclaimer: j.disclaimer }); setAiState('idle'); } })
       .catch((e) => { if (!off) { setAiState('error'); setAiMsg(e.message || 'Jawaban AI tidak tersedia.'); } });
 
-    Promise.all([
-      fetch(`${API_BASE}/api/v1/instruments?q=${encodeURIComponent(q)}&limit=8`).then((r) => (r.ok ? r.json() : { data: [] })).catch(() => ({ data: [] })),
-      fetch(`${API_BASE}/api/v1/search/provisions?q=${encodeURIComponent(q)}&limit=10`).then((r) => (r.ok ? r.json() : { results: [] })).catch(() => ({ results: [] })),
-    ]).then(([a, b]) => { if (!off) { setInsts(a.data ?? []); setHits(b.results ?? []); setLoadingRef(false); } });
+    // Daftar peraturan muncul lebih dulu; pencarian isi pasal (lebih lambat) menyusul tanpa menahan tampilan.
+    fetch(`${API_BASE}/api/v1/instruments?q=${encodeURIComponent(q)}&limit=8`).then((r) => (r.ok ? r.json() : { data: [] })).catch(() => ({ data: [] }))
+      .then((a) => { if (!off) setInsts(a.data ?? []); });
+    fetch(`${API_BASE}/api/v1/search/provisions?q=${encodeURIComponent(q)}&limit=10`).then((r) => (r.ok ? r.json() : { results: [] })).catch(() => ({ results: [] }))
+      .then((b) => { if (!off) { setHits(b.results ?? []); setLoadingRef(false); } });
 
     return () => { off = true; };
-  }, [q]);
+  }, [q, askAi, modeParam]);
 
-  const submit = (e: React.FormEvent) => { e.preventDefault(); const v = input.trim(); if (v) router.push(`/cari?q=${encodeURIComponent(v)}`); };
+  const submit = (e: React.FormEvent) => { e.preventDefault(); const v = input.trim(); if (v) router.push(`/cari?q=${encodeURIComponent(v)}${modeParam ? `&mode=${modeParam}` : ''}`); };
   const cite = (id: string) => {
     setFlash(id);
     document.getElementById(`ref-${id}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -107,7 +112,9 @@ export default function CariClient() {
 
         {q && (
           <>
-            {/* 1. JAWABAN AI */}
+            {/* 1. JAWABAN AI — hanya untuk pertanyaan/kasus; pencarian peraturan langsung ke daftar */}
+            {askAi ? (
+            <>
             <section className="rounded-2xl bg-white border border-slate-200 shadow-xs overflow-hidden">
               <div className="px-4 py-2.5 border-b border-slate-100 flex items-center gap-2 bg-gradient-to-r from-red-50/70 to-white">
                 <Sparkles className="w-4 h-4 text-[#94191C]" />
@@ -161,11 +168,20 @@ export default function CariClient() {
                 )}
               </div>
             </section>
+            </>
+            ) : (
+              <div className="flex items-center justify-between gap-3 flex-wrap rounded-xl border border-slate-200 bg-white px-4 py-3">
+                <span className="text-[13px] text-slate-600">Mencari peraturan tertentu. Butuh penjelasan atau analisis kasus?</span>
+                <Link href={`/cari?q=${encodeURIComponent(q)}&mode=ai`} className="inline-flex items-center gap-1.5 text-xs font-bold text-[#94191C] hover:underline">
+                  <Sparkles className="w-3.5 h-3.5" /> Tanya AI tentang ini <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            )}
 
             {/* 2. REFERENSI */}
             <section ref={refsRef} className="space-y-3">
               <h2 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-500 flex items-center gap-2">
-                <Scale className="w-3.5 h-3.5" /> Referensi
+                <Scale className="w-3.5 h-3.5" /> {askAi ? 'Referensi' : 'Hasil pencarian'}
               </h2>
 
               {ai && ai.sources.length > 0 && (
