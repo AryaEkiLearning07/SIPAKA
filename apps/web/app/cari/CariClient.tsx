@@ -48,6 +48,7 @@ export default function CariClient() {
   const [insts, setInsts] = useState<Inst[]>([]);
   const [hits, setHits] = useState<ProvHit[]>([]);
   const [loadingRef, setLoadingRef] = useState(false);
+  const [showPoin, setShowPoin] = useState(false);
   const refsRef = useRef<HTMLDivElement>(null);
   const [flash, setFlash] = useState<string | null>(null);
 
@@ -132,14 +133,22 @@ export default function CariClient() {
                   <div className="space-y-3 text-[14.5px] leading-relaxed text-slate-800">
                     <p className="whitespace-pre-wrap">{renderText(ai.answer.jawaban, ai.sources, cite)}</p>
                     {ai.answer.poin?.length > 0 && (
-                      <ul className="space-y-2">
-                        {ai.answer.poin.map((p, i) => (
-                          <li key={i} className="flex gap-2.5">
-                            <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#94191C] shrink-0" />
-                            <span><strong className="text-slate-900">{p.judul}.</strong> {renderText(p.isi, ai.sources, cite)}</span>
-                          </li>
-                        ))}
-                      </ul>
+                      <>
+                        <button type="button" onClick={() => setShowPoin((v) => !v)} aria-expanded={showPoin}
+                          className="text-xs font-bold text-[#94191C] hover:underline cursor-pointer">
+                          {showPoin ? 'Sembunyikan uraian' : `Lihat uraian (${ai.answer.poin.length} poin)`}
+                        </button>
+                        {showPoin && (
+                          <ul className="space-y-2">
+                            {ai.answer.poin.map((p, i) => (
+                              <li key={i} className="flex gap-2.5">
+                                <span className="mt-2 w-1.5 h-1.5 rounded-full bg-[#94191C] shrink-0" />
+                                <span><strong className="text-slate-900">{p.judul}.</strong> {renderText(p.isi, ai.sources, cite)}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                      </>
                     )}
                     <div className="flex items-center justify-between gap-3 flex-wrap pt-2 border-t border-slate-100">
                       <span className="text-[11px] text-slate-500">Tingkat keyakinan: <strong className="text-slate-700">{ai.answer.tingkatKeyakinan}</strong> · berdasarkan {ai.sources.length} sumber di basis data</span>

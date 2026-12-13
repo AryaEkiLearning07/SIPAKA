@@ -108,7 +108,7 @@ async function callGemini(
       contents,
       generationConfig: {
         temperature: mode === 'ANALISIS' ? 0.25 : 0.35,
-        maxOutputTokens: 4096,
+        maxOutputTokens: 1800,
         responseMimeType: 'application/json',
       },
     });

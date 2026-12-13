@@ -166,7 +166,7 @@ function getLegalIdentity(law: LawItem): {
   // 3. Fallback
   return {
     officialTitle,
-    tentang: pop || '(judul lengkap belum tersedia di basis data)',
+    tentang: pop || '',
     popularName: pop,
   };
 }
@@ -1084,122 +1084,61 @@ function CatalogContent() {
               return (
                 <article
                   key={law.id}
-                  className="bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-xs hover:border-[#94191C]/50 hover:shadow-md transition-all group relative overflow-hidden"
+                  className="bg-white rounded-xl border border-slate-200 p-4 sm:p-5 hover:border-slate-300 hover:shadow-sm transition-all group"
                 >
-                  {/* Top Bar: Nomenklatur Singkat, Bidang Hukum, & Status Keberlakuan */}
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3 pb-2.5 border-b border-slate-100">
-                    <div className="flex items-center gap-2 flex-wrap">
-                      <span className="font-mono font-bold text-xs text-slate-700 bg-slate-100/90 px-2.5 py-0.5 rounded border border-slate-200">
+                  {/* Baris 1: kode peraturan + nama populer (kiri), status (kanan) */}
+                  <div className="flex items-start justify-between gap-3 mb-2">
+                    <div className="flex items-center gap-2 flex-wrap min-w-0">
+                      <span className="font-mono font-bold text-[11px] text-slate-600 bg-slate-100 px-2 py-0.5 rounded">
                         {law.type} {law.number}/{law.year}
                       </span>
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600 bg-slate-50 px-2.5 py-0.5 rounded border border-slate-200">
-                        <span className="w-1.5 h-1.5 rounded-full bg-slate-400" />
-                        {fieldName}
-                      </span>
                       {identity.popularName && (
-                        <span className="text-[11px] font-bold text-[#94191C] bg-red-50 px-2.5 py-0.5 rounded border border-red-200">
+                        <span className="text-[11px] font-bold text-[#94191C] bg-red-50 px-2 py-0.5 rounded">
                           {identity.popularName}
                         </span>
                       )}
                     </div>
-                    <div className="flex flex-col items-end gap-1">
+                    <div className="flex items-center gap-1.5 flex-wrap justify-end shrink-0">
                       {law.publishMode === 'QUARANTINE' && (
-                        <span title={`Teks hasil pembacaan mesin (skor ${law.confidenceScore ?? '–'}) belum diverifikasi. Rujuk PDF resmi.`} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-300">
-                          ⚠ Teks belum terverifikasi
+                        <span title={`Teks hasil pembacaan mesin (skor ${law.confidenceScore ?? '–'}) belum diverifikasi. Rujuk PDF resmi.`} className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-200">
+                          ⚠ Belum terverifikasi
                         </span>
                       )}
-                      {law.status === 'BERLAKU' && (
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-                          Masih Berlaku
-                        </span>
-                      )}
-                      {law.status === 'DIUBAH' && (
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-300">
-                          <span className="w-1.5 h-1.5 rounded-full bg-amber-500" />
-                          Telah Diubah
-                        </span>
-                      )}
-                      {law.status === 'TIDAK_BERLAKU_SEBAGIAN' && (
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-orange-50 text-orange-800 border border-orange-300">
-                          <span className="w-1.5 h-1.5 rounded-full bg-orange-500" />
-                          Dicabut Sebagian
-                        </span>
-                      )}
-                      {law.status === 'DICABUT' && (
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 text-rose-700 border border-rose-200">
-                          <span className="w-1.5 h-1.5 rounded-full bg-rose-500" />
-                          Dicabut
-                        </span>
-                      )}
+                      {law.status === 'BERLAKU' && <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Berlaku</span>}
+                      {law.status === 'DIUBAH' && <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-50 text-amber-800 border border-amber-200">Diubah</span>}
+                      {law.status === 'TIDAK_BERLAKU_SEBAGIAN' && <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-orange-50 text-orange-800 border border-orange-200">Dicabut sebagian</span>}
+                      {law.status === 'DICABUT' && <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-50 text-rose-700 border border-rose-200">Dicabut</span>}
                     </div>
                   </div>
 
-                  {/* Judul Resmi Peraturan (Standar Format JDIH & Hukumonline) */}
-                  <div className="mb-1.5">
-                    <Link href={`/uu/${law.slug}`} className="block group-hover:text-[#94191C] transition-colors">
-                      <h2 className="font-sans font-extrabold text-base sm:text-lg text-slate-900 leading-snug">
-                        {identity.officialTitle}
-                      </h2>
-                    </Link>
-                  </div>
+                  {/* Judul: satu blok, "tentang" sebagai subjudul bila berbeda */}
+                  <Link href={`/uu/${law.slug}`} className="block">
+                    <h2 className="font-sans font-bold text-[15.5px] sm:text-base text-slate-900 leading-snug group-hover:text-[#94191C] transition-colors">
+                      {identity.officialTitle}
+                    </h2>
+                    {identity.tentang && !identity.officialTitle.toLowerCase().includes(identity.tentang.toLowerCase().slice(0, 30)) && (
+                      <p className="mt-0.5 text-[13px] text-slate-600 leading-snug">tentang {identity.tentang}</p>
+                    )}
+                  </Link>
 
-                  {/* TENTANG: Substansi Pokok Peraturan (Tampil di Bawah Judul Sesuai Standar Nasional) */}
-                  <div className="mb-3.5 flex items-start gap-1.5 text-sm leading-relaxed">
-                    <span className="font-mono text-xs uppercase tracking-wider font-bold text-slate-400 shrink-0 pt-0.5">TENTANG:</span>
-                    <span className="font-bold text-slate-800 group-hover:text-[#94191C] transition-colors">
-                      {identity.tentang}
-                    </span>
-                  </div>
-
-                  {/* Ringkasan HANYA bila ada sumbernya (kolom description di database); tidak ada teks pengisi. */}
-                  {(law.description || isAmended) && (
-                    <div className="bg-slate-50/80 rounded-xl p-3.5 border border-slate-200/80 mb-3.5 text-xs leading-relaxed">
-                      <div className="flex items-center gap-1.5 font-semibold text-slate-800 text-[11px] mb-1 uppercase tracking-wider">
-                        <FileText className="w-3.5 h-3.5 text-[#94191C]" />
-                        <span>{law.description ? 'Ringkasan & Ruang Lingkup:' : 'Riwayat Perubahan:'}</span>
-                      </div>
-                      <p className="line-clamp-2 text-slate-600">
-                        {law.description || `Peraturan ini pernah diubah oleh ${law.amendedBy?.length ?? 0} peraturan. Buka naskah untuk menelusuri bunyi sebelum dan sesudah perubahan.`}
-                      </p>
-                    </div>
+                  {law.description && (
+                    <p className="mt-2 text-[12.5px] text-slate-500 leading-relaxed line-clamp-2">{law.description}</p>
                   )}
 
-                  {/* Metadata Baris: Tanggal Pengundangan, LN/TLN, dan Jumlah Ketentuan */}
-                  <div className="flex flex-wrap items-center gap-y-1 gap-x-4 text-[11px] text-slate-500 font-medium mb-3">
-                    {law.promulgatedAt && (
-                      <span className="flex items-center gap-1">
-                        <Calendar className="w-3.5 h-3.5 text-slate-400" />
-                        Diundangkan: {law.promulgatedAt}
-                      </span>
-                    )}
-                    {law.lnNumber && (
-                      <span className="flex items-center gap-1">
-                        <FileText className="w-3.5 h-3.5 text-slate-400" />
-                        {law.lnNumber}
-                      </span>
-                    )}
-                    {law.tlnNumber && (
-                      <span className="text-slate-400">· {law.tlnNumber}</span>
-                    )}
-                    {law.totalArticles && law.totalArticles > 0 ? (
-                      <span className="inline-flex items-center gap-1 text-slate-600 bg-slate-100 px-2 py-0.5 rounded font-mono text-[10px]">
-                        {law.totalArticles.toLocaleString('id-ID')} Ketentuan/Pasal
-                      </span>
-                    ) : null}
-                    {law.pdfUrl && (
-                      <a
-                        href={law.pdfUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-[11px] font-bold text-[#94191C] hover:text-[#861619] hover:underline"
-                        title="Unduh salinan resmi Lembaran Negara RI (PDF)"
-                      >
-                        <Download className="w-3.5 h-3.5 text-[#94191C]" />
-                        <span>Unduh PDF LNRI</span>
-                      </a>
-                    )}
-                  </div>
+                  {/* Meta satu baris */}
+                  <p className="mt-2.5 text-[11.5px] text-slate-500 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                    {law.promulgatedAt && <span>Diundangkan {law.promulgatedAt}</span>}
+                    {law.lnNumber && <><span aria-hidden>·</span><span>{law.lnNumber.replace('LNRI No. ', 'LN ')}</span></>}
+                    {law.totalArticles && law.totalArticles > 0 ? <><span aria-hidden>·</span><span>{law.totalArticles.toLocaleString('id-ID')} pasal</span></> : null}
+                    {fieldName && <><span aria-hidden>·</span><span>{fieldName}</span></>}
+                  </p>
+
+                  {isAmended && (
+                    <p className="mt-1.5 text-[11.5px] text-amber-800 flex items-start gap-1.5">
+                      <History className="w-3.5 h-3.5 mt-0.5 shrink-0" />
+                      <span><span className="font-semibold">Diubah oleh</span> {law.amendedBy?.join(' · ')}</span>
+                    </p>
+                  )}
 
                   {/* Hasil Temuan Isi Pasal Terkait (Full-Text Search) */}
                   {provisionsBySlug[law.slug] && provisionsBySlug[law.slug].length > 0 && (
@@ -1241,55 +1180,19 @@ function CatalogContent() {
                     </div>
                   )}
 
-                  {/* Riwayat Amandemen Jika Ada */}
-                  {isAmended && (
-                    <div className="bg-amber-50/70 rounded-xl p-3 border border-amber-200/80 mb-4">
-                      <div className="flex items-start gap-2 text-[11px]">
-                        <span className="font-bold text-amber-800 shrink-0 flex items-center gap-1">
-                          <History className="w-3 h-3" />
-                          Diubah Oleh:
-                        </span>
-                        <span className="text-amber-950 font-medium">
-                          {law.amendedBy?.join(' · ')}
-                        </span>
-                      </div>
-                    </div>
-                  )}
-
-                  {/* Footer Aksi */}
-                  <div className="flex items-center justify-between pt-3 border-t border-slate-100">
-                    <div className="text-[11px] text-slate-500 font-medium flex items-center gap-1.5">
-                      {law.totalArticles && law.totalArticles > 0 ? (
-                        <>
-                          <span className="inline-block w-2 h-2 rounded-full bg-emerald-500" />
-                          <span>Naskah konsolidasi siap ditelusuri</span>
-                        </>
-                      ) : (
-                        <>
-                          <span className="inline-block w-2 h-2 rounded-full bg-amber-500" />
-                          <span className="text-amber-800">Menunggu digitalisasi naskah / kurasi</span>
-                        </>
-                      )}
-                    </div>
+                  {/* Aksi */}
+                  <div className="mt-3.5 pt-3 border-t border-slate-100 flex items-center justify-between gap-3">
+                    {law.pdfUrl ? (
+                      <a href={law.pdfUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-slate-500 hover:text-[#94191C]" title="PDF sumber resmi">
+                        <Download className="w-3.5 h-3.5" /> PDF sumber
+                      </a>
+                    ) : <span />}
                     {law.totalArticles && law.totalArticles > 0 ? (
-                      <Link
-                        href={`/uu/${law.slug}`}
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-all shadow-xs hover:shadow-md cursor-pointer"
-                      >
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>Buka Naskah</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
+                      <Link href={`/uu/${law.slug}`} className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#94191C] hover:bg-[#861619] text-white text-xs font-bold transition-colors">
+                        <BookOpen className="w-3.5 h-3.5" /> Buka naskah <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     ) : (
-                      <a
-                        href={law.pdfUrl || `https://peraturan.bpk.go.id/Search?keywords=${encodeURIComponent(law.title)}`}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition-all shadow-xs cursor-pointer"
-                      >
-                        <Download className="w-3.5 h-3.5 text-slate-600" />
-                        <span>Unduh PDF LNRI</span>
-                      </a>
+                      <span className="text-[11px] text-slate-400">Teks belum tersedia — gunakan PDF sumber</span>
                     )}
                   </div>
                 </article>
