@@ -237,7 +237,7 @@ async function ingest(slug: string, force: boolean, rich: ReturnType<typeof load
       type: instType,
       number: nomor,
       year: tahun,
-      title: judul,
+      title: judul.length > 190 ? judul.slice(0, 189) + "…" : judul,
       shortTitle,
       description,
       status: 'BERLAKU',
