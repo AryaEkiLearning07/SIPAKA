@@ -300,10 +300,24 @@ def parse(pdf_path: str, slug: str, url: str = "", sha256: str = "") -> dict:
         if "title" in b:
             b["title"] = normalisasi(b["title"]).upper()
 
-    n_bab = len(nodes)
-    n_pasal = sum(len(b["children"]) for b in nodes)
-    n_ayat = sum(len(p["children"]) for b in nodes for p in b["children"])
-    n_huruf = sum(len(a["children"]) for b in nodes for p in b["children"] for a in p["children"])
+    # Hitung per JENIS node secara rekursif (PP/Perpres pendek tanpa BAB punya Pasal di tingkat atas)
+    hit = {"bab": 0, "pasal": 0, "ayat": 0, "huruf": 0}
+
+    def _hitung(ns):
+        for nd in ns:
+            t = nd["type"]
+            if t in ("BUKU", "BAB", "BAGIAN", "PARAGRAF"):
+                hit["bab"] += 1
+            elif t == "PASAL":
+                hit["pasal"] += 1
+            elif t in ("AYAT", "ANGKA"):
+                hit["ayat"] += 1
+            elif t == "HURUF":
+                hit["huruf"] += 1
+            _hitung(nd.get("children", []))
+
+    _hitung(nodes)
+    n_bab, n_pasal, n_ayat, n_huruf = hit["bab"], hit["pasal"], hit["ayat"], hit["huruf"]
 
     # Pagar kelengkapan: bandingkan pasal yang berhasil diparse dengan SEMUA judul pasal
     # yang terlihat di teks PDF (termasuk Penjelasan). Mencegah dokumen terpotong lolos.

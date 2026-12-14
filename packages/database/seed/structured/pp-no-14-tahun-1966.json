@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 3,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 3,
@@ -37,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Retribusi yang dimaksud dalam pasal 12 \"Kapok belangen Ordonnantie 1935\", untuk mengeluarkan kapok menurut izin ekspor oleh atau atas nama Kepala Direktorat Ekspor untuk Tahun lisensi, 1965/1966 ditetapkan sebesar Rp 2,- (dua rupiah U.B.) untuk tiap 100 kg kapok yang diekspor.",
+   "content": "Retribusi yang dimaksud dalam pasal 12 \"Kapok belangen Ordonnantie 1935\", untuk mengeluarkan kapok menurut izin ekspor oleh atau atas nama Kepala Direktorat Ekspor untuk Tahun lisensi, 1965/1966 ditetapkan sebesar Rp 2,- (dua rupiah U.B.) untuk tiap 100 kg kapok yang diekspor. Hasil retribusi yang dimaksud pada pasal 1 di atas dimasukkan dalam Kas Negara.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -46,7 +46,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Hasil retribusi yang dimaksud pada pasal 1 di atas dimasukkan dalam Kas Negara.",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -61,11 +61,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-14-tahun-1966/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

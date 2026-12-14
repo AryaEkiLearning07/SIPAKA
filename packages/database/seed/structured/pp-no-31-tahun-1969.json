@@ -26,8 +26,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 5,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 6,
@@ -81,10 +81,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 83% judul pasal di PDF yang terbaca (6 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..6): [1]"
   ],
   "publishMode": "QUARANTINE"
  }

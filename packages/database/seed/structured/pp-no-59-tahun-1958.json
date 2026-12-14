@@ -25,8 +25,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 38,
-  "pasal": 0,
+  "bab": 11,
+  "pasal": 27,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 27,
@@ -218,7 +218,7 @@
    "type": "PASAL",
    "orderIndex": 21,
    "label": "Pasal 21",
-   "content": "(1). Satyalancana Gerakan Operasi Militer VII diberikan kepada anggota Angkatan Perang yang secara aktip sekurang-kurangnya 90 hari terus-menerus atau 180 hari terputus-putus dalam jangka waktu 2 tahun mengikuti gerakan operasi Militer terhadap peristiwa di Aceh yang terjadi sejak tanggal 20 September 1953 hingga waktu yang akan ditentukan oleh Menteri Pertahanan. (2). Menteri Pertahanan dapat merubah syarat waktu 90 hari yang ditetapkan dalam ayat 1 pasal ini sesuai dengan sifat dari gerakan operasi Militer dalam tiap Angkatan. Ayat (1) : Yang dimaksud dengan 90 hari terus-menerus atau 180 hari terputus-putus dalam jangka waktu 2 tahun ialah sebagaimana contoh-contoh di bawah ini : a. 90 hari terus-menerus. 20-9-53 20-12-53 20-9-55 Kepada anggota Angkatan Perang yang secara aktip mengikuti Gerakan Operasi Militer terhadap peristiwa yang terjadi di Aceh terhitung mulai tanggal 20-9-53 hingga diberikan tanggal 20-12 dapat -53 Satyalancana Gerakan Operasi Militer VII. Yang dimaksud di atas ini ialah terus-menerus dalam 90 hari penuh ia mengikuti gerakan operasi tersebut. 180 hari terputus-putus dalam jangka waktu 2 tahun. b. 20-9-53 1-1-54 1-9-54 20-9-55 20-11-53 1-2-54 1-11-54 20-8-55 Kepada seorang anggota Angkatan Perang yang secara aktip mengikuti Gerakan Operasi Militer terhadap peristiwa yang terjadi di Aceh terhitung mulai sebagai berikut : Kesatu : tanggal 20-9-53 s/d tanggal 20-11-53 Kedua 1-2-54 Ketiga 1-11-54 Keempat 20-9-55 : tanggal 1- 1 -54 s/d tanggal : tanggal 20-8-55 s/d tanggal : tanggal 1-9-54 s/d tanggal = 32 hari = 32 hari = 62 hari = 62 hari Jumlah = 188 hari dapat diberikan Satyalancana Gerakan Operasi Militer VII. Yang ialah terputus-putus dalam jangka waktu dua tahun berjumlah 180 hari ia mengikuti gerakan operasi tersebut. dimaksud atas ini di Ayat (2) : Lihat penjelasan dalam pasal 12 ayat (2). Ayat (1) : Cukup jelas. Ayat (2) : Cukup jelas. Cukup jelas",
+   "content": "(1). Satyalancana Gerakan Operasi Militer VII diberikan kepada anggota Angkatan Perang yang secara aktip sekurang-kurangnya 90 hari terus-menerus atau 180 hari terputus-putus dalam jangka waktu 2 tahun mengikuti gerakan operasi Militer terhadap peristiwa di Aceh yang terjadi sejak tanggal 20 September 1953 hingga waktu yang akan ditentukan oleh Menteri Pertahanan. (2). Menteri Pertahanan dapat merubah syarat waktu 90 hari yang ditetapkan dalam ayat 1 pasal ini sesuai dengan sifat dari gerakan operasi Militer dalam tiap Angkatan. Ayat (1) : Yang dimaksud dengan 90 hari terus-menerus atau 180 hari terputus-putus dalam jangka waktu 2 tahun ialah sebagaimana contoh-contoh di bawah ini : a. 90 hari terus-menerus. 20-9-53 20-12-53 20-9-55 Kepada anggota Angkatan Perang yang secara aktip mengikuti Gerakan Operasi Militer terhadap peristiwa yang terjadi di Aceh terhitung mulai tanggal 20-9-53 hingga diberikan tanggal 20-12 dapat -53 Satyalancana Gerakan Operasi Militer VII. Yang dimaksud di atas ini ialah terus-menerus dalam 90 hari penuh ia mengikuti gerakan operasi tersebut. 180 hari terputus-putus dalam jangka waktu 2 tahun. b. 20-9-53 1-1-54 1-9-54 20-9-55 20-11-53 1-2-54 1-11-54 20-8-55 Kepada seorang anggota Angkatan Perang yang secara aktip mengikuti Gerakan Operasi Militer terhadap peristiwa yang terjadi di Aceh terhitung mulai sebagai berikut : Kesatu : tanggal 20-9-53 s/d tanggal 20-11-53 Kedua 1-2-54 Ketiga 1-11-54 Keempat 20-9-55 : tanggal 1- 1 -54 s/d tanggal : tanggal 20-8-55 s/d tanggal : tanggal 1-9-54 s/d tanggal = 62 hari = 32 hari = 62 hari = 32 hari Jumlah = 188 hari dapat diberikan Satyalancana Gerakan Operasi Militer VII. Yang ialah terputus-putus dalam jangka waktu dua tahun berjumlah 180 hari ia mengikuti gerakan operasi tersebut. dimaksud atas ini di Ayat (2) : Lihat penjelasan dalam pasal 12 ayat (2). Ayat (1) : Cukup jelas. Ayat (2) : Cukup jelas. Cukup jelas",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -388,11 +388,9 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

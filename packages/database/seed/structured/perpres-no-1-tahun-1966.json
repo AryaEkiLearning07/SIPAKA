@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 5,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 5,
@@ -46,7 +46,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "",
+   "content": "Penjualan kendaraan bermotor milik Pemerintah yang telah dilakukan berdasarkan pasal 8 Peraturan Presiden No. 17 tahun 1965 dibatalkan.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -55,7 +55,7 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "Penjualan kendaraan bermotor milik Pemerintah yang telah dilakukan berdasarkan pasal 8 Peraturan Presiden No. 17 tahun 1965 dibatalkan.",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -79,11 +79,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['perpres-no-1-tahun-1966/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

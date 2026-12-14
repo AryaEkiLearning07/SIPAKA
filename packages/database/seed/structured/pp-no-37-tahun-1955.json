@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 7,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 7,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 7,
@@ -97,11 +97,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 2 (['pp-no-37-tahun-1955/pasal-1', 'pp-no-37-tahun-1955/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

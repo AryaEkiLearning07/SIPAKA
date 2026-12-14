@@ -26,8 +26,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 3,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 5,
@@ -39,7 +39,7 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "Untuk pemeriksaan setempat, di luar Kantor Inspeksi Metrologi selain biaya yang dimaksud dalam pasal 1 dan pasal 2 berlaku penggantian ongkos tambahan sebagai berikut: a. Rp 100,- untuk tiap pesawat dengan ketentuan bahwa jumlah biaya setempat tidak boleh kurang dari Rp 200,-; b. c. d. yang juga termasuk Biaya perjalanan, penginapan, makan dan lain-lain dari pegawai-pegawai biaya bertugas, pengangkutan perkakas-perkakas dihitung atas dasar peraturan yang berlaku dari badan yang bersangkutan atau menurut keadaan setempat yang layak dengan pengertian bahwa perjalanan di kota yang jaraknya kurang dan 9 km dari tempat dimana kantor Metrologi berada juga dipungut biaya tersebut; Jika karena penggabungan pekerjaan-pekerjaan biaya-biaya termaksud dalam ayat ini dipikul oleh beberapa badan bersama- sama, maka Kepala Direktorat Metrologi atau seorang pejabat yang ditunjuk olehnya yang menentukan bagian masing-masing dalam membayar biaya-biaya itu; Pada umumnya permintaan pemeriksaan setempat hanya dilayani apabila terdapat pesawat yang tidak dapat dipindahkan (ditanam). Tetapi apabila terdapat sedikitnya 5 pesawat yang dapat dipindah dapat juga dilakukan pemeriksaan setempat dengan ketentuan bahwa untuk pemeriksaan itu dipungut pembayaran pemeriksaan setempat sebesar Rp 500,-",
+   "content": "Untuk pemeriksaan setempat, di luar Kantor Inspeksi Metrologi selain biaya yang dimaksud dalam pasal 1 dan pasal 2 berlaku penggantian ongkos tambahan sebagai berikut: a. Rp 100,- untuk tiap pesawat dengan ketentuan bahwa jumlah biaya setempat tidak boleh kurang dari Rp 200,-; b. c. d. juga yang termasuk Biaya perjalanan, penginapan, makan dan lain-lain dari pegawai-pegawai biaya bertugas, pengangkutan perkakas-perkakas dihitung atas dasar peraturan yang berlaku dari badan yang bersangkutan atau menurut keadaan setempat yang layak dengan pengertian bahwa perjalanan di kota yang jaraknya kurang dan 9 km dari tempat dimana kantor Metrologi berada juga dipungut biaya tersebut; Jika karena penggabungan pekerjaan-pekerjaan biaya-biaya termaksud dalam ayat ini dipikul oleh beberapa badan bersama- sama, maka Kepala Direktorat Metrologi atau seorang pejabat yang ditunjuk olehnya yang menentukan bagian masing-masing dalam membayar biaya-biaya itu; Pada umumnya permintaan pemeriksaan setempat hanya dilayani apabila terdapat pesawat yang tidak dapat dipindahkan (ditanam). Tetapi apabila terdapat sedikitnya 5 pesawat yang dapat dipindah dapat juga dilakukan pemeriksaan setempat dengan ketentuan bahwa untuk pemeriksaan itu dipungut pembayaran pemeriksaan setempat sebesar Rp 500,-",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -63,10 +63,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 60% judul pasal di PDF yang terbaca (5 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..5): [1, 2]"
   ],
   "publishMode": "QUARANTINE"
  }

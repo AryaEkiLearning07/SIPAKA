@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 10,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 10,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 10,
@@ -91,7 +91,7 @@
    "type": "PASAL",
    "orderIndex": 7,
    "label": "Pasal 7",
-   "content": "(1) (2) Tenaga-tenaga tersebut pada pasal 5 diangkat oleh Menteri Perindustrian dengan surat keputusan. tidak Jika dianggapnya perlu Menteri Perindustrian dapat mengangkat seorang tenaga langsung berhubungan dengan soal-soal perindustrian/ ahli yang pertambangan; dalam hal ini penangkatan tersebut dilakukan setelah mendengar usul dari Menteri lainnya yang tugasnya meliputi pekerjaan untuk hal mana dibutuhkan pengangkatan tenaga ahli tersebut di atas. Jika dianggapnya perlu, Menteri Perindustrian dapat membentuk Badan Penasehat.",
+   "content": "(1) (2) Tenaga-tenaga tersebut pada pasal 5 diangkat oleh Menteri Perindustrian dengan surat keputusan. tidak Jika dianggapnya perlu Menteri Perindustrian dapat mengangkat seorang tenaga langsung berhubungan dengan soal-soal perindustrian/ ahli yang pertambangan; dalam hal ini penangkatan tersebut dilakukan setelah mendengar usul dari Menteri lainnya yang tugasnya meliputi pekerjaan untuk hal mana dibutuhkan pengangkatan tenaga ahli tersebut di atas.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -100,7 +100,7 @@
    "type": "PASAL",
    "orderIndex": 8,
    "label": "Pasal 8",
-   "content": "Hal-hal yang belum diatur dalam peraturan ini, diatur lebih lanjut oleh Menteri Perindustrian.",
+   "content": "Jika dianggapnya perlu, Menteri Perindustrian dapat membentuk Badan Penasehat.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -109,7 +109,7 @@
    "type": "PASAL",
    "orderIndex": 9,
    "label": "Pasal 9",
-   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan.",
+   "content": "Hal-hal yang belum diatur dalam peraturan ini, diatur lebih lanjut oleh Menteri Perindustrian. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -124,11 +124,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-10-tahun-1958/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

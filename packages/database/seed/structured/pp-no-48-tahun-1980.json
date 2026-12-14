@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 6,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 6,
@@ -88,10 +88,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 80,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..16): [2, 3, 4, 5, 6, 7, 8, 9, 12, 15]",
+   "PASAL KOSONG: 1 (['pp-no-48-tahun-1980/pasal-14'])"
   ],
   "publishMode": "QUARANTINE"
  }

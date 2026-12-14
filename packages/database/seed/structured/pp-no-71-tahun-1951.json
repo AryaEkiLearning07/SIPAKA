@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 13,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 13,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 30,
@@ -109,7 +109,7 @@
    "type": "PASAL",
    "orderIndex": 9,
    "label": "Pasal 9",
-   "content": "Ketua Direktorium diangkat oleh Perdana Menteri atas usul Dewan. Ketua dan anggauta Direktorium diberi tunjangan, yang besarnya ditetapkan oleh Perdana Menteri, setelah mendengar Dewan. Direktorium dibantu oleh seorang sekretaris, yang juga menjadi sekretaris Dewan.",
+   "content": "Ketua Direktorium diangkat oleh Perdana Menteri atas usul Dewan. Ketua dan anggauta Direktorium diberi tunjangan, yang besarnya ditetapkan oleh Perdana Menteri, setelah mendengar Dewan.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -118,7 +118,7 @@
    "type": "PASAL",
    "orderIndex": 10,
    "label": "Pasal 10",
-   "content": "",
+   "content": "Direktorium dibantu oleh seorang sekretaris, yang juga menjadi sekretaris Dewan.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -151,10 +151,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 55,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 43% judul pasal di PDF yang terbaca (30 di PDF) — kemungkinan terpotong",
+   "PASAL KOSONG: 1 (['pp-no-71-tahun-1951/pasal-7'])"
   ],
   "publishMode": "QUARANTINE"
  }

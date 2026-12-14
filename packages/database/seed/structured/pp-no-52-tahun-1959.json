@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 4,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 4,
@@ -37,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Perusahaan Percetakan milik Belanda yang ada di wilayah Republik Indonesia, sebagaimana dimaksud dalam pasal 2 Peraturan Pemerintah ini dikenakan nasionalisasi.",
+   "content": "Perusahaan Percetakan milik Belanda yang ada di wilayah Republik Indonesia, sebagaimana dimaksud dalam pasal 2 Peraturan Pemerintah ini dikenakan nasionalisasi. Perusahaan Percetakan milik Belanda yang termaksud dalam pasal 1 adalah : N.V. De Unie yang berkedudukan di Jakarta.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -46,7 +46,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Perusahaan Percetakan milik Belanda yang termaksud dalam pasal 1 adalah : N.V. De Unie yang berkedudukan di Jakarta.",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -70,11 +70,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-52-tahun-1959/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

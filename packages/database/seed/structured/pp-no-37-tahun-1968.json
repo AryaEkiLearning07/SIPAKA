@@ -2,7 +2,7 @@
  "slug": "pp-no-37-tahun-1968",
  "preamble": {
   "menimbang": [
-   "Penyelenggaraan Perusahaan-perusahaan Industri dan Tambang (BAPPIT), dipandang perlu untuk membubarkan Badan tersebut yang dibentuk berdasarkan Peraturan Pemerintah Nomor 10 tahun 1958; bahwa sehubungan dengan itu dipandang perlu pula untuk menunjuk Pejabat yang ditugaskan untuk mengatur pelaksanaan Pembubaran Badan tersebut pada sub a. Badan tugas",
+   "Penyelenggaraan Perusahaan-perusahaan Industri dan Tambang (BAPPIT), dipandang perlu untuk membubarkan Badan tersebut yang dibentuk berdasarkan Peraturan Pemerintah Nomor 10 tahun 1958; bahwa sehubungan dengan itu dipandang perlu pula untuk menunjuk Pejabat yang ditugaskan untuk mengatur pelaksanaan Pembubaran Badan tersebut pada sub a. tugas Badan",
    ""
   ],
   "mengingat": []
@@ -27,8 +27,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 4,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 4,
@@ -73,11 +73,9 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

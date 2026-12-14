@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 13,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 13,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 13,
@@ -46,7 +46,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Dewan bertujuan untuk menyempurnakan pembangunan Kekuatan udara dan Angkasaluar Nasional yang vital guna mensukseskan dan men-surveve- kan Masyarakat Indonesia yang Adil dan Makmur didalam abad atom dan Angkasaluar ini.",
+   "content": "Dewan bertujuan untuk menyempurnakan pembangunan Kekuatan udara dan Angkasaluar Nasional yang vital guna mensukseskan dan men-surveve- kan Masyarakat Indonesia yang Adil dan Makmur didalam abad atom dan Angkasaluar ini. Dewan berfungsi sebagai badan policy dan kordinasi tertinggi didalam bidang penerbangan dan Angkasaluar nasional.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -55,7 +55,7 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "Dewan berfungsi sebagai badan policy dan kordinasi tertinggi didalam bidang penerbangan dan Angkasaluar nasional.",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -151,11 +151,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['perpres-no-24-tahun-1963/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

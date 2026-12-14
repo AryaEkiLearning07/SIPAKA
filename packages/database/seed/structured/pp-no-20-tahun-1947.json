@@ -24,8 +24,8 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 0,
+  "bab": 0,
+  "pasal": 6,
   "ayat_angka": 0,
   "huruf": 0,
   "pasal_di_pdf": 6,
@@ -88,10 +88,11 @@
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 80,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..7): [5]",
+   "PASAL KOSONG: 2 (['pp-no-20-tahun-1947/pasal-2', 'pp-no-20-tahun-1947/pasal-6'])"
   ],
   "publishMode": "QUARANTINE"
  }
