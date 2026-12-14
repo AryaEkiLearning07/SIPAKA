@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-8-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Perkataan \"30% (tiga puluh persertus)\" pada pasal 27 ayat (1) Peraturan Pemerintah No. 200 tahun 1961 (Lembaran-Negara tahun 1961 No. 239) diubah menjadi \"130% (seratus tiga puluh perseratus). \"",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-8-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dimana perlu tunjangan kemahalan umum termaksud pada pasal 1 ditambah demikian rupa sehingga penghasilan pegawai Negeri, yang diperoleh dari gaji pokik ditambah dengan tunjangan keluarga dan tunjangan kemahalan umum tidak kurang dari Rp. 750,- sebulan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-8-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari ditetapkan dan mempunyai daya surut sampai tanggal 1 Mei 1963. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 22 Mei 1963. Presiden Republik Indonesia, ttd. Diundangkan di Jakarta pada tanggal 26 Mei 1963. Sekretaris Negara, ttd. A.W. SURJOADININGRAT (S.H.). SUKARNO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -28,18 +28,74 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-9-tahun-1967/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-9-tahun-1967/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Mencabut : (a) Peraturan Pemerintah Nomor 43 tahun 1959 (Lembaran- Negara tahun 1959 Nomor 93). (b) Peraturan Presiden Nomor 13 tahun 1964 (Lembaran-Negara tahun 1964 Nomor 3). (c) Peraturan Presiden Nomor 20 tahun 1965 (Lembaran-Negara tahun 1965 Nomor 109). (d) Penetapan Presiden Nomor 28 tahun 1965;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-9-tahun-1967/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan dicabutnya ketentuan-ketentuan tersebut dalam ayat 1 pasal ini, maka dihapuskan: (a) Nilai banding US $. 1 = Rp 45,- (uang lama). (b) Nilai transaksi Rupiah US $. 1 = Rp 250,- (uang lama). (c) Premi ekspor sejumlah Rp 9.750,- (uang lama) untuk tiap US $. (d) Iuran Impor sejumlah Rp 9.750,- (uang lama) untuk tiap US $.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-9-tahun-1967/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ketentuan-ketentuan yang sekarang berlaku mengenai transfer ke dalam negeri untuk corps diplomatik asing, badan-badan internasional tetap dipertahankan. perusahaan-perusahaan minyak dan Untuk keperluan statistik, Bank Negara Indonesia dapat",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-9-tahun-1967/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "menggunakan nilai tertentu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-9-tahun-1967/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang mengetahuinya, memerintahkan perundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Juli 1967. Pejabat Presiden Republik Indonesia SOEHARTO. Jenderal TNI. Diundangkan di Jakarta pada tanggal 28 Juli 1967, Presidium Kabinet Ampera. Sekretaris, SUDHARMONO S.H. Brig. Jen. TNI. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1967 YANG TELAH DICETAK ULANG Sumber:LN 1967/15",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

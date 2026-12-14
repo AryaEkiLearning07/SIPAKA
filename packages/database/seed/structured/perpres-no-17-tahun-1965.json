@@ -25,18 +25,129 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua kendaraan bermotor milik Pemerintah dijual kepada:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-17-tahun-1965/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Menteri; (2) pegawai negeri tingkat pusat yang mempunyai jabatan- jabatan: a.Pembantu Menteri b.Kepala Direktorat c.Kepala Biro d.Kepala Bagian. Pegawai negeri tingkat daerah yang mempunyai jabatan-jabatan: a.Kepala Daerah Dati I b.Wakil Kepala Daerah Dati I c.Kepala Daerah Dati II d.Wakil Kepala Daerah Dati II e.Kepala Inspektorat/Perwakilan f.Kepala Kantor Daerah. (3)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(1) (2) Ijin untuk membeli kendaraan bermotor termaksud pada pasal 1 Peraturan Presiden ini diberikan oleh Menteri yang bersangkutan atau pejabat yang ditunjuk olehnya dan bagi Badan-badan Pemerintahan yang tidak termasuk dalam suatu Departemen oleh pejabat tertinggi dari badan tersebut. Dalam mempertimbangkan permohonan untuk membeli kendaraan berrnotor milik Pemerintah termaksud pada ayat (1) di atas, prioritas utama diberikan kepada pemegang kendaraan bermotor itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Kendaraan bermotor milik Pemerintah yang dijual kepada Menteri danpegawai tunai, dengan harga pembelian dikurangi penyusutan yang berlaku. negeri dibayar secara: (1)",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-17-tahun-1965/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "mencicil (angsuran) dengan ketentuan bahwa 25% (dua puluh lima perseratus) dari harga termaksud pada ayat (1) dibayar tunai dan sisanya dibayar dalam jangka waktu paling lama 2 (dua) tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Kendaraan bermotor milik Pemerintah yang tidak dijual ialah: Kendaraan bermotor untuk mengangkut jenazah; (1) Kendaraan bermotor untuk mengangkut orang sakit; (2) Kendaraan bermotor untuk pemadam kebakaran; (3) Kendaraan bermotor untuk keperluan pengaturan lalu lintas maupun patroli jalan; (4) Kendaraan bermotor yang diperlukan dalam slagorde Angkatan Bersenjata. (5) Kendaraan bermotor untuk keperluan tourne pejabat- pejabat di daerah; (6) Kendaraan bermotor untuk keperluan ordonance yang diperlukan oleh Departemen (7) atau Badan, dan yang jumlahnya tiap Departemen atau Badan ditetapkan oleh Presidium Kabinet Dwikora Republik Indonesia. Kendaraan bermotor untuk keperluan Pemerintah. tamu-tamu Negara atau tamu-tamu (8)",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Untuk keperluan tamu-tamu Negara atau tamu-tamu Pemerintah disediakan mobil- mobil Pemerintah yang penguasaan dan pengurusannya dilakukan oleh Sekretariat Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Semua kendaraan bermotor bus, truck dan pick-up milik Pemerintah diserahkan kepada Badan yang mengurus Pengangkutan Umum, atas petunjuk-petunjuk Pemerintah. Dikecualikan dari kewajiban ini ialah bus dan truck yang dipakai untuk pembangunan proyek-proyek vital.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Hal-hal mengenai penjualan kendaraan-kendaraan bermotor Angkatan Bersenjata, Perusahaan Negara dan Bank-bank Pemerintah, diserahkan kepada kebijaksanaan Menteri yang bersangkutan dengan persetujuan Presidium Kabinet Dwikora.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Pelaksanaan penjualan kendaraan bermotor milik Pemerintah termaksud pada pasal 1 Peraturan Presiden ini dilakukan dalam waktu 2 (dua) bulan sejak berlakunya Peraturan Presiden ini. 617",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Hal-hal yang belum atau belum cukup diatur dalam Peraturan Presiden ini ditetapkan oleh Presidium Kabinet Dwikora Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-17-tahun-1965/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Pengaturan Presiden ini mulai berlaku pada tanggal diundangkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 13 Desember 1965. Presiden Republik Indonesia, SUKARNO. Diundangkan di Jakarta pada tanggal 13 Desember 1965 Menteri Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/104",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

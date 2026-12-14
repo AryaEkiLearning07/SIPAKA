@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 28 Desember 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 156 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-71-tahun-2005",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
-  "ayat_angka": 1,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 2,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -51,13 +53,94 @@
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "bagi pensiunan Hakim yang perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar I – A sampai dengan Daftar I – I",
+       "content": "bagi pensiunan Hakim yang perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar I – A sampai dengan Daftar I – I Lampiran I Peraturan Pemerintah ini;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-2005/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "bagi pensiunan Janda/Duda Hakim yang hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar II – A sampai dengan Daftar II – I Lampiran II Peraturan Pemerintah ini; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-2005/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "bagi pensiunan Janda/Duda dari Hakim yang tewas hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar III – A sampai dengan Daftar III – I Lampiran III Peraturan Pemerintah ini.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-71-tahun-2005/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pensiunan . . . Pensiunan Hakim dan pensiunan Janda/Dudanya yang berpangkat Pengatur Tingkat I golongan ruang II/d ke bawah dan dipensiun setelah berlakunya Peraturan Pemerintah Nomor 70 Tahun 2005, pensiun pokoknya ditetapkan berdasarkan pensiun pokok Pegawai Negeri Sipil.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Terhitung mulai tanggal 1 Januari 2006 : a. Pensiunan Hakim yang dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar IV – A sampai dengan Daftar IV – Q Lampiran IV Peraturan Pemerintah ini; b. Pensiunan Janda/Duda Hakim yang dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar V – A sampai dengan Daftar V – Q Lampiran V Peraturan Pemerintah ini; dan c. Pensiun Janda/Duda dari Hakim yang tewas dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar VI – A sampai dengan Daftar VI – Q Lampiran VI Peraturan Pemerintah ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Penyesuaian kenaikan pensiun pokok sebagaimana dimaksud dalam Pasal 2, ditetapkan dengan Keputusan sebagai dasar Kepala Badan Kepegawaian Negara pembayaran pensiun. Pasal 4. . .",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Selain pensiun pokok, kepada penerima pensiun sebagaimana dimaksud dalam Peraturan Pemerintah ini diberikan tunjangan keluarga dan tunjangan pangan yang berlaku bagi Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "ini ditetapkan teknis pelaksanaan Peraturan Ketentuan mengenai Pemerintah lanjut oleh Menteri Keuangan dan/atau Kepala Badan Kepegawaian Negara baik secara bersama-sama maupun secara tersendiri menurut bidang tugasnya masing-masing. lebih",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 35 Tahun 2003 tentang Penetapan Pensiun Pokok Pensiunan Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama Serta Janda/Dudanya (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 75), dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2005/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar . . . setiap Agar pengundangan penempatannya dalam Indonesia. orang mengetahuinya, memerintahkan dengan Pemerintah Lembaran Negara Republik Peraturan ini Ditetapkan di Jakarta pada tanggal 28 Desember 2005 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 28 Desember 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 156 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

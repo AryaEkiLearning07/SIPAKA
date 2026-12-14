@@ -24,18 +24,776 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 20,
+  "pasal": 54,
+  "ayat_angka": 8,
+  "huruf": 0,
+  "pasal_di_pdf": 20,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Jumlah anggota Komite Nasional Pusat ialah 200 orang yang terbagi dalam:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-1/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "100 orang yang ditetapkan menurut pemilihan daerah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-1/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "60 orang wakil-wakil perkumpulan politik; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-1/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "40 orang yang ditunjuk oleh Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pembagian dalam golongan-golongan hanya berlaku guna pembentukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Yang dimaksud dengan golongan a ialah anggota-anggota yang dipilih oleh pemilih-pemilih dalam tiap-tiap keresidenan bagi daerah jawa dan Sumatera, dan oleh pemilih-pemilih dalam tiap-tiap Propinsi bagi daerah Borneo, Sulawesi, Sunda Kecil dan Maluku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pembagian menurut daerah ditetapkan sebanding dengan banyaknya penduduk berdasarkan cacah jiwa 1930 dengan progressi (kemajuan) yang didapat pada tiap-tiap tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dalam menetapkan angka perimbangan dari jumlah anggota pada umumnya dibulatkan keatas. Berdasarkan kebijaksanaan pembulatan dapat dilakukan menyimpang dari penetapan tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Guna menetapkan pemilih-pemilih dalam tiap-tiap keresidenan didaerah Jawa maka dalam tiap-tiap kewedanaan dibentuk satu komisi yang terdiri dari wakil-wakil perkumpulan politik, sosial, ekonomi, dan laskar-laskar rakyat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Banyaknya wakil perkumpulan dalam komisi tersebut pada ayat satu ialah seorang buat satu perkumpulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Jumlah anggota komisi ialah sebanyak jumlah badan-badan dan perkumpulan yang terdapat pada kewedanaan dengan memperhatikan pasal 5.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Komisi tersebut menetapkan daftar pemilih yang terdiri dari 10 orang yang tinggal dalam daerah kewedanaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Orang yang tidak tergabung dalam perkumpulan juga boleh dimasukkan dalam daftar pemilih tersebut pada ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Jika dalam sesuatu kewedanaan tidak terdapat sesuatu perkumpulan yang tersebut dalam pasal 3, maka Wedana bersama-sama dengan camat-camat bawahannya membentuk satu komisi yang terdiri dari 7 orang-orang cerdik pandai. Demikian pula jika jumlah perkumpulan yang ada kurang dari 5, maka jumlah anggota komisi ditambah oleh Wedana bersama-sama dengan wakil-wakil perkumpulan yang ada sehingga menjadi 7. ditjen Peraturan Perundang-undangan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pemilih-pemilih yang ditetapkan oleh komisi-komisi kewedanaan dari satu keresidenan bersama-sama merupakan badan pemilih keresidenan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Guna menetapkan pemilih-pemilih keresidenan didaerah Sumatera diadakan bagi tiap-tiap keresidenan satu komisi yang sekaligus menetapkan pemilih dari keresidenanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-7/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Komisi terdiri dari wakil-wakil perkumpulan-perkumpulan seperti yang dimaksud pada pasal 3 ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-7/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Jumlah pemilih bagi suatu keresidenan ialah 20 X jumlah anggota golongan a yang ditetapkan buat keresidenannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-7/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Jika dalam keresidenan yang berkepentingan tidak terdapat sesuatu perkumpulanpun, maka Residen bersama-sama dengan Kepala-Kepala daerah yang langsung dibawahnya menetapkan sebuah komisi yang terdiri dari 7 orang-orang cerdik pandai dalam daerahnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Guna menetapkan pemilih-pemilih dari daerah-daerah lainnya maka ditiap-tiap Propinsi diadakan suatu komisi pemilih menurut aturan-aturan yang berlaku buat keresidenan dalam pasal 7.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Berhubung dengan keadaan maka Propinsi-propinsi yang dimaksud dalam ayat 1 dapat menyelenggarakan pemilihan di Jawa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-8/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Jika bagi sesuatu Propinsi tidak ada perkumpulan yang bisa mengirimkan wakil kepada komisi tersebut maka Gubenur bersama-sama dengan orang-orang cerdik pandai yang berasal dari daerahnya membentuk suatu komisi yang terdiri dari 7 orang. Demikian pula jika jumlah perkumpulan-perkumpulan yang dapat mengirimkan wakilnya kurang dari 5, jumlah anggota komisi ditambah oleh Gubenur bersama-sama dengan wakil-wakil perkumpulan yang ada itu sehingga menjadi 7 orang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Sesuatu Badan Pemilih boleh memilih orang yang tinggal diluar daerahnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "ditjen Peraturan Perundang-undangan",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-10/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Guna menetapkan wakil-wakil perkumpulan yang dimaksud oleh pasal 1 huruf b maka oleh Presiden diangkat satu komisi yang anggota-anggotanya terdiri dari wakil-wakil perkumpulan politik, yang memenuhi syarat-syarat berikut:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-10/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "mempunyai pengurus besar;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-10/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "mempunyai cabang-cabang dalam 10 keresidenan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-10/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Jumlah wakil tiap-tiap perkumpulan didalam komisi tersebut dalam ayat 1 sebanyak-banyaknya 2 orang yang ditunjuk oleh perkumpulan sendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-10/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Komisi berapat dibawah pimpinan ketua yang dipilih oleh dan dari angota-anggotanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Komisi tersebut dalam pasal 10 menetapkan: a. perkumpulan politik mana yang harus mempunyai wakil dalam Komite Nasional Pusat. b. berapa jumlah wakil bagi tiap-tiap perkumpulan tersebut dengan mengingat jumlah yang tersebut dalam pasal 1 ayat 1 b.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-11/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Tiap-tiap perkumpulan merdeka dalam menetapkan wakilnya dalam Komite Nasional Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-11/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Penetapan tersebut diatas berlaku selama adanya Komite Nasional pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-13/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam menunjuk anggota-anggotanya golongan c Presiden tidak terbatas pada orang-orang yang masuk sesuatu perkumpulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-13/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam menetapkan golongan c Presiden harus memperhatikan adanya wakil dari bagian warga negara yang dibawah pemerintah kolonial tidak termasuk dalam golongan bangsa Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-13/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Dalam menetapkan wakil-wakil golongan yang tersebut dalam ayat 2 hendaklah Presiden mendengar gabungan-gabungan (perkumpulan-perkumpulan) yang terdapat diantara golongan yang berkepentingan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Yang tidak boleh menjadi anggota Komite Nasional Pusat ialah: Presiden atau Wakil Presiden Negara Republik Indonesia, Menteri, Wakil menteri atau sekretaris dari suatu departemen , Menteri atau Seketaris Negara, Ketua, Wakil Ketua atau anggota Dewan Pertimbangan Agung, Ketua atau Hakim Mahkamah Agung, Ketua Pengadilan Tinggi, Jaksa Agung, Presiden Bank Indonesia, Gubenur, Residen atau prajurit dari pangkat Mayor keatas.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-14/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketua , Wakil Ketua I dan Wakil Ketua II diangkat oleh Presiden dari 3 orang calon yang dipilih oleh sidang yang pertama Komite Nasional Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-14/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Angkatan tersebut pada ayat 1 diumumkan dalam Berita Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "ditjen Peraturan Perundang-undangan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Aturan yang tersebut pada pasal 12 ayat 2 berlaku pula buat anggota -anggota yang termasuk dalam golongan a dan c dari pasal 1 ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Berhenti jadi anggota hanya:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "karena meninggal;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "atas permintaan anggota yang bersangkutan ;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "karena diangkat dalam jabatan seperti yang disebut dalam pasal 14.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-16/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "penggantian anggota yang berhenti menurut aturan ayat 2 diserahkan kepada pihak yang memilih atau menunjuk anggota yang berhenti itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-17/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Untuk menyelenggarakan pembentukan Komite Nasional Pusat baru oleh Presiden diadakan suatu badan yang dinamai Badan Pembaharuan Komite Nasinal Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-17/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Badan Pembaharuan berpusat di Yogyakarta dan mempunyai cabang-cabang pada tiap-tiap keresidenan untuk daerah jawa dan Sumatera dan pada tempat kedudukan Gubenur untuk Borneo dan Maluku, dan untuk daerah Sulawesi dan Sunda Kecil pada tempat menurut pendapat Pusat Badan Pembaharuan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-17/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Anggota-anggota Pusat Badan Pembaharuan diangkat oleh Presiden dan anggota-anggota cabang Badan Pembaharuan diangkat oleh Residen atau Gubernur yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-18/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Cara-cara pemilihan anggota golongan a ditetapkan dengan peraturan yang disusun oleh Pusat Badan Pembaharuan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-18/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Peraturan itu diumumkan dengan segala alat penyiaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "Untuk menjaga jangan sampai ada pertepatan pemilihan seseorang dan/atau penunjukan oleh partai dan oleh Presiden sebaik-baiknya dilakukan lebih dahulu penetapan anggota golongan a, kemudian penetapan anggota golongan b dan akhirnya penunjukan oleh Presiden.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1946/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "Peraturan ini mulai berlaku pada hari diumumkan. ditjen Peraturan Perundang-undangan Ditetapkan di Yogyakarta pada tanggal 18 April 1946. PRESIDEN REPUBLIK INDONESIA, ttd. SOEKARNO. Diumumkan pada tanggal 18 April 1946. Sekretaris Negara, ttd. A.G PRINGGODIGDO. Lampiran Peraturan Pemerintah No.2 tahun 1946 pada pasal 2 ayat dan ayat 3. ==================================================================== DI JAWA. DI SUMATERA:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Banten = 2 orang 1. Aceh = 1 orang Borneo Barat = 1 orang Manado = 3 orang Sunda-Kecil = 4 orang Maluku = 2 orang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Jakarta:4(terma- suk jak.Kt.: 3) = 7 ,, Sumatera Timur = 3 ,, Borneo Timur = 2 ,, Makasar = 4 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Bogor = 4 ,, Tapanuli = 2 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Periangan = 6 ,, Sumatera Barat = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Cirebon = 3 ,, Palembang = 2 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Banyumas = 4 ,, Bengkulen = 1 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Pekalongan = 4 ,, Jambi",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Kedu = 3 ,, Lampung = 1 ,, = 1 ,, ditjen Peraturan Perundang-undangan DI BORNEO:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Semarang = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Pati = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Bojonegoro = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Madiun = 3 ,, DI SULAWESI:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Kendiri = 4 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Surabaya = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Malang = 5 ,, DI SUNDA-KECIL:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Besuki = 3 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Madura = 3 ,, DI MALUKU:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Surakarta = 4 ,,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-2-tahun-1946/pasal-20/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Yogyakarta = 3 ,, ditjen Peraturan Perundang-undangan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-2-tahun-1946/pasal-12'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

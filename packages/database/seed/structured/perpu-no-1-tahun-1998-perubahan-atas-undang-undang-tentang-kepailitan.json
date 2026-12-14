@@ -31,9 +31,11 @@
  },
  "stats": {
   "bab": 88,
-  "pasal": 315,
+  "pasal": 319,
   "ayat_angka": 46,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 103,
+  "cakupan": 0.854
  },
  "nodes": [
   {
@@ -41,9 +43,18 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Pasal 1 …",
+   "content": "Mengubah beberapa ketentuan dan menambahan ketentuan baru dalam Undang-undang tentang Kepailitan, sebagai berikut: Pasal 1 …",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Mengubah ketentuan Pasal 1, sehingga seluruhnya berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-1/ayat-1",
      "type": "AYAT",
@@ -584,7 +595,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "Terhadap putusan atas permohonan pernyataan pailit yang telah mempunyai kekuatan hukum tetap, dapat diajukan peninjauan kembali kepada Mahkamah Agung.\"",
+   "content": "Terhadap putusan atas permohonan pernyataan pailit yang telah mempunyai kekuatan hukum tetap, dapat diajukan peninjauan kembali kepada Mahkamah Agung.\" Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku setalah 120 (seratus dua puluh) hari terhitung sejak tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatannya dalam Lembaran negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 22 April 1998 ttd SOEHARTO Diundangkan di Jakarta pada tanggal 22 April 1998 MENTERI NEGARA SEKRETARIS NEGARA ttd SAADILLAH MURSJID LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 87 TAMBAHAN LEMBARA - NEGARA R.I. No. 3761 UTANG-PIUTANG KEPAILITAN PERUSAHAAN Kreditur Debitur Kurator Balai Harta Peninggalan (Penjelasan atas Lembaran Negara Republik Indonesia Tahun 1998 Nomor 87).",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -2228,7 +2239,7 @@
    "type": "PASAL",
    "orderIndex": 215,
    "label": "Pasal 215",
-   "content": "",
+   "content": "Pasal 217B",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -2236,16 +2247,62 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Pengurus wajib segera mengumumkan putusan penundaan sementara kewajiban pembayaran utang dalam Berita Negara dan dalam 1 (satu) pengumuman itu juga harus memuat undangan untuk hadir pada persidangan yang merupakan rapat permusyawaratan hakim berikut, tanggal tempat dan waktu sidang tersebut, nama Hakim Pengawas dan nama serta alamat pengurus.",
+     "content": "Pengurus wajib segera mengumumkan putusan penundaan sementara kewajiban pembayaran utang dalam Berita Negara dan dalam 1 (satu) pengumuman itu juga harus memuat undangan untuk hadir pada persidangan yang merupakan rapat permusyawaratan hakim berikut, tanggal tempat dan waktu sidang tersebut, nama Hakim Pengawas dan nama serta alamat pengurus. Pengadilan harus mengangkat Panitia Kreditur apabila: Panitera Pengadaan wajib mengadakan daftar umum dengan mencantumkan untuk setiap penundaan kewajiban pembayaran utang: a. tanggal diberikan penundaan sementara kewajiban pembayaran utang dan tanggal-tanggal diberikan penundaan kewajiban pembayaran utang secara tetap berikut perpanjangannya; Jika diminta oleh pengurus, Hakim Pengawas dapat mendengar saksi atau memerintahkan pemeriksaan oleh ahli untuk menjelaskan keadaan yang menyangkut penundaan kewajiban pembayaran utang, dan saksi-saksi tersebut dipanggil sesuai dengan ketentuan dalam hukum acara perdata. Dalam putusan penundaan sementara kewajiban pembayaran utang sebagaimana dimaksud dalam Pasal 214, diangkat pengurus.",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "permohonan penundaan kewajiban pembayaran utang meliputi utang dalam jumlah besar atau bersifat rumit; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pengangkutan ... pengangkutan tersebut dikehendaki oleh kreditur konkuren yang mewakili aling sedikit 1/2 (satu perdua) bagian dari seluruh tagihan yang diakui. kutipan putusan Pengadilan yang menetapkan penundaan kewajiban pembayran utang yang bersifat sementara maupun yang tetap dan perpanjangannya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "nama Hakim Pengawas dan pengurus yang diangkat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "ringkasan isi perdamaian dan pengesahan perdamaian tersebut oleh Pengadilan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "pengakhiran perdamaian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     },
     {
      "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Apabila ... Apabila pada surat permohonan dilampirkan rencana perdamaian maka hal ini harus disebutkan dalam pengumuman tersebut, dan pengumuman itu harus dilakukan dalam jangka waktu paling lambat 21 (dua puluh satu) hari sebelum tanggal sidang yang direncanakan.\"",
+     "content": "Apabila ... Apabila pada surat permohonan dilampirkan rencana perdamaian maka hal ini harus disebutkan dalam pengumuman tersebut, dan pengumuman itu harus dilakukan dalam jangka waktu paling lambat 21 (dua puluh satu) hari sebelum tanggal sidang yang direncanakan.\" Pengurus dalam menjalankan jabatannya wajib menerima serta mempertimbangkan rekomendasi Panitia Kreditur. Pasal 217C Ketentuan lebih lanjut mengenai bentuk dan isi daftar umum tersebut ditetapkan oleh Mahkamah Agung. Dalam hal saksi tidak hadir atau menolak untuk mengangkat sumpah atau memberi keterangan, maka berlaku ketentuan dalam hukum acara perdata terhadap hal tersebut. Pengurus yang diangkat sebagaimana dimaksud dalam ayat (1) harus independen dan tidak memiliki benturan kepentingan dengan debitur atau kreditur.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2255,6 +2312,61 @@
      "orderIndex": 54,
      "label": "Angka 54",
      "content": "Mengubah ketentuan Pasal 216, sehingga seluruhnya berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Panitera Pengadilan wajib menyediakan daftar umum yang dapat diperiksa oleh siapapun tanpa dipungut biaya. Pasal 217D … Pasal 217D Suami/isteri atau mantan suami/isteri, anak-anak dan keturunan selanjutnya, dan orangtua, kakek-nenek debitur dapat menggunakan hak mereka untuk dibebaskan dari kewajiban memberi kesaksian. Pasal 217E Yang dapat menjadi pengurus sebagaimana dimaksud dalam ayat (1), adalah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perorangan atau persekutuan perdata yang berdomisili di Indoneia, yang memiliki keahlian khusus yang dibutuhkan dalam rangka mengurus harta debitur; b. telah terdafatar pada Departemen Kehakiman;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pengurus ... Pengurus bertanggung jawab terhadap kesalahan atau kelalaiannya dalam melaksanakan tugas pengurusan yang menyebabkan kerugian terhadap harta debitur.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dalam putusan penundaan sementara kewajiban pembayaran utang harus dicantumkan besarnya biaya pengurusan harta debitur termasuk imbalan jasa bagi pengurus berdasarkan pedoman yang ditetapkan oleh Departemen Kehakiman.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/angka-57",
+     "type": "ANGKA",
+     "orderIndex": 57,
+     "label": "Angka 57",
+     "content": "Menghapus ketentuan Pasal 218, Pasal 219 dan Pasal 221.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-215/angka-58",
+     "type": "ANGKA",
+     "orderIndex": 58,
+     "label": "Angka 58",
+     "content": "Mengubah ketentuan Pasal 222, sehingga seluruhnya berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -2292,62 +2404,16 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Pada hari sidang sebagaimana dimaksud dalam Pasal 215 ayat (1) Pengadilan harus memeriksa debitur, Hakim Pengawas, pengurus dan para kreditur yang hadir atau wakilnya yang ditunjuk berdasarkan surat kuasa, dan setiap kreditur berhak untuk hadir dalam sidang tersebut sekalipun yang bersangkutan tidak menerima panggilang untuk itu. Jika jangka waktu penundaan sementara kewajiban pembayran utang berakhir karena kreditur konkuren tidak menyetujui pemberian penundaan kewajiban pembayaran utang secara tetap atau perpanjangannya sudah diberikan, tetapi sampai dengan batas waktu sebagaimana dimaksud dalam Pasal 217 ayat (4) belum tercapai persetujuan terhadap rencana perdamaian, maka pengurus pada hari berakhirnya wajib memberitahukan Pengadilan, yang harus menyatakan debitur pailit selambat-lambatnya pada hari berikutnya. dalam surat kabar harian di mana permohonan penundaan kwajiban pembayaran utang diumumkan berdasarkan Pasal 215. Pasal 217B Pengadilan harus mengangkat Panitia Kreditur apabila: Panitera Pengadaan wajib mengadakan daftar umum dengan mencantumkan untuk setiap penundaan kewajiban pembayaran utang: a. tanggal diberikan penundaan sementara kewajiban pembayaran utang dan tanggal-tanggal diberikan penundaan kewajiban pembayaran utang secara tetap berikut perpanjangannya; Jika diminta oleh pengurus, Hakim Pengawas dapat mendengar saksi atau memerintahkan pemeriksaan oleh ahli untuk menjelaskan keadaan yang menyangkut penundaan kewajiban pembayaran utang, dan saksi-saksi tersebut dipanggil sesuai dengan ketentuan dalam hukum acara perdata. Dalam putusan penundaan sementara kewajiban pembayaran utang sebagaimana dimaksud dalam Pasal 214, diangkat pengurus.",
+     "content": "Pada hari sidang sebagaimana dimaksud dalam Pasal 215 ayat (1) Pengadilan harus memeriksa debitur, Hakim Pengawas, pengurus dan para kreditur yang hadir atau wakilnya yang ditunjuk berdasarkan surat kuasa, dan setiap kreditur berhak untuk hadir dalam sidang tersebut sekalipun yang bersangkutan tidak menerima panggilang untuk itu. Jika jangka waktu penundaan sementara kewajiban pembayran utang berakhir karena kreditur konkuren tidak menyetujui pemberian penundaan kewajiban pembayaran utang secara tetap atau perpanjangannya sudah diberikan, tetapi sampai dengan batas waktu sebagaimana dimaksud dalam Pasal 217 ayat (4) belum tercapai persetujuan terhadap rencana perdamaian, maka pengurus pada hari berakhirnya wajib memberitahukan Pengadilan, yang harus menyatakan debitur pailit selambat-lambatnya pada hari berikutnya. dalam surat kabar harian di mana permohonan penundaan kwajiban pembayaran utang diumumkan berdasarkan",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-1/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "permohonan penundaan kewajiban pembayaran utang meliputi utang dalam jumlah besar atau bersifat rumit; atau",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-1/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "pengangkutan ... pengangkutan tersebut dikehendaki oleh kreditur konkuren yang mewakili aling sedikit 1/2 (satu perdua) bagian dari seluruh tagihan yang diakui. kutipan putusan Pengadilan yang menetapkan penundaan kewajiban pembayran utang yang bersifat sementara maupun yang tetap dan perpanjangannya;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-1/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "nama Hakim Pengawas dan pengurus yang diangkat;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-1/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "ringkasan isi perdamaian dan pengesahan perdamaian tersebut oleh Pengadilan;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-1/huruf-e",
-       "type": "HURUF",
-       "orderIndex": 5,
-       "label": "Huruf e",
-       "content": "pengakhiran perdamaian.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
+     "children": []
     },
     {
      "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Apabila ... Apabila rencana perdamaian dilampirkan pada permohonan penundaan sementara kewajiban pembayaran utang sebagaimana dimaksud dalam Pasal 213 atau telah disampaikan oleh debitur sebelum sidang, maka pemungutan suara tentang rencana perdamaian dapat dilakukan, jika ketentuan dalam Pasal 252 telah dipenuhi. Pengurus wajib mengumumkan hal sebagaimana dimaksud dalam ayat Pengurus dalam menjalankan jabatannya wajib menerima serta mempertimbangkan rekomendasi Panitia Kreditur. Pasal 217C Ketentuan lebih lanjut mengenai bentuk dan isi daftar umum tersebut ditetapkan oleh Mahkamah Agung. Dalam hal saksi tidak hadir atau menolak untuk mengangkat sumpah atau memberi keterangan, maka berlaku ketentuan dalam hukum acara perdata terhadap hal tersebut. Pengurus yang diangkat sebagaimana dimaksud dalam ayat (1) harus independen dan tidak memiliki benturan kepentingan dengan debitur atau kreditur.",
+     "content": "Apabila ... Apabila rencana perdamaian dilampirkan pada permohonan penundaan sementara kewajiban pembayaran utang sebagaimana dimaksud dalam Pasal 213 atau telah disampaikan oleh debitur sebelum sidang, maka pemungutan suara tentang rencana perdamaian dapat dilakukan, jika ketentuan dalam Pasal 252 telah dipenuhi. Pengurus wajib mengumumkan hal sebagaimana dimaksud dalam ayat",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2356,26 +2422,16 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Dalam hal ketentuan sebagaimana dimaksud dalam ayat (2) tidak dipenuhi, atau jika kreditur konkuren belum dapat memberikan suara mereka mengenai rencana perdamaian, maka atas permintaan debitur para kreditur harus menentukan pemberian atau penolakan penundaan kewajiban pembayaran utang secara tetap dengan maksud untuk memungkinkan debitur, pengurus dan para kreditur untuk mempertimbangkan dan menyetujui perdamaian pada rapat atau sidang yang diadakan selanjutnya. Panitera Pengadilan wajib menyediakan daftar umum yang dapat diperiksa oleh siapapun tanpa dipungut biaya. Pasal 217D … Pasal 217D Suami/isteri atau mantan suami/isteri, anak-anak dan keturunan selanjutnya, dan orangtua, kakek-nenek debitur dapat menggunakan hak mereka untuk dibebaskan dari kewajiban memberi kesaksian. Pasal 217E Yang dapat menjadi pengurus sebagaimana dimaksud dalam ayat (1), adalah:",
+     "content": "Dalam hal ketentuan sebagaimana dimaksud dalam ayat (2) tidak dipenuhi, atau jika kreditur konkuren belum dapat memberikan suara mereka mengenai rencana perdamaian, maka atas permintaan debitur para kreditur harus menentukan pemberian atau penolakan penundaan kewajiban pembayaran utang secara tetap dengan maksud untuk memungkinkan debitur, pengurus dan para kreditur untuk mempertimbangkan dan menyetujui perdamaian pada rapat atau sidang yang diadakan selanjutnya.",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-3/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "perorangan atau persekutuan perdata yang berdomisili di Indoneia, yang memiliki keahlian khusus yang dibutuhkan dalam rangka mengurus harta debitur; b. telah terdafatar pada Departemen Kehakiman;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
+     "children": []
     },
     {
      "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/ayat-4",
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Apabila penundaan kewajiban pembayaran utang secara tetap sebagaimana dimaksud dalam ayat (3) disetujui, maka penundaan tersebut berikut perpanjangannya tidak boleh melebihi 270 (dua ratus tujuh puluh) hari terhitung sejak putusan penundaan sementara kewajiban pembayaran utang ditetapkan. Pengurus ... Pengurus bertanggung jawab terhadap kesalahan atau kelalaiannya dalam melaksanakan tugas pengurusan yang menyebabkan kerugian terhadap harta debitur.",
+     "content": "Apabila penundaan kewajiban pembayaran utang secara tetap sebagaimana dimaksud dalam ayat (3) disetujui, maka penundaan tersebut berikut perpanjangannya tidak boleh melebihi 270 (dua ratus tujuh puluh) hari terhitung sejak putusan penundaan sementara kewajiban pembayaran utang ditetapkan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2384,7 +2440,7 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Pemberian penundaan kewajiban pembayaran utang secara tetap berikut perpanjangannya ditetapkan oleh Pengadilan berdasarkan persetujuan lebih dari 1/2 (satu perdua) kreditur konkuren yang haknya diakui atau sementara diakui yang hadir dan mewakili paling sedikit 2/3 (dua pertiga) bagian dari seluruh tagihan yang diakui atau yang semetara diakui dari kreditur konkuren atau kuasanya yang hadir dalam sidang tersebut, dan perselisihan yang timbul antara pengurus dan para kreditur konkuren tentang hak suara kreditur tersebut diputuskan oleh Hakim Pengawas. Dalam putusan penundaan sementara kewajiban pembayaran utang harus dicantumkan besarnya biaya pengurusan harta debitur termasuk imbalan jasa bagi pengurus berdasarkan pedoman yang ditetapkan oleh Departemen Kehakiman.\"",
+     "content": "Pemberian penundaan kewajiban pembayaran utang secara tetap berikut perpanjangannya ditetapkan oleh Pengadilan berdasarkan persetujuan lebih dari 1/2 (satu perdua) kreditur konkuren yang haknya diakui atau sementara diakui yang hadir dan mewakili paling sedikit 2/3 (dua pertiga) bagian dari seluruh tagihan yang diakui atau yang semetara diakui dari kreditur konkuren atau kuasanya yang hadir dalam sidang tersebut, dan perselisihan yang timbul antara pengurus dan para kreditur konkuren tentang hak suara kreditur tersebut diputuskan oleh Hakim Pengawas.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2403,24 +2459,6 @@
      "orderIndex": 56,
      "label": "Angka 56",
      "content": "Menambah 5 (lima) ketentuan baru diantara Pasal 217 dan Pasal 218 yang dijadikan Pasal 217A, Pasal 217B, Pasal 217C, Pasal 217D dan Pasal 217E, yang berbunyi sebagai berikut: Pasal 217A",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/angka-57",
-     "type": "ANGKA",
-     "orderIndex": 57,
-     "label": "Angka 57",
-     "content": "Menghapus ketentuan Pasal 218, Pasal 219 dan Pasal 221.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "perpu-no-1-tahun-1998-perubahan-atas-undang-undang-tentang-kepailitan/pasal-217/angka-58",
-     "type": "ANGKA",
-     "orderIndex": 58,
-     "label": "Angka 58",
-     "content": "Mengubah ketentuan Pasal 222, sehingga seluruhnya berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -4176,7 +4214,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Dalam jangka waktu paling lambat 32 (tiga puluh dua) hari terhitung sejak tanggal permohonan diterima Panitera Mahkamah Agung, Mahkamah Agung wajib menyampaikan kepada para pihak salinan putusan peninjauan kembali yang memuat secara lengkap pertimbangan hukum yang mendasari putusan tersebut.\" Pasal II Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku setalah 120 (seratus dua puluh) hari terhitung sejak tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatannya dalam Lembaran negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 22 April 1998 ttd SOEHARTO Diundangkan di Jakarta pada tanggal 22 April 1998 MENTERI NEGARA SEKRETARIS NEGARA ttd SAADILLAH MURSJID LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 87 TAMBAHAN LEMBARA - NEGARA R.I. No. 3761 UTANG-PIUTANG KEPAILITAN PERUSAHAAN Kreditur Debitur Kurator Balai Harta Peninggalan (Penjelasan atas Lembaran Negara Republik Indonesia Tahun 1998 Nomor 87).",
+     "content": "Dalam jangka waktu paling lambat 32 (tiga puluh dua) hari terhitung sejak tanggal permohonan diterima Panitera Mahkamah Agung, Mahkamah Agung wajib menyampaikan kepada para pihak salinan putusan peninjauan kembali yang memuat secara lengkap pertimbangan hukum yang mendasari putusan tersebut.\"",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -4184,9 +4222,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 85% judul pasal di PDF yang terbaca (103 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..289): [14, 16, 17, 19, 20, 21, 22, 23, 24, 25]…"
   ],
   "publishMode": "QUARANTINE"

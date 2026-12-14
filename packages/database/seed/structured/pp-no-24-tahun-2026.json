@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 6,
-  "pasal": 8,
-  "ayat_angka": 7,
-  "huruf": 7
+  "pasal": 10,
+  "ayat_angka": 10,
+  "huruf": 9,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -38,7 +40,64 @@
    "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-2026/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2026/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Ekspor adalah kegiatan mengeluarkan barang dari daerah pabean Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2026/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Komoditas Sumber Daya Alam Strategis yang selanjutnya disebut Komoditas SDA Strategis adalah komoditas sumber daya alam yang ditetapkan Pemerintah dengan bangkan kepentingan nasional, stabilitas ekonomi, kebutuhan dalam negeri, dan/ atau pengelolaan sumber daya alam strategis nasional.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2026/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Badan Usaha Milik Negara yang selanjutnya disingkat BUMN adalah badan usaha yang memenuhi minimal salah satu ketentuan berikut:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2026/pasal-1/angka-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "seluruh atau sebag:an besar modalnya dimiliki oleh Negara Republik Indonesia melalui penyertaan langsung; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2026/pasal-1/angka-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "terdapat. . . SK No258596A EEPUBUK INDONESIA terdapat hak istimewa yang dimiliki Negara Republik Indonesia. Badan Usaha Milik Negara Ekspor yang selanjutnya disebut BUMN Ekspor adalah BUMN yang mendapatkan penugasan khusus oleh Pemerintah untuk melaksanakan kegiatan Ekspor Komoditas SDA Strategis.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-24-tahun-2026/bab-ii",
@@ -293,7 +352,16 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, semua ketentuan peraturan perundang-undangan yang mengatur mengenai pelaksanaan Ekspor Komoditas SDA Strategis, dilaksanakan sesuai dengan ketentuan Peraturan Pemerintah ini. Pasal 1O Peraturan Pemerintah ini mulai berlaku pada tanggal I Juni2026. Agar . . . SK No 258592 A REPUELIK INDONESTA Agar setiap penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 20 Mei 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 20 Mei 2C.26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 58 Salinan sesuai dengan aslinya KEM ENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA undangan dan Hukum. Djaman SK No252381A FRESIDEN REPUBLIK INDONESIA",
+     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, semua ketentuan peraturan perundang-undangan yang mengatur mengenai pelaksanaan Ekspor Komoditas SDA Strategis, dilaksanakan sesuai dengan ketentuan Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2026/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal I Juni2026. Agar . . . SK No 258592 A REPUELIK INDONESTA Agar setiap penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 20 Mei 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 20 Mei 2C.26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 58 Salinan sesuai dengan aslinya KEM ENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA undangan dan Hukum. Djaman SK No252381A FRESIDEN REPUBLIK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -301,11 +369,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..9): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

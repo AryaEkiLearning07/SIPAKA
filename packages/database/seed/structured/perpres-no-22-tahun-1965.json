@@ -25,12 +25,87 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 8,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dengan Peraturan Presiden ini kepada BAMUNAS diberikan tugas, wewenang dan tanggung jawab untuk mengatur pengawasan atas perkembangan harga barang dan jasa yang diproduksikan/diperdagangkan oleh Perusahaan Swasta Anggota OPS yang tergabung dalam BAMUNAS, selanjutnya disebut \"OPS\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pada BAMUNAS dan \"OPS\" masing-masing dibentuk Panitia Penetapan Harga yang masing-masing disebut \"Panitia Penetapan Harga pada Bamunas\" selanjutnya disebut \"P2H-BAMUNAS\" dan Panitia Penetapan Harga pada OPS yang selanjutnya disingkat \"P2H-OPS\". Anggota Panitia tersebut diangkat dan diberhentikan dengan surat keputusan Menteri Penasehat Presiden/Perdana Menteri Urusan Funds and Forces selaku Ketua Umum BAMUNAS. Dalam \"P2H-BAMUNAS\" duduk Wakil dari Departemen Perdagangan. Harga termaksud dalam pasal 1 ditetapkan oleh \"OPS\" yang bersangkutan berdasarkan kalkulasi biaya yang disetujui oleh \"OPS\" dan BAMUNAS.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "\"P2H-BAMUNAS\" bertugas memberikan pedoman tentang penetapan harga kepada \"P2H-OPS\" dan mengawasi pelaksanaannya oleh \"P2H-OPS\" ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "P2H-OPS bertugas melakukan pengawasan atas Perusahaan Swasta Anggota OPS tentang pelaksanaan penetapan harga seperti dimaksud dalam pasal 3. Perusahaan Swasta yang tidak melaksanakan Penetapan Harga ini dapat dicabut izin usahanya oleh Menteri yang membawahi bidang usaha Perusahaan yang bersangkutan atas usul Menteri Penasehat Presiden/Perdana Menteri Urusan Funds and Forces.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Kalkulasi biaya seperti dimaksud dalam pasal 3 disesuaikan sejauh mungkin dengan Pedoman Kalkulasi Biaya dan Penetapan Harga Jual seperti ditetapkan pada Peraturan Presiden No. 21 Tahun 1965.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Hal-hal yang belum diatur atau belum cukup diatur dalam Peraturan Presiden ini diatur lebih lanjut oleh Menteri Penasehat Presiden/Perdana Menteri Urusan Funds and Forces selaku Ketua Umum BAMUNAS dengan persetujuan Presidium Kabinet Dwikora Republik Indonesia. Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1965/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Desember 1965. Presiden Republik Indonesia. SUKARNO. Diundangkan di Jakarta pada tanggal 31 Desember 1965. Menteri/Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/119",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

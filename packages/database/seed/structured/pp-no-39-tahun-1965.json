@@ -28,12 +28,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-39-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "a. b. c. Membubarkan: Badan Pimpinan Umum Asuransi Kerugian yang dibentuk dengan Peraturan Pemerintah Nomor 13 tahun 1961 (L.N. R.I. tahun 1961 Nomor 34); Badan Pimpinan Umum Asuransi Jiwa yang dibentuk dengan Peraturan Pemerintah Nomor 213 tahun 1961 (L.N. R.I. tahun 1961 Nomor 256); Badan Pimpinan Umum Dana Tabungan dan Asuransi Pegawai Negeri yang dibentuk dengan Peraturan Pemerintah Nomor 16 tahun 1963 (L.N. R.I. tahun 1963 Nomor 22);",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-39-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Koordinasi, pembinaan dan pengawasan terhadap Perusahaan- perusahaan Negara yang termaktub dalam dictum Kedua dari Keputusan Presiden Nomor 293 tahun 1963, selanjutnya dilakukan oleh Menteri Urusan Perasuransian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-39-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan-ketentuan untuk melaksanakan Peraturan Pemerintah ini diatur lebih lanjut oleh Menteri Urusan Perasuransian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-39-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Semua peraturan dan ketentuan yang bertentangan dengan Peraturan Pemerintah ini dinyatakan batal dan tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-39-tahun-1965/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan menempatkan dalam lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 24 Desember 1965. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta pada tanggal 27 desember 1965. Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/112",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

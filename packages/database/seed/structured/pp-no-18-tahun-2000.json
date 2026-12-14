@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 2,
   "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 0.5
  },
  "nodes": [
   {
@@ -45,17 +47,29 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "dapat dilakukan secara langsung atau melalui dan ayat pengkonversian tagihan BPPN menjadi penyertaan modal. 4) Dalam … 4) Dalam hal BPPN tidak dapat melakukan pendanaan untuk keperluan Penyertaan Modal Sementara dengan cara sebagaimana dimaksud dalam ayat (3), pembiayaan Penyertaan Modal Sementara dapat dilakukan melalui antara lain menerbitkan surat utang. 5) Penyaluran pendanaan dalam rangka Penyertaan Modal Sementara oleh Menteri Keuangan setelah mendapat rekomendasi tertulis dari Komite Kebijakan Sektor Keuangan.\" 2. Menambah ketentuan baru diantaranya Pasal 64 dan Pasal 65 yang dijadikan Pasal 64A, yang berbunyi sebagai berikut: \"Pasal 64A bersifat hukum yang Terhadap kemungkinan gugatan atau tuntutan yang dapat menimbulkan kewajiban dengan pengambilan keputusan dan kebijakan yang sejalan dengan tugas dan wewenang Ketua, Wakil Ketua, Deputi Ketua dan seluruh pejabat BPPN, Menteri Keuangan serta Ketua dan anggota Komite Kebijakan Sektor Keuangan sebagaimana dimaksud dalam peraturan yang berlaku, sepanjang dilakukan dengan itikad baik, Pemerintah memberikan jaminan perlindungan.\" sehubungan perdata Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Pasal II Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Maret 2000 PRESIDEN REPUBLIK INDONESIA, ttd ABDURRAHMAN WAHID Diundangkan di Jakarta pada tanggal 31 Maret 2000 Pj. SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BONDAN GUNAWAN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 40",
+     "content": "dapat dilakukan secara langsung atau melalui dan ayat pengkonversian tagihan BPPN menjadi penyertaan modal. 4) Dalam … 4) Dalam hal BPPN tidak dapat melakukan pendanaan untuk keperluan Penyertaan Modal Sementara dengan cara sebagaimana dimaksud dalam ayat (3), pembiayaan Penyertaan Modal Sementara dapat dilakukan melalui antara lain menerbitkan surat utang. 5) Penyaluran pendanaan dalam rangka Penyertaan Modal Sementara oleh Menteri Keuangan setelah mendapat rekomendasi tertulis dari Komite Kebijakan Sektor Keuangan.\" 2. Menambah ketentuan baru diantaranya Pasal 64 dan Pasal 65 yang dijadikan Pasal 64A, yang berbunyi sebagai berikut: \"Pasal 64A bersifat hukum yang Terhadap kemungkinan gugatan atau tuntutan yang dapat menimbulkan kewajiban dengan pengambilan keputusan dan kebijakan yang sejalan dengan tugas dan wewenang Ketua, Wakil Ketua, Deputi Ketua dan seluruh pejabat BPPN, Menteri Keuangan serta Ketua dan anggota Komite Kebijakan Sektor Keuangan sebagaimana dimaksud dalam peraturan yang berlaku, sepanjang dilakukan dengan itikad baik, Pemerintah memberikan jaminan perlindungan.\" sehubungan perdata Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-18-tahun-2000/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Maret 2000 PRESIDEN REPUBLIK INDONESIA, ttd ABDURRAHMAN WAHID Diundangkan di Jakarta pada tanggal 31 Maret 2000 Pj. SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BONDAN GUNAWAN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 40",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 45,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "CAKUPAN RENDAH: hanya 50% judul pasal di PDF yang terbaca (4 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 30 Desember 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 161 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 75 TAHUN 2005 TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN BUKAN PAJAK YANG BERLAKU PADA DEPARTEMEN KEHAKIMAN DAN HAK ASASI MANUSIA UMUM Dalam rangka mengoptimalkan Penerimaan Negara Bukan Pajak guna menunjang Pembangunan Nasional, Penerimaan Negara Bukan Pajak pada Departemen Hukum dan Hak Asasi Manusia sebagai salah satu sumber penerimaan negara perlu dikelola dan dimanfaatkan untuk peningkatan pelayanan kepada masyarakat. Sehubungan dengan hal tersebut Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Buka Pajak Yang Berlaku Pada Departemen Kehakiman dan Peraturan Pemerintah Nomor 4 Tahun 2004 tentang Perubahan Atas Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman tidak ",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-75-tahun-2005",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 11,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 5,
+  "ayat_angka": 22,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -152,11 +154,194 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Tarif . . . Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia adalah sebagaimana ditetapkan dalam",
+     "content": "Tarif . . . Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia adalah sebagaimana ditetapkan dalam Lampiran Peraturan Pemerintah ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jenis Penerimaan Negara Bukan Pajak yang berasal dari keimigrasian keimigrasian penerimaan berupa dikenakan tarif sebesar Rp.0,- kepada : izin",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "orang asing dalam situasi Force Majeur;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "tenaga ahli asing dalam rangka kerjasama bantuan program atau proyek dari luar negeri kepada Pemerintah Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "mahasiswa atau siswa yang menerima beasiswa dari Pemerintah Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "orang asing yang menetap di Indonesia dan tidak mampu;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "orang asing di Indonesia dalam rangka pelaksanaan deportasi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "orang asing dalam rangka repatriasi ke Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "orang asing dalam rangka pelaksanaan asas timbal balik.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan keimigrasian berupa biaya beban dikenakan tarif sebesar US$ 0,- kepada orang asing :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "yang terganggu jiwanya (gila) dan harus dirawat di Rumah Sakit;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "dalam keadaan terpaksa;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "dalam penanganan Aparat Penegak Hukum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "dalam rangka melaksanakan putusan pengadilan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-75-tahun-2005/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan biaya pendaftaran administrasi dan pengumuman dalam berita negara atas permohonan pewarganegaraan Ridan uang jasa hukum pelayanan berupa perwarganegaraan/ . . . tarif sebesar pewarganegaraan/ naturalisasi dikenakan Rp.0,- dan 0% kepada pemohon pewarganegaraan yang tidak mampu;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 mempunyai tarif dalam bentuk satuan rupiah, satuan US dollar dan persentase.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Seluruh penerimaan yang bersumber dari jenis Penerimaan Negara Bukan Pajak dalam lampiran sebagaimana dimaksud dalam Pasal 1 wajib disetor langsung secepatnya ke Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketentuan lebih lanjut mengenai tatacara dan persyaratan pengenaan tarif sebagaimana dimaksud dalam Pasal 1 diatur oleh Menteri Hukum dan Hak Asasi Manusia, setelah mendapat persetujuan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pada saat Peraturan Pemerintah ini berlaku, Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 3837) dan Peraturan Pemerintah Nomor 4 Tahun 2004 tentang Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 10, Tambahan Lembaran Indonesia Nomor 4360) dicabut dan Negara Republik dinyatakan tidak berlaku. Pasal 7 . . .",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-75-tahun-2005/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku sejak tanggal orang mengetahuinya, memerintahkan Agar setiap pengundangan dengan penempatannya dalam Lembaran Negara Republik Indonesia. Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 30 Desember 2005 ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 30 Desember 2005 MENTERI HUKUM DAN HAK ASASI MANUSIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2005 NOMOR 161 Salinan sesuai dengan aslinya DEPUTI MENTERI SEKRETARIS NEGARA BIDANG PERUNDANG-UNDANGAN, ttd ABDUL WAHID",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

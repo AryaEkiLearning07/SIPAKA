@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
+  "bab": 7,
   "pasal": 2,
   "ayat_angka": 4,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -118,7 +120,34 @@
    "type": "PASAL",
    "orderIndex": 4,
    "label": "Pasal 4",
-   "content": "Besarnya gaji dan penghasilan serta hak lainnya yang sah bagi Ketua dan Anggota Komite Badan Pengatur sebagaimana dimaksud dalam Pasal 2 dan Pasal 3 adalah sebagaimana tercantum dalam",
+   "content": "Besarnya gaji dan penghasilan serta hak lainnya yang sah bagi Ketua dan Anggota Komite Badan Pengatur sebagaimana dimaksud dalam Pasal 2 dan Pasal 3 adalah sebagaimana tercantum dalam Lampiran Peraturan Presiden ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-16-tahun-2007/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Gaji dan penghasilan serta hak lainnya yang sah bagi Ketua dan Anggota Komite Badan Pengatur diberikan : a. untuk Ketua dan Anggota Komite Badan Pengatur masa jabatan 2003-2007 sejak yang bersangkutan dikukuhkan sebagai Ketua dan Anggota Komite Badan Pengatur sampai dengan berakhir masa jabatannya; b. untuk Ketua dan Anggota Komite Badan Pengatur masa jabatan Tahun 2007 dan seterusnya diberikan sejak yang bersangkutan dikukuhkan sebagai Ketua dan Anggota Komite Badan Pengatur.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-16-tahun-2007/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini, ditetapkan oleh Menteri Keuangan. Pasal 7 ...",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-16-tahun-2007/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 24 April 2007 PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO",
    "versionTag": "ORIGINAL",
    "children": []
   }

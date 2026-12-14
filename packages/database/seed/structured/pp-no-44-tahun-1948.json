@@ -24,18 +24,857 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 31,
+  "pasal": 60,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 31,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Di surakarta diadakan sebuah Balai Pendidikan Ahli Hukum yang penyelenggaraannya serta penetapan hari mendirikannya diserahkan kepada Menteri Kehakiman. & 2. Dari hal pendidikan pada B.P.A.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pada Balai Pendidikan Ahli hukum diberikan pendidikan keahlian dalam mata pelajaran: 1. 2. 3. 4. 5. Ilmu pengetahuan Hukum; Pengantar kedalam Tatahukum Indonesia; Hukum Islam; Ilmu pengetahuan Negara; Hukum Tata Antar Negara; Hukum Tata Negara Indonesia; Hukum Tata Pemerintahan Indonesia; Hukum Tata Perdata Adat; Hukum Tata Perdata Barat; 6. 7. 8. 9.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Hukum Tata Perdata Internasional;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Hukum Antara Warga",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Hukum Acara Perdata;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Hukum Tata Pidana Adat;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Hukum Tata Pidana Barat;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Hukum Acara Pidana;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Kriminologi;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Sosiologi;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Ekonomi;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Filsafat Hukum;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-2/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Notariat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pendidikan pada Balai Pendidikan Ahli hukum lamanya dua tahun, tetapi untuk pendidikan notariat ditambah dengan satu tahun lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pendidikan dibagi menjadi dua bagian, yakni bagian persiapan, ditutup dengan ujian persiapan pada akhir tahun pertama, dan bagian keahlian, ditutup dengan ujian keahlian pada akhir tahun kedua.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bagian keahlian meliputi atas dua jenis keahlian, manasuka: a. b. keahlian hukum tata perdata. keahlian hukum tata pidana.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Mereka yang lulus sesuatu ujian keahlian pada Balai Pendidikan Ahli Hukum memperoleh ijazah Ahli Hukum. & 3. Dari hal syarat untuk mengikuti pendidikan pada B.P.A. dan ikatan dinas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Yang boleh mengikuti pendidikan pada Balai Pendidikan Ahli hukum ialah: a. b. c. pendidikan mereka yang mempunyai ijazah S.M.A. Negeri atau balai pendidikan yang dengan resmi dipersamakannya; mereka yang tidak memenuhi syarat tersebut sub a, tetapi berdasarkan sudah atau diperolehnya, menurut pendapat Menteri kehakiman atas pertimbangan Dewan Penyelenggara, dapat dianggap tidak kurang kelengkapannya dari pada mereka yang memenuhi syarat tersebut sub a, untuk mengikuti pendidikan pada Balai termaksud, jika perlu dengan tambahan syarat-syarat tertentu; pegawai dari jawatan lingkungan Kementerian Kehakiman, yang memenuhi syarat-syarat tersebut sub a atau b dan oleh Menteri Kehakiman diperintahkan mengikuti pendidikan pada Balai pengetahun yang termaksud.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Oleh Menteri Kehakiman atas pertimbangan Dewan Penyelenggara, jika perlu dengan syarat-syarat tertentu, dapat diberikan pembebasan dari ujian dalam sesuatu mata pelajaran atau dalam sesuatu bagian, kepada mereka yang mempunyai ijazah resmi, bilamana syarat-syarat yang diperlukan untuk memperoleh ijazah tersebut cukup memberi jaminan tentang kepandaian yang diperlukan untuk ujian yang dibebaskan itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kemungkinan mengikuti pendidikan pada B.P.A., dengan mengingat syarat-syarat tersebut dalam pasal 5, terbuka sesudah dilakukan pendaftaran diri pada Direktur B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan pendaftaran itu, mahasiswa yang berkepentingan menyatakan bahwa ia sanggup bekerja dalam ikatan dinas dilingkungan Kementerian Kehakiman sekurang-kurangnya 2 tahun lamanya, segera sesudah memperoleh Ijazah Ahlihukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Selama mengikuti pendidikan tersebut, mahasiswa ikatan dinas dalam batas-batas anggaran belanja yang bersangkutan, dapat diberi tunjangan belanja sejumlah Rp. 1440.-, untuk satu tahun pendidikan, yang dibayarkan berangsur-angsur tiap-tiap awal bulan sekali kepadanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-7/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jika mahasiswa ikatan dinas menghentikan pendidikannya sebelum waktu yang semestinya, maka terserah kepada pendapat Dewan Pendidik ia dapat diharuskan membayar kembali sebagian atau segenap tunjangan yang pernah diterimanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-7/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Demikian juga, jika sesudah lulus ujian keahlian pada B.P.A. kesanggupan bekerja dalam ikatan dinas tidak dipenuhi segenapnya. Dalam hal ini pendapat Menteri Kehakimanlah yang menentukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kemungkinan mengikuti pendidikan pada B.P.A. dengan tiada kesanggupan bekerja dalam ikatan dinas tersebut, juga terbuka, menurut syarat-syarat termaksud pasal 7 ayat 1, dengan persetujuan Direktur B.P.A. Tetapi pendaftaran tidak dilakukannya, sebelum kepadanya dinyatakan bahwa sudah dibayarkan bea pendidikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah bea pendidikan ialah Rp. 120,- untuk satu tahun pendidikan, yang dengan ijin Direktur B.P.A. dapat dibayar berangsur-angsur.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pembayaran dilakukan kepada Sekretaris B.P.A. yang harus menyetorkannya kepada Kas Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Penetapan termuat dalam pasal 7 ayat 2, 3, 4, 5 dan pasal 8 tidak berlaku terhadap mereka yang termaksud dalam pasal 5 sub c. Tentang mereka ditentukan orang demi seorang menurut keadaannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Direktur B.P.A. dapat melakukan pendaftaran untuk mengikuti pendidikan dalam satu atau beberapa mata pelajaran saja, dengan persetujuan tenaga pendidik yang bersangkutan dan dengan syarat-syarat tertentu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan, Menteri Kehakiman, Hakim Mahkamah Agung, Jaksa Kejaksaan Agung, sewaktu-waktu dapat menghadiri segala pengajaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Direktur B.P.A. dengan persetujuan tenaga pendidik yang bersangkutan, dapat memberi kesempatan kepada mereka yang tidak terdaftar sebagai mahasiswa untuk mengikuti selama beberapa jam sesuatu pengajaran. & 4. Dari hal effectus civilis dari Ijazah B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Mereka yang telah memperoleh Ijazah Ahlihukum, dapat melanjutkan pendidikannya agar supaya memperoleh derajat akademis.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Syarat-syarat untuk kemungkinan itu, selain daripada yang termaksud dalam pasal 7 (2) akan diatur lebih lanjut pada waktunya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Kecuali syarat-syarat yang ditetapkan dalam peraturan negeri lain, maka ijazah Ahlihukum merupakan juga suatu syarat yang membuka kemungkinan: a. terhadap mereka yang mengikuti pendidikan keahlian hukum tatapidana, untuk diangkat dalam jabatan kejaksaan dan kehakiman, termasuk kepaniteraan, dan dalam jabatan lain yang masuk lingkungan Kementerian Kehakiman atau dalam jabatan Negeri lain-lainnya, yang selaras dengan pendidikan itu; terhadap mereka yang mengikuti pendidikan keahlian hukum tataperdata, untuk diangkat dalam jabatan yang masuk lingkungan Kementerian Kehakiman selain daripada jaksa dan hakim atau dalam jabatan Negeri lain-lainnya yang selaras dengan pendidikan itu, serta pula untuk menempuh ujian notaris menurut ketentuan-ketentuan pasal 25 s/d 28. b. & 5. Dari hal tenaga pendidik, Direktur muda dan Sekretaris B.P.A. serta pegawai lain-lain.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Tenaga pendidik terdiri atas: a. b. c. guru besar; guru besar luas biasa; pengajar; d. e. lektor; lektor muda",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-14/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Para tenaga penididik diangkat dan diberhentikan oleh Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-14/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dari antara para tenaga pendidik seorang diangkat menjadi Direktur B.P.A. dan seorang lagi menjadi Direktur muda B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-14/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Untuk tiap-tiap lowongan tenaga pendidik oleh Dewan Pendidik dimajukan usul yang disertai alasan cukup kepada Dewan Penyelenggara, yang meneruskanya dengan disertai pertimbangan kepada Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Tiap-tiap tenaga pendiidik diangkat untuk memberi pendidikan dalam mata pelajaran mata pelajaran tertentu yang disebutkan dalam surat pengangkatannya. Atas pertimbangan Dewan Penyelenggara Menteri Kehakiman dapat mengadakan perubahan-perubahan dalam hal itu, dengan catatan bahwa seorang tenaga pendidik tidak diserahi pendidikan dalam mata pelajaran lain yang tidak dikehendakinya sendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan persetujuan Ketua Dewan Penyelenggara tiap-tiap tenaga pendidik, kecuali pengajaran yang ia wajib memberikannya, boleh memberikan juga pengajaran lain-lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tiap-tiap penetapan Ketua Dewan Penyelenggara, baik yang memberikan maupun yang tidak memberikan persetujuan, diberitahukan dapat membatalkan penetapan itu. Kehakiman, Menteri kepada yang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Para tenaga pendidik, kecuali tenaga pendidik luar biasa dan pengajar, tidak merangkap jabatan atau pekerjaan lain, dengan tiada persetujuan Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "tenaga pendidik luar biasa atau pengajar, jika hendak menerima jabatan atau pekerjaan yang tidak dipangkunya pada waktu pengangkatannya, memperlakukan persetujuan Menteri Kehakiman, agar supaya dapat merangkapnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-18/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Oleh Dewan Penyelenggara, atas pertimbangan Dewan Pendidik, dalat juga diberikan kesempatan kepada orang lain dari pada yang tersebut dalam pasal 13 utuk mengadakan uraian-uraian, baik insidentil maupun kursoris, tentang hal-hal tertentu yang sesuai dengan maksud pendidikan pada B.P.A. ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-18/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan persetujuan Dewan Penyelenggara, tiap-tiap tenaga pendidik dapat memberikan kursus-kursus utuk mereka yang sudah tamat belajar dan para peminat lain, agar supaya mereka berkesempatan menyelaraskan diri dengan derajat kemajuan ilmu pengetahuan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-18/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penetapan Dewan Penyelenggara tentang hal-hal diatas dapat Kehakiman Menteri kepada yang diberitahukan membatalkannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jika ada tenaga pendidik yang berhalangan atau jika tiada tenaga pendidik, Direktur B.P.A. mengambil tindakan-tindakan sebagaimana perlu, agar supaya kelangsungan pendidikan tidak terganggu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika ada tenaga pendidik yang melalaikan kewajibannya atau berkelakuan tidak patut, Dewan Penyelenggaraa mengambil tindakan-tindakan lain pemberhentian untuk sementara waktu, dan memajukan usul-usul sebagaimana perlunya kepada Menteri Kehakiman, sampai pada pemecatan pula. sebagaimana hendaknya, antara",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-20/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk melakukan pekerjaan tata usaha B.P.A. dipekerjakan seorang pegawai Negeri dengan sebutan Sekretaris B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-20/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengangkatan dan pemberhentian penjabat ini dilakukan oleh Menteri Kehakiman atas usul Dewan Penyelenggara, pengangkatan dan pemberhentian pegawai lain-lainnya dilakukan oleh Direktur B.P.A. & 6. Dari hal pengurusan dan pengawasan B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-21",
+   "type": "PASAL",
+   "orderIndex": 21,
+   "label": "Pasal 21",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Guna urusan umum dan pengawasan B.P.A. dibentuk suatu Dewan Penyelenggara, terdiri dari seorang Ketua dan sebanyak- banyaknya enam orang anggota, diangkat dan diberhentikan oleh Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Direktur dan Direktur Muda B.P.A. dengan sendirinya menjadi anggota Dewan Penyelenggara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika Ketua berhalagan, salah seorang anggota yang diangkat, ewakilinya atas tunjukan Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dewan Penyelenggara dalam melakukan pekerjaannya, dibantu oleh Sekretaris B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dewan Penyelenggara menetapkan sendiri peraturan tentang pekerjaannya, yang harus dipersetujui oleh Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-21/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Ketua Dewan Penyelenggara berhak menghadiri semua rapat Dewan Pendidik; dapat mengadakan rapat bersama antara Dewan Penyelenggara dan Dewan Pendidik seseringkali dianggapnya perlu guna kepentingan B.P.A., dan harus mengadakannya apabila sebagian besar dari Dewan Penyelenggara atau Direktur serta Direktur Muda B.P.A. menghendakinya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-22",
+   "type": "PASAL",
+   "orderIndex": 22,
+   "label": "Pasal 22",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-22/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Para tenaga pendidik bersama-sama merupakan Dewan Pendidik yang diketuai oleh Direktur B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-22/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Direktur Muda B.P.A. mewakili Direktur B.P.A. dalam segala tugasnya, jika Direktur berhalangan. Selanjutnya pembagian pekerjaan antara mereka, ditetapkan oleh mereka sendiri bersama-sama, dengan persetujuan Dewan Penyelenggara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-22/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sekretaris B.P.A. membantu Dewan Pendidik dalam melakukan pekerjaannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-23",
+   "type": "PASAL",
+   "orderIndex": 23,
+   "label": "Pasal 23",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-23/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Penyelenggara memperhatikan segala hal pendidikan, baik yang mengenai ilmu pengetahuan maupun yang bersifat intern, termasuk tata tertib dikalangan para mahasiswa, dan dapat mengambil tindakan-tindakan sebagaimana dianggapnya perlu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-23/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Selanjutnya pimpinan harian atas B.P.A. dilakukan oleh Direktur B.P.A.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-24",
+   "type": "PASAL",
+   "orderIndex": 24,
+   "label": "Pasal 24",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-24/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Taman Pustaka Kementerian Kehakiman terbuka untuk tenaga pendidik dan mahasiswa B.P.A., yang dalam mempergunakannya, harus tunduk kepada peraturan-peraturan yang berlaku tentang itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-24/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepala Taman Pustaka tersebut dapat diserahi penyelenggaraan kepentingan perpustakaan B.P.A. dan untuk kewajiban itu dapat diberi tunjangan uang, selama anggaran belanja dari B.P.A. mengijinkannya. & 7. Dari hal pendidikan notariat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-25",
+   "type": "PASAL",
+   "orderIndex": 25,
+   "label": "Pasal 25",
+   "content": "Pada B.P.A. diadakan kesempatan untuk menempuh ujian notaris lengkap. Pendidikannya satu tahun lamanya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-26",
+   "type": "PASAL",
+   "orderIndex": 26,
+   "label": "Pasal 26",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-26/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dapat mengikuti pendidikan notariat ialah: a. b. mereka yang telah memperoleh ijazah Ahlihukum termaksud dalam pasal 12 sub b; mereka yang telah memperoleh ijazah ujian notaris bagian II sebelum tanggal 1 Maret 1942, dengan syarat- syarat tersebut dalam ayat yang berikut ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-26/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Mereka yang tersebut dalam ayat 1 sub b diatas, selama satu tahun pendidikan notariat itu, harus juga mengikuti pendidikan dalam mata pelajaran Hukum Islam, Hukum Tata perdata Adat, Hukum Antara warga, Hukum Tata perdata Internasional, Hukum Tata pemerintahan Indonesia, dan harus menempuh ujian dalam mata-pelajaran-mata tersebut, terkecuali dalam dua mata pelajaran-pelajaran yang disebut terakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-27",
+   "type": "PASAL",
+   "orderIndex": 27,
+   "label": "Pasal 27",
+   "content": "Pasal 7 dan 8, mutatis mutandis berlaku juga terhadap pendidikan notariat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-28",
+   "type": "PASAL",
+   "orderIndex": 28,
+   "label": "Pasal 28",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-28/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Mereka yang lulus ujian notaris lengkap memperoleh Ijazah Notaris lengkap.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-28/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Terhadap mereka dengan demikian terbuka kemungkinan untuk diangkat menjadi Kandidat Notaris. & 8. Dari hal lain-lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-29",
+   "type": "PASAL",
+   "orderIndex": 29,
+   "label": "Pasal 29",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-29/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hal-hal yang tidak atau tidak selengkapnya ditentukan dalam peraturan ini, ditetapkan oleh Dewan Pendidik dengan nasehat Dewan Penyelenggara, dalam suatu Peraturan rumah Tangga B.P.A. tersendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-44-tahun-1948/pasal-29/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan tersebut lebih dahulu harus dimintakan pengesahan dari Menteri Kehakiman. Aturan Peralihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-30",
+   "type": "PASAL",
+   "orderIndex": 30,
+   "label": "Pasal 30",
+   "content": "Dalam menyelenggarakan B.P.A. untuk pertama kalinya, Menteri Kehakiman dapat menyimpang dari ketentuan-ketentuan Peraturan ini, jika mengenai hal-hal yang usul atau pertimbangannya harus diajukan oleh Dewan Penyelenggara atau Dewan Pendidik. Aturan Penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-44-tahun-1948/pasal-31",
+   "type": "PASAL",
+   "orderIndex": 31,
+   "label": "Pasal 31",
+   "content": "Peraturan ini berlaku mulai pada hari diumumkan. Ditetapkan di Yogyakarta pada tanggal 7 Oktober 1948 PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diumumkan pada tanggal 7 Oktober 1948 Sekretaris Negara, A. G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

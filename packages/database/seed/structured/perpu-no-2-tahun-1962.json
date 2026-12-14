@@ -25,18 +25,92 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua perusahaan minyak di Indonesia diwajibkan ikut serta memenuhi kebutuhan dalam negeri akan hasil-hasil pengolahan minyak bumi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Bahagian masing-masing perusahaan dalam minyak bumi dan hasil- hasilnya seperti tersebut dalam pasal 1 ditetapkan menurut sistim pro rata penghasilan minyak mentah dari masing-masing perusahaan minyak.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-2-tahun-1962/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perusahaan-perusahaan yang mempunyai penyulingan sendiri wajib menerima dan mengolah minyak mentah dari perusahaan-perusahaan yang tidak mempunyai penyulingan, sepanjang minyak mentah itu menjadi bagiannya untuk memenuhi kewajiban-kewajiban menurut Peraturan Pemerintah Pengganti Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-2-tahun-1962/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal perusahaan-perusahaan bersangkutan tidak dapat memenuhi kewajibannya sendiri sebagai tersebut dalam pasal 1 dan 2 maka perusahaan-perusahaan tersebut diwajibkan menyediakan gantinya sesuai dengan kewajibannya dengan mengutamakan pembelian Minyak Bumi dan hasil-hasilnya dari perusahaan- perusahaan Minyak Negara dengan membayar nilainya dalam valuta asing.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Menteri Perindustrian Dasar/Pertambangan mengambil tindakan-tindakan pelaksanaan agar supaya tiap perusahaan minyak memenuhi kewajibannya seperti dimaksud dalam pasal 1, 2, 3. Pasal 5. …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hal-hal pelaksanaan yang belum cukup diatur dalam Peraturan Pemerintah Pengganti Undang-undang ini akan ditetapkan lebih landjut oleh Menteri Perindustrinn Dasar/Pertambangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1962/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada hari ditetapkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan Pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 Mei 1962. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di Jakarta. pada tanggal 12 Mei 1962. Sekretaris Negara, ttd MOHD. ICHSAN LEMBARAN NEGARA TAHUN 1962 NOMOR 18",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

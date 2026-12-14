@@ -24,12 +24,78 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Lambang Negara Republik Indonesia terbagi atas tiga bagian, yaitu: 1. Burung Garuda, yang menengok dengan kepalanya lurus kesebelah kanannya; Perisai berupa jantung yang digantung dengan rantai pada leher Garuda; Semboyan ditulis di atas pita yang dicengkeram oleh Garuda. 2. 3.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Perbandingan-perbandingan ukuran adalah menurut gambar tersebut dalam pasal 6. Warna terutama yang dipakai adalah tiga, yaitu Merah, Putih dan Kuning emas, sedang dipakai pula warna hitam dan warna yang sebenarnya dalam alam. Warna emas dipakai untuk seluruh burung Garuda, dan Merah-Putih didapat pada ruangan perisai di tengah-tengah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Garuda yang digantungi perisai dengan memakai paruh, sayap, ekor dan cakar mewujudkan lambang tenaga pembangun. Sayap Garuda berbulu 17 dan ekornya berbulu 8. Warna, perbandingan-perbandingan ukuran dan bentuk Garuda adalah seperti dilukiskan dalam gambar tersebut dalam pasal 6.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditengah-tengah perisai, yang berbentuk jantung itu, terdapat sebuah garis hitam tebal yang maksudnya melukiskan katulistiwa (aequator). Lima buah ruang pada perisai itu masing-masing mewujudkan dasar Panca Sila : I. Dasar Ketuhanan Yang Maha Esa terlukis dengan Nur Cahaya di ruangan tengah berbentuk bintang yang bersudut lima. II. Dasar Kerakyatan dilukiskan Kepala Banteng sebagai lambang tenaga rakyat. III. Dasar Kebangsaan dilukiskan dengan pohon beringin, tempat berlindung. IV. Dasar Peri Kemanusiaan dilukiskan dengan tali rantai bermata V. bulatan dan persegi. Dasar Keadilan Sosial dilukiskan dengan kapas dan padi, sebagai tanda tujuan kemakmuran.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Di bawah lambang tertulis dengan huruf latin sebuah semboyan dalam bahasa Jawa-Kuno, yang berbunyi : BHINNEKA TUNGGAL IKA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Bentuk, warna dan perbandingan ukuran Lambang Negara Republik Indonesia adalah seperti terlukis dalam lampiran pada Peraturan Pemerintah ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-66-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 17 Agustus 1950. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 17 Oktober 1951. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. PERDANA MENTERI, SUKIMAN WIRJOSANDJOJO Diundangkan Pada tanggal 28 Nopember 1951. MENTERI KEHAKIMAN, MOEHAMMAD NASROEN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -24,18 +24,175 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 9,
+  "pasal": 8,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Badan-badan yang bersangkutan dapat dibebaskan dari kewajiban untuk membayar nilai lawan H.P.N., H.P.N.tambahan, bea masuk alat-alat, barang- barang dan sebagainya yang diimpor untuk keperluan pembangunan proyek- proyek yang dibiayai dengan kredit luar negeri atas dasar production sharing.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepada Badan-badan penyelenggara proyek atas dasar Production Sharing dapat diberikan \"tax holiday\", yaitu pembebasan pembayaran pajak perusahaan selama maksimum 5 tahun, setelah proyek yang bersangkutan memperoleh sesuatu hasil menurut rencana.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Proyek-proyek tersebut memperoleh kesempatan untuk mengurangi labanya dengan penysutan (depreciation) dalam bentuk fiskal atas alat-alat perusahaan setgelah masa tax holiday berakhir.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pembayaran kembali kredit luar negeri atas dasar production sharing diambil dari hasil devisen/produksi dalam nilai devisen yang dihasilkan oleh proyek yang dibangun itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembayaran kembali yang dimaksud diatur menurut peraturan devisen yang berlaku pada saat pembayaran itu dilakukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Besarnya bagian dari devisen/produksi dalam nilai devisen yang dipergunakan untuk pembayaran kembali, ditetapkan berdasarkan perhitungan )cost accounting) sesuai dengan macam dan sifat proyek yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila keadaan keuangan negara mengizinkan, maka biaya proyek Pemerintah dibebankan pada Anggaran Belanja Pembangunan. Dalam hal ini harus terlebih dahulu diperoleh persetujuan dari Wakil Menteri Pertama bidang Keuangan. Khususnya untuk proyek-proyek Swasta yang dibiayai dengan kredit luar negeri atas dasar Production Sharing, pengeluaran-pengeluaran rupiah sejauh mungkin didasarkan atas pengerahan funds and forces.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk membantu Belanja Rupiah buat biaya-biaya lokal guna membangun proyek tersebut dapat diusahakan pengimporan serta penjualan barang- barang konsumsi dan lain-lain yang dibutuhkan oleh paasaran Indonesia, dimana barang-barang tersebut dapat dimasukkan sebagai bagian dari pada proyek seluruhnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Jaminan Bank baagi Perusahaan yang didirikan dengan kredit luar negeri atas dasar production sharing tidak diberikan secara otomatis oleh Bank Indonesia. Keperluan akan jaminan dimaksud diperiksa setiap kali dengan mengindahkan Undang-undang Pokok Bank Indonesia, yang melarang pemberian jaminan blangko.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Karena kredit luar negeri atas dasar production sharing pada hakekatnya mempunyai prinsip dan pengertian yang sama dengan kredit yang didapat dari luar negeri, maka perusahaan yang bersangkutan harus sejak semula dimiliki oleh pihak Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pimpinan - (Management) dari proyek-proyek tersebut harus pada pokoknya dipegang oleh pihak Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pihak asing dapat diikut-sertakan dalam management, atau dalam bentuk lain misalnya sebagai team ahli teknis/pembantu pimpinan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-1963/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dimana tenaga pihak asing sangat diperlukan untuk sepenuhnya turut serta didalam pimpinan, maka izin dari Panitia Menteri Urusan Kredit Luar Negeri atas dasar \"Production Sharing\" harus diperoleh terlebih dahulu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-1963/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari ditetapkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 26 September 1963. Presiden Republik Indonesia, ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 26 September 1963. Sekretaris Negara, ttd. A.W. SURJOADININGRAT, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1963 NOMOR 97",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

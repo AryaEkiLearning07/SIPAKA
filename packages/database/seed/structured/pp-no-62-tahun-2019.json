@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 12,
+  "bab": 3,
+  "pasal": 14,
   "ayat_angka": 2,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.6
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-62-tahun-2019/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "SK No 004576 A REPUBLIK INDONESIA Beberapa ketentuan dalam Peraturan Pemerintah Nomor 46 Tahun 2OO7 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam (Lembaran Negara Republik Indonesia Tahun 2OO7 Nomor lO7, Tambahan Lembaran Negara Republik Indonesia Nomor 4757) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 5 Tahun 2011 tentang Perubahan Atas Peraturan Pemerintah Nomor 46 Tahun 2OO7 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam (Lembaran Negara Republik Indonesia Tahun 2oll Nomor 16, Tambahan Lembaran Negara Republik Indonesia Nomor 5195), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-62-tahun-2019/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan ayat (1) Pasal 2 diubah dan setelah ayat (3) Pasal 2 ditambahkan 2 (dua) ayat yakni ayat (4) dan ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-62-tahun-2019/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "sehingga Pasal 2 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-62-tahun-2019/pasal-2",
    "type": "PASAL",
@@ -52,7 +82,7 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Bidang lainnya sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah tersendiri. Kekayaan Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam merupakan kekayaan negara yang tidak dipisahkan. Ketentuan mengenai pelaksanaan wewenang sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Ketua Dewan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No 004579 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 September 2019 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 17 September 2019 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 165 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Deputi B dan Perundang-undangan, anna Djaman SK No 004580A REPUBLIK INDONESIA",
+     "content": "Bidang lainnya sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah tersendiri. Kekayaan Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam merupakan kekayaan negara yang tidak dipisahkan. Ketentuan mengenai pelaksanaan wewenang sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Ketua Dewan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -166,13 +196,23 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-62-tahun-2019/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No 004579 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 September 2019 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 17 September 2019 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2019 NOMOR 165 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Deputi B dan Perundang-undangan, anna Djaman SK No 004580A REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..2): [1]"
+   "CAKUPAN RENDAH: hanya 60% judul pasal di PDF yang terbaca (5 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

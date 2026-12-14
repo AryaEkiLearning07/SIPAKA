@@ -26,12 +26,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-52-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "a. b. Milik perusahaan Royal Interocean Lines yang ada didalam wilayah Republik Indonesia dikenakan nasionalisasi. Nasionalisasi tersebut meliputi seluruh cabang-cabang dan bagian-bagian perusahaan tersebut di Indonesia,",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-52-tahun-1960/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "tentang penguasaan dan penggunaan milik Kebijaksanaan dan pelaksanaan perusahaan Royal Interocean Lines yang dikenakan nasionalisasi ini diserahkan sepenuhnya kepada Menteri Perhubungan Laut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-52-tahun-1960/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berdaya surut hingga tanggal 3 Desember 1957. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 23 Desember 1960 Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta, pada tanggal 23 Desember 1960. Pejabat Sekretaris negara, SANTOSO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

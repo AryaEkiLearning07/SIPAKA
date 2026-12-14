@@ -30,9 +30,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 125,
-  "ayat_angka": 202,
-  "huruf": 141
+  "pasal": 141,
+  "ayat_angka": 213,
+  "huruf": 139,
+  "pasal_di_pdf": 144,
+  "cakupan": 0.979
  },
  "nodes": [
   {
@@ -640,7 +642,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "nasional; memiliki potensi sebagai sentra pengembangan produksi; dan",
+         "content": "nasional;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -649,7 +651,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "provinsi; dan kesesuaian agroekosistem dan dapat berkembang secara signifikan baik dari aspek teknis, manajemen, dan sumber daya manusia Petani.",
+         "content": "provinsi; dan",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -658,7 +660,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "kabupaten/kota. (21 Kawasan budi daya pertanian sebagaimana dimaksud pada ayat (1) berupa kawasan Tanaman pangan, hortikultura, perkebunan, dan peternakan. Pasal 10. . . SK No277508A FRESIDEN REFUEUK INDONESIA Pasal 1O Kawasan budi daya pertanian nasional sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a memiliki kriteria paling sedikit:",
+         "content": "kabupaten/kota. (21 Kawasan budi daya pertanian sebagaimana dimaksud pada ayat (1) berupa kawasan Tanaman pangan, hortikultura, perkebunan, dan peternakan. Pasal 10. . . SK No277508A FRESIDEN REFUEUK INDONESIA",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -667,10 +669,19 @@
      ]
     },
     {
-     "canonicalPath": "pp-no-7-tahun-2026/pasal-1l",
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-10",
      "type": "PASAL",
-     "orderIndex": 1.1,
-     "label": "Pasal 1l",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Kawasan budi daya pertanian nasional sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a memiliki kriteria paling sedikit: a. memiliki potensi sebagai sentra pengembangan produksi; dan b. kesesuaian agroekosistem dan dapat berkembang secara signifikan baik dari aspek teknis, manajemen, dan sumber daya manusia Petani.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
      "content": "Kawasan budi daya pertanian nasional sebagaimana dimaksud dalam Pasal 10 ditetapkan oleh Menteri dengan mengacu pada: a. rencana tata ruang wilayah nasional, provinsi, dan kabupaten/kota; b. peta potensi pengembangan kawasan pertanian, peta kesesuaian Lahan pertanian, dan peta tematik pertanian lainnya; dan/ atau c. penetapan Lahan pertanian pangan berkelanjutan.",
      "versionTag": "ORIGINAL",
      "children": []
@@ -973,11 +984,20 @@
      "type": "PASAL",
      "orderIndex": 21,
      "label": "Pasal 21",
-     "content": "Sarana budi daya pertanian terdiri atas: a. Benih Tanaman dan benih hewan atau bibit hewan; b. Pupuk; c. pestisida; d. pakan; dan e. Alat dan Mesin. Bagian Kedua Benih Tanaman dan Benih Hewan atau Bibit Hewan Paragraf 1 Benih Tanaman Pasal22",
+     "content": "Sarana budi daya pertanian terdiri atas: a. Benih Tanaman dan benih hewan atau bibit hewan; b. Pupuk; c. pestisida; d. pakan; dan e. Alat dan Mesin. Bagian Kedua Benih Tanaman dan Benih Hewan atau Bibit Hewan Paragraf 1 Benih Tanaman",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-21/ayat-1",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-22/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1149,11 +1169,30 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Petani kecil sebagaimana dimaksud dalam Pasal 25 ayat (21 melaporkan hasil pencarian dan pengumpulan SDG Tanaman kepada bupati/wali kota. (21 Bupati/wali kota sebagaimana dimaksud pada ayat (1) melaporkan hasil pencarian dan pengumpulan SDG Tanaman kepada Menteri dengan tembusan kepada gubernur. Pasal27 Bank genetik sebagaimana dimaksud dalam Pasal 25 ayat (41 disediakan oleh Menteri sebagai tempat penyimpanan SDG Tanaman yang berbentuk kebun koleksi dan/atau tempat penyimpanan berpendingin. (21 Bank genetik sebagaimana dimaksud pada ayat (1) berfungsi:",
+       "content": "Petani kecil sebagaimana dimaksud dalam Pasal 25 ayat (21 melaporkan hasil pencarian dan pengumpulan SDG Tanaman kepada bupati/wali kota. (21 Bupati/wali kota sebagaimana dimaksud pada ayat (1) melaporkan hasil pencarian dan pengumpulan SDG Tanaman kepada Menteri dengan tembusan kepada gubernur.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-27/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Bank genetik sebagaimana dimaksud dalam Pasal 25 ayat (41 disediakan oleh Menteri sebagai tempat penyimpanan SDG Tanaman yang berbentuk kebun koleksi dan/atau tempat penyimpanan berpendingin. (21 Bank genetik sebagaimana dimaksud pada ayat (1) berfungsi:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-26/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-27/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1162,7 +1201,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-26/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-27/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1171,7 +1210,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-26/ayat-1/huruf-c",
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-27/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -1409,11 +1448,20 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Setiap Orang yang memasukkan benih untuk pertama kali ke dalam wilayah Negara Kesatuan Republik Indonesia tanpa memiliki izin introduksi sebagaimana dimaksud dalam Pasal 37 ayat (l) dikenai sanksi administratif berupa penarikan benih introduksi dari peredaran. (21 Dalam hal penarikan benih introduksi dari peredaran sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, dilakukan pencabutan izin usaha. Pasal 4O Ketentuan lebih lanjut mengenai tata sebagaimana dimaksud dalam Pasal 35 Pasal 38 diatur dalam Peraturan Menteri. cara introduksi sampai dengan",
+       "content": "Setiap Orang yang memasukkan benih untuk pertama kali ke dalam wilayah Negara Kesatuan Republik Indonesia tanpa memiliki izin introduksi sebagaimana dimaksud dalam Pasal 37 ayat (l) dikenai sanksi administratif berupa penarikan benih introduksi dari peredaran. (21 Dalam hal penarikan benih introduksi dari peredaran sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, dilakukan pencabutan izin usaha.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "Ketentuan lebih lanjut mengenai tata sebagaimana dimaksud dalam Pasal 35 Pasal 38 diatur dalam Peraturan Menteri. cara introduksi sampai dengan",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-41",
@@ -1996,44 +2044,16 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Setiap Orang yang mengedarkan benih tidak disertifikasi sebagaimana dimaksud dalam Pasal 46 ayat (1) dikenai sanksi administratif. (21 Pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri, gubernur, atau bupati/wali kota sesuai dengan kewenangannya. Menteri berkewajiban menyediakan cadangan Benih Tanaman pangan nasional. (21 Cadangan Benih Tanaman pangan nasional sebagaimana dimaksud pada ayat (1) dapat digunakan untuk:",
+       "content": "Setiap Orang yang mengedarkan benih tidak disertifikasi sebagaimana dimaksud dalam Pasal 46 ayat (1) dikenai sanksi administratif. (21 Pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri, gubernur, atau bupati/wali kota sesuai dengan kewenangannya.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-59/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "keadaan darurat;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-59/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "bencana alam; dan/ atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-59/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "bencana sosial.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-7-tahun-2026/pasal-59/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Sanksi administratif sebagaimana dimaksud pada ayat (l) berupa: Cadangan. . . SK No277524A N,EPUEUK INDONESIA Cadangan Benih Tanaman nasional sebagaimana dimaksud pada ayat (l) pemenuhannya dengan melibatkan gubernur dan bupati/wali kota.",
+       "content": "Sanksi administratif sebagaimana dimaksud pada ayat (l) berupa:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -2061,12 +2081,68 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Sanksi administratif berupa pencabutan izin sebagaimana dimaksud pada ayat (3) huruf b dikenakan apabila penarikan produk dari peredaran ssfagaimana dimaksud pada ayat (4) tidak dilaksanakan. Pasal 6O",
+       "content": "Sanksi administratif berupa pencabutan izin sebagaimana dimaksud pada ayat (3) huruf b dikenakan apabila penarikan produk dari peredaran ssfagaimana dimaksud pada ayat (4) tidak dilaksanakan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Menteri berkewajiban menyediakan cadangan Benih Tanaman pangan nasional. (21 Cadangan Benih Tanaman pangan nasional sebagaimana dimaksud pada ayat (1) dapat digunakan untuk:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "keadaan darurat;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "bencana alam; dan/ atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "bencana sosial.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Cadangan. . . SK No277524A N,EPUEUK INDONESIA Cadangan Benih Tanaman nasional sebagaimana dimaksud pada ayat (l) pemenuhannya dengan melibatkan gubernur dan bupati/wali kota.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-59/ayat-4",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-60/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -2368,48 +2444,20 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Pengusulan persyaratan teknis minimal menjadi Standar Nasional Indonesia sebagaimana dimaksud pada ayat (4) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Pasal T2 . . . SK No277528A FR,ESIDEN REPUBUK INOONESIA Pasal72 Label sebagaimana dimaksud dalam Pasal 71 ayat (1) harus berbahasa Indonesia dan paling kurang memuat keterangan tentang:",
+       "content": "Pengusulan persyaratan teknis minimal menjadi Standar Nasional Indonesia sebagaimana dimaksud pada ayat (4) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Pasal T2 . . . SK No277528A FR,ESIDEN REPUBUK INOONESIA",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-71/ayat-5/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "nama produk;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-71/ayat-5/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "asal produk;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-71/ayat-5/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "identitas Pelaku Usaha; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-71/ayat-5/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "informasi lain sesuai dengan karakteristik produk.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-72",
+     "type": "PASAL",
+     "orderIndex": 72,
+     "label": "Pasal 72",
+     "content": "Label sebagaimana dimaksud dalam Pasal 71 ayat (1) harus berbahasa Indonesia dan paling kurang memuat keterangan tentang: a. nama produk; b. asal produk; c. identitas Pelaku Usaha; dan d. informasi lain sesuai dengan karakteristik produk.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-73",
@@ -2565,15 +2613,24 @@
      "type": "PASAL",
      "orderIndex": 79,
      "label": "Pasal 79",
-     "content": "Pemerintah Pusat dan Pemerintah Daerah sesuai dengan dapat memberikan subsidi Pupuk yang diperuntukkan bagi Petani kecil. Paragraf 4 . . . SK No277530A N,EPUEUK INDONESIA Paragral 4 Cadangan Pupuk Pasal 8O Cadangan Pupuk terdiri atas: a. cadangan Pupuk nasional; b. cadangan Pupuk provinsi; dan c. cadangan Pupuk kabupaten/ kota.",
+     "content": "Pemerintah Pusat dan Pemerintah Daerah sesuai dengan dapat memberikan subsidi Pupuk yang diperuntukkan bagi Petani kecil. Paragraf 4 . . . SK No277530A N,EPUEUK INDONESIA Paragral 4 Cadangan Pupuk",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-7-tahun-2026/pasal-8l",
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-80",
      "type": "PASAL",
-     "orderIndex": 8.1,
-     "label": "Pasal 8l",
+     "orderIndex": 80,
+     "label": "Pasal 80",
+     "content": "Cadangan Pupuk terdiri atas: a. cadangan Pupuk nasional; b. cadangan Pupuk provinsi; dan c. cadangan Pupuk kabupaten/ kota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-81",
+     "type": "PASAL",
+     "orderIndex": 81,
+     "label": "Pasal 81",
      "content": "Cadangan Pupuk sebagaimana dimaksud dalam Pasal 80 dipergunakan untuk: a. keadaan darurat; b. bencana alam; dan/ atau c. bencana sosial.",
      "versionTag": "ORIGINAL",
      "children": []
@@ -2853,11 +2910,20 @@
      "type": "PASAL",
      "orderIndex": 89,
      "label": "Pasal 89",
-     "content": "Izin sementara sebagaimana dimaksud dalam Pasal 86 ayat (21 huruf c diberikan dalam hal terj adi serangan organisme pengganggu secara massal (outbreaks) di wilayah tertentu dan tidak ada pestisida yang terdaftar untuk organisme pengganggu dimaksud. Pasal 9O",
+     "content": "Izin sementara sebagaimana dimaksud dalam Pasal 86 ayat (21 huruf c diberikan dalam hal terj adi serangan organisme pengganggu secara massal (outbreaks) di wilayah tertentu dan tidak ada pestisida yang terdaftar untuk organisme pengganggu dimaksud.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-90",
+     "type": "PASAL",
+     "orderIndex": 90,
+     "label": "Pasal 90",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-89/ayat-1",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-90/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -2916,11 +2982,20 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Petani kecil yang memproduksi pestisida sebagaimana dimaksud pada ayat (5) dilakukan pembinaan dan pendataan oleh bupati/wali kota. Pasal92 Ketentuan lebih lanjut mengenai tata cara pemenuhan standar mutu, penjaminan efektivitas, dan pelabelan serta pembinaan dan pendataan Petani kecil sebagaimana dimaksud dalam Pasal 91 diatur dalam Peraturan Menteri.",
+       "content": "Petani kecil yang memproduksi pestisida sebagaimana dimaksud pada ayat (5) dilakukan pembinaan dan pendataan oleh bupati/wali kota.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-92",
+     "type": "PASAL",
+     "orderIndex": 92,
+     "label": "Pasal 92",
+     "content": "Ketentuan lebih lanjut mengenai tata cara pemenuhan standar mutu, penjaminan efektivitas, dan pelabelan serta pembinaan dan pendataan Petani kecil sebagaimana dimaksud dalam Pasal 91 diatur dalam Peraturan Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-93",
@@ -3156,11 +3231,20 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Pencabutan izin sebagaimana dimaksud dalam Pasal 97 ayat (3) huruf d dilakukan apabila penghentian sementara kegiatan usaha sebagaimana dimaksud pada ayat (4) tidak dilalsanakan. Pasal lOO Dalam hal tertentu, terhadap pelanggaran yang berat dapat langsung dijatuhi sanksi administratif tanpa dilakukan secara berjenjang.",
+       "content": "Pencabutan izin sebagaimana dimaksud dalam Pasal 97 ayat (3) huruf d dilakukan apabila penghentian sementara kegiatan usaha sebagaimana dimaksud pada ayat (4) tidak dilalsanakan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-100",
+     "type": "PASAL",
+     "orderIndex": 100,
+     "label": "Pasal 100",
+     "content": "Dalam hal tertentu, terhadap pelanggaran yang berat dapat langsung dijatuhi sanksi administratif tanpa dilakukan secara berjenjang.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-101",
@@ -3202,11 +3286,20 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Penggunaan pestisida sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan persyaratan kesehatan dan keselamatan kerja. Bagian Kelima Pakan Pasal 1O2 Sarana budi daya pertanian berupa pakan sebagaimana dimaksud dalam Pasal 21 huruf d dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Bagian Keenam Alat dan Mesin",
+       "content": "Penggunaan pestisida sebagaimana dimaksud pada ayat (1) dilakukan dengan memperhatikan persyaratan kesehatan dan keselamatan kerja. Bagian Kelima Pakan",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-102",
+     "type": "PASAL",
+     "orderIndex": 102,
+     "label": "Pasal 102",
+     "content": "Sarana budi daya pertanian berupa pakan sebagaimana dimaksud dalam Pasal 21 huruf d dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Bagian Keenam Alat dan Mesin",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-103",
@@ -3276,11 +3369,20 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Pengusulan persyaratan teknis minimal menjadi Standar Nasional Indonesia sebagaimana dimaksud pada ayat (5) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. (71 Ketentuan lebih lanjut mengenai persyaratan teknis minimal sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Menteri. Pasal 1O5 Setiap Orang yang melakukan pengadaan Alat dan Mesin wajib memperhatikan perlindungan konsumen sesuai dengan ketentuan peraturan perundang-undangan.",
+       "content": "Pengusulan persyaratan teknis minimal menjadi Standar Nasional Indonesia sebagaimana dimaksud pada ayat (5) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. (71 Ketentuan lebih lanjut mengenai persyaratan teknis minimal sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-105",
+     "type": "PASAL",
+     "orderIndex": 105,
+     "label": "Pasal 105",
+     "content": "Setiap Orang yang melakukan pengadaan Alat dan Mesin wajib memperhatikan perlindungan konsumen sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-106",
@@ -3295,7 +3397,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Jenis Alat dan Mesin terdiri atas: Ketentuan mengenai standar mutu sebagaimana dimaksud dalam Pasal 106 ayat (2) dikecualikan untuk produksi lokal atau Petani kecil. l2l Produksi lokal atau Petani kecil sebagaimana dimaksud pada ayat (1) hanya dapat mengedarkan AIat dan Mesin terbatas dalam satu kabupaten/ kota.",
+       "content": "Jenis Alat dan Mesin terdiri atas:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -3332,7 +3434,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Sertifikasi sebagaimana dimaksud pada ayat (2) dilakukan oleh lembaga sertifikasi produk yang terakreditasi. (41 Sertifikasi standar mutu minimal melalui pengujian produk sesuai persyaratan teknis minimal atau Standar Nasional Indonesia. Petani kecil sebagaimana dimaksud pada ayat (2) dilakukan pembinaan dan pendataan oleh bupati/wali kota.",
+       "content": "Sertifikasi sebagaimana dimaksud pada ayat (2) dilakukan oleh lembaga sertifikasi produk yang terakreditasi. (41 Sertifikasi standar mutu minimal melalui pengujian produk sesuai persyaratan teknis minimal atau Standar Nasional Indonesia.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3423,7 +3525,35 @@
        "type": "AYAT",
        "orderIndex": 9,
        "label": "Ayat (9)",
-       "content": "Ketentuan lebih lanjut mengenai syarat dan tata cara Sertifikasi dan pengujian sebagaimana dimaksud pada ayat (4) sampai dengan ayat (8) diatur dalam Peraturan Menteri. Pasal lO7",
+       "content": "Ketentuan lebih lanjut mengenai syarat dan tata cara Sertifikasi dan pengujian sebagaimana dimaksud pada ayat (4) sampai dengan ayat (8) diatur dalam Peraturan Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-107",
+     "type": "PASAL",
+     "orderIndex": 107,
+     "label": "Pasal 107",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-107/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Ketentuan mengenai standar mutu sebagaimana dimaksud dalam Pasal 106 ayat (2) dikecualikan untuk produksi lokal atau Petani kecil. l2l Produksi lokal atau Petani kecil sebagaimana dimaksud pada ayat (1) hanya dapat mengedarkan AIat dan Mesin terbatas dalam satu kabupaten/ kota.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-107/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Petani kecil sebagaimana dimaksud pada ayat (2) dilakukan pembinaan dan pendataan oleh bupati/wali kota.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -3442,7 +3572,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pengujian produk sebagaimana dimaksud dalam Pasal 106 ayat (8) dilakukan oleh lembaga uji yang terakreditasi oleh Komisi Akreditasi Nasional. (21 Dalam hal belum terdapat lembaga uji yang terakreditasi sebagaimana dimaksud pada ayat (l), Menteri dapat menunjuk lembaga uji yang teralreditasi dengan ruang lingkup sejenis sesuai dengan ketentuan peraturan perundang-undangan. Setiap Orang yang dan/atau mendistribusikan Alat dan Mesin yang tidak melakukan sosialisasi mengenai tata cara penggun4an, keselamatan, pemeliharaan, dan perbaikan Alat dan Mesin dikenai sanksi administratif. l2l Pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dilakukan oleh gubernur atau bupati/wali kota sesuai dengan kewenangannya.",
+       "content": "Pengujian produk sebagaimana dimaksud dalam Pasal 106 ayat (8) dilakukan oleh lembaga uji yang terakreditasi oleh Komisi Akreditasi Nasional. (21 Dalam hal belum terdapat lembaga uji yang terakreditasi sebagaimana dimaksud pada ayat (l), Menteri dapat menunjuk lembaga uji yang teralreditasi dengan ruang lingkup sejenis sesuai dengan ketentuan peraturan perundang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3451,11 +3581,48 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "lembaga uji yang ditunjuk sebagaimana dimaksud pada ayat (1) dilakukan evaluasi paling lama untuk jangka waktu 2 (dua) tahun. Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa:",
+       "content": "lembaga uji yang ditunjuk sebagaimana dimaksud pada ayat (1) dilakukan evaluasi paling lama untuk jangka waktu 2 (dua) tahun.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketentuan lebih lanjut mengenai lembaga penguji sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Pasall09... SK No 075660 A NEPUEUK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-109",
+     "type": "PASAL",
+     "orderIndex": 109,
+     "label": "Pasal 109",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Setiap Orang yang dan/atau mendistribusikan Alat dan Mesin yang tidak melakukan sosialisasi mengenai tata cara penggun4an, keselamatan, pemeliharaan, dan perbaikan Alat dan Mesin dikenai sanksi administratif. l2l Pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dilakukan oleh gubernur atau bupati/wali kota sesuai dengan kewenangannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -3464,7 +3631,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -3475,16 +3642,16 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-4",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Ketentuan lebih lanjut mengenai lembaga penguji sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Pasall09... SK No 075660 A NEPUEUK INDONESIA Pasal 1O9 Teguran tertulis sebagaimana dimaksud pada ayat (3) huruf a dilakukan paling banyak 2 (dua) kali dengan jangka waktu teguran masing-masing 14 (empat belas) hari berturut-turut.",
+       "content": "Teguran tertulis sebagaimana dimaksud pada ayat (3) huruf a dilakukan paling banyak 2 (dua) kali dengan jangka waktu teguran masing-masing 14 (empat belas) hari berturut-turut.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-5",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -3493,7 +3660,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-7-tahun-2026/pasal-108/ayat-6",
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-109/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
@@ -3514,6 +3681,71 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-110",
+     "type": "PASAL",
+     "orderIndex": 110,
+     "label": "Pasal 110",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-110/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pelindungan Pertanian dilaksanakan terhadap Tanaman dan hewan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-110/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pelindungan Pertanian terhadap Tanaman sebagaimana dimal<sud pada ayat (1) dilakukan melalui:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-110/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "sistem pengelolaan hama terpadu; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-7-tahun-2026/pasal-110/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "sistem penanganErn dampak perubahan iklim.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-7-tahun-2026/pasal-110/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pelindungan... SK No277540A BUK INDONESIA Pelindungan Pertanian terhadap hewan sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan di bidang peternakan dan kesehatan hewan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-2026/pasal-111",
+     "type": "PASAL",
+     "orderIndex": 111,
+     "label": "Pasal 111",
+     "content": "Pelindungan Pertanian terhadap Tanaman melalui sistem pengelolaan hama terpadu sebagaimana dimaksud dalam Pasal 110 ayat(21 hurufa dilaksanakan dengan: a. pencegahan masuknya OPT dari luar negeri ke dalam wilayah Negara Kesatuan Republik Indonesia dan tersebarnya OPT dari suatu area ke area lain di dalam wilayah Negara Kesatuan Republik Indonesia; dan b. Pengendalian OPI.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "pp-no-7-tahun-2026/pasal-112",
      "type": "PASAL",
@@ -4490,7 +4722,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..144): [10, 11, 22, 27, 40, 60, 62, 72, 77, 80]…"
+   "PASAL GAP (nomor hilang dari 1..144): [62, 77, 142]"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -24,17 +24,123 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 0.556
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-54-tahun-1981/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengubah ketentuan beberapa Pasal Peraturan Pemerintah Nomor 18 Tahun 1972 sebagai berikut : 1. Pasal 2 huruf b diubah sehingga berbunyi : \"Menteri ialah Menteri yang bertanggungjawab dalam bidang kelistrikan\". 2. Pasal 6 ayat (2) diubah sehingga berbunyi : \"Untuk dapat menyelenggarakan usaha-usaha sebagaimana dimaksud dalam ayat (1), maka Perusahaan mengadakan pedoman-pedoman teknis di bidang kelistrikan\". 3. Pasal 7 diubah sehingga berbunyi : \"Perusahaan sebagai badan hukum yang didirikan berdasarkan Peraturan Pemerintah ini merupakan satu-satunya Perusahaan Milik Negara di bidang kelistrikan, yang dilimpahi hak dan wewenang serta tanggung-jawab pembangkitan, transmisi dan distribusi tenaga listrik bagi kemanfaatan umum\". 4. Pasal 9 diubah sehingga berbunyi : \"Dengan tidak mengurangi isi dan makna dari ketentuan tersebut pada Pasal 7, Perusahaan dapat melaksanakan tugas-tugas khusus yang diberikan oleh Pemerintah cq. Menteri\". 5. Pasal 16 ayat (1) diubah sehingga berbunyi : \"Direksi menetapkan tarip dasar setelah mendapat persetujuan tertulis Menteri Pertambangan dan Energi untuk tiap-tiap golongan pemakai dalam penyediaan tenaga listrik dan jasa\".",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-1/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Menghapus ketentuan-ketentuan yang tercantum dalam Pasal 8 huruf c.2, d dan e, Pasal 10, Pasal 11, dan Pasal 19 ayat (3), dan Pasal 37.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Menambah tiga pasal baru, di antara Pasal 19 dan Pasal 20 menjadi Pasal 19 a, Pasal 19 b, dan Pasal 19 c yang berbunyi sebagai berikut : Pasal 19 a…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1981/pasal-19a",
+   "type": "PASAL",
+   "orderIndex": 19.1,
+   "label": "Pasal 19a",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-19a/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pembinaan terhadap Perusahaan dilakukan oleh Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-19a/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam rangka pelaksanaan ketentuan ayat (1), Menteri menetapkan lebih lanjut kewenangan Direktur Jenderal sesuai dengan bidang kegiatannya untuk melakukan pembinaan teknis terhadap Perusahaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1981/pasal-19b",
+   "type": "PASAL",
+   "orderIndex": 19.1,
+   "label": "Pasal 19b",
+   "content": "Pada Perusahaan dibentuk Dewan Pengawas yang bertanggungjawab kepada Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1981/pasal-19c",
+   "type": "PASAL",
+   "orderIndex": 19.1,
+   "label": "Pasal 19c",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-19c/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pengawas, terdiri dari unsur Departemen Teknis yang bersangkutan, Departemen Keuangan, Departemen/Instansi lain yang kegiatannya bersangkutan dengan Perusahaan, dan pejabat lain yang ditunjuk oleh Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1981/pasal-19c/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Salah seorang anggota Dewan Pengawas sebagaimana dimaksud dalam ayat (1) diangkat menjadi ketua.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1981/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah ini berlaku pada tanggal diundangkan. Agar... Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 24 Desember 1981 PRESIDEN REPUBLIK INDONESIA, ttd SOEHARTO Diundangkan di Jakarta pada tanggal 24 Desember 1981 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1981 NOMOR 74",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 55% judul pasal di PDF yang terbaca (9 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

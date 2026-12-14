@@ -24,18 +24,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-25-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 43 Peraturan Pemerintah No. 9 tahun 1954 diubah sehingga berbunyi sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-25-tahun-1955/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jika berhubung dengan keadaan setempat Panitia Pemungutan Suara menurut perhitungan tidak dapat menerima surat-surat suara pada waktu tersebut dalam pasal 41 ayat (1), maka Panitia Pemilihan Kabupaten menetapkan tanggal pemberian suara untuk daerah Pemungutan suara itu. Apabila pada waktu itu dalam daerah pemungutan suara yang bersangkutan ada satu tempat pemberian suara atau lebih, yang tidak dapat mengadakan pemberian suara pada waktunya, maka untuk tempat/tempat-tempat pemberian suara itu pemungutan suara diadakan secepat mungkin.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1955/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila suatu Panitia Pemilihan Kabupaten berpendapat bahwa, berdasarkan alasan-alasan yang tidak tercantum dalam Peraturan Pemerintah ini, disuatu atau dibeberapa daerah pemungutan suara atau diseluruh daerah pemungutan suara dalam daerah kabupatennya pemungutan suara tidak dapat dilakukan pada tanggal tersebut dalam pasal 41 ayat (1) ataupun berpendapat bahwa sahnya pemungutan suara tidak terjamin apabila dilakukan pada tanggal itu di daerah-daerah tersebut, maka Panitia Pemilihan Kabupaten itu mengusulkan kepada Pemerintah untuk menyatakan bahwa di daerah-daerah termaksud tidak akan diadakan pemungutan suara pada tanggal yang ditentukan dalam pasal 41 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1955/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Untuk daerah-daerah yang telah dinyatakan tidak dapat diadakan pemungutan suara pada tanggal tersebut dalam pasal 41 ayat (1), maka tanggal pemungutan suara ditetapkan oleh Panitia Pemilihan Kabupaten yang bersangkutan selambat- lambatnya dua bulan sesudah tanggal tersebut dalam pasal 41 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1955/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam menetapkan waktu-waktu dalam ayat (1) dan (3) harus diingat supaya Ketua Penyelenggara pemungutan suara mendapat kesempatan secukupnya untuk memenuhi ketentuan dalam pasal 47.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kalimat kedua dari pasal 78 ditambah dengan perkataan-perkataan: \"selambat-lambatnya dua bulan sesudah tanggal tersebut dalam pasal 41 ayat (1)\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1955/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 13 September 1955. PRESIDEN REPUBLIK INDONESIA. ttd SUKARNO MENTERI KEHAKIMAN, ttd. LOEKMAN WIRIADINATA MENTERI DALAM NEGERI, ttd. SUNARYO Diundangkan pada tanggal 14 September 1955 MENTERI KEHAKIMAN, ttd. LOEKMAN WIRIADINATA Pelaksanaan pasal 65 Undang-undang yang diatur dalam pasal 41 ayat (1) Peraturan Pemerintah No. 9/1954, menentukan tanggal 29",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

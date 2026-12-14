@@ -24,18 +24,205 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 9,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk jenis barang-barang tersebut dalam daftar peraturan ini bagi masing-masing daerah Karesidenan dan daerah Istimewa ditetapkan harga penjualan tertinggi (maximum).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Barang-barang termaksud dalam pasal 1 tidak boleh dijual dengan harga lebih dari pada yang ditetapkan dalam daftar dibawah ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pemilik dan Pengurus Toko-toko dan warung-warung yang menjual barang-barang termaksud dalam pasal 1 diwajibkan menempelkan harganya sedemikian rupa sehingga mudah terlihat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barang siapa menjual barang termaksud dalam pasal 1 lebih dari pada harga tertinggi yang ditetapkan dalam daftar peraturan ini, dihukum penjara selama-lamanya 5 tahun atau denda setinggi-tingginya Rp. 200.000,- (dua ratus ribu rupiah). Barang-barang yang dipergunakan untuk melakukan perbuatan termuat dalam pasal 4 ayat (1), (2) dan (3) dapat disita oleh Hakim.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang siapa tidak melakukan kewajiban termaksud dalam pasal 3, dihukum kurungan selama-lamanya 3 bulan atau denda setinggi-tingginya Rp. 500,- (lima ratus rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Barang siapa membeli barang-barang termaksud dalam pasal 1 dengan harga lebih dari pada yang ditetapkan dalam daftar dihukum kurungan selama-lamanya 3 bulan atau denda setinggi-tingginya Rp. 500,- (lima ratus rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Perbuatan termuat dalam pasal ini ayat (1) dianggap sebagai kejahatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-4/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Perbuatan termuat dalam pasal ini ayat (2) dan (3) dianggap sebagai pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang-barang yang disita tersebut di ayat (1) dalam pasal ini dijual oleh:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-54-tahun-1948/pasal-5/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Jawatan P.P.B.M., jikalau barang tersebut berupa bahan-bahan makanan dan minyak tanah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-54-tahun-1948/pasal-5/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Panitya yang terdiri atas Jawatan Koperasi, Perdagangan dan Kantor P.P.P., untuk barang-barang selain bahan makanan dan minyak tanah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Oleh Jawatan P.P.B.M. dan/atau Panitya termaksud dalam pasal ini ayat (2) huruf b, hasil bersih dari penjualan barang-barang yang disita, disetorkan dalam Kas Negeri pada hari penjualan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengusutan kejahatan dan pelanggaran termaksud dalam peraturan ini diserahkan kepada Polisi Ekonomi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-54-tahun-1948/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Polisi Negara, Corps Polisi Militer (C.P.M.), Pamong Praja dan pegawai Negeri yang pada umumnya bertugas mengusut kejahatan dan pelanggaran diwajibkan menyerahkan pengusutan perkara kepada Polisi Ekonomi pada tiap-tiap waktu mereka mendapatkan pelanggaran terhadap peraturan ini. Peraturan ini mulai berlaku pada tanggal 1 Nopember 1948 untuk selama 3 bulan (Nopember, Desember 1948 dan Januari 1949).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Dengan berlakunya peraturan ini, maka Peraturan Menteri Kemakmuran No. 12 tahun 1947 (tentang Peraturan Penetapan harga barang-barang) dicabut. Peraturan ini dapat disebut \"Peraturan tentang pembatasan harga barang-barang\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-54-tahun-1948/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 28 Oktober 1948. PRESIDEN REPUBLIK INDONESIA, ttd. SOEKARNO. Diumumkan pada tanggal 28 Oktober 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-54-tahun-1948/pasal-7'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

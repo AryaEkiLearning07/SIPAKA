@@ -24,12 +24,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 8,
+  "bab": 8,
+  "pasal": 11,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-35-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Kementerian Pertahanan terdiri atas: a. b. Pusat Kementerian Pertahanan; dan Angkatan Perang Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1953/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-35-tahun-1953/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pusat Kementerian Pertahanan terdiri atas: a. b. c.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-35-tahun-1953/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "a. b. umum materiil, keuangan, Bagian-bagian yang mengurus pekerjaan tata-usaha (kepegawaian, dan lain-lainnya) dan bagian-bagian yang mengurus pekerjaan lain khusus mengenai lapangan pekerjaan Kementerian Pertahanan; Organisasi lain-lainnya dari Kementerian Pertahanan yang teknis berdiri-sendiri; Kabinet dari Menteri Kepala-kepala Staf ketiga Angkatan yang tersebut dalam Pasal 3 dan Sekretaris Jenderal Kementerian Pertahanan dan penjabat lain yang ditunjuk oleh Menteri Pertahanan sebagai sekretarisnya, Kabinet Menteri Pertahanan berdiri langsung di bawah kekuasaan Menteri Pertahanan yang mengepalainya. Bagian-bagian tersebut pada ayat 1 sub a di atas berada di Jenderal harian Kementerian Pertahanan; Organisasi lain-lainnya sebagai yang dimaksud ayat 1 Pertahanan Sekretaris pimpinan terdiri bawah yang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-35-tahun-1953/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "a. b. sub b di atas berada di bawah pimpinan harian Sekretaris Jenderal Kementerian Pertahanan juga, kecuali jika Menteri Pertahanan menetapkan lain. Kabinet Menteri Pertahanan dibantu oleh beberapa panitia, tetap atau ad hoc, yang jumlahnya, susunan dan pengisian pun tugasnya masing-masing diatur oleh Menteri Pertahanan; Menteri Pertahanan menetapkan acara yang berlaku bagi Kabinet Menteri Pertahanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-35-tahun-1953/pasal-3",
    "type": "PASAL",
@@ -161,11 +209,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..8): [1, 2]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

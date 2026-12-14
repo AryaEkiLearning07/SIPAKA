@@ -25,17 +25,122 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 6,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 0.286
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-67-tahun-2011/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional sebagaimana telah diubah dengan Peraturan Presiden Nomor 35 Tahun 2010 diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 angka 3 diubah sehingga berbunyi sebagai berikut: Di antara …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "KTP berbasis NIK, yang selanjutnya disebut KTP Elektronik, adalah KTP yang memiliki spesifikasi dan format KTP Nasional dengan sistem pengamanan khusus yang berlaku sebagai identitas resmi yang diterbitkan oleh Instansi Pelaksana.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Di antara Pasal 10 dan Pasal 11 disisipkan 5 (lima) pasal baru, yakni Pasal 10 A, Pasal 10 B, Pasal 10 C, Pasal 10 D, dan Pasal 10 E yang berbunyi sebagai berikut: Pasal 10A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "KTP Elektronik merupakan KTP yang dilengkapi dengan chip berisi rekaman elektronik. KTP Elektronik sebagaimana dimaksud dalam Pasal 10 A Pasal 10B merupakan: Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan, dan Swasta wajib menyiapkan kelengkapan teknis yang diperlukan berkaitan dengan penerapan KTP elektronik. KTP Elektronik yang dimiliki penduduk berlaku efektif secara nasional mulai sejak diterbitkannya KTP Elektronik atau paling lambat tanggal 1 Oktober 2011. Instansi Pemerintah, Pemerintah Daerah, dan Lembaga Perbankan wajib melaporkan penyelenggaraan pelayanan sebagaimana dimaksud dalam Pasal 10 B ayat (2) setiap 6 (enam) bulan sekali sampai dengan tanggal 31 Desember 2012 hasil pemberlakuan KTP Elektronik kepada Presiden melalui Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Identitas resmi bukti domisili penduduk;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Bukti diri penduduk untuk pengurusan kepentingan yang berkaitan dengan administrasi pemerintahan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Bukti diri penduduk untuk pengurusan kepentingan pelayanan publik di Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan, dan Swasta yang berkaitan dengan dan tidak terbatas pada Perizinan, Usaha, Perdagangan, Jasa Perbankan, Asuransi, Perpajakan dan Pertanahan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "KTP Elektronik sebagaimana dimaksud pada ayat (1) berlaku secara nasional di seluruh wilayah Negara Kesatuan Republik Indonesia. Instansi ... Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan dan Swasta wajib memberikan pelayanan bagi penduduk dengan dasar KTP Elektronik dengan tidak mempertimbangkan tempat penerbitan KTP Elektronik. Kelengkapan teknis yang diperlukan sebagaimana dimaksud pada ayat (1) terdiri dari dan tidak terbatas pada pembaca kartu pintar, pemindai sidik jari dan aplikasi pembaca KTP Elektronik. Tahapan penerapan KTP Elektronik diatur lebih lanjut dengan Peraturan Menteri. Pasal 10E Menteri berhak meminta laporan penyelenggaraan pelayanan dengan menggunakan KTP Elektronik yang dilaksanakan oleh swasta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-67-tahun-2011/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan, dan Swasta tetap memberikan pelayanan kepada penduduk yang memiliki KTP non elektronik dengan lingkup kabupaten/kota tempat penerbitan KTP non elektronik sampai dengan tanggal 31 Desember 2012. Pasal 10C Ketentuan lebih lanjut mengenai kelengkapan teknis sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Pasal ... Pasal 10D Mekanisme pelaporan atas penyelenggaraan pelayanan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Menteri. Pasal …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-67-tahun-2011/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 27 September 2011 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum, dan Keamanan, Bistok Simbolon",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 28% judul pasal di PDF yang terbaca (7 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

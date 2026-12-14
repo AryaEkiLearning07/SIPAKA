@@ -25,49 +25,300 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 4,
+  "bab": 19,
+  "pasal": 19,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 19,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Uang tunggu diberikan kepada Pegawai Negeri tetap yang diperhentikan dengan hormat dari pekerjaannya karena : a. Perubahan susunan kantor, atau penghapusan kantor atau perubahan jumlah pegawai, sehingga tenaganya untuk sementara waktu tidak diperlukan; Tidak cakap, akan tetapi masih pula memenuhi syarat- syarat untuk sesuatu jabatan negeri yang lain; Sakit. b. c.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pegawai Negeri tetap menurut peraturan ini ialah : a. Pegawai yang telah mendapat kedudukan pegawai negeri tetap menurut pasal 15 dan pasal 16 \"Peraturan uang Tunggu\" (Peraturan Pemerintah Republik Indonesia (dahulu) No. 10 tahun 1949 juncto No. 1 tahun 1950). Pegawai Negeri termaksud dalam ayat (1), ayat (2) dan ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "dari pasal 1 \"Wachtgeldreglement\" (Staatsblad 1934 No. b. 209 setelah ditambah dan diubah kemudian).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada Pegawai Negeri sebagai dimaksudkan dalam pasal 1, diberikan uang-tunggu paling lama satu tahun. Masa ini dalam hal-hal tersebut di bawah dapat diperpanjang, tiap-tiap kali paling lama dengan satu tahun, akan tetapi jumlah masa pemberian uang-tunggu semuanya itu dengan memperhatikan ayat- ayat berikut tidak boleh lebih dari lima tahun : a. Apabila Pegawai Negeri tersebut dalam pasal 1 huruf c menurut surat keterangan Majelis Pemeriksa Kesehatan karena masih sakit, belum dapat bekerja kembali; Apabila Pegawai Negeri tersebut dalam pasal 1 huruf a atau b, belum dapat ditempatkan kembali pada sesuatu jabatan, sekalipun ia telah berusaha sungguh-sungguh untuk mendapat pekerjaan. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah segala masa menerima uang-tunggu bagi mereka tersebut dalam pasal 1 huruf b, tidak boleh lebih dari lima tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Uang-tunggu diberikan mulai bulan berikutnya bulan Pegawai Negeri diperhentikan dari pekerjaan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kecuali ketentuan-ketentuan dalam ayat (2) dan (3) pasal ini, maka banyaknya uang-tunggu adalah : a. 60% dari gaji-pokok terakhir (termasuk gaji tambahan peralihan) untuk tahun yang pertama, dan 50% dari gaji-pokok terakhir (termasuk gaji tambahan peralihan) untuk masa selanjutnya. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila terhadap Pegawai Negeri yang diperhentikan dengan hormat, dari pekerjaannya karena alasan termaksud dalam pasal 1, huruf a, dapat diterangkan pada waktu pemberhentiannya, bahwa besar kemungkinan ia segera akan dapat dipekerjakan kembali dalam pangkat yang sesuai dengan jabatan terakhir pada suatu jawatan Negeri lain, maka kepadanya diberikan uang-tunggu untuk tahun pertama 80%, tahun kedua 70%, tahun ketiga 60% dan seterusnya 50% dari gaji-pokok terakhir termaksud.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Banyaknya uang-tunggu yang dimaksudkan dalam ayat-ayat di atas ialah paling sedikit : a. b. R. 67,50 sebulan untuk tahun yang pertama dan R. 45,- sebulan untuk masa selanjutnya. R. 97,50 sebulan untuk tahun yang pertama dan R. 65,- sebulan untuk masa selanjutnya bagi yang beristeri (bersuami) atau mempunyai anak termaksud dalam pasal 4 Peraturan Pemerintah No. 16 tahun 1950 yang menjadi tanggungan penuh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Apabila Pegawai Negeri yang menerima uang-tunggu, jika ia bekerja terus, mendapat kenaikan gaji menurut peraturan yang berlaku, maka uang-tunggunya dapat diubah dan ditetapkan kembali atas dasar gaji baru. Ketentuan ini dikecualikan bagi Pegawai Negeri yang diperhentikan karena tidak cakap.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-5/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Apabila Pegawai Negeri yang menerima uang-tunggu karena sakit telah sembuh menurut Majelis Pemeriksa Kesehatan, akan tetapi tidak atau belum dapat dipekerjakan kembali, karena tidak/ belum ada lowongan, maka pemberian uang-tunggu kepadanya dapat diatur kembali menurut penetapan dalam ayat (2) pasal ini, dengan ketentuan, bahwa jumlah masa pemberian uang- tunggu semua itu tidak boleh lebih dari lima tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pecahan rupiah dari jumiah uang-tunggu dibulatkan menjadi satu rupiah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Pegawai Negeri yang menerima uang-tunggu, mendapat tunjangan keluarga dan tunjangan kemahalan menurut peraturan yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Pegawai Negeri yang menerima uang-tunggu diwajibkan : a. Senantiasa bersiap sedia untuk dipekerjakan kembali dan berusaha sungguh-sungguh untuk mendapat pekerjaan pada sesuatu kantor Negeri; Minta idzin lebih dahulu kepada Kepala Kantor yang bersangkutan, apabila ia mau pindah ke lain tempat. b.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pegawai Negeri termaksud dalam pasal 1 huruf a dan b selama ia menerima uang-tunggu dibolehkan bekerja sementara waktu pada suatu kantor Negeri atau perusahaan partikelir, akan tetapi hal ini tidak akan mengurangi kewajiban yang ditentukan dalam pasal 8.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila Pegawai Negeri tersebut dipekerjakan untuk sementara waktu pada sesuatu kantor Negeri atau perusahaan partikelir dengan mendapat penghasilan di samping uang-tunggu, maka besarnya uang-tunggu diubah sedemikian, sehingga jumlah uang- tunggu (termasuk tunjangan menurut pasal 7 peraturan ini) ditambah dengan penghasilan disamping uang-tunggu, paling banyak sama dengan penghasilan yang akan diterimanya, apabila ia bekerja terus dalam jabatannya semula.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kecuali ketentuan dalam ayat (2) pasal ini, maka apabila Pegawai Negeri yang dimaksudkan dalam pasal 1 pindah ke lain tempat tidak dengan idzin kepala Kantor yang bersangkutan atau menolak pekerjaan yang diberikan kepadanya yang menurut pendapat Kepala Kantor yang bersangkutan, dengan mengingat, pendidikan dan pengalaman Pegawai Negeri itu, patut diserahkan kepadanya, maka pemberian uang-tunggu itu dicabut mulai bulan berikutnya ia pindah ke lain tempat atau diperintahkan untuk bekerja.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan tersebut dalam ayat (1) pasal ini tidak dijalankan; a. b. Apabila Pegawai Negeri yang bersangkutan dapat mengemukakan alasan-alasan Yang dapat diterima oleh Kepala Kantor; Karena kesehatan Pegawai Negeri tidak mengizinkan menjalankan, pekerjaan itu, yang harus dinyatakan dengan Pemeriksa, Kesehatan. keterangan Majelis surat (3). Dalam hal termaksud dalam ayat (2) huruf b, uang-tunggu diubah menjadi uang-tunggu menurut pasal 3 huruf a, mulai bulan berikutnya bulan ia menerima surat keterangan dari Majelis Pemeriksa Kesehatan yang menyatakan bahwa ia belum dapat dipekerjakan kembali.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-15-tahun-1951/pasal-11",
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "Dengan mengingat ketentuan-ketentuan dalam pasal 10, ayat (1) dan (2), maka uang-tunggu tidak diberikan bilamana Pegawai Negeri yang telah diberitahukan lebih dahulu akan pemberhentiannya dari pekerjaan menolak pekerjaan yang lain yang diberikan kepadanya. Uang-tunggu diberikan dan dicabut oleh Pembesar yang berhak mengangkat, serendah-rendahnya oleh Kepala Jawatan. Pasal 12. Pasal 13. Terhadap putusan yang diambil oleh yang berwajib untuk mencabut atau tidak memberikan uang-tunggu, Pegawai Negeri yang berkepentingan dapat memajukan keberatannya dengan tertulis kepada Pembesar yang lebih atas. Pasal 14. Biaya perjalanan dari Pegawai Negeri Yang harus diperiksa oleh Majelis Pemeriksa Kesehatan, dipikul oleh Negeri menurut peraturan perjalanan dinas yang berlaku. Pasal 15.",
+   "content": "Dengan mengingat ketentuan-ketentuan dalam pasal 10, ayat (1) dan (2), maka uang-tunggu tidak diberikan bilamana Pegawai Negeri yang telah diberitahukan lebih dahulu akan pemberhentiannya dari pekerjaan menolak pekerjaan yang lain yang diberikan kepadanya. Uang-tunggu diberikan dan dicabut oleh Pembesar yang berhak mengangkat, serendah-rendahnya oleh Kepala Jawatan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Terhadap putusan yang diambil oleh yang berwajib untuk mencabut atau tidak memberikan uang-tunggu, Pegawai Negeri yang berkepentingan dapat memajukan keberatannya dengan tertulis kepada Pembesar yang lebih atas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Biaya perjalanan dari Pegawai Negeri Yang harus diperiksa oleh Majelis Pemeriksa Kesehatan, dipikul oleh Negeri menurut peraturan perjalanan dinas yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "pp-no-15-tahun-1951/pasal-11/ayat-1",
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-15/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Kepada Pegawai Negeri tetap termaksud pasal 2 peraturan ini Yang tidak atas kemauan sendiri diperhentikan dengan hormat dari pekerjaannya, yang kerena ketentuan-ketentuan dalam peraturan ini tidak berhak menerima lagi uang-tunggu dan berdasarkan penetapan-penetapan Yang berlaku baginya belum berhak menerima pensiun, dapat diberikan tunjangan, jika ia ternyata tidak mempunyai mata pencaharian cukup untuk penghidupannya sekeluarga. Kepada Pegawai Negeri tidak tetap tersebut di bawah ini, Pasal 16. yaitu : a. b. c. d. e. Yang tidak termasuk dalam ketentuan-ketentuan pasal 2 peraturan ini; Yang diberi gaji atau upah harian atas dasar P.G.P. 1948; Yang diberi gaji atau upah bulanan atas dasar P.G.P. 1948; Yang dipekerjakan sebagai \"niet organieke maandgelders\" atau \"daggelders\" menurut B.B.L. 1938/B.A.G. 1949; Yang setempat (\"Plaatselijk loonpeil\"); yang diperhentikan dengan hormat dari jabatannya karena alasan-alasan termaksud pasal 1 peraturan ini, diberikan uang lepas. tinggi-upah menurut diberi gaji",
+     "content": "Kepada Pegawai Negeri tetap termaksud pasal 2 peraturan ini Yang tidak atas kemauan sendiri diperhentikan dengan hormat dari pekerjaannya, yang kerena ketentuan-ketentuan dalam peraturan ini tidak berhak menerima lagi uang-tunggu dan berdasarkan penetapan-penetapan Yang berlaku baginya belum berhak menerima pensiun, dapat diberikan tunjangan, jika ia ternyata tidak mempunyai mata pencaharian cukup untuk penghidupannya sekeluarga. Kepada Pegawai Negeri tidak tetap tersebut di bawah ini,",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-15-tahun-1951/pasal-11/ayat-2",
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-15/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Pemberian tunjangan menurut ayat (1), pasal ini, dilakukan atas permintaan, tiap-tiap kali untuk 1 tahun lamanya dan paling lama untuk waktu 5 tahun, termasuk di dalamnya waktu dalam mana diterima uang-tunggu menurut peraturan ini. Uang-lepas termaksud dalam ayat (1) pasal ini diberikan sekaligus a. Bagi pegawai yang menerima gaji/upah bulanan, mulai bulan; Bagi pegawai yang menerima gaji/upah harian, mulai hari berikutnya ia diperhentikan dari jabatannya. b.",
+     "content": "Pemberian tunjangan menurut ayat (1), pasal ini, dilakukan atas permintaan, tiap-tiap kali untuk 1 tahun lamanya dan paling lama untuk waktu 5 tahun, termasuk di dalamnya waktu dalam mana diterima uang-tunggu menurut peraturan ini.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-15-tahun-1951/pasal-11/ayat-3",
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-15/ayat-3",
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Tunjangan tersebut diberikan mulai bulan berikutnya permintaan akan pemberian tunjangan dimajukan. Jumlah uang-lepas tersebut ialah : a. b. yang bersambungan Bagi yang menerima gaji/upah bulanan, 1 bulan penghasilan bersih untuk tiap-tiap 6 bulan bekerja terus-menerus waktu pemberhentian dari jabatan, sebanyak-banyaknya 6 bulan penghasilan bersih; dalam hal ini waktu yang kurang dari ½ tahun dibulatkan menjadi ½ tahun; Bagi yang menerima gaji/upah harian, 1 minggu penghasilan bersih untuk tiap-tiap 6 minggu bekerja terus-menerus saat pemberhentian dari jabatan, sebanyak-banyaknya 6 minggu penghasilan bersih; dalam hal ini 1 bulan dihitung 4 bersambungan dengan dengan yang minggu dan waktu yang kurang dari 6 minggu diperhitungkan menjadi 6 minggu. Pasal 17. Hal-hal yang tidak ditetapkan dalam peraturan ini, akan diputus oleh Kepala Urusan Pegawai setelah mendapat persetujuan Menteri Keuangan. Pasal 18. Peraturan ini tidak berlaku bagi Pegawai Negeri tetap yang telah diperhentikan dari pekerjaan sebelum tanggal peraturan ini mulai berlaku. Pasal 19. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 1 September 1950 Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 1 Maret 1951. WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA PERDANA MENTERI, MOHAMMAD NATSIR MENTERI KEUANGAN, SJAFRUDDIN PRAWIRANEGARA Diundangkan Pada tanggal 3 Maret 1951. MENTERI KEHAKIMAN, WONGSONEGORO",
+     "content": "Tunjangan tersebut diberikan mulai bulan berikutnya permintaan akan pemberian tunjangan dimajukan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-15-tahun-1951/pasal-11/ayat-4",
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-15/ayat-4",
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
@@ -76,14 +327,69 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "yaitu : a. b. c. d. e. Yang tidak termasuk dalam ketentuan-ketentuan pasal 2 peraturan ini; Yang diberi gaji atau upah harian atas dasar P.G.P. 1948; Yang diberi gaji atau upah bulanan atas dasar P.G.P. 1948; Yang dipekerjakan sebagai \"niet organieke maandgelders\" atau \"daggelders\" menurut B.B.L. 1938/B.A.G. 1949; Yang setempat (\"Plaatselijk loonpeil\"); yang diperhentikan dengan hormat dari jabatannya karena alasan-alasan termaksud pasal 1 peraturan ini, diberikan uang lepas. tinggi-upah menurut diberi gaji",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Uang-lepas termaksud dalam ayat (1) pasal ini diberikan sekaligus a. Bagi pegawai yang menerima gaji/upah bulanan, mulai bulan; Bagi pegawai yang menerima gaji/upah harian, mulai hari berikutnya ia diperhentikan dari jabatannya. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1951/pasal-16/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jumlah uang-lepas tersebut ialah : a. b. yang bersambungan Bagi yang menerima gaji/upah bulanan, 1 bulan penghasilan bersih untuk tiap-tiap 6 bulan bekerja terus-menerus waktu pemberhentian dari jabatan, sebanyak-banyaknya 6 bulan penghasilan bersih; dalam hal ini waktu yang kurang dari ½ tahun dibulatkan menjadi ½ tahun; Bagi yang menerima gaji/upah harian, 1 minggu penghasilan bersih untuk tiap-tiap 6 minggu bekerja terus-menerus saat pemberhentian dari jabatan, sebanyak-banyaknya 6 minggu penghasilan bersih; dalam hal ini 1 bulan dihitung 4 bersambungan dengan dengan yang minggu dan waktu yang kurang dari 6 minggu diperhitungkan menjadi 6 minggu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "Hal-hal yang tidak ditetapkan dalam peraturan ini, akan diputus oleh Kepala Urusan Pegawai setelah mendapat persetujuan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "Peraturan ini tidak berlaku bagi Pegawai Negeri tetap yang telah diperhentikan dari pekerjaan sebelum tanggal peraturan ini mulai berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1951/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 1 September 1950 Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 1 Maret 1951. WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA PERDANA MENTERI, MOHAMMAD NATSIR MENTERI KEUANGAN, SJAFRUDDIN PRAWIRANEGARA Diundangkan Pada tanggal 3 Maret 1951. MENTERI KEHAKIMAN, WONGSONEGORO",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..11): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]"
+   "PASAL KOSONG: 1 (['pp-no-15-tahun-1951/pasal-12'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

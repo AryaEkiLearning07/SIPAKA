@@ -29,9 +29,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 43,
-  "ayat_angka": 60,
-  "huruf": 29
+  "pasal": 47,
+  "ayat_angka": 62,
+  "huruf": 29,
+  "pasal_di_pdf": 47,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -695,7 +697,16 @@
      "type": "PASAL",
      "orderIndex": 20,
      "label": "Pasal 20",
-     "content": "Setiap unsur di lingkungan Sekretariat Jenderal Dewan Nasional dalam melaksanakan tugasnya harus menerapkan prinsip koordinasi, integrasi, dan sinkronisasi baik dalam lingkungan Sekretariat Jenderal Dewan Nasional maupun dalam hubungan antar instansi pemerintah baik pusat maupun daerah. Pasal 2 1 Setiap pimpinan unit organisasi harus menerapkan sistem pengendalian intern pemerintah di lingkungan masing-masing untuk mewujudkan terlaksananya mekanisme akuntabilitas publik melalui penyusunan perencanaan, pelaksanaan, dan pelaporan kinerja yang terintegrasi.",
+     "content": "Setiap unsur di lingkungan Sekretariat Jenderal Dewan Nasional dalam melaksanakan tugasnya harus menerapkan prinsip koordinasi, integrasi, dan sinkronisasi baik dalam lingkungan Sekretariat Jenderal Dewan Nasional maupun dalam hubungan antar instansi pemerintah baik pusat maupun daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-8-tahun-2022/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Setiap pimpinan unit organisasi harus menerapkan sistem pengendalian intern pemerintah di lingkungan masing-masing untuk mewujudkan terlaksananya mekanisme akuntabilitas publik melalui penyusunan perencanaan, pelaksanaan, dan pelaporan kinerja yang terintegrasi.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -870,7 +881,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Susunan Organisasi Dewan Kawasan terdiri atas: Untuk membantu pelaksanaan tugas Dewan Kawasan, dibentuk Sekretariat Dewan Kawasan.",
+       "content": "Susunan Organisasi Dewan Kawasan terdiri atas:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -907,7 +918,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Ketua sebagaimana dimaksud pada ayat (1) huruf a dijabat oleh gubernur. Sekretariat Dewan Kawasan dibentuk oleh Dewan Kawasan. Pasal 32... SK No 1i2832A REPUBLIK INOONESIA",
+       "content": "Ketua sebagaimana dimaksud pada ayat (1) huruf a dijabat oleh gubernur.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -970,11 +981,39 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "Wakil Ketua dijabat oleh gubernur lainnya. Bagian Ketiga Sekretariat Dewan Kawasan Pasal 3 I",
+         "content": "Wakil Ketua dijabat oleh gubernur lainnya. Bagian Ketiga Sekretariat Dewan Kawasan",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-8-tahun-2022/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-8-tahun-2022/pasal-31/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk membantu pelaksanaan tugas Dewan Kawasan, dibentuk Sekretariat Dewan Kawasan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-8-tahun-2022/pasal-31/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Sekretariat Dewan Kawasan dibentuk oleh Dewan Kawasan. Pasal 32... SK No 1i2832A REPUBLIK INOONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
       }
      ]
     },
@@ -1124,11 +1163,20 @@
      "type": "PASAL",
      "orderIndex": 39,
      "label": "Pasal 39",
-     "content": "Kepala, Pejabat Keuangan, dan pejabat Teknis sebagaimana dimaksud dalam pasal 3Z ayat (1) dapat diberikan nama/ nomenklatur lain. Pasal 40... SK No 112824A REPUBLIK INDONESIA Pasal 4O (l) Jabatan di lingkungan Administrator KEK dapat dijabat oleh Aparatur Sipil Negara atau non Aparatur Sipil Negara yang memiliki kompetensi, kualifikasi, dan persyaratan serta dipilih secara selektif dan transparan sesuai dengan kriteria dan kualifikasi yang ditentukan oleh Dewan Nasional.",
+     "content": "Kepala, Pejabat Keuangan, dan pejabat Teknis sebagaimana dimaksud dalam pasal 3Z ayat (1) dapat diberikan nama/ nomenklatur lain. Pasal 40... SK No 112824A REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-8-tahun-2022/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "(l) Jabatan di lingkungan Administrator KEK dapat dijabat oleh Aparatur Sipil Negara atau non Aparatur Sipil Negara yang memiliki kompetensi, kualifikasi, dan persyaratan serta dipilih secara selektif dan transparan sesuai dengan kriteria dan kualifikasi yang ditentukan oleh Dewan Nasional.",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-8-tahun-2022/pasal-39/ayat-2",
+       "canonicalPath": "perpres-no-8-tahun-2022/pasal-40/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -1332,7 +1380,16 @@
      "type": "PASAL",
      "orderIndex": 49,
      "label": "Pasal 49",
-     "content": "Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 33 Tahun 201O tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 150 Tahun 2014 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 33 Tahun 2O10 tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus (l,embaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2771, dicabut dan dinyatakan tidak berlaku. Pasal 5O Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 112892A PRESIOEN REPUELIK INOONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 Jantuari2022 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 12 Januai 2022 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 16 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Perundang-undangan Hukum, Djaman SK No 112890A",
+     "content": "Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 33 Tahun 201O tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 150 Tahun 2014 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 33 Tahun 2O10 tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus (l,embaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2771, dicabut dan dinyatakan tidak berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-8-tahun-2022/pasal-50",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 50",
+     "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 112892A PRESIOEN REPUELIK INOONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 Jantuari2022 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 12 Januai 2022 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 16 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Perundang-undangan Hukum, Djaman SK No 112890A",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -1343,7 +1400,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..49): [21, 31, 36, 38, 40, 43]"
+   "PASAL GAP (nomor hilang dari 1..50): [36, 38, 43]"
   ],
   "publishMode": "QUARANTINE"
  }

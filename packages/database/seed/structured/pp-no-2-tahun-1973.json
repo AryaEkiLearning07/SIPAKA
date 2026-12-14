@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 20 Januari 1973 SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, SH. MAYOR JENDERAL TNI. PRESIDEN REPUBLIK INDONESIA - 4 - PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 2 TAHUN 1973 TENTANG PEROBAHAN DAN TAMBAHAN ATAS PERATURAN PEMERINTAH NOMOR 6 TAHUN 1969 TENTANG PEMBEBANAN ATAS IMPOR PENJELASAN UMUM: Hingga saat ini uraian jenis barang-barang pada daftar tarip bea masuk yang merupakan Lampiran A dari Undang-undang Tarip Indonesia masih menggunakan sistim Klasipikasi Jenewa 1937. Sejalan dengan perkembangan teknologi modern dan perkembangan perdagangan internasional, maka berdasarkan Convention of Nomenclature for the Classification of Goods in Customs Tariff di Brussel tertanggal 15 Desember 1950 telah tersusun suatu daftar uraian jenis barang-barang yang dikenal sebagai \"Brussels Tariff Nomenclature\" (BTN) yang kini telah di gunakan oleh lebih dari 100 (seratus) negara yang meliputi sebagian besar dari pada perdagangan dunia. Sehubungan dengan hal-hal tersebut diatas dan dalam usaha memperlancar arus perdagangan internasional, demikian pula guna lebih menyempurnakan sistim pengumpulan dan pengolahan data statistik perdagangan",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-2-tahun-1973",
@@ -25,12 +25,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.6
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-2-tahun-1973/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 1 Peraturan Pemerintah Nomor 6 Tahun 1969 dirobah dan ditambah sehingga berbunyi sebagai berikut: (1). Daftar klasipikasi barang-barang yang tercantum pada daftar tarip bea masuk sebagaimana termaksud pada Lampiran A dari Undang-undang Tarip Indonesia ditetapkan berdasarkan sistim klasipikasi Brussels Tariff Nomenclature (BTN) menurut daftar terlampir pada Peraturan Pemerintah ini; (2). Tarip bea masuk ditetapkan sesuai dengan daftar termaksud pada ayat (1) Peraturan Pemerintah ini, dengan ketentuan bahwa tarip bea masuk untuk pos-pos yang termasuk dalam Schedule of Concenssion dari General Agreement of Tariff and Trade (GATT) tetap berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1973/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Pasal 2 Peraturan Pemerintah Nomor 6 Tahun 1969 dirobah dan ditambah sehingga berbunyi sebagai berikut: Bea masuk yang tersebut dalam daftar tarip bea masuk sebagaimana yang dimaksud pada Pasal 1 Peraturan Pemerintah ini, didasarkan pada: a. Suatu jumlah prosentase dari harga barang (ad valorum) atas dasar Cost, Insurance and Freight (CIF) dihitung kedalam Rupiah berdasarkan nilai dasar perhitungan bea masuk yang besarnya ditetapkan oleh Menteri Keuangan; b. Suatu … b. Suatu jumlah dalam Rupiah untuk setiap ukuran tertentu dari barang (ad. naturam) menurut apa yang tersebut pada lajur bea masuk dari pos yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1973/pasal-111",
+   "type": "PASAL",
+   "orderIndex": 111,
+   "label": "Pasal 111",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 31 Januari 1973. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 20 Januari 1973. PRESIDEN REPUBLIK INDONESIA, SOEHARTO JENDERAL TNI. Diundangkan di Jakarta pada tanggal 20 Januari 1973 SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, SH. MAYOR JENDERAL TNI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

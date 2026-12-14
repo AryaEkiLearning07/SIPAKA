@@ -24,18 +24,74 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-22-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mulai saat Peraturan Presiden ini diundangkan, semua Keresidenan dan Kewedanaan atau wilayah Pemerintahan yang setingkat, dengan nama apapun juga, diseluruh wilayah Indonesia dinyatakan hapus.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-22-tahun-1963/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pelaksanaan penghapusan dalam wilayah suatu Daerah sebagaimana dimaksudkan pada pasal 1, atas usul Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah tingkat I yang bersangkutan, dilakukan dengan Keputusan Menteri Pemerintahan Umum dan Otonomi Daerah, kecuali bagi Daerah Khusus Ibu-kota Jakarta Raya dilakukan dengan Keputusan Menteri Pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-22-tahun-1963/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan penghapusan dimaksudkan pada ayat (1) dalam pasal ini harus selesai selambat-lambatnya pada akhir tahun 1965. Segala peraturan perundangan dan keputusan-keputusan yang masih",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "berlaku mengenai pembentukan Keresidenan dan Kewedanaan atau wilayah Pemerintahan yang setingkat, dengan nama apapun juga, mulai saat pelaksanaan penghapusan sebagaimana dimaksudkan pada pasal 2 tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-22-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 25 Oktober 1963. Presiden Republik Indonesia, ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 25 Oktober 1963. Sekretaris Negara ttd. MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

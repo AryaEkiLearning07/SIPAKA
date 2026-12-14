@@ -24,18 +24,129 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 7,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-41-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada pegawai Negeri sipil/anggota Angkatan Kepolisian yang dipindahkan ke Propinsi Irian Barat dan digaji berturut- turut menurut \"P.G.P.N. 1961\" \"P.G.POL - 1961\" dibayarkan dalam mata uang rupiah Irian Barat (I.B. Rp.) berturut-turut menurut daftar lampiran A-1 dan A-2 peraturan ini ditambah dengan tunjangan kemahalan daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan kemahalan daerah tersebut dalam ayat (1) diatas dihitung menurut persentasi yang pada tanggal 30 April 1964 berlaku bagi masing-masing daerah/tempat di Propinsi Irian Barat dari 54% X gaji pokok berturut-turut menurut \"P.G.P.N' 1961\" dan \"P.G.POL-1961\" ditambah dengan persentasi tersebut X 10% X 54% gaji pokok tersebut X jumlah anak yang berhak atas tunjangan anak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jumlah 10% X 54% gaji pokok termaksud dalam ayat (2) di atas sekurang-kurangnya I.B. Rp. 10,- dan setinggi-tingginya I B. Rp. 100,-",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-41-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada pegawai Negeri sipil/anggota Angkatan Kepolisian yang untuk sementara waktu ditempatkan di Propinsi Irian Barat dan diperbantukn kepada Gubernur/Kepala Daerah Propinsi Irian Barat diberikan tunjangan kerja dalam mata uang Rupiah Irian Barat (I.B. Rp.) berturut-turut menurut daftar lampiran B-1 dan B-2 peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal pegawai Negeri Sipil/anggota Angkatan Kepolisian tersebut dalam ayat (1) di atas mendapat jaminan makan, perumahan dan perawatan sosial kepadanya diberikan tunjangan berturut-turut menurut daftar lampiran C-1 dan C-2 peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tunjangan kerja dan tunjangan tersebut dalam ayat (1) dan (2) diatas adalah bebas dari pajak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-41-tahun-1964/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pegawai Negeri sipil/anggota Angkatan Kepolisian yang dimaksud dalam ayat (1) di atas tetap menerima gaji penuh dan penghasilan lainnya dalam mata uang Rupiah (Rp.) menurut peraturan yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-41-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Penetapan penghasilan, tunjangan kerja dan tunjangan berturut-turut termaksud dalam pasal-pasal 1, 2 ayat (1), dan 2 ayat (2) diselenggarakan dengan surat keputusan Gubernur/Kepala Daerah Propinsi Irian Barat atas nama Menteri yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-41-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Hal-hal mengenai peraturan ini yang belum ditentukan atau yang dapat mengakibatkan sesuatu yang tidak dimaksudkan, diputus oleh Kepala Kantor Urusan Pegawai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-41-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 Desember 1964 PRESIDEN REPUBLIK INDONESIA, Ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 12 Desember 1964 SEKRETARIS NEGARA, Ttd. MOHD. ICHSAN",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

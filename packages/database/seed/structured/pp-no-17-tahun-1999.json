@@ -6,10 +6,7 @@
    "bahwa guna mencegah kerusakan sektor ekonomi yang lebih buruk, dipandang perlu untuk menjalankan fungsi penyehatan perbankan dan melaksanakan pengelolaan aset bank yang bermasalah, maka pemerintah memandang perlu untuk mengatur lebih lanjut wewenang badan khusus sesuai dengan peraturan perundang-undangan yang berlaku;",
    "bahwa sehubungan dengan itu, dipandang perlu menetapkan ketentuan tentang Badan Penyehatan Perbankan Nasional (BPPN) dengan Peraturan Pemerintah;"
   ],
-  "mengingat": [
-   "Pasal 5 ayat (2) Undang-Undang Dasar 1945;",
-   "Undang-undang Nomor 7 Tahun 1992 tentang Perbankan (Lembaran Negara Tahun 1992 Nomor 31, Tambahan Lembaran Negara Nomor 3472) sebagaimana telah diubah dengan Undang-undang Nomor 10 Tahun 1998 (Lembaran Negara Tahun 1998 Nomor 182, Tambahan Lembaran Negara Nomor 3790);"
-  ]
+  "mengingat": []
  },
  "penutup": "",
  "source": {
@@ -29,139 +26,2149 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
-  "pasal": 29,
-  "ayat_angka": 49,
-  "huruf": 29
+  "bab": 6,
+  "pasal": 66,
+  "ayat_angka": 171,
+  "huruf": 86,
+  "pasal_di_pdf": 66,
+  "cakupan": 1.0
  },
  "nodes": [
   {
-   "canonicalPath": "pp-no-17-tahun-1999/pasal-44",
-   "type": "PASAL",
-   "orderIndex": 44,
-   "label": "Pasal 44",
+   "canonicalPath": "pp-no-17-tahun-1999/bab-i",
+   "type": "BAB",
+   "orderIndex": 1,
+   "label": "BAB I",
+   "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-1",
-     "type": "AYAT",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-1",
+     "type": "PASAL",
      "orderIndex": 1,
-     "label": "Ayat (1)",
-     "content": "Dalam hal kerugian sebagaimana dimaksud dalam Pasal 43 huruf a diderita oleh Bank Dalam Penyehatan ditimbulkan akibat oleh kesalahan, kelalaian dan atau Transaksi Tidak Wajar dari anggota Direksi, Komisaris dan atau pemegang sahamnya, BPPN berwenang membebankan kerugian serta memperoleh ganti rugi dari pihak yang melakukan perbuatan dimaksud.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-2",
-     "type": "AYAT",
-     "orderIndex": 2,
-     "label": "Ayat (2)",
-     "content": "Tanpa mengurangi wewenang yang telah dimiliki, BPPN dapat mengajukan gugatan atau upaya hukum lain melalui badan peradilan yang berwenang, baik di dalam maupun di luar wilayah Republik Indonesia untuk mengupayakan diperolehnya ganti rugi.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3",
-     "type": "AYAT",
-     "orderIndex": 3,
-     "label": "Ayat (3)",
-     "content": "Ganti rugi sebagaimana dimaksud dalam ayat (1) meliputi ganti rugi dalam jumlah:",
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3/huruf-a",
-       "type": "HURUF",
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-1",
+       "type": "ANGKA",
        "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "keuntungan yang diterima oleh orang tersebut akibat dari transaksi itu; dan atau",
+       "label": "Angka 1",
+       "content": "Akta adalah akta jual beli atau akta pengalihan hak berupa akta otentik atau akta di bawah tangan, dimana dalam hal penjualan hak atas tanah oleh BPPN, akta jual beli haruslah berupa akta otentik yang dapat dibuat di hadapan Pejabat Pembuat Akta Tanah Khusus sesuai Peraturan Pemerintah Nomor 38 Tahun 1998.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3/huruf-b",
-       "type": "HURUF",
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-2",
+       "type": "ANGKA",
        "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "kerugian yang diderita Bank Dalam Penyehatan sebagai akibat dari Transaksi Tidak Wajar tersebut.",
+       "label": "Angka 2",
+       "content": "Aset Dalam Restrukturisasi adalah:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "segala benda berwujud dan benda tidak berwujud milik atau yang menjadi hak Bank Dalam Penyehatan dan atau perusahaan terafiliasi Bank Dalam Penyehatan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "segala benda berwujud dan benda tidak berwujud milik atau yang menjadi hak atau yang akan dialihkan kepada BPPN;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "segala benda berwujud dan benda tidak berwujud milik atau yang menjadi hak Debitur; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "segala benda berwujud dan benda tidak berwujud yang dimiliki oleh atau menjadi hak pemegang saham, direktur atau komisaris, sejauh diperlukan untuk menutup kerugian yang disebabkan oleh kesalahan atau kelalaian pemegang saham, direktur atau komisaris dari suatu Bank Dalam Penyehatan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Balai Lelang adalah suatu badan usaha yang diberi ijin untuk menyelenggarakan Pelelangan sesuai dengan ketentuan yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Bank adalah Bank sebagaimana dimaksud dalam Undang-undang Perbankan, yang berbadan hukum Indonesia kecuali:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Bank Umum yang didirikan bersama oleh satu atau lebih badan hukum Indonesia dan atau warga negara Indonesia dengan satu atau lebih badan hukum asing dan atau warga negara asing secara kemitraan namun tidak termasuk Bank Umum yang merupakan konversi dari lembaga keuangan bukan bank; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Bank Perkreditan Rakyat.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Bank Dalam Penyehatan adalah Bank yang ditetapkan dan diserahkan oleh Bank Indonesia kepada BPPN guna dilakukan program penyehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Debitur adalah setiap perorangan atau badan yang secara langsung atau tidak langsung mempunyai kewajiban pembayaran kepada:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-6/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Bank Dalam Penyehatan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-6/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "BPPN; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-6/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Perusahaan Terafiliasi Bank Dalam Penyehatan atau BPPN; termasuk Bank yang mempunyai kewajiban kepada Bank Indonesia dalam kaitan dengan Fasilitas Bank Indonesia.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Fasilitas Bank Indonesia adalah fasilitas surat berharga pasar uang, surat berharga pasar uang khusus, fasilitas dana talangan, fasilitas saldo debet, atau fasilitas pinjaman lain yang diberikan Bank Indonesia kepada Bank.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Kantor Lelang adalah Kantor Lelang Negara atau Balai Lelang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Kantor Lelang Negara adalah kantor lelang sebagaimana dimaksud dalam peraturan perundang-undangan yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Kantor Pendaftaran mencakup:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Badan Pertanahan Nasional untuk segala hak atas tanah yang telah bersertifikat dan hak tanggungan atas tanah;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Biro Administrasi Efek tempat dicatatkannya suatu Efek sebagaimana dimaksud dalam ketentuan pasar modal;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Camat atau Kepala Desa/Kepala Kelurahan untuk tanah-tanah yang belum bersertifikat;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Direktorat Jenderal Perhubungan Laut untuk kapal di atas 20 dwt atau Syah Bandar untuk kapal dengan ukuran di bawah 20 dwt;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Direktorat Lalu lintas Kepolisian Republik Indonesia untuk kendaraan bermotor;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "Direktorat Sertifikasi dan Kelaikan Udara Direktorat Jenderal Perhubungan Udara untuk kapal terbang; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-10/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "Kantor, badan atau instansi lain yang berfungsi melakukan pencatatan kepemilikan suatu barang atau kekayaan tertentu, termasuk Direksi yang melakukan pencatatan kepemilikan saham dalam buku daftar pemegang saham pada perseroan tertutup, Direktorat Jenderal Hak Atas Kekayaan Intelektual untuk pencatatan hak atas kekayaan intelektual, atau tempat didaftarkannya dan atau diperdagangkannya Efek, atau instansi lain yang berfungsi melakukan pencatatan atas kepemilikan atau penjaminan sesuai dengan peraturan perundang-undangan yang berlaku.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "Kewajiban Dalam Restrukturisasi adalah kewajiban yang tercatat dalam pembukuan (on balance sheet) dan yang tidak tercatat dalam pembukuan (off balance sheet) dari atau sehubungan dengan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-11/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Bank Dalam Penyehatan dan atau Perusahaan Terafiliasi Bank Dalam Penyehatan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-11/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Kekayaan milik Debitur; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-11/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Setiap benda berwujud dan benda tidak berwujud yang dimiliki oleh pemegang saham, direktur dan komisaris Bank Dalam Penyehatan tersebut sejauh diperlukan untuk menutup kerugian yang disebabkan oleh kesalahan atau kelalaian pemegang saham, direktur atau komisaris Bank Dalam Penyehatan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-12",
+       "type": "ANGKA",
+       "orderIndex": 12,
+       "label": "Angka 12",
+       "content": "Menteri adalah Menteri Keuangan Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-13",
+       "type": "ANGKA",
+       "orderIndex": 13,
+       "label": "Angka 13",
+       "content": "Nasabah Debitur adalah Nasabah Debitur sebagaimana dimaksud dalam Undang- undang Perbankan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-14",
+       "type": "ANGKA",
+       "orderIndex": 14,
+       "label": "Angka 14",
+       "content": "Nasabah Penyimpan adalah Nasabah Penyimpan sebagaimana dimaksud dalam Undang-undang Perbankan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-15",
+       "type": "ANGKA",
+       "orderIndex": 15,
+       "label": "Angka 15",
+       "content": "Pelelangan adalah:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-15/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "penjualan umum yang dilakukan oleh Kantor Lelang; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-15/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "penawaran umum, pengalihan, atau penjualan Efek yang diperdagangkan di Bursa Efek sesuai dengan ketentuan yang berlaku di Bursa Efek tempat terdaftarnya Efek yang bersangkutan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-16",
+       "type": "ANGKA",
+       "orderIndex": 16,
+       "label": "Angka 16",
+       "content": "Penyertaan Modal Sementara adalah penyertaan modal oleh BPPN pada Bank Dalam Penyehatan, Debitur dan atau badan hukum lain untuk sementara waktu guna memaksimalkan hasil penyelesaian dan pengelolaan Aset Dalam Restrukturisasi yang pelaksanaannya didasarkan pada Peraturan Pemerintah ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-17",
+       "type": "ANGKA",
+       "orderIndex": 17,
+       "label": "Angka 17",
+       "content": "Perusahaan Terafiliasi adalah perusahaan yang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-17/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Lebih dari 20% (dua puluh persen) sahamnya dimiliki oleh satu pemegang saham;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-17/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Lebih dari 20% (dua puluh persen) suara dalam RUPS dikuasai oleh satu pemegang saham; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-17/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Kontrol atas jalannya perusahaan, pengangkatan, dan pemberhentian Direksi dan Komisaris sangat dipengaruhi oleh satu pemegang saham.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-18",
+       "type": "ANGKA",
+       "orderIndex": 18,
+       "label": "Angka 18",
+       "content": "Surat Penunjukan Pembeli adalah surat di bawah tangan yang dibuat oleh BPPN, yang menunjuk pembeli yang sebenarnya atas suatu barang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-19",
+       "type": "ANGKA",
+       "orderIndex": 19,
+       "label": "Angka 19",
+       "content": "Surat Pernyataan Pembelian Sementara adalah surat di bawah tangan yang dibuat oleh BPPN, yang menyatakan maksud BPPN untuk membeli suatu barang untuk sementara waktu sampai dengan ditunjuknya pembeli barang yang sebenarnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-20",
+       "type": "ANGKA",
+       "orderIndex": 20,
+       "label": "Angka 20",
+       "content": "Transaksi Tidak Wajar adalah sebagaimana diatur dalam Undang-undang Perbankan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-1/angka-21",
+       "type": "ANGKA",
+       "orderIndex": 21,
+       "label": "Angka 21",
+       "content": "Undang-undang Perbankan adalah Undang-undang Nomor 7 Tahun 1992 Tentang Perbankan sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 1998.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1999/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "KELEMBAGAAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pendirian badan khusus sebagaimana dimaksud dalam Undang-undang Perbankan ditetapkan dengan Keputusan Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pendirian badan khusus sebagaimana dimaksud dalam ayat (1) dilakukan setelah berkonsultasi dengan Dewan Perwakilan Rakyat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-2/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Badan khusus sebagaimana dimaksud dalam ayat (1) dinamakan Badan Penyehatan Perbankan Nasional yang dalam Peraturan Pemerintah ini disebut BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-2/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "BPPN bertugas untuk jangka waktu 5 (lima) tahun sejak tanggal diberlakukannya Peraturan Pemerintah ini dan dapat diperpanjang untuk jangka waktu tertentu sepanjang masih diperlukan untuk menjalankan tugasnya. Bagian Kedua Tugas BPPN",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     },
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-4",
-     "type": "AYAT",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam melakukan program penyehatan BPPN mempunyai tugas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Penyehatan bank yang ditetapkan dan diserahkan oleh Bank Indonesia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Penyelesaian aset bank baik aset fisik maupun kewajiban Debitur melalui Unit Pengelolaan Aset (Asset Management Unit); dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Pengupayaan pengembalian uang negara yang telah tersalur kepada bank-bank melalui penyelesaian Aset Dalam Restrukturisasi.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketentuan pelaksanaan lebih lanjut dari tiap-tiap tugas sebagaimana dimaksud dalam ayat (1) ditetapkan oleh BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Untuk memperlancar pelaksanaan tugas BPPN sebagaimana dimaksud dalam ayat (1) serta untuk meningkatkan transparansi, dibentuk lembaga penasehat dan pengawas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Komite Penilaian Independen (Independent Review Committee) sebagai lembaga penasehat; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Komite Kebijakan Sektor Keuangan (Financial Sector Action Committee) sebagai lembaga pengawas.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-3/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Pembentukan serta keanggotaan Komite sebagaimana dimaksud dalam ayat (3) diatur lebih lanjut dalam Keputusan Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-4",
+     "type": "PASAL",
      "orderIndex": 4,
-     "label": "Ayat (4)",
-     "content": "BPPN berwenang untuk menguasai dan atau menjual benda atau kekayaan yang merupakan obyek dari pengalihan, untuk memperoleh ganti rugi akibat kesalahan, kelalaian dan atau Transaksi Tidak Wajar sebagaimana dimaksud dalam ayat (1).",
+     "label": "Pasal 4",
+     "content": "",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN dapat menunjuk, menguasakan atau menugaskan kepada pihak ketiga untuk melaksanakan tugas-tugas tertentu dari BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tugas-tugas tertentu sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri. Bagian Ketiga Susunan dan Kedudukan BPPN",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     },
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-5",
-     "type": "AYAT",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-5",
+     "type": "PASAL",
      "orderIndex": 5,
-     "label": "Ayat (5)",
-     "content": "Terhadap pihak-pihak sebagaimana dimaksud dalam ayat (1), dapat dikenakan sanksi pidana sesuai Pasal 50 ayat (2) Undang-undang Perbankan dan peraturan perundang-undangan yang berlaku. Bagian Keenam Penyerahan Bank Dalam Penyehatan Kepada Bank Indonesia",
+     "label": "Pasal 5",
+     "content": "",
      "versionTag": "ORIGINAL",
-     "children": []
-    }
-   ]
-  },
-  {
-   "canonicalPath": "pp-no-17-tahun-1999/pasal-45",
-   "type": "PASAL",
-   "orderIndex": 45,
-   "label": "Pasal 45",
-   "content": "",
-   "versionTag": "ORIGINAL",
-   "children": [
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN dipimpin oleh seorang Ketua, yang dibantu oleh sebanyak-banyaknya 4 (empat) orang Wakil Ketua.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketua diangkat dan diberhentikan oleh Presiden berdasarkan usulan Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Wakil Ketua diangkat dan diberhentikan oleh Menteri setelah mendapat pertimbangan Ketua.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Ketua bertindak mewakili BPPN di muka maupun di luar pengadilan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Dalam hal Ketua tidak hadir atau berhalangan, seorang Wakil Ketua bertindak untuk dan atas nama serta mewakili BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-5/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Ketentuan lebih lanjut tentang organisasi, tata kerja, pengangkatan dan pemberhentian serta hak dan kewajiban pegawai BPPN serta perubahannya ditetapkan oleh Ketua. BPPN berada langsung di bawah dan bertanggung jawab kepada Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-45/ayat-1",
-     "type": "AYAT",
-     "orderIndex": 1,
-     "label": "Ayat (1)",
-     "content": "BPPN menetapkan Bank Dalam Penyehatan yang tidak dapat disehatkan dan yang telah selesai menjalani program penyehatan, serta menyerahkan kembali Bank Dalam Penyehatan tersebut kepada Bank Indonesia.",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Bagian Keempat Anggaran BPPN",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-45/ayat-2",
-     "type": "AYAT",
-     "orderIndex": 2,
-     "label": "Ayat (2)",
-     "content": "Kecuali terhadap Bank Dalam Penyehatan yang tidak dapat disehatkan, BPPN menyerahkan kembali Bank Dalam Penyehatan kepada Bank Indonesia setelah sekurang-kurangnya masuk dalam kategori cukup sehat berdasarkan kriteria tingkat kesehatan Bank yang ditetapkan oleh Bank Indonesia dan kriteria lain yang ditetapkan oleh BPPN.",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Anggaran BPPN bersumber dari penyelesaian dan pengelolaan Aset Dalam Restrukturisasi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penggunaan Anggaran BPPN sebagaimana dimaksud dalam ayat (1) didasarkan pada Rencana Kerja dan Anggaran Tahunan (RKAT) BPPN setelah mendapatkan persetujuan Menteri, yang sebelumnya telah mendapat pertimbangan dari Komite Kebijakan Sektor Keuangan (Financial Sector Action Committee).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-7/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "BPPN mengajukan Rencana Kerja dan Anggaran Tahunan (RKAT) kepada Menteri dan Komite Kebijakan Sektor Keuangan (Financial Sector Action Committee) selambat- lambatnya 2 (dua) bulan sebelum dimulainya tahun anggaran BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Penerimaan BPPN yang bersumber dari penyelesaian dan pengelolaan aset sebagaimana dimaksud dalam ayat (1) dapat digunakan terlebih dahulu untuk menjalankan program penyehatan yang dilakukan oleh BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-7/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Apabila terjadi kekurangan atas Anggaran BPPN dalam tahun berjalan, dapat dimintakan tambahan anggaran yang bersumber dari Anggaran Pendapatan dan Belanja Negara (APBN) .",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN berwenang untuk melakukan pengadaan barang dan jasa dengan cara pemilihan langsung sampai dengan jumlah Rp.50.000.000.000,00 (lima puluh miliar rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengadaan barang dan jasa dengan nilai di atas Rp.50.000.000.000,00 (lima puluh miliar rupiah), harus dengan persetujuan Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-8/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Tata cara pengadaan barang dan jasa sebagaimana dimaksud dalam ayat (2) ditetapkan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN berwenang untuk melakukan penjualan aset sampai dengan nilai Rp.1.000.000.000.000,00 (satu triliun rupiah) dan dilaporkan kepada Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penjualan aset dengan nilai di atas Rp.1.000.000.000.000,00 (satu triliun rupiah), hanya dapat dilakukan dengan persetujuan Menteri. ditetapkan oleh Menteri. Bagian Kelima Penyampaian Laporan BPPN",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Tata cara penjualan aset dan pelaporan sebagaimana dimaksud dalam ayat (1) dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN wajib memberikan laporan pelaksanaan tugas dan laporan keuangan kepada Menteri dengan tembusan kepada Komite Kebijakan Sektor Keuangan (Financial Sector Action Committee) setiap 6 (enam) bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Berdasarkan laporan keuangan akhir tahun anggaran, Menteri dengan pertimbangan Komite Kebijakan Sektor Keuangan (Financial Sector Action Committee) menetapkan penggunaan atas kelebihan penerimaan BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-10/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pelaksanaan lebih lanjut atas ketentuan ayat (1) dan ayat (2) ditetapkan oleh Menteri. Bagian Keenam Berakhirnya BPPN",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Apabila setelah lewatnya jangka waktu sebagaimana dimaksud dalam Pasal 2 ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-11/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "dan menurut penilaian Pemerintah BPPN telah menyelesaikan tugasnya, Pemerintah menyatakan berakhirnya BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan berakhirnya BPPN, segala kekayaannya menjadi kekayaan negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-11/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pengakhiran BPPN serta akibat hukumnya ditetapkan dalam Keputusan Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     }
    ]
   },
   {
-   "canonicalPath": "pp-no-17-tahun-1999/pasal-46",
-   "type": "PASAL",
-   "orderIndex": 46,
-   "label": "Pasal 46",
+   "canonicalPath": "pp-no-17-tahun-1999/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KEWENANGAN BPPN",
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-46/ayat-1",
-     "type": "AYAT",
-     "orderIndex": 1,
-     "label": "Ayat (1)",
-     "content": "Penyerahan Bank Dalam Penyehatan oleh BPPN kepada Bank Indonesia sebagaimana dimaksud dalam Pasal 45 ayat (1), disertai dengan informasi dan dokumen yang ada pada BPPN.",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Dalam melaksanakan tugasnya, BPPN mempunyai wewenang sebagaimana dimaksud dalam Pasal 37A Undang-undang Perbankan. Dalam melaksanakan tugasnya, BPPN dapat:",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-17-tahun-1999/pasal-46/ayat-2",
-     "type": "AYAT",
-     "orderIndex": 2,
-     "label": "Ayat (2)",
-     "content": "Dengan penyerahan Bank Dalam Penyehatan kepada Bank Indonesia sebagaimana dimaksud dalam Pasal 45 ayat (1), segala tugas dan wewenang BPPN dalam melaksanakan fungsi penyehatan terhadap Bank Dalam Penyehatan yang bersangkutan berakhir.",
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "a. Melakukan tindakan hukum atas Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi; b. Membentuk divisi atau unit dalam BPPN dengan wewenang yang ada pada BPPN atau pembentukan dan atau Penyertaan Modal Sementara dalam suatu badan hukum untuk menguasai, mengelola, dan atau melakukan tindakan kepemilikan atas Aset Dalam Restrukturisasi, Kewajiban Dalam Restrukturisasi dan atau kekayaan milik atau yang menjadi hak Bank Dalam Penyehatan dan atau BPPN; dan c. Secara langsung atau tidak langsung melakukan tindakan hukum atas atau sehubungan dengan Debitur, Bank Dalam Penyehatan, Aset Dalam Restrukturisasi, Kewajiban Dalam Restrukturisasi, dan atau kekayaan yang akan diserahkan atau dialihkan kepada BPPN, meskipun telah diatur secara lain dalam suatu kontrak, perjanjian, atau peraturan perundang-undangan terkait. Bagian Kedua Kewenangan BPPN Terhadap Perusahaan Terafiliasi",
      "versionTag": "ORIGINAL",
      "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Kewenangan BPPN terhadap Bank Dalam Penyehatan berdasarkan Peraturan Pemerintah ini berlaku pula terhadap: a. Perusahaan Terafiliasi dari Bank Dalam Penyehatan tersebut apabila terdapat indikasi yang kuat bahwa Perusahaan Terafiliasi tersebut turut serta melakukan pelanggaran ketentuan perbankan atau turut mengambil keuntungan dari hasil pelanggaran tersebut; dan b. Aset Dalam Restrukturisasi. Bagian Ketiga Penyertaan Modal Sementara",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-15/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam rangka penyehatan perbankan dan atau pengelolaan kekayaan yang berbentuk portofolio kredit, BPPN dapat melakukan Penyertaan Modal Sementara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-15/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyertaan Modal Sementara sebagaimana dimaksud dalam ayat (1) dapat dilakukan pada Bank Dalam Penyehatan, Debitur, dan atau badan hukum lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-15/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Penyertaan Modal Sementara sebagaimana dimaksud dalam ayat (1) dan (2), dapat dilakukan secara langsung atau melalui pengonversian tagihan BPPN menjadi penyertaan modal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "BPPN setiap waktu dapat melakukan pengalihan modal (divestasi) atas Penyertaan Modal Sementara sebagaimana dimaksud dalam Pasal 15 dengan cara menjual saham kepada pihak lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-17/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyertaan modal dan pengalihan modal (divestasi) oleh BPPN sebagaimana dimaksud dalam Pasal 15 dan Pasal 16 dilaporkan kepada instansi yang terkait.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-17/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Khusus terhadap perseroan terbuka, selain pelaporan sebagaimana dimaksud dalam ayat (1), juga diumumkan dalam 1 (satu) surat kabar yang berperedaran luas. Ketentuan, persyaratan, tata cara penyertaan modal dan pengalihan modal sebagaimana dimaksud dalam Pasal 15 dan pasal 16 ditetapkan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "Bagian Keempat Peninjauan Ulang, Pengubahan, Pembatalan dan atau Pengakhiran Kontrak",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-19/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN berwenang untuk meninjau ulang, membatalkan, mengakhiri dan atau mengubah setiap kontrak yang mengikat Bank Dalam Penyehatan dengan pihak ketiga, yang menurut pertimbangan BPPN merugikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Peninjauan ulang, pembatalan, pengakhiran, dan atau pengubahan setiap kontrak oleh BPPN sebagaimana dimaksud dalam ayat (1), ditetapkan dengan Keputusan Ketua BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-19/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Keputusan sebagaimana dimaksud dalam ayat (2), diberitahukan dengan surat tercatat atau dengan cara lain yang dikirimkan kepada para pihak ke alamat sesuai kontrak atau alamat lain yang diketahui BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal peninjauan ulang, pembatalan, pengakhiran dan atau pengubahan kontrak oleh BPPN sebagaimana dimaksud dalam Pasal 19 menimbulkan kerugian bagi suatu pihak, pihak tersebut hanya dapat menuntut ganti rugi yang tidak melebihi nilai manfaat yang telah diperoleh dari kontrak dimaksud setelah terlebih dahulu membuktikan secara nyata dan jelas kerugian yang dialaminya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-20/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tuntutan ganti rugi sebagaimana dimaksud dalam ayat (1), hanya dapat diajukan oleh pihak yang dirugikan tersebut dalam waktu selambat-lambatnya 30 (tiga puluh) hari terhitung sejak tanggal pengiriman surat pemberitahuan sebagaimana dimaksud dalam Pasal 19 ayat (3). Bagian Kelima Pengosongan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "BPPN berwenang untuk melakukan pengosongan atas tanah dan atau bangunan milik atau yang menjadi hak Bank Dalam Penyehatan dan atau BPPN yang dikuasai oleh pihak lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengosongan dilakukan berdasarkan Surat Perintah Pengosongan yang dikeluarkan oleh BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Surat Perintah Pengosongan sebagaimana dimaksud dalam ayat (1), diterbitkan dan ditandatangani oleh pejabat BPPN yang berwenang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Surat Perintah Pengosongan mencantumkan antara lain:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Obyek pengosongan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pemegang hak;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Perintah dan batas waktu pengosongan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-22/ayat-3/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Pertimbangan hukum.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-23",
+     "type": "PASAL",
+     "orderIndex": 23,
+     "label": "Pasal 23",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-23/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Surat Perintah Pengosongan disampaikan kepada pemegang hak, penghuni dan atau pengelola dengan surat tercatat atau disampaikan dengan cara lain dengan disertai tanda terima yang layak, pada alamat sesuai perjanjian kredit, dokumen pemberian hak jaminan, pernyataan yang telah dibuat sebelumnya, atau dokumen lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-23/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal alamat pemegang hak, penghuni dan atau pengelola sebagaimana dimaksud dalam ayat (1) oleh karena sebab apapun tidak diketemukan, Surat Perintah Pengosongan disampaikan kepada Kepala Desa atau Kepala Kelurahan setempat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-24/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pelaksanaan pengosongan dilakukan oleh pejabat yang ditunjuk oleh BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-24/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pelaksanaan pengosongan dituangkan dalam Berita Acara Pengosongan yang ditandatangani oleh pejabat sebagaimana dimaksud dalam ayat (1) dan 2 (dua) orang saksi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-24/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Salinan Berita Acara Pengosongan diberitahukan kepada pemegang hak, penghuni, pengelola, atau kepada Kepala Desa atau Kepala Kelurahan dalam hal sebagaimana dimaksud dalam Pasal 23 ayat (2).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-25",
+     "type": "PASAL",
+     "orderIndex": 25,
+     "label": "Pasal 25",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-25/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam rangka pelaksanaan pengosongan sebagaimana dimaksud dalam Pasal 24 ayat (1), BPPN dapat meminta bantuan alat negara penegak hukum yang berwenang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-25/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Permintaan bantuan sebagaimana dimaksud dalam ayat (1), diajukan secara tertulis oleh pejabat BPPN yang berwenang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-25/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Atas permintaan BPPN sebagaimana dimaksud dalam ayat (2), alat negara penegak hukum dan instansi lain yang terkait wajib memberikan bantuan yang diperlukan. Bagian Keenam Pengalihan dan Penjualan Aset Dalam Restrukturisasi dan Kewajiban Dalam Restrukturisasi",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-26",
+     "type": "PASAL",
+     "orderIndex": 26,
+     "label": "Pasal 26",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-26/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN berwenang untuk mengalihkan dan atau menjual Aset Dalam Restrukturisasi dan Kewajiban Dalam Restrukturisasi baik secara langsung maupun melalui penawaran umum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-26/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam melaksanakan pengalihan dan atau penjualan Aset Dalam Restrukturisasi, BPPN berwenang untuk mengalihkan atau menjual Aset Dalam Restrukturisasi tersebut dengan harga di bawah nilai buku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-26/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan dan tata cara pelaksanaan pengalihan dan penjualan sebagaimana dimaksud dalam ayat (2) diatur lebih lanjut oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-27/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penerima dan atau pembeli atas pengalihan dan atau penjualan Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi sebagaimana dimaksud dalam Pasal 26, memperoleh seluruh hak dan kewajiban serta segala manfaat yang berkaitan dengannya, termasuk hak dan kewajiban berdasarkan suatu surat kuasa, dalam kedudukan yang sama dengan pihak yang mengalihkan dan atau menjual sebelum terjadinya pengalihan dan atau penjualan tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-27/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penerima dan atau pembeli sebagaimana dimaksud dalam ayat (1), memperoleh kepastian hukum beralihnya hak atas Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-28",
+     "type": "PASAL",
+     "orderIndex": 28,
+     "label": "Pasal 28",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-28/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN berwenang mengalihkan dan atau menjual Aset Dalam Restrukturisasi sebagaimana dimaksud dalam Pasal 26 yang sedang diagunkan atau dijaminkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-28/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pemegang hak jaminan atas Aset Dalam Restrukturisasi yang dialihkan atau dijual sebagaimana dimaksud dalam ayat (1), menerima kompensasi sebesar nilai terendah di antara nilai: jaminan; a.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-28/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "aktual pinjaman yang secara langsung dijamin oleh Aset Dalam Restrukturisasi yang dialihkan dan atau dijual tersebut; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-28/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "penjualan bersih setelah dipotong biaya dan atau pajak.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-29",
+     "type": "PASAL",
+     "orderIndex": 29,
+     "label": "Pasal 29",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-29/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN membuat Surat Keputusan dalam hal melakukan atau menyebabkan dilakukannya pengalihan dan atau penjualan Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi kepada pihak ketiga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-29/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal pengalihan dan atau penjualan sebagaimana dimaksud dalam ayat (1) berupa saham bank, pihak ketiga penerima pengalihan dan atau penjualan tersebut wajib memenuhi ketentuan persyaratan pemegang saham bank yang ditetapkan oleh Bank Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "Pengalihan dan atau penjualan sebagaimana dimaksud dalam Pasal 26 yang dilakukan secara langsung oleh BPPN, dituangkan dalam suatu Akta. Pengalihan dan atau penjualan sebagaimana dimaksud dalam Pasal 26 yang dilakukan melalui penawaran umum oleh BPPN, dilaksanakan dengan cara Pelelangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-32",
+     "type": "PASAL",
+     "orderIndex": 32,
+     "label": "Pasal 32",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-32/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Hasil pengalihan dan atau penjualan Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi sebagaimana dimaksud dalam Pasal 30 dan Pasal 31 dipergunakan sesuai dengan ketentuan Pasal 7.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-32/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pembagian hasil pengalihan dan atau penjualan sebagaimana dimaksud dalam ayat (1), dilaksanakan berdasarkan ketentuan hak memperoleh pemenuhan pembayaran lebih dulu yang berlaku atas piutang negara, sesuai ketentuan perundang-undangan yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-32/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Imbalan atau biaya atas penggunaan jasa pihak-pihak yang ditunjuk oleh BPPN untuk membantu melakukan pengalihan dan atau penjualan sebagaimana dimaksud dalam Pasal 30 dan Pasal 31, mempunyai kedudukan prioritas terhadap hasil pengalihan dan atau penjualan tersebut, sejauh dan terbatas pada jumlah imbalan atas jasa tersebut telah dimuat dalam perjanjian antara pihak-pihak yang ditunjuk tersebut dengan BPPN, atau dengan pihak pemilik Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi yang bersangkutan sesuai dengan ketentuan perundang-undangan yang berlaku. Bagian Ketujuh Pembelian Oleh BPPN",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-33",
+     "type": "PASAL",
+     "orderIndex": 33,
+     "label": "Pasal 33",
+     "content": "BPPN dapat mengambilalih dan atau membeli, baik seluruhnya maupun sebagian, secara langsung maupun melalui Pelelangan, atas Aset Dalam Restrukturisasi dan atau Kewajiban Dalam Restrukturisasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-34",
+     "type": "PASAL",
+     "orderIndex": 34,
+     "label": "Pasal 34",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengambilalihan dan atau pembelian sebagaimana dimaksud dalam Pasal 33 bersifat sementara, sampai BPPN dapat menunjuk pihak lain yang akan menjadi pembeli sebenarnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal pengambilalihan dan atau pembelian atas benda-benda tidak bergerak, BPPN membuat Surat Pernyataan Pembelian Sementara dan dicatatkan pada Buku Tanah dan Sertifikat Hak Atas Tanah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Penunjukan pihak lain yang akan menjadi pembeli sebenarnya sebagaimana dimaksud dalam ayat (1) dilakukan paling lama 5 (lima) tahun terhitung sejak tanggal Surat Pernyataan Pembelian Sementara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Penunjukan sebagaimana dimaksud dalam ayat (3), dilakukan dengan Surat Penunjukan Pembeli.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Asli Surat Penunjukan Pembeli sebagaimana dimaksud dalam ayat (4), disampaikan kepada Kantor Pendaftaran yang berwenang untuk melengkapi syarat pendaftaran peralihan haknya, sedangkan dalam hal pembelian kekayaan atau barang-barang tersebut dilakukan melalui Pelelangan, salinan dari Surat Penunjukan Pembeli tersebut disampaikan juga kepada Kantor Lelang yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Pembelian sementara sebagaimana dimaksud dalam ayat (2), dapat ditingkatkan menjadi pembelian tetap atas nama BPPN dalam hal:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-6/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Hak atas tanah berakhir jangka waktunya sebelum BPPN dapat menunjuk pihak lain sebagai pembeli yang sebenarnya; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-34/ayat-6/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Berakhirnya jangka waktu sebagaimana dimaksud dalam ayat (3), BPPN belum dapat menunjuk pihak lain sebagai pembeli yang sebenarnya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-35",
+     "type": "PASAL",
+     "orderIndex": 35,
+     "label": "Pasal 35",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-35/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Akta dan Surat Pernyataan Pembelian Sementara atas pembelian kekayaan atau benda tidak bergerak yang dilakukan secara langsung, disampaikan kepada Kantor Pendaftaran terkait selambat-lambatnya 7 (tujuh) hari kerja terhitung sejak tanggal pembelian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-35/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Salinan Risalah Lelang dan Surat Pernyataan Pembelian Sementara atas pembelian kekayaan atau benda tidak bergerak yang dilakukan melalui Pelelangan, disampaikan kepada Kantor Pendaftaran terkait selambat-lambatnya 7 (tujuh) hari kerja terhitung sejak tanggal pelaksanaan lelang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-35/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Kantor Pendaftaran sebagaimana dimaksud dalam ayat (1) dan ayat (2) melakukan pencatatan dalam buku pendaftaran yang berlaku bahwa kekayaan atau benda tidak bergerak tersebut berada dalam penguasaan sementara BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-36",
+     "type": "PASAL",
+     "orderIndex": 36,
+     "label": "Pasal 36",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-36/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Bukti peralihan hak sebagaimana dimaksud dalam Pasal 33:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-36/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Dalam hal tidak diperoleh pembeli sebenarnya setelah lewat jangka waktu adalah Akta atau salinan Risalah Lelang yang dilengkapi dengan surat permohonan pembelian tetap oleh BPPN sebagaimana dimaksud dalam Pasal 34 ayat (6).",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-36/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Dalam hal telah diperoleh pembeli yang sebenarnya adalah Akta atau salinan Risalah Lelang dilengkapi dengan Surat Penunjukan Pembeli sebagaimana dimaksud dalam Pasal 34 ayat (5).",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-36/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Akta atau salinan Risalah Lelang atas pembelian kekayaan atau benda tidak bergerak yang dilakukan sesuai dengan ayat (1) huruf a, disampaikan oleh BPPN kepada Kantor Pendaftaran terkait selambat-lambatnya 30 (tiga puluh) hari kerja terhitung sejak lewatnya waktu sebagaimana dimaksud dalam Pasal 34 ayat (6).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-36/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Akta atau salinan Risalah Lelang atas pembelian kekayaan atau benda tidak bergerak yang dilakukan sesuai dengan ayat (1) huruf b, disampaikan oleh pembeli kepada Kantor Pendaftaran terkait selambat-lambatnya 7 (tujuh) hari kerja terhitung sejak tanggal Surat Penunjukan Pembeli.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1999/bab-iv",
+   "type": "BAB",
+   "orderIndex": 4,
+   "label": "BAB IV",
+   "title": "PROGRAM PENYEHATAN PERBANKAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-37",
+     "type": "PASAL",
+     "orderIndex": 37,
+     "label": "Pasal 37",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-37/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN melakukan program penyehatan terhadap Bank-bank yang telah ditetapkan dan diserahkan oleh Bank Indonesia kepada BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-37/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kriteria Bank yang ditetapkan dan diserahkan sebagaimana dimaksud dalam ayat (1), ditetapkan oleh Bank Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-38",
+     "type": "PASAL",
+     "orderIndex": 38,
+     "label": "Pasal 38",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyerahan suatu Bank oleh Bank Indonesia kepada BPPN wajib diikuti dengan penyerahan informasi dan dokumen yang menyangkut Bank, Direksi, Komisaris dan atau pemegang saham Bank.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyerahan informasi dan dokumen sebagaimana dimaksud dalam ayat (1), wajib disampaikan dalam jangka waktu selambat-lambatnya 30 (tiga puluh) hari terhitung sejak tanggal penyerahan suatu Bank oleh Bank Indonesia kepada BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Informasi sebagaimana dimaksud dalam ayat (1), antara lain meliputi:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Jumlah, jenis dan penggunaan Fasilitas Bank Indonesia yang telah diberikan kepada Bank tersebut;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Rincian jaminan serta status pembebanan hak jaminan yang telah diperoleh Bank Indonesia untuk menjamin pemenuhan kewajiban Bank tersebut atas Fasilitas Bank Indonesia yang telah diterimanya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Susunan Direksi dan Komisaris selama 3 (tiga) tahun terakhir;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-3/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Struktur permodalan dan susunan pemegang saham 3 (tiga) tahun terakhir; e. f. g. h. Informasi mengenai data Nasabah Penyimpan Bank; Informasi mengenai data keuangan Nasabah Debitur, termasuk simpanannya yang berada pada bank lain; Informasi mengenai hasil pemeriksaan dan penelitian yang telah dilakukan Bank Indonesia terhadap Bank tersebut; Informasi lainnya yang diperlukan oleh BPPN.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Dokumen sebagaimana dimaksud dalam ayat (1) meliputi antara lain:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Perjanjian yang mendasari pemberian Fasilitas Bank Indonesia, dokumen pembebanan hak jaminan dan seluruh dokumen pendukungnya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Dokumen pendukung informasi yang dimaksud dalam ayat (2) di atas; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-38/ayat-4/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Dokumen lainnya yang diperlukan oleh BPPN.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-39",
+     "type": "PASAL",
+     "orderIndex": 39,
+     "label": "Pasal 39",
+     "content": "Penyerahan suatu Bank oleh Bank Indonesia kepada BPPN, diumumkan oleh Bank Indonesia dalam 1 (satu) surat kabar harian yang berperedaran luas. Bagian Kedua Penanganan Bank Dalam Penyehatan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "Terhitung sejak tanggal penyerahan suatu Bank oleh Bank Indonesia kepada BPPN dalam rangka penyehatan perbankan: a. Segala hak dan wewenang Direksi, Komisaris, pemegang saham, dan Rapat Umum Pemegang Saham Bank Dalam Penyehatan beralih kepada BPPN; dan b. Direksi, Komisaris, dan atau pemegang saham Bank Dalam Penyehatan dilarang melakukan tindakan hukum apapun yang berhubungan dengan Bank Dalam Penyehatan dan kekayaan Bank Dalam Penyehatan, kecuali tindakan hukum tertentu yang disetujui oleh BPPN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-41/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Tata cara yang berkaitan dengan pemutusan hubungan kerja dan penentuan hak-hak direktur dan komisaris sebagai akibat dari pengambilalihan, pelaksanaan hak dan kewenangan BPPN sebagaimana dimaksud dalam Pasal 40, ditetapkan oleh Ketua BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-41/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tata cara yang berkaitan dengan pemutusan hubungan kerja dan penentuan hak-hak karyawan Bank Dalam Penyehatan, didasarkan pada peraturan perundang-undangan di bidang ketenagakerjaan yang berlaku. Bagian Ketiga Penelitian dan Pemeriksaan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-42",
+     "type": "PASAL",
+     "orderIndex": 42,
+     "label": "Pasal 42",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-42/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN melakukan penelitian dan pemeriksaan untuk memperoleh segala keterangan yang diperlukan dari dan mengenai Bank Dalam Penyehatan, Aset Dalam Restrukturisasi, Kewajiban Dalam Restrukturisasi, dan atau pihak manapun yang terlibat atau patut diduga terlibat, atau mengetahui kegiatan yang merugikan Bank Dalam Penyehatan dan atau setiap Aset Dalam Restrukturisasi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-42/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Direksi, Komisaris, pemegang saham dan atau pegawai Bank Dalam Penyehatan, atas permintaan BPPN wajib memberikan segala keterangan dan penjelasan mengenai usahanya, termasuk memberikan kesempatan melakukan pemeriksaan atas buku-buku dan berkas yang ada padanya, dan wajib memberikan bantuan yang diperlukan dalam rangka memperoleh keterangan, dokumen dan penjelasan yang ada pada Bank Dalam Penyehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-42/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Permintaan keterangan oleh BPPN sebagaimana dimaksud dalam ayat (2), dilakukan secara tertulis dengan menyebutkan nama, jabatan pejabat BPPN dan keterangan yang dibutuhkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-42/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Untuk memperoleh keterangan sebagaimana dimaksud dalam ayat (2), BPPN dapat meminta bantuan alat negara penegak hukum yang berwenang termasuk instansi pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-42/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Dalam hal BPPN memerlukan bantuan alat negara penegak hukum yang berwenang atau pihak lain untuk mendapatkan keterangan atau informasi sebagaimana dimaksud dalam ayat (4), permintaan BPPN tersebut dilakukan secara tertulis dengan menyebutkan pihak yang terlibat, atau patut diduga terlibat, atau mengetahui kegiatan yang merugikan Bank Dalam Penyehatan. Bagian Keempat Program Penyehatan Bank",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-43",
+     "type": "PASAL",
+     "orderIndex": 43,
+     "label": "Pasal 43",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam melakukan program penyehatan Bank, BPPN berhak dan berwenang untuk antara lain:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Menghitung dan menetapkan kerugian yang dialami Bank Dalam Penyehatan dan membebankan kerugian tersebut kepada modal bank yang bersangkutan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Mewajibkan Bank Dalam Penyehatan untuk melakukan penghapusbukuan atas kredit macet;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Mewajibkan Bank Dalam Penyehatan untuk mengalihkan sebagian atau seluruh aset dan atau kewajiban Bank Dalam Penyehatan kepada BPPN dengan nilai buku bersih, atau nilai lain dan atau kepada pihak ketiga dengan nilai pasar;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Mewajibkan Bank Dalam Penyehatan untuk mengajukan rencana perbaikan, yang meliputi antara lain perbaikan kualitas aktiva produktif, posisi likuiditas, struktur permodalan dan manajemen dengan mengikuti persyaratan, ketentuan dan pengaturan BPPN termasuk mengenai jadwal, tindakan yang akan dilakukan, serta hal-hal lain yang perlu dilakukan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Menetapkan jumlah tambahan modal yang dibutuhkan untuk mencapai tingkat kesehatan yang sama atau lebih dari yang dipersyaratkan oleh Bank Indonesia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "Melakukan Penyertaan Modal Sementara pada Bank Dalam Penyehatan dengan atau tanpa keikutsertaan pemegang saham lama;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "Menyerahkan pengelolaan seluruh atau sebagian kegiatan Bank Dalam Penyehatan kepada pihak lain baik melalui penunjukan maupun kontrak manajemen;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "Mewajibkan Bank Dalam Penyehatan untuk menyiapkan laporan evaluasi perkembangan Bank Dalam Penyehatan; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-1/huruf-i",
+         "type": "HURUF",
+         "orderIndex": 9,
+         "label": "Huruf i",
+         "content": "Mewajibkan Bank Dalam Penyehatan untuk melakukan merger atau konsolidasi, peleburan dengan bank lain, restrukturisasi organisasi dan atau pegawai.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-43/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam rangka program penyehatan Bank melalui Penyertaan Modal Pemerintah atau Penyertaan Modal Sementara oleh BPPN, Bank dimaksud ditetapkan dan diserahkan oleh Bank Indonesia kepada BPPN untuk dilakukan tindakan penyehatan, untuk kemudian diserahkan kembali kepada Bank Indonesia. Bagian Kelima Perolehan Penggantian Atas Kerugian Yang Ditimbulkan Akibat Transaksi Tidak Wajar",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-44",
+     "type": "PASAL",
+     "orderIndex": 44,
+     "label": "Pasal 44",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal kerugian sebagaimana dimaksud dalam Pasal 43 huruf a diderita oleh Bank Dalam Penyehatan ditimbulkan akibat oleh kesalahan, kelalaian dan atau Transaksi Tidak Wajar dari anggota Direksi, Komisaris dan atau pemegang sahamnya, BPPN berwenang membebankan kerugian serta memperoleh ganti rugi dari pihak yang melakukan perbuatan dimaksud.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Tanpa mengurangi wewenang yang telah dimiliki, BPPN dapat mengajukan gugatan atau upaya hukum lain melalui badan peradilan yang berwenang, baik di dalam maupun di luar wilayah Republik Indonesia untuk mengupayakan diperolehnya ganti rugi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ganti rugi sebagaimana dimaksud dalam ayat (1) meliputi ganti rugi dalam jumlah:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "keuntungan yang diterima oleh orang tersebut akibat dari transaksi itu; dan atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "kerugian yang diderita Bank Dalam Penyehatan sebagai akibat dari Transaksi Tidak Wajar tersebut.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "BPPN berwenang untuk menguasai dan atau menjual benda atau kekayaan yang merupakan obyek dari pengalihan, untuk memperoleh ganti rugi akibat kesalahan, kelalaian dan atau Transaksi Tidak Wajar sebagaimana dimaksud dalam ayat (1).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-44/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Terhadap pihak-pihak sebagaimana dimaksud dalam ayat (1), dapat dikenakan sanksi pidana sesuai Pasal 50 ayat (2) Undang-undang Perbankan dan peraturan perundang-undangan yang berlaku. Bagian Keenam Penyerahan Bank Dalam Penyehatan Kepada Bank Indonesia",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-45",
+     "type": "PASAL",
+     "orderIndex": 45,
+     "label": "Pasal 45",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-45/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BPPN menetapkan Bank Dalam Penyehatan yang tidak dapat disehatkan dan yang telah selesai menjalani program penyehatan, serta menyerahkan kembali Bank Dalam Penyehatan tersebut kepada Bank Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-45/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kecuali terhadap Bank Dalam Penyehatan yang tidak dapat disehatkan, BPPN menyerahkan kembali Bank Dalam Penyehatan kepada Bank Indonesia setelah sekurang-kurangnya masuk dalam kategori cukup sehat berdasarkan kriteria tingkat kesehatan Bank yang ditetapkan oleh Bank Indonesia dan kriteria lain yang ditetapkan oleh BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1999/pasal-46",
+     "type": "PASAL",
+     "orderIndex": 46,
+     "label": "Pasal 46",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-46/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyerahan Bank Dalam Penyehatan oleh BPPN kepada Bank Indonesia sebagaimana dimaksud dalam Pasal 45 ayat (1), disertai dengan informasi dan dokumen yang ada pada BPPN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-17-tahun-1999/pasal-46/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan penyerahan Bank Dalam Penyehatan kepada Bank Indonesia sebagaimana dimaksud dalam Pasal 45 ayat (1), segala tugas dan wewenang BPPN dalam melaksanakan fungsi penyehatan terhadap Bank Dalam Penyehatan yang bersangkutan berakhir.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     }
    ]
   },
@@ -1073,11 +3080,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..66): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "PASAL KOSONG: 1 (['pp-no-17-tahun-1999/pasal-31'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

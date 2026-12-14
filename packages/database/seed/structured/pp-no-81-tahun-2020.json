@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 6,
-  "pasal": 29,
-  "ayat_angka": 32,
-  "huruf": 27
+  "pasal": 31,
+  "ayat_angka": 39,
+  "huruf": 27,
+  "pasal_di_pdf": 33,
+  "cakupan": 0.939
  },
  "nodes": [
   {
@@ -39,6 +41,79 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-81-tahun-2020/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pertanian adalah kegiatan mengelola sumber daya alam hayati dengan bantuan teknologi, modal, tenaga kerja, dan manajemen untuk menghasilkan komoditas Pertanian yang mencakup tanaman pangan, hortikultura, perkebunan, dan/atau peternakan dalam suatu agroekosistem.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pemberdayaan SK No 047982A REPUBLIK INDONESIA Pemberdayaan Petani adalah segala upaya untuk meningkatkan kemampuan Petani untuk melaksanakan Usaha Tani yang lebih baik melalui pendidikan dan pelatihan, penyuluhan dan pendampingan, pengembangan sistem dan sarana pemasaran hasil Pertanian, konsolidasi dan jaminan luasan lahan Pertanian, kemudahan akses ilmu pengetahuan, teknologi dan informasi, serta penguatan kelembagaan Petani. Pembiayaan Usaha Tani adalah pemberian fasilitas Pemerintah atau Pemerintah Daerah melalui Lembaga Perbankan atau Lembaga Pembiayaan untuk kegiatan Usaha Tani. Usaha Tani adalah kegiatan dalam bidang Pertanian, mulai dari sarana produksi, produksi/budi daya, penanganan pascapanen, pengolahan, pemasaran hasil, dan/ atau jasa penunjang. Petani adalah warga negara Indonesia perseorangan dan/atau beserta keluarganya yang melakukan Usaha Tani di bidang tanaman pangan, hortikultura, perkebunan, danf atau peternakan. Badan Usaha Milik Petani adalah lembaga ekonomi Petani yang melaksanakan kegiatan Usaha Tani yang dibentuk oleh, dari, dan untuk Petani melalui Gabungan Kelompok Tani, guna meningkatkan produktivitas dan efisiensi Usaha Tani. Kelompok kumpulan Petani/peternak/pekebun yang dibentuk atas dasar kesamaan kepentingan, kesamaan kondisi lingkungan sosial, ekonomi, dan sumber daya, kesamaan komoditas, dan keakraban untuk meningkatkan serta mengembangkan usaha anggota. Gabungan Kelompok Tani adalah kumpulan beberapa Kelompok Tani yang bergabung dan bekerja sama untuk meningkatkan skala ekonomi dan efisiensi usaha. Lembaga Perbankan adalah Bank sebagaimana dimaksud dalam Undang-Undang mengenai Perbankan dan Perbankan Syariah. adalah Tani 10.Unit... SK No 041818 A REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Unit Khusus Pertanian yang selanjutnya disingkat UKP adalah unit atau fungsi yang melayani Pembiayaan Usaha Tani pada Lembaga Perbankan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "Lembaga Pembiayaan adalah badan usaha yang melakukan kegiatan pembiayaan dalam bentuk penyediaan dana atau barang modal untuk memfasilitasi serta membantu Petani dalam melakukan Usaha Tani.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-12",
+       "type": "ANGKA",
+       "orderIndex": 12,
+       "label": "Angka 12",
+       "content": "Pemerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-13",
+       "type": "ANGKA",
+       "orderIndex": 13,
+       "label": "Angka 13",
+       "content": "Pemerintah Daerah adalah gubernur, bupati/wali kota, dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-1/angka-14",
+       "type": "ANGKA",
+       "orderIndex": 14,
+       "label": "Angka 14",
+       "content": "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang Pertanian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "pp-no-81-tahun-2020/pasal-2",
      "type": "PASAL",
@@ -89,7 +164,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Badan Usaha Milik Petani sebagaimana dimaksud pada ayat t huruf (b) merupakan lembaga ekonomi Petani dengan penyertaan modal yang seluruhnya dimiliki oleh Gabungan Kelompok Tani.",
+       "content": "Badan Usaha Milik Petani sebagaimana dimaksud pada ayat t huruf (b) merupakan lembaga ekonomi Petani dengan penyertaan modal yang seluruhnya dimiliki oleh Gabungan Kelompok Tani. Penugasan kepada Badan Usaha Milik Negara bidang perbankan dan Badan Usaha Milik Daerah bidang perbankan sebagaimana dimaksud pada ayar (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -372,7 +447,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Dalam melaksanakan perlindungan dan Pemberdayaan Petani, Pemerintah menugasi Badan Usaha Milik Negara bidang perbankan dan Pemerintah Daerah menugasi Badan Usaha Milik Daerah bidang perbankan untuk melayani kebutuhan Pembiayaan Usaha Tani dan Badan Usaha Milik Petani. Terhadap penugasan kepada Badan Usaha Milik Negara bidang perbankan sebagaimana dimaksud dalam Pasal 10 dapat diberikan dukungan untuk melayani kebutuhan Pembiayaan Usaha Tani sesuai dengan ketentuan peraturan perllndang-undangan.",
+       "content": "Dalam melaksanakan perlindungan dan Pemberdayaan Petani, Pemerintah menugasi Badan Usaha Milik Negara bidang perbankan dan Pemerintah Daerah menugasi Badan Usaha Milik Daerah bidang perbankan untuk melayani kebutuhan Pembiayaan Usaha Tani dan Badan Usaha Milik Petani.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -381,16 +456,35 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Usaha Tani sebagaimana dimaksud pada ayat (1) merupakan Usaha Tani yang dilakukan oleh Petani dan Badan Usaha Milik Petani sebagaimana dimaksud dalam Pasal 2. Terhadap penugasan kepada Badan Usaha Milik Daerah bidang perbankan sebagaimana dimaksud dalam Pasal iO dapat didr-rktrnrr dengan pendanaan sesuai dengan ketentuan peraturan perundang-undangan. SK No 047987 A",
+       "content": "Usaha Tani sebagaimana dimaksud pada ayat (1) merupakan Usaha Tani yang dilakukan oleh Petani dan Badan Usaha Milik Petani sebagaimana dimaksud dalam",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-81-tahun-2020/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Terhadap penugasan kepada Badan Usaha Milik Negara bidang perbankan sebagaimana dimaksud dalam Pasal 10 dapat diberikan dukungan untuk melayani kebutuhan Pembiayaan Usaha Tani sesuai dengan ketentuan peraturan perllndang-undangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-81-tahun-2020/pasal-10/ayat-3",
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-11/ayat-2",
        "type": "AYAT",
-       "orderIndex": 3,
-       "label": "Ayat (3)",
-       "content": "Penugasan kepada Badan Usaha Milik Negara bidang perbankan dan Badan Usaha Milik Daerah bidang perbankan sebagaimana dimaksud pada ayar (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Pasal 1 1",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Terhadap penugasan kepada Badan Usaha Milik Daerah bidang perbankan sebagaimana dimaksud dalam Pasal iO dapat didr-rktrnrr dengan pendanaan sesuai dengan ketentuan peraturan perundang-undangan. SK No 047987 A",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -830,7 +924,16 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pelaporan sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis paling sedikit 2 (dua) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan. Pasal30... SK No 047992 A PRES!DEN REPUBLIK INDONESIA",
+       "content": "Pelaporan sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis paling sedikit 2 (dua) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan. Pasal30... SK No 047992 A PRES!DEN REPUBLIK INDONESIA Hasil evaluasi sebagaimana dimaksud pada ayat (2) dilakukan untuk meningkatkan efektivitas Pembiayaan Usaha Tani.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-81-tahun-2020/pasal-29/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Evaluasi sebagaimana dimaksud pada ayat (1) disampaikan paling sedikit 2 (dua) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -849,25 +952,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Evaluasi sebagaimana dimaksud dalam Pasal 27 ayat (21 huruf c dilakukan terhadap pelaporan hasil pemantauan Pembiayaan Usaha Tani sebagaimana dimaksud dalam Pasal 29.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-81-tahun-2020/pasal-30/ayat-2",
-       "type": "AYAT",
-       "orderIndex": 2,
-       "label": "Ayat (2)",
-       "content": "Evaluasi sebagaimana dimaksud pada ayat (1) disampaikan paling sedikit 2 (dua) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-81-tahun-2020/pasal-30/ayat-3",
-       "type": "AYAT",
-       "orderIndex": 3,
-       "label": "Ayat (3)",
-       "content": "Hasil evaluasi sebagaimana dimaksud pada ayat (2) dilakukan untuk meningkatkan efektivitas Pembiayaan Usaha Tani.",
+       "content": "Evaluasi sebagaimana dimaksud dalam Pasal 27 ayat (21 huruf c dilakukan terhadap pelaporan hasil pemantauan Pembiayaan Usaha Tani sebagaimana dimaksud dalam",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -915,10 +1000,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..33): [1, 11, 15, 16]"
+   "CAKUPAN RENDAH: hanya 93% judul pasal di PDF yang terbaca (33 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..33): [15, 16]"
   ],
   "publishMode": "QUARANTINE"
  }

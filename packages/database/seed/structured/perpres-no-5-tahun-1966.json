@@ -25,12 +25,69 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 6,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menyimpang dari ketentuan-ketentuan yang sampai sekarang berlaku bagi para eksportir tentang pemberian perangsang dalam bentuk devisa seperti termaksud dalam pasal 2 Keputusan Presidium No. Aa/D/153/65 dan pasal 1 dan pasal 2 Keputusan Presidium No. Aa/D/24/66, maka bagi (P.N.-P.N.) dan unit-unit dalam lingkungan Departemen Pertambangan yang mengekspor diberlakukan peraturan tersendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Untuk keperluan pembiayaan pemeliharaan, rehabilitasi dan ekspansi semua unit- unit yang berada dalam lingkungan Departemen Pertambangan disediakan devisa sebesar 40% (empat puluh persen) dari hasil ekspor tambang-tambang negara, sedangkan yang 60% (enam puluh persen) lainnya diserahkan kepada Dana Devisa dengan nilai lawan yang akan ditentukan oleh Presidium Kabinet Dwikora dengan pertimbangan keperluan pembiayaan rupiah bagi Departemen Pertambangan beserta unit-unitnya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Menteri Pertambangan menguasai devisa yang disediakan seperti tersebut pada pasal 2 peraturan ini dan mengatur rupiah penggunaannya atas dasar rencana impor barang dan jasa yang diperlukan untuk pemeliharaan, rehabilitasi dan ekspansi, unit- unit dalam lingkungan Departemen Pertambangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Menteri Pertambangan menguasai rupiah sebagai hasil transfer seperti termaksud dalam pasal 2 peraturan ini dan mengatur penggunaannya sesuai dengan Rencana Anggaran Belanja unit-unit dalam lingkungan Departemen Pertambangan yang telah disetujui.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hal-hal yang belum diatur dan/atau belum cukup diatur serta ketentuan-ketentuan pelaksanaan Peraturan Presiden ini ditetapkan oleh Presidium Kabinet Dwikora \"Wakil Perdana Menteri III\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1966/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 9 Maret 1966. PRESIDEN REPUBLIK INDONESIA, SUKARNO Diundangkan di Jakarta pada tanggal 9 Maret 1966. MENTERI/SEKRETARIS NEGARA, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1966 YANG TELAH DICETAK ULANG Sumber:LN 1966/16",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

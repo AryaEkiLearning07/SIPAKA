@@ -24,18 +24,354 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 13,
+  "pasal": 21,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dapat menerima sokongan, ialah : janda dan anak piatu/yatim dari anggota Tentara R.I.S./bekas anggota T.N.I., yang telah gugur atau meninggal dunia di dalam dan oleh karena pekerjaan dinas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang dimaksudkan dengan : a. b. Tentara anggota Janda dalam pasal 1 ayat 1 ialah isteri yang syah dari anggota T.N.I.; R.I.S.,/bekas selanjutnya disebut janda. Apabila anggota Tentara yang tersebut tadi, beristerikan lebih dari satu orang, maka sokongan diberikan kepada isteri yang pertama atau yang tertua. Anak piatu/yatim dalam pasal 1 ayat 1 ialah anak yang : a. b. c. Belum berumur 19 tahun, Belum kawin, Belum menjabat pekerjaan dengan penghasilan yang berjumlah lebih dari sokongan yang seharusnya diperoleh, yang dilahirkan dari perkawinan yang syah. BAB II. TENTANG MACAM SOKONGAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sokongan kepada janda yang ditinggalkan diberikan menurut pangkat terakhir yang pernah dijabat oleh suaminya dan ditetapkan sebagai berikut : a. golongan Perwira janda dari :jumlah sokongan yang diterima setiap bulan : b. Lt. Jenderal Jenderal Mayor Kolonel Lt. Kolonel Mayor Kapten Letnan I Letnan II golongan Bintara janda dari : Pembantu Letnan Sersan Mayor Sersan Kopral Prajurit I Prajurit II",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-5-tahun-1950/pasal-2/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "175.- 175.- 155.- 155.- 135.- 100.- 80.- 60.- 60.- 55.- 40.- 30.- 25.- 20.-",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah tersebut dalam pasal 2 ayat 1 tidak berlaku untuk pangkat tituler.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Sokongan untuk anak-piatu yang ibunya mendapat sokongan sebagai tercantum dalam pasal 2 ayat 1, ditetapkan sebagai berikut : a. Golongan Perwira Untuk 1 orang anak f. 30.-) \" \" \" \" \" \" \" \" atau lebih f. 55.-) f. 75.-) sebulan f. 90.-) f. 100.-) b. Golongan Bintara ke bawah Untuk 1 orang anak \" \" \" \" \" \" \" \" f. l0.- ) f. 17.50) f. 25.- ) sebulan f. 30.- ) f. 35.- ) atau lebih",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sokongan untuk anak-piatu yang ibunya tidak mendapat sokongan seperti dimaksud dalam pasal 2 ayat 1, atau yang ibunya telah meninggal dunia, ditetapkan sebagai berikut : a. Golongan Perwira Untuk 1 orang anak \" \"",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-5-tahun-1950/pasal-4/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "45.- ) \" \" 82.50) 112.50) b. \" \" \" \" Golongan Bintara ke bawah Untuk 1 orang anak \" \" \" \" 15.- ) sebulan 135.- ) 150.- ) 26.25) 37.50) sebulan 45.- ) \" \" \" \" atau lebih f. 52.50)",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal tersebut data pasal 4 ayat 1, sokongan dapat diterimakan kepada wali atau dewan-wali anak-piatu itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sokongan diberikan terhitung mulai bulan yang berikut sesudah yang berkepentingan mendapat haknya untuk menerima sokongan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila permohonan untuk mendapat sokongan diajukan pada waktu 18 bulan sesudah yang berkepentingan mendapat haknya, maka sokongan diberikan terhitung mulai bulan yang berikut, sesudah permohonan itu diterima di Kementerian Pertahanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pada janda dan anak-anak yang suaminya/ayahnya gugur atau meninggal dunia sebelum tanggal 1 Januari 1950, diberikan sokongan mulai 1 Januari 1950. BAB III. YANG TIDAK MENDAPAT SOKONGAN. PENGHAPUSAN DAN PENGHENTIAN SOKONGAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sokongan kepada janda dihapuskan, jika : a. b. Ia kawin lagi. Ia dihukum karena kejahatan menurut Undang-undang Hukum Pidana.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal tersebut data ayat 1 sub b di atas, sokongan dapat diterima kembali oleh janda tersebut, jika hukumannya telah dijalankan atau jika ia mendapat grasi, dan berlaku mulai bulan yang berikut sesudah ia keluar dari penjara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Sokongan kepada anak-piatu/yatim dihapuskan, jika : a. b. c. Ia menikah, Ia mencapai umur 19 tahun, Ia dihukum karena kejahatan menurut Undang-undang Hukum Pidana, Ia mendapat pekerjaan dengan penghasilan yang berjumlah lebih besar dari sokongan yang seharusnya diperoleh. d.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sokongan kepada janda dan anak-piatu/yatim dihapuskan bila 5 tahun berturut-turut sokongan tidak diambil.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Sokongan kepada janda dan anak-piatu/yatim dihapuskan, jika janda atau anak-piatu itu meninggal dunia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Sokongan dihentikan pada bulan yang berikut, sesudah yang berkepentingan kehilangan haknya atas sokongan-sokongan itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Janda dapat menerima kembali sokongan jika perkawinan tersebut dalam pasal 6 ayat 1 sub a diputuskan dan berlaku mulai bulan yang berikut, sesudah perceraian itu terjadi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepada seorang yang telah dua kali menjadi janda hanya diberikan satu macam sokongan saja, yakni menurut sokongan yang terbesar. BAB IV. PERMOHONAN UNTUK MENDAPAT SOKONGAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Permohonan untuk mendapat sokongan harus diajukan kepada Menteri Pertahanan dengan melalui instansi militer yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Hak atas sokongan tidak dapat dipindahkan, dipinjamkan atau digadaikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Terhadap sokongan tidak dapat dilakukan potongan hutang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam hal-hal yang tidak termasuk dalam peraturan ini Menteri Pertahanan berhak penuh untuk mengambil putusan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengeluaran yang disebabkan oleh peraturan ini dibayar dari anggaran belanja Negara dan berlaku selama peraturan untuk fonds janda dan piatu belum ditetapkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-5-tahun-1950/pasal-12/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Sokongan dapat diterima di Kantor Kas Negeri yang berdekatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1950/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Peraturan ini mulai berlaku pada hari diumumkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengumuman Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia Serikat. Ditetapkan di Jakarta Pada tanggal 14 Maret 1950. PRESIDEN REPUBLIK INDONESIA SERIKAT, (SOEKARNO). MENTERI PERTAHANAN, HAMENGKU BUWONO IX. MENTERI KUANGAN, SJAFRUDIN PRAWIRANEGARA. Diumumkan di Jakarta pada tanggal 15 Maret 1950. MENTERI KEHAKIMAN, SOEPOMO. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1950 YANG TELAH DICETAK ULANG Sumber: LN 1950/17",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

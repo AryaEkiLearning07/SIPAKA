@@ -24,18 +24,92 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "yalah: a. b. c. d. e. Pegawai negeri sipil yang digaji menurut P.G.P.N.-1961; Anggota angkatan Kepolisian yang digaji menurut P.G.-Pol- 1961; Anggota Angkatan Perang yang digaji menurut P.G.M.-1961; Pegawai Organik Daerah Otonom, dan Pegawai Harian/Organik dan pegawai bulanan organik yang digaji berdasarkan P.G.P.N.-1961/P.G.Pol.-1961/P.G.M.-1961;",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepada pegawai negeri termaksud dalam peraturan ini yang ternyata telah menunjukkan jasa-jasa, kerajinan, kejujuran dan ketaatan terhadap Negara dan tugas kewajibannya secara luar biasa sehingga patut dijadikan teladan, dapat diberikan penghargaan yang berikut di bawah ini: a. b. Piagam pernyataan penghargaan yang ditetapkan dengan surat keputusan Presiden/Menteri yang berhak mengangkat pegawai yang bersangkutan; Hadiah sebesar 10 X gaji pokok tertinggi menurut pangkatnya dengan sekurang-kurangnya sebesar Rp. 10.000,- (sepuluh ribu rupiah) sekaligus.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-35-tahun-1964/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Keputusan pemberian penghargaan menurut peraturan ini harus disertai daftar perincian mengenai fakta-fakta tentang jasa- jasa dan pelaksanaan kewajibannya dengan kerajinan dan ketaatan secara luar biasa, sekurang-kurangnya mengenai masa satu tahun terakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-35-tahun-1964/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Keputusan pemberian penghargaan itu ditetapkan oleh Presiden/Menteri setelah mendengar Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dan Kepala Kantor Urusan Pegawai.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pemberian penghargaan menurut peraturan ini dilakukan dengan upacara sederhana, di mana segenap pegawai Kantor yang bersangkutan hadir tiap-tiap kali pada hari-hari perayaan Hari Kemerdekaan Nasional 17 Agustus 1945.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hal-hal mengenai pelaksanaan peraturan ini yang belum ditentukan, ditetapkan oleh Menteri yang diserahi urusan pegawai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tangggal 8 September 1964. SUKARNO. Diundangkan di Jakarta pada tanggal 8 September 1964 WAKIL SEKRETARIS NEGARA, SANTOSO S.H. Brig. Jen. T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

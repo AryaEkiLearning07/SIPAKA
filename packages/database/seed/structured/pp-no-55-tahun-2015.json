@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 16,
+  "bab": 17,
   "pasal": 88,
   "ayat_angka": 68,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 25,
+  "cakupan": 0.68
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 99 Tahun 2013 tentang Pengelolaan Aset Jaminan Sosial Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 256, Tambahan Lembaran Negara Republik Indonesia Nomor 5486), diubah sebagai berikut:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -43,7 +45,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Badan Jaminan Penyelenggara Sosial Ketenagakerjaan yang selanjutnya disingkat BPJS Ketenagakerjaan adalah badan hukum yang dibentuk jaminan untuk menyelenggarakan kecelakaan kerja, jaminan hari tua, jaminan pensiun, dan jaminan kematian. program",
+     "content": "Di antara angka 5 dan angka 6 Pasal 1 disisipkan 1 (satu) angka, yakni angka 5a, sehingga Pasal 1 berbunyi sebagai berikut: Badan Jaminan Penyelenggara Sosial Ketenagakerjaan yang selanjutnya disingkat BPJS Ketenagakerjaan adalah badan hukum yang dibentuk jaminan untuk menyelenggarakan kecelakaan kerja, jaminan hari tua, jaminan pensiun, dan jaminan kematian. program",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1600,7 +1602,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Dalam hal penjualan sebagaimana dimaksud pada ayat (2) tidak dapat dilakukan, penjualan penyertaan langsung tersebut wajib dilaksanakan berdasarkan harga pasar dalam jangka waktu paling lama 1 (satu) tahun. Pasal 63B Pada saat Peraturan Pemerintah ini mulai berlaku, sampai dengan tanggal 31 Desember 2015 Dana Operasional yang dapat diambil dari Dana Jaminan Sosial Hari Tua ditetapkan paling tinggi 2% (dua persen) dari akumulasi iuran dan dana hasil pengembangan Dana Jaminan Sosial Hari Tua. Pasal 63 C Peraturan pelaksanaan yang telah ada untuk besaran persentase Dana Operasional yang diambil dari Dana Jaminan Sosial Hari Tua tetap berlaku sampai dengan tanggal 31 Desember 2015.",
+     "content": "Dalam hal penjualan sebagaimana dimaksud pada ayat (2) tidak dapat dilakukan, penjualan penyertaan langsung tersebut wajib dilaksanakan berdasarkan harga pasar dalam jangka waktu paling lama 1 (satu) tahun. Pasal 63B Pada saat Peraturan Pemerintah ini mulai berlaku, sampai dengan tanggal 31 Desember 2015 Dana Operasional yang dapat diambil dari Dana Jaminan Sosial Hari Tua ditetapkan paling tinggi 2% (dua persen) dari akumulasi iuran dan dana hasil pengembangan Dana Jaminan Sosial Hari Tua. Pasal 63C Peraturan pelaksanaan yang telah ada untuk besaran persentase Dana Operasional yang diambil dari Dana Jaminan Sosial Hari Tua tetap berlaku sampai dengan tanggal 31 Desember 2015.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1609,18 +1611,28 @@
      "type": "ANGKA",
      "orderIndex": 22,
      "label": "Angka 22",
-     "content": "Di antara Pasal 64 dan Pasal 65 disisipkan 1 (satu) pasal yakni Pasal 64A, sehingga berbunyi sebagai berikut: Pasal 64A tanggung Kegiatan yang berkaitan dengan Aset dan Liabilitas BPJS Ketenagakerjaan sebagaimana dimaksud dalam Pasal 64 huruf a yang tidak termasuk dalam bentuk pemberian manfaat layanan tambahan bagi peserta dan dalam bentuk lingkungan sebagaimana dimaksud dalam Pasal 64 huruf b dapat diselenggarakan oleh BPJS Ketenagakerjaan dalam bentuk sarana kesejahteraan peserta berupa rumah susun sewa BPJS yang Ketenagakerjaan sebagaimana dimaksud dalam Pasal 64 huruf a. pendanaannya berasal jawab sosial aset dari dan Pasal II Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Juli 2015, kecuali ketentuan Pasal 13 ayat (1) huruf b mulai berlaku 1 Januari 2016. Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 3 Agustus 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 4 Agustus 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 179",
+     "content": "Di antara Pasal 64 dan Pasal 65 disisipkan 1 (satu) pasal yakni Pasal 64A, sehingga berbunyi sebagai berikut: Pasal 64A tanggung Kegiatan yang berkaitan dengan Aset dan Liabilitas BPJS Ketenagakerjaan sebagaimana dimaksud dalam Pasal 64 huruf a yang tidak termasuk dalam bentuk pemberian manfaat layanan tambahan bagi peserta dan dalam bentuk lingkungan sebagaimana dimaksud dalam Pasal 64 huruf b dapat diselenggarakan oleh BPJS Ketenagakerjaan dalam bentuk sarana kesejahteraan peserta berupa rumah susun sewa BPJS yang Ketenagakerjaan sebagaimana dimaksud dalam Pasal 64 huruf a. pendanaannya berasal jawab sosial aset dari dan",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-55-tahun-2015/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Juli 2015, kecuali ketentuan Pasal 13 ayat (1) huruf b mulai berlaku 1 Januari 2016. Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 3 Agustus 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 4 Agustus 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 179",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..48): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 68% judul pasal di PDF yang terbaca (25 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..48): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

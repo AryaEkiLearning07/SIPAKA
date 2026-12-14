@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 8,
-  "pasal": 51,
+  "bab": 10,
+  "pasal": 52,
   "ayat_angka": 39,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 15,
+  "cakupan": 0.667
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-84-tahun-2015/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 87 Tahun 2013 tentang Pengelolaan Aset Jaminan Sosial Kesehatan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 239, Tambahan Lembaran Negara Republik Indonesia Nomor 5482), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-84-tahun-2015/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan ayat (6) Pasal 15 diubah dan diantara ayat (6) dan ayat (7) disisipkan satu ayat yakni ayat (6a), sehingga Pasal 15 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-84-tahun-2015/pasal-15",
    "type": "PASAL",
@@ -927,18 +948,28 @@
      "type": "ANGKA",
      "orderIndex": 11,
      "label": "Angka 11",
-     "content": "Diantara Pasal 48 dan Pasal 49 disisipkan 1 (satu) pasal yakni Pasal 48A yang berbunyi sebagai berikut: Pasal 48A Dalam hal Peraturan Menteri mengenai kesehatan keuangan aset BPJS Kesehatan sebagaimana dimaksud dalam Pasal 35 ayat (2) belum ditetapkan, dana talangan sebagaimana dimaksud dalam Pasal 39 ayat (3) dilakukan dengan mempertimbangkan kondisi likuiditas aset BPJS Kesehatan. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Peraturan Pemerintah ini Ditetapkan di Jakarta pada tanggal 4 November 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 9 November 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H.LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 257",
+     "content": "Diantara Pasal 48 dan Pasal 49 disisipkan 1 (satu) pasal yakni Pasal 48A yang berbunyi sebagai berikut: Pasal 48A Dalam hal Peraturan Menteri mengenai kesehatan keuangan aset BPJS Kesehatan sebagaimana dimaksud dalam Pasal 35 ayat (2) belum ditetapkan, dana talangan sebagaimana dimaksud dalam Pasal 39 ayat (3) dilakukan dengan mempertimbangkan kondisi likuiditas aset BPJS Kesehatan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-84-tahun-2015/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Peraturan Pemerintah ini Ditetapkan di Jakarta pada tanggal 4 November 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 9 November 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H.LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 257",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..41): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 66% judul pasal di PDF yang terbaca (15 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..41): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

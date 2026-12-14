@@ -26,9 +26,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 13,
-  "ayat_angka": 31,
-  "huruf": 0
+  "pasal": 22,
+  "ayat_angka": 46,
+  "huruf": 0,
+  "pasal_di_pdf": 22,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -39,7 +41,45 @@
    "title": "PENDIRIAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dengan nama Perusahaan Negara Perkebunan Sawit Sebarang atau disingkat PNP Sawit Sebrang, didirikan satu Perusahaan Negara sebagai termaksud pada pasal 3 ayat (1) Undang-undang No. 19 Prp. tahun 1960.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Perkebunan Sawit Sebrang yang berdasarkan Peraturan Pemerintah No. 14 tahun 1968 dimasukkan dalam lingkungan Perusahaan Negara Perkebunan II (PNP II) dengan Peraturan Pemerintah ini dipisahkan dari PNP II dan kemudian dilebur kedalam PNP Sawit Sebrang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-1/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Segala hak dan kewajiban, kekayaan dan perlengkapan termasuk segenap pegawai/pekerja perkebunan Sawit Sebrang, diserahkan/beralih kepada PNP Sawit Sebrang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-4-tahun-1970/bab-ii",
@@ -49,7 +89,17 @@
    "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Dalam Peraturan Pemerintah ini yang dimasukkan dengan : \"Presiden\" ialah Presiden Republik Indonesia; \"Menteri\" ialah Menteri yang diberi wewenang pengurusan bidang perkebunan; \"Departemen\" ialah Departemen Pemerintah yang diberi wewenang pengurusan bidang perkebunan; \"Perusahaan\" ialah Perusahaan Negara sebagaimana yang dimaksudkan dalam pasal 1 ayat (1) Peraturan Pemerintah ini; \"Direksi\" ialah Direksi Perusahaan. a. b. c. d. e.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-4-tahun-1970/bab-iii",
@@ -60,6 +110,126 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Perusahaan adalah badan hukum yang berhak melakukan usaha-usaha berdasarkan Peraturan Pemerintah ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan tidak mengurangi ketentuan-ketentuan dalam Peraturan Pemerintah ini, maka Perusahaan tunduk pada ketentuan- ketentuan hukum yang berlaku di Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Tujuan dan lapangan usaha. b.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "PNP Sawit Sebrang adalah satu kesatuan produksi yang modalnya merupakan dan berasal dari kekayaan Negara yang dipisahkan dalam nilai tertentu dengan tujuan untuk mengadakan usaha-usaha produktif sebagai berikut : a. Menanam, menghasilkan, mengolah, mengembangkan dan memasarkan hasil-hasil tanaman kelapa sawit dengan tujuan meningkatkan pendapatan ekspor, menyediakan bahan-bahan untuk kebutuhan dalam negeri sesuai dengan kebijaksanaan Pemerintah yang telah ditentukan guna meningkatkan pendapatan Nasional. Dalam melaksanakan tugas-tugas tersebut diatas Perusahaan harus bekerja dengan penuh kesungguhan dengan memperhatikan segi-segi biaya, efisiensi, keselamatan dan jaminan atas kepentingan Negara terhadap kekayaan nya baik untuk jangka pendek maupun untuk jangka panjang. Perusahaan membuka kesempatan kerja bagi seluruh warga-negara Indonesia agar dapat memberikan dharma bhaktinya dan membuat kemajuan kariernya Perusahaan, dan kemampuannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Untuk mencapai tujuan termaksud dalam ayat (1) pasal ini oleh Perusahaan diselenggarakan usaha-usaha pokok dan sampingan dengan berpedoman kepada dasar-dasar dan prinsip-prinsip ekonomi yang menguntungkan dalam batas-batas kemungkinan tehnis, serta dapat dipertanggung-jawabkan kepada masyarakat. perkebunan dengan untuk kecakapan disesuaikan lapangan dalam yang c.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Tempat Kedudukan. Perusahaan bertempat kedudukan dan berkantor pusat di Medan dan dapat mempunyai cabang, perwakilan di dalam dan diluar negeri dengan persetujuan Menteri. BAGIAN KEDUA Modal Perusahaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-6/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Modal Perusahaan adalah kekayaan Negara yang dipisahkan dari Anggaran Belanja Negara sebesar selisih nilai aktiva dan nilai passiva dari perkebunan Sawit Sebrang, seperti tercantum dalam neraca penutupan per 31 Januari 1970 dari perkebunan tersebut yang telah diperiksa oleh Direktorat Akuntan Negara dan disahkan oleh Menteri, dan neraca pembukaan Perusahaan per 2 Pebruari 1970 yang ditetapkan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan Peraturan Pemerintah modal perusahaan dapat dirobah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-6/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Perusahaan mempunyai cadangan umum yang dibentuk dan dipupuk berdasarkan ketentuan pasal 19 ayat (1) Peraturan Pemerintah ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-6/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Perusahaan tidak mengadakan cadangan diam dan/atau cadangan rahasia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-6/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Semua alat-alat likwiditas disimpan dalam Bank milik Negara yang ditunjuk oleh Menteri. BAGIAN KETIGA Pimpinan Perusahaan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "pp-no-4-tahun-1970/pasal-7",
      "type": "PASAL",
@@ -119,7 +289,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Anggota Direksi diangkat dan diberhentikan oleh Presiden. Untuk dapat diangkat sebagai anggota Direksi yang bersangkutan harus warga-negara Indonesia yang memiliki keahlian dan akhlak serta moral yang baik. Antara anggota-anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketia, baik menurut garis lurus maupun garis kesamping termasuk menantu dan ipar, kecuali jika diizinkan oleh Presiden. Jika sesudah pengangkatan, mereka masuk dalam hubungan periparan, maka untuk dapat melanjutkan jabatannya anggota Direksi bersangkutan harus memperoleh izin tertulis dari Presiden. Direksi dalam melaksanakan tugas dan wewenangnya harus",
+       "content": "Anggota Direksi diangkat dan diberhentikan oleh Presiden. Untuk dapat diangkat sebagai anggota Direksi yang bersangkutan harus warga-negara Indonesia yang memiliki keahlian dan akhlak serta moral yang baik.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -128,7 +298,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Anggota Direksi diangkat atas usul Menteri untuk selama-lamanya 5 (lima) tahun. Setelah masa-jabatan itu berakhir, anggota Direksi bersangkutan dapat diangkat kembali. Anggota Direksi tidak boleh merangkap jabatan lain kecuali dengan izin Menteri dan/atau jabatan yang diperintahkan oleh Presiden kepadanya.",
+       "content": "Anggota Direksi diangkat atas usul Menteri untuk selama-lamanya 5 (lima) tahun. Setelah masa-jabatan itu berakhir, anggota Direksi bersangkutan dapat diangkat kembali.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -137,7 +307,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dalam hal-hal dibawah ini, atas usul Menteri, Presiden dapat memberhentikan anggota Direksi, Meskipun masa jabatan tersebut dalam ayat (2) pasal ini belum berakhir, yaitu: a. b. c. atas permintaan sendiri, karena perbuatan yang merugikan Perusahaan, karena perbuatan atau sikap yang bertentangan dengan kepentingan Negara. karena meninggal dunia. huruf b dan c diputuskan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, yang harus dilakukan dalam waktu 1 (satu) bulan setelah oleh Menteri secara tertulis diberitahukan kepada yang bersangkutan tentang rencana pengusulan pemberhentiannya. Anggota Direksi tidak boleh mempunyai kepentingan pribadi suatu tidak perkumpulan/perusahaan lain yang berusaha/bertujuan untuk mencari laba. langsung langsung dalam atau",
+       "content": "Dalam hal-hal dibawah ini, atas usul Menteri, Presiden dapat memberhentikan anggota Direksi, Meskipun masa jabatan tersebut dalam ayat (2) pasal ini belum berakhir, yaitu: a. b. c. atas permintaan sendiri, karena perbuatan yang merugikan Perusahaan, karena perbuatan atau sikap yang bertentangan dengan kepentingan Negara. karena meninggal dunia. huruf b dan c diputuskan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, yang harus dilakukan dalam waktu 1 (satu) bulan setelah oleh Menteri secara tertulis diberitahukan kepada yang bersangkutan tentang rencana pengusulan pemberhentiannya.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -164,7 +334,44 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Selama rencana pemberhentian tersebut dalam ayat (5) belum dapat diputuskan, maka kepada anggota Direksi bersangkutan dapat ditetapkan pemberhentian sementara oleh Menteri. Jika dalam waktu 2 (dua) bulan sejak tanggal pemberhentian sementara belum ada keputusan mengenai pemberhentian berdasarkan ayat (3) ayat (3) huruf b dan c pasal ini maka pemberhentian sementara itu menjadi batal demi hukum dan anggota Direksi bersangkutan dapat segera memangku jabatannya lagi, kecuali apabila untuk keputusan pemberhentian tersebut dalam ayat (4) pasal ini diperlukan vonnis pengadilan, dan dalam hal ini harus diberitahukan kepada yang bersangkutan. Pasal 9.",
+       "content": "Selama rencana pemberhentian tersebut dalam ayat (5) belum dapat diputuskan, maka kepada anggota Direksi bersangkutan dapat ditetapkan pemberhentian sementara oleh Menteri. Jika dalam waktu 2 (dua) bulan sejak tanggal pemberhentian sementara belum ada keputusan mengenai pemberhentian berdasarkan ayat (3) ayat (3) huruf b dan c pasal ini maka pemberhentian sementara itu menjadi batal demi hukum dan anggota Direksi bersangkutan dapat segera memangku jabatannya lagi, kecuali apabila untuk keputusan pemberhentian tersebut dalam ayat (4) pasal ini diperlukan vonnis pengadilan, dan dalam hal ini harus diberitahukan kepada yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Antara anggota-anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketia, baik menurut garis lurus maupun garis kesamping termasuk menantu dan ipar, kecuali jika diizinkan oleh Presiden. Jika sesudah pengangkatan, mereka masuk dalam hubungan periparan, maka untuk dapat melanjutkan jabatannya anggota Direksi bersangkutan harus memperoleh izin tertulis dari Presiden. Direksi dalam melaksanakan tugas dan wewenangnya harus",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Anggota Direksi tidak boleh merangkap jabatan lain kecuali dengan izin Menteri dan/atau jabatan yang diperintahkan oleh Presiden kepadanya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-4-tahun-1970/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Anggota Direksi tidak boleh mempunyai kepentingan pribadi suatu tidak perkumpulan/perusahaan lain yang berusaha/bertujuan untuk mencari laba. langsung langsung dalam atau",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -257,7 +464,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Direktur Utama dengan seizin Menteri dapat menyerahkan kepada kekuasaan seorang/beberapa orang pegawai Perusahaan, baik sendiri maupun bersama-sama atau kepada orang/badan lain. tersebut pasal dalam ayat ini (1)",
+       "content": "Direktur Utama dengan seizin Menteri dapat menyerahkan kepada kekuasaan seorang/beberapa orang pegawai Perusahaan, baik sendiri maupun bersama-sama atau kepada orang/badan lain. tersebut dalam pasal ayat (1) ini",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -395,7 +602,7 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Jika atas perhitungan tahunan tersebut, maka ini berarti pemberian pembebasan sepenuhnya kepada Direksi untuk segala sesuatu yang termuat dalam perhitungan tahunan tersebut. pengesahan memberikan Menteri telah",
+       "content": "Jika atas perhitungan tahunan tersebut, maka ini berarti pemberian pembebasan sepenuhnya kepada Direksi untuk segala sesuatu yang termuat dalam perhitungan tahunan tersebut. memberikan pengesahan Menteri telah",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -460,21 +667,37 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pertanggungan-jawab likwidasi disampaikan langsung kepada Menteri yang dengan pengesyahan pertanggungan jawab likwidasi tersebut memberikan pembebasan tanggung-jawab sepenuhnya kepada likwidatur atas pekerjaan yang telah diselesaikan olehnya. BAB IV. KETENTUAN PENUTUP. Pasal 21. Segala persoalan yang timbul dari dan yang berhubungan dengan pelaksanaan pemisahan Perkebunan Sawit Sebrang dari PNP II serta pengalihan segala hak dan kewajiban, kekayaan dan perlengkapan termasuk segenap pegawai/pekerja Perkebunan Sawit Sebrang kedalam PNP Sawit Sebrang sebagaimana yang dimaksudkan dalam ayat-ayat (2) dan (3) pasal 1 Peraturan Pemerintah ini, dan hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini, akan diatur lebih lanjut oleh Menteri. Pasal 22. Peraturan Pemerintah ini mulai berlaku pada hari dan tanggal diundangkannya. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 2 Pebruari 1970. PRESIDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal TNI. Diundangkan di Jakarta pada tanggal 2 Pebruari 1970. SEKRETARIS NEGARA REPUBLIK INDONESIA, ALAMSJAH Mayor Jenderal TNI.",
+       "content": "Pertanggungan-jawab likwidasi disampaikan langsung kepada Menteri yang dengan pengesyahan pertanggungan jawab likwidasi tersebut memberikan pembebasan tanggung-jawab sepenuhnya kepada likwidatur atas pekerjaan yang telah diselesaikan olehnya. BAB IV. KETENTUAN PENUTUP.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Segala persoalan yang timbul dari dan yang berhubungan dengan pelaksanaan pemisahan Perkebunan Sawit Sebrang dari PNP II serta pengalihan segala hak dan kewajiban, kekayaan dan perlengkapan termasuk segenap pegawai/pekerja Perkebunan Sawit Sebrang kedalam PNP Sawit Sebrang sebagaimana yang dimaksudkan dalam ayat-ayat (2) dan (3) pasal 1 Peraturan Pemerintah ini, dan hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini, akan diatur lebih lanjut oleh Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-4-tahun-1970/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari dan tanggal diundangkannya. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 2 Pebruari 1970. PRESIDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal TNI. Diundangkan di Jakarta pada tanggal 2 Pebruari 1970. SEKRETARIS NEGARA REPUBLIK INDONESIA, ALAMSJAH Mayor Jenderal TNI.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..20): [1, 2, 3, 4, 5, 6, 9]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

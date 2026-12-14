@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-19-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 3 ayat (6) huruf a Peraturan Pemerintah No. 209 tahun 1961 (Lembaran- Negara tahun 1961 No. 250) yo pasal IV Peraturan Presiden No. 16 tahun 1964 (Lembaran-Negara tahun 1964 No. 47) diubah sehingga berbunyi sebagai berikut: \"selama tinggal di Jakarta untuk menghadiri sidang atau rapat-rapat Dewan Perwakilan Rakyat ia mendapat pengganti biaya kendaraan lokal sebanyak Rp. 1.000,- (seribu rupiah) dan penggantian biaya penginapan sebanyak Rp. 5.000,- (lima ribu rupiah) sehari\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-19-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dalam pasal V huruf a dan b Peraturan Presiden No. 16 tahun 1964 angka- angkanya diubah sehingga: a. Rp. 350,- (tiga ratus lima puluh rupiah) menjadi Rp. 1.000,- (seribu rupiah). b. Rp. 200,- (dua ratus rupiah) menjadi Rp. 3.500,- (tiga ribu lima ratus rupiah).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-19-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peralihan. Para anggota Dewan Perwakilan Rakyat, yang pada saat mulai berlakunya peraturan ini menginap di hotal atau losmen dengan tidak mendapat makan dan belum segera dapat menyesuaikan diri dengan perubahan tersebut dalam pasal 1, masih dapat mempergunakan peraturan perongkosan penginapan menurut peraturan yang lama, ialah pasal IV angka 1 dan 2 Peraturan Presiden No. 16 tahun 1964, sampai selambat- lambatnya tanggal 1 Januari 1966.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-19-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari ditetapkannya dan mempunyai daya surut sampai tanggal 1 Oktober 1965. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia, Ditetapkan di Jakarta pada tanggal 14 Desember 1965. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta pada tanggal 14 Desember 1965. Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/106",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

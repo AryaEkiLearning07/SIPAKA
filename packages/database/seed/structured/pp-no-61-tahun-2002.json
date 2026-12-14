@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 12 November 2002 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2002 NOMOR 117 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 61 TAHUN 2002 TENTANG TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA DEPARTEMEN PERMUKIMAN DAN PRASARANA WILAYAH UMUM Dalam rangka mengoptimalkan Penerimaan Negara Bukan Pajak guna menunjang pembangunan nasional, Penerimaan Negara Bukan Pajak pada Departemen Permukiman dan Prasarana Wilayah sebagai salah satu sumber penerimaan Negara perlu dikelola dan dimanfaatkan untuk peningkatan pelayanan kepada masyarakat. Sehubungan dengan hal tersebut dan untuk memenuhi ketentuan Undang-undang Nomor 20 Tahun 1997 tentang Penerimaan Negara Bukan Pajak, perlu ditetapkan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah dengan Peraturan Pemerintah. PASAL DEMI PASAL Pasal 1 Cukup jelas Pasal 2 Cukup jelas Pasal 3 Ayat (1) Huruf a 7 adalah standard jumlah jam kerja alat per hari; Yang dimaksud dengan : - - H adalah jumlah hari sewa alat; - Fp adalah faktor pengali pada ",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-61-tahun-2002",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 7,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -43,11 +45,149 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam Lampiran IIA Angka (10) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, adalah sebagaimana ditetapkan dalam Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tarif... - - Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam ayat (1) yang belum tercakup dalam Lampiran Peraturan Pemerintah ini, akan disusulkan sebagai bagian yang tidak dan pencantumannya dilakukan dengan Peraturan Pemerintah tersendiri. terpisahkan Pemerintah Peraturan dari ini",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam Pasal 1 mempunyai tarif dalam bentuk satuan rupiah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Besarnya Biaya Sewa Peralatan, Sewa Bangunan Standar dan Tanah, dan Sewa Prasarana Bangunan di lingkungan Departemen Permukiman dan Prasarana Wilayah yang tidak ditetapkan dalam Lampiran Peraturan Pemerintah ini dihitung dengan formula sebagai berikut: ditetapkan oleh Menteri Permukiman dan Prasarana Wilayah setelah mendapat persetujuan dari Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-61-tahun-2002/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Sewa Peralatan: 7 x H x Fp x HP Harga Sewa = 1.000.000",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-61-tahun-2002/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Sewa Bangunan dan Tanah: Sbt = [{ 4%(1 + X) x (Lb x Hs x Nsb) + 2%(1 + Y) x (Lt x NJOP)} x Fp]",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-61-tahun-2002/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Sewa Prasarana Bangunan: Sp = [{ 4%(1 + X) x Hp x Nsp } x Fp]",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan lebih lanjut yang diperlukan untuk pelaksanaan perhitungan formula Sewa Peralatan, Sewa Bangunan dan Tanah, dan Sewa Prasarana Bangunan sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Pusat Penelitian dan Pengembangan Sumber Daya Air, Pusat Penelitian dan Pengembangan Permukiman, Pusat Penelitian dan Pengembangan Prasarana Transportasi sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya transportasi peralatan dan orang, akomodasi, dan asuransi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tarif... - - Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Pusat Pendidikan dan Pelatihan Pegawai dan Pusat Pendidikan Keahlian Teknik sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya transportasi dan konsumsi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-2002/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Biaya transportasi peralatan dan orang, akomodasi, dan asuransi sebagaimana dimaksud dalam ayat (1), dan biaya transportasi dan konsumsi sebagaimana dimaksud dalam ayat (2) dibebankan kepada Wajib Bayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketentuan mengenai jenis-jenis pendidikan dan pelatihan di lingkungan Pusat Pendidikan dan Pelatihan Pegawai sebagaimana dimaksud pada angka VII huruf A dalam Lampiran Peraturan Pemerintah ini ditetapkan oleh Menteri Permukiman dan Prasarana Wilayah setelah mendapat persetujuan dari Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Seluruh Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 wajib disetor langsung secepatnya ke Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-2002/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini berlaku pada tanggal diundangkan. Agar... - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 November 2002 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 12 November 2002 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2002 NOMOR 117",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

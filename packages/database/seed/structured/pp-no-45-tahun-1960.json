@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 0,
+  "pasal": 9,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -35,10 +37,56 @@
    "type": "BAB",
    "orderIndex": 1,
    "label": "BAB I",
-   "title": "(1)",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Kepada Veteran Pejuang Kemerdekaan Republik Indonesia yang berhubung dengan perikehidupannya ternyata membutuhkan bantuan diberikan tunjangan menurut ketentuan-ketentuan yang diatur dalam pasal 2 peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "(1) Tunjangan yang dimaksud dalam pasal 1 peraturan ini diberikan kepada Veteran Pejuang Kemerdekaan Republik Indonesia yang masih membutuhkan bantuan perikehidupannya dan diberikan untuk waktu sedikit-dikitnya 6 bulan dan selama-lamanya 4 tahun. (2) Tunjangan yang dimaksud dalam pasal 1 peraturan ini diberikan kepada Veteran Pejuang Kemerdekaan Republik Indonesia yang menjadi tidak cakap bekerja karena cacat pisik atau mental yang didapat didalam dan/atau oleh karena akibat perjuangan selama ia masih membutuhkan bantuan karena perikehidupannya. (1) Tunjangan yang dimaksud dalam pasal 2 peraturan ini adalah sebesar Rp. 180,- (seratus delapan puluh rupiah) sebulan untuk yang berkeluarga. (2) Untuk yang tidak berkeluarga 75% dari tunjangan dalam ayat (1) diatas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "(1) Kepada mereka yang menerima tunjangan menurut pasal 2 ayat (2) selain menerima tunjangan seperti dimaksud dalam ayat (1) atau ayat (2) pasal 3 dapat diberikan tambahan tunjangan cacat sebagai berikut : a. b. c. 40% dari Rp. 200,- apabila kehilangan lengan kanan dari sendi bahu kebawah; 35% dari Rp. 200,- apabila kehilangan lengan kiri dari sendi bahu kebawah; 35% dari Rp. 200,- apabila kehilangan lengah kanan dari atau dari atas siku kebawah; 30% dari Rp. 200,- apabila kehilangan lengan kiri dari atau dari atas siku kebawah; 30% dari Rp. 200,- apabila kehilangan tangan kanan dari atau dari atas pergelangan kebawah; 28% dari Rp. 200,- apabila kehilangan tangan kiri dari atau dari atas pergelangan kebawah; 70% dari Rp. 200,- apabila kehilangan kedua belah kaki dari pangkal paha kebawah; 35% dari Rp. 200,- apabila kehilangan sebelah kaki dari pangkal paha kebawah; 50% dari Rp. 200,- apabila kehilangan kedua belah kaki dari mata kaki kebawah; 25% dari. Rp. 200,- apabila kehilangan sebelah kaki dari mata kaki kebawah; 70% dari Rp. 200,- apabila kehilangan penglihatan pada kedua belah mata; 30% dari Rp. 200,- apabila kehilangan penglihatan pada sebelah mata; 40% dari Rp. 200,- apabila kehilangan pendengaran pada kedua belah telinganya; 10% dari Rp. 200,- apabila kehilangan pendengaran pada sebelah telinga; 10% sampai 70% dari Rp. 200,- menurut tingkat keadaan yang atas pertimbangan Majelis Penguji Kesehatan Badan untuk pegawai Negeri sipil, dapat dipersamakan dengan apa yang tersebut dalam huruf a sampai n, untuk kehilangan kekuasaan atas sebagian atau seluruh anggauta badan atau ingatan yang tidak termasuk dalam a sampai n tersebut. (2) Tunjangan-tunjangan yang dimaksud didalam ayat (1) d. e. f. g. h. i. j. k. l. m. n. o. pasal ini dihitung tersendiri untuk tiap-tiap jenis dengan ketentuan jumlah tunjangan cacat tersebut paling tinggi Rp. 200,- (dua ratus rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "(1) Bilamana seorang Veteran Pejuang Kemerdekaan Republik Indonesia yang telah berhak atau telah menerima tunjangan yang dimaksud dalam pasal 3 peraturan ini meninggal dunia, maka tunjangan diberikan kepada anak dan isterinya atau didalam hal ia tidak mempunyai anak dan isteri diberikan kepada orang tuanya. (2) Tunjangan yang dimaksud dalam ayat (1) pasal ini diberikan sekaligus dengan ketentuan paling sedikit Rp. 1.000,-",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-45-tahun-1960/bab-ii",
@@ -48,25 +96,63 @@
    "title": "PENGHENTIAN DAN PENGHAPUSAN TUNJANGAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "(1) Tunjangan dihentikan apabila yang berkepentingan tidak dapat membuktikan lagi syarat-syarat untuk pemberian tunjangan seperti yang dimaksud dalam peraturan ini. a. b. c. Tunjangan dihapuskan jika; (2) yang berkepentingan ternyata kehilangan haknya sebagai veteran. Pemerintah menganggap tidak perlu lagi memberikan bantuan. yang berkepentingan meninggal dunia dan selanjutnya berlaku pasal 5 peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-45-tahun-1960/bab-iii",
    "type": "BAB",
    "orderIndex": 3,
    "label": "BAB III",
-   "title": "(1)",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Permohonan untuk mendapatkan tunjangan harus diajukan kepada Menteri (1) Urusan Veteran. (2) Hak atas tunjangan tidak dapat dipinjamkan atau digadaikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "(1) Veteran Pejuang Kemerdekaan Republik Indonesia yang telah menerima tunjangan berdasarkan Peraturan Pemerintah dan/atau peraturan-peraturan yang lain, dapat menerima tunjangan berdasarkan peraturan ini dengan memperhitungkan tunjangan yang telah diterimanya. (2) Pelaksanaan dari Peraturan Pemerintah ini diatur dengan Keputusan Menteri Urusan Veteran. (3) Segala biaya untuk pelaksanaan peraturan ini dibebankan pada angggaran belanja Departemen Urusan Veteran. (4) Urusan Veteran. Hal-hal yang tidak termasuk dalam peraturan ini ditetapkan oleh Menteri Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-45-tahun-1960/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 29 Nopember 1960 Presiden Republik Indonesia, SOEKARNO Diundangkan di Jakarta pada tanggal 29 Nopember 1960. Pejabat Sekretaris Negara, SANTOSO",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-45-tahun-1960/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

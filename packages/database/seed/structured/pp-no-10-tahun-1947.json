@@ -22,18 +22,214 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 11,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tiap-tiap hakim, jaksa, panitera serta panitera-pengganti pada pengadilan dan pengadilan tentara, harus bersumpah pada waktu menerima jabatannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Bunyi sumpah itu ialah sebagai berikut: Demi Allah! Saya bersumpah: Bahwa saya untuk mendapat jabatan saya ini, baik dengan langsung maupun dengan tidak langsung, dengan rupa atau kedok apapun juga, tidak memberi atau menyanggupi akan memberi sesuatu, kepada siapapun juga. Bahwa saya akan setia dan ta'at kepada Negara Republik Indonesia. Bahwa saya tidak akan menerima hadiah atau suatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira bahwa ia mempunyai atauakan mempunyai perkara atau hal yang mungkin bersangkutan dengan jabatan yang saya jalankan ini; bahwa saya didalam melakukan kewajiban saya senantiasa akan memegang teguh hukum, keadilan, tidak sebelah-menyebelah dan tidak memandang orang; bahwa saya akan bekerja untuk kepentingan Negara, sebagai pegawai, kehakiman yang tulus, saleh, cermat dan bersemangat.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Bagi orang yang dengan surat menyatakan keberatan untuk",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "bersumpah, karena anggapannya tentang agama, sumpah itu dapat diganti dengan kesanggupan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bunyi kesanggupan itu sesuai dengan bunyi sumpah tersebut pada pasal 2, dengan perobahan, kalimat \"Demi Allah! Saya bersumpah\" menjadi \"Saya menerangkan dan sanggup dengan sungguh-sungguh\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "a. Hakim, panitera dan panitera-pengganti pada pengadilan bersumpah dihadapan ketua pengadilan, dimana mereka melakukan jabatan mereka; b. c. d. e. Ketua Pengadilan Negeri, Ketua Pengadilan Kepolisian dan Ketua Pengadilan yang ditetapkan oleh Menteri Kehakiman, bersumpah dihadapan Ketua Pengadilan Tinggi, daerah-hukum yang pengadilan-pengadilan itu; daerah-hukumnya melingkungi Ketua Pengadilan Tinggi bersumpah dihadapan Ketua Mahkamah Agung; Jaksa bersumpah dihadapan Ketua Kejaksaan, dimana ia melakukan jabatannya; Ketua Kejaksaan bersumpah dihadapan Jaksa Agung atau dihadapan jaksa yang ditunjuk keperluan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "a. Hakim tentara, panitera tentara dan panitera-pengganti tentara, bersumpah dihadapan Ketua Pengadilan Tentara, dimana mereka melakukan jabatan mereka; b. c. Ketua Mahkamah Tentara bersumpah dihadapan Ketua Mahkamah Tentara Agung atau Ketua Mahkamah Tentara yang ditunjuk oleh Ketua Mahkamah Tentara Agung sebagai wakilnya untuk keperluan itu; Jaksa tentara dan jaksa-pengganti tentara bersumpah dihadapan Jaksa Tentara Agung atau jaksa tentara yang ditunjuk oleh Jaksa Tentara Agung sebagai wakilnya untuk keperluannya itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketua Mahkamah Agung, Ketua Mahkamah Tentara Agung, Jaksa Agung dan Jaksa Tentara Agung bersumpah dihadapan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Hakim, jaksa, panitera dan panitera-pengganti pada pengadilan (tentara) yang telah bersumpah menurut peraturan ini, yang merangkap jabatan kehakiman lain, yang mengharuskan sumpah menurut peraturan ini juga, tidak perlu bersumpah lagi pada menerima jabatan itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Jika panitera-pengganti dipindah kepengadilan lain, dimana ia melakukan jabatan sebagai panitera-pengganti, ia harus bersumpah lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sumpah diangkat dengan mengucapkan atau membacakan bunyi sumpah tersebut pada pasal 2 dihadapan pembesar yang menyumpah, dengan disaksikan oleh paling sedikit dua orang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada mengucapkan sumpah itu semua orang yang hadir pada upacara itu harus berdiri;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pembesar yang menyumpah berusaha sedapat mungkin supaya pengangkatan sumpah itu dilakukan dalam suasana kebesaran;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pembesar yang menyumpah membuat atau menyuruh membuat proses- perbal tentang penyumpahan itu. Surat keberatan dimaksudkan pada pasal 3 ayat 1 harus disimpan ber-sama-sama dengan proses-perbal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Proses-perbal ditanda tangani oleh pembesar yang menyumpah, oleh yang bersumpah dan oleh semua saksi-saksi;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1947/pasal-7/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Pembesar yang menyumpah menyuruh membuat turunan yang ditanda tanganinya dari proses-perbal itu, satu diberikan kepada yang bersumpah, satu dikirimkan kepada Mahkamah Agung. Proses-perbal penyumpahan, turunan dari proses-perbal itu dan surat keberatan tersebut pada pasal 3 ayat 1 bebas dari bea.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Bagi hakim, jaksa, panitera dan panitera-penganti pada pengadilan (tentara) yang telah menjalankan jabatannya pada tanggal peraturan ini mulai berlaku, yang belum bersumpah dan yang bersumpah menurut peraturan ini, dianggap bahwa sumpah itu diangkat pada menerima jabatannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1947/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Hakim, jaksa, paniitera dan panitera-pengganti yang pada waktu peraturan ini mulai berlaku telah bersumpah sebagai hakim, jaksa panitera dan panitera-pengganti Negara Republik Indonesia, tidak perlu bersumpah lagi menurut peraturan ini. Peraturan ini mulai berlaku pada hari diumumkan Pasal terakhir. Ditetapkan di Yogyakarta pada tanggal 8 Mei 1947 SOEKARNO Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 8 Mei 1947 Sekretaris Negara, A.G. PRINGGODIGDO ------------------ *) Berita Negara Republik Indonesia 1947 No. 23.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-10-tahun-1947/pasal-8'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

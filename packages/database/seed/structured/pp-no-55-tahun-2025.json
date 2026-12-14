@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 4,
-  "pasal": 20,
+  "pasal": 23,
   "ayat_angka": 29,
-  "huruf": 12
+  "huruf": 12,
+  "pasal_di_pdf": 23,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -303,11 +305,20 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "Peraturan Daerah mengenai Tindak Pidana Adat sebagaimana dimaksud dalam Pasal 8 ayat (2) paling sedikit memuat ketentuan mengenai: a. nama Masyarakat Hukum Adat; b. batas wilayah Hukum yang Hidup dalam Masyarakat; c. perbuatan yang dilarang/perbuatan yang melanggar kewajiban adat; d. tata cara penanganan dan penyelesaian Tindak Pidana Adat; e. tata cara pemenuhan kewajiban adat setempat; dan f. sanksi berupa pemenuhan kewajiban adat setempat. Pasal 11... SK No274262 A l=!tl-trIlEtrN K INDONESIA Pasal l1",
+     "content": "Peraturan Daerah mengenai Tindak Pidana Adat sebagaimana dimaksud dalam Pasal 8 ayat (2) paling sedikit memuat ketentuan mengenai: a. nama Masyarakat Hukum Adat; b. batas wilayah Hukum yang Hidup dalam Masyarakat; c. perbuatan yang dilarang/perbuatan yang melanggar kewajiban adat; d. tata cara penanganan dan penyelesaian Tindak Pidana Adat; e. tata cara pemenuhan kewajiban adat setempat; dan f. sanksi berupa pemenuhan kewajiban adat setempat. Pasal 11... SK No274262 A l=!tl-trIlEtrN K INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2025/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-55-tahun-2025/pasal-10/ayat-1",
+       "canonicalPath": "pp-no-55-tahun-2025/pasal-11/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -315,7 +326,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-55-tahun-2025/pasal-10/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-55-tahun-2025/pasal-11/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -324,7 +335,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-55-tahun-2025/pasal-10/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-55-tahun-2025/pasal-11/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -565,11 +576,29 @@
      "type": "PASAL",
      "orderIndex": 20,
      "label": "Pasal 20",
-     "content": "Lembaga Adat mengajukan permohonan kepada ketua pengadilan negeri melalui kepala kejalsaan negeri untuk mendapatkan penetapan pengadilan terhadap hasil musyawarah sebagaimana dimaksud dalam Pasal 16, Pasal 17, atau Pasal 18 tanpa dikenakan biaya. Pasal 2 1 Perkara Tindak Pidana Adat tidak dapat diproses dalam peradilan pidana, dalam hal: a. pelaku telah selesai melaksanakan pemenuhan kewajiban adat; b.Setiap... SK No 274266 A FRESIDEN REPUELIK INDONESIA b. Setiap Orang yang dinyatakan tidak melakukan Tindak Pidana Adat dan telah dibebaskan dari pemenuhan kewajiban adat sebagaimana dimaksud dalam Pasal 18; atau c. perbuatan yang dilakukan bukan merupakan Tindak Pidana Adat. Pasal22",
+     "content": "Lembaga Adat mengajukan permohonan kepada ketua pengadilan negeri melalui kepala kejalsaan negeri untuk mendapatkan penetapan pengadilan terhadap hasil musyawarah sebagaimana dimaksud dalam Pasal 16, Pasal 17, atau Pasal 18 tanpa dikenakan biaya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2025/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Perkara Tindak Pidana Adat tidak dapat diproses dalam peradilan pidana, dalam hal: a. pelaku telah selesai melaksanakan pemenuhan kewajiban adat; b.Setiap... SK No 274266 A FRESIDEN REPUELIK INDONESIA b. Setiap Orang yang dinyatakan tidak melakukan Tindak Pidana Adat dan telah dibebaskan dari pemenuhan kewajiban adat sebagaimana dimaksud dalam Pasal 18; atau c. perbuatan yang dilakukan bukan merupakan Tindak Pidana Adat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2025/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-55-tahun-2025/pasal-20/ayat-1",
+       "canonicalPath": "pp-no-55-tahun-2025/pasal-22/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -577,7 +606,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-55-tahun-2025/pasal-20/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-55-tahun-2025/pasal-22/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -586,7 +615,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-55-tahun-2025/pasal-20/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-55-tahun-2025/pasal-22/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -597,7 +626,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-55-tahun-2025/pasal-20/ayat-3",
+       "canonicalPath": "pp-no-55-tahun-2025/pasal-22/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -606,7 +635,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-55-tahun-2025/pasal-20/ayat-4",
+       "canonicalPath": "pp-no-55-tahun-2025/pasal-22/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -640,11 +669,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..23): [11, 21, 22]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

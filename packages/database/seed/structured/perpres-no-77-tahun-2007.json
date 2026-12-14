@@ -28,10 +28,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
+  "bab": 8,
+  "pasal": 11,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -56,11 +58,159 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Daftar bidang usaha yang tertutup sebagaimana dimaksud dalam ayat (1) adalah sebagaimana tercantum dalam",
+     "content": "Daftar bidang usaha yang tertutup sebagaimana dimaksud dalam ayat (1) adalah sebagaimana tercantum dalam Lampiran I Peraturan Presiden ini. Pasal 2 …",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Bidang usaha yang terbuka dengan persyaratan adalah bidang usaha tertentu yang dapat diusahakan sebagai kegiatan penanaman modal dengan syarat tertentu, yaitu bidang usaha yang dicadangkan untuk UMKMK, bidang usaha yang dipersyaratkan dengan kemitraan, bidang usaha yang dipersyaratkan kepemilikan modalnya, bidang usaha yang dipersyaratkan dengan lokasi tertentu, dan bidang usaha yang dipersyaratkan dengan perizinan khusus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Daftar bidang usaha yang terbuka dengan persyaratan sebagaimana dimaksud dalam ayat (1) adalah sebagaimana tercantum dalam Lampiran II Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Persyaratan tersebut merupakan persyaratan bagi pembentukan badan usaha yang berbadan hukum Indonesia bagi penanam modal (khususnya penanam modal asing sebelum melakukan kegiatan penanaman modal di Indonesia).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Peraturan Presiden ini berlaku selama 3 (tiga) tahun sejak diundangkan atau apabila dipandang perlu dapat ditinjau kembali sesuai dengan kebutuhan dan perkembangan keadaan yang penetapannya dengan Peraturan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal jangka waktu 3 (tiga) tahun terlewati dan ternyata daftar bidang usaha yang tertutup dan terbuka dengan persyaratan yang baru belum diatur, maka Peraturan Presiden yang mengatur daftar bidang usaha yang tertutup dan terbuka dengan persyaratan masih tetap berlaku. Pasal 4 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pemerintah wajib mempublikasikan daftar bidang usaha yang tertutup dan bidang usaha yang terbuka dengan persyaratan secara terbuka di area publik, baik publikasi cetak maupun elektronik yang dapat diakses dari situs pemerintah Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Dengan ditetapkannya Peraturan Presiden ini, maka :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-5/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan-ketentuan sebagaimana dimaksud dalam Pasal 2 Peraturan Presiden ini tidak berlaku bagi penanaman modal yang telah disetujui sebelum Peraturan Presiden ini berlaku. Penanaman modal sebagaimana dimaksud dalam ayat (1) ini wajib dibuktikan dengan surat persetujuan penanaman modal dan perubahannya (bila ada) yang diterbitkan oleh instansi yang berwenang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-5/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Peraturan Presiden ini berlaku sepenuhnya bagi setiap perubahan atas penanaman modal yang telah disetujui dalam surat persetujuan penanaman modal dan perubahannya (kecuali perubahan komposisi pemegang saham dalam batasan prosentase maksimum kepemilikan saham asing dan domestik yang telah disetujui) yang dilakukan oleh penanam modal yang dimaksud dalam ayat (1) tersebut di atas atau perusahaan penanaman modal yang telah ada pada atau sebelum berlakunya Peraturan Presiden ini. Pasal 6 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ketentuan Peraturan Presiden ini tidak mengurangi kewajiban penanam modal untuk mematuhi ketentuan-ketentuan dan syarat-syarat yang berlaku untuk kegiatan penanaman modal tersebut untuk melakukan kegiatan usaha yang dikeluarkan oleh instansi teknis yang berwenang yang membawahi bidang usaha penanaman modal.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Dengan berlakunya Peraturan Presiden ini :",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Keputusan Presiden Nomor 96 Tahun 2000 sebagaimana telah diubah dengan Keputusan Presiden Nomor 118 Tahun 2000 tentang Bidang Usaha Yang Tertutup Dan Bidang Usaha Yang Terbuka Dengan Persyaratan Tertentu Bagi Penanaman Modal; dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-77-tahun-2007/pasal-7/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Keputusan Presiden Nomor 127 Tahun 2001 tentang Bidang/Jenis Usaha Yang Dicadangkan Untuk Usaha Kecil Dan Bidang/Jenis Usaha Yang Terbuka Untuk Usaha Menengah Atau Besar Dengan Syarat Kemitraan, dinyatakan tidak berlaku. Pasal 8 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-77-tahun-2007/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Peraturan Presiden ini berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 3 Juli 2007 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya Deputi Sekretaris Kabinet Bidang Hukum, ttd Lambock V. Nahattands",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

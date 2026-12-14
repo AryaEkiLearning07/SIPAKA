@@ -26,8 +26,10 @@
  "stats": {
   "bab": 14,
   "pasal": 47,
-  "ayat_angka": 98,
-  "huruf": 100
+  "ayat_angka": 97,
+  "huruf": 100,
+  "pasal_di_pdf": 54,
+  "cakupan": 0.87
  },
  "nodes": [
   {
@@ -1893,9 +1895,47 @@
      "type": "PASAL",
      "orderIndex": 38,
      "label": "Pasal 38",
-     "content": "Pemegang izin pembangunan bandar udara khusus dalam melaksanakan pembangunan bandar udara khusus diwajibkan : a. mentaati peraturan perundang-undangan dan ketentuan di bidang kebandarudaraan, keamanan dan keselamatan penerbangan serta pengelolaan lingkungan; b. mentaati peraturan perundang-undangan dari instansi pemerintah lainnya yang berhubungan dengan bidang tugas/usaha pokoknya; c. bertanggung jawab terhadap dampak yang timbul selama pelaksanaan pembangunan bandar udara khusus yang bersangkutan; d. melaksanakan pekerjaan pembangunan bandar udara khusus paling lambat 1 (satu) tahun sejak izin pembangunan diterbitkan; e. melaksanakan… - - e. melaksanakan pekerjaan pembangunan bandar udara khusus sesuai dengan jadwal yang ditetapkan; dan f. melaporkan kegiatan pembangunan bandar udara khusus secara berkala kepada Menteri.",
+     "content": "Pemegang izin pembangunan bandar udara khusus dalam melaksanakan pembangunan bandar udara khusus diwajibkan : a. mentaati peraturan perundang-undangan dan ketentuan di bidang kebandarudaraan, keamanan dan keselamatan penerbangan serta pengelolaan lingkungan; b. mentaati peraturan perundang-undangan dari instansi pemerintah lainnya yang berhubungan dengan bidang tugas/usaha pokoknya; c. bertanggung jawab terhadap dampak yang timbul selama pelaksanaan pembangunan bandar udara khusus yang bersangkutan; d. melaksanakan pekerjaan pembangunan bandar udara khusus paling lambat 1 (satu) tahun sejak izin pembangunan diterbitkan; e. melaksanakan… - - e. melaksanakan pekerjaan pembangunan bandar udara khusus sesuai dengan jadwal yang ditetapkan; dan f. melaporkan kegiatan pembangunan bandar udara khusus secara berkala kepada Menteri. (2) Izin operasi bandar udara khusus dicabut apabila pemegang izin tidak melaksanakan kewajiban sebagaimana dimaksud dalam Pasal 39 dan Pasal 41.",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "pp-no-71-tahun-1996/pasal-38/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pencabutan izin pembangunan dan/atau izin operasi bandar udara khusus sebagaimana dimaksud dalam ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1996/pasal-38/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "dan ayat (2) dilakukan melalui proses peringatan tertulis sebanyak 3 (tiga) kali berturut-turut dengan tenggang waktu masing-masing 1 (satu) bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1996/pasal-38/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Apabila telah dilakukan peringatan sebagaimana dimaksud dalam ayat (3), pengelola bandar udara khusus tidak melakukan usaha perbaikan atas peringatan yang telah diberikan, maka izin pembangunan dan/atau izin operasi bandar udara khusus dicabut. Pasal .43 Izin pembangunan dan izin operasi bandar udara khusus dapat dicabut tanpa melalui proses peringatan dalam hal pengelola bandar udara khusus yang bersangkutan terbukti.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-71-tahun-1996/pasal-38/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "melakukan… - - melakukan kegiatan yang membahayakan pertahanan keamanan negara; atau b memperoleh izin pembangunan atau izin operasi bandar udara khusus dengan cara tidak sah. PELAYANAN BANDAR UDARA KE/DARI LUAR NEGERI",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
     },
     {
      "canonicalPath": "pp-no-71-tahun-1996/pasal-39",
@@ -2004,47 +2044,9 @@
      "type": "PASAL",
      "orderIndex": 42,
      "label": "Pasal 42",
-     "content": "(1) Izin pembangunan bandar udara khusus dicabut apabila pemegang izin tidak melaksanakan kewajiban sebagaimana dimaksud dalam Pasal 38. (2) Izin operasi bandar udara khusus dicabut apabila pemegang izin tidak melaksanakan kewajiban sebagaimana dimaksud dalam Pasal 39 dan Pasal 41.",
+     "content": "(1) Izin pembangunan bandar udara khusus dicabut apabila pemegang izin tidak melaksanakan kewajiban sebagaimana dimaksud dalam",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "pp-no-71-tahun-1996/pasal-42/ayat-3",
-       "type": "AYAT",
-       "orderIndex": 3,
-       "label": "Ayat (3)",
-       "content": "Pencabutan izin pembangunan dan/atau izin operasi bandar udara khusus sebagaimana dimaksud dalam ayat",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-71-tahun-1996/pasal-42/ayat-1",
-       "type": "AYAT",
-       "orderIndex": 1,
-       "label": "Ayat (1)",
-       "content": "dan ayat (2) dilakukan melalui proses peringatan tertulis sebanyak 3 (tiga) kali berturut-turut dengan tenggang waktu masing-masing 1 (satu) bulan.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-71-tahun-1996/pasal-42/ayat-4",
-       "type": "AYAT",
-       "orderIndex": 4,
-       "label": "Ayat (4)",
-       "content": "Apabila telah dilakukan peringatan sebagaimana dimaksud dalam ayat (3), pengelola bandar udara khusus tidak melakukan usaha perbaikan atas peringatan yang telah diberikan, maka izin pembangunan dan/atau izin operasi bandar udara khusus dicabut. Pasal .43 Izin pembangunan dan izin operasi bandar udara khusus dapat dicabut tanpa melalui proses peringatan dalam hal pengelola bandar udara khusus yang bersangkutan terbukti.",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-71-tahun-1996/pasal-42/ayat-4/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "melakukan… - - melakukan kegiatan yang membahayakan pertahanan keamanan negara; atau b memperoleh izin pembangunan atau izin operasi bandar udara khusus dengan cara tidak sah. PELAYANAN BANDAR UDARA KE/DARI LUAR NEGERI",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      }
-     ]
+     "children": []
     }
    ]
   },
@@ -2079,7 +2081,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Kegiatan pada bandar udara sebagaimana dimaksud dalam ayat (1) meliputi kegiatan lalu lintas pesawat udara, penumpang, kargo dan pos.",
+       "content": "Kegiatan pada bandar udara sebagaimana dimaksud dalam ayat (1) meliputi kegiatan lalu lintas pesawat udara, penumpang, kargo dan pos. Penetapan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam ayat (1) dilakukan setelah mendapat pertimbangan dari Menteri yang bertanggungjawab di bidang perindustrian dan perdagangan serta Menteri yang bertanggungjawab di bidang keuangan. BAB XI… - -",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -2181,16 +2183,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Menteri menetapkan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam Pasal 44.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-71-tahun-1996/pasal-46/ayat-2",
-       "type": "AYAT",
-       "orderIndex": 2,
-       "label": "Ayat (2)",
-       "content": "Penetapan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam ayat (1) dilakukan setelah mendapat pertimbangan dari Menteri yang bertanggungjawab di bidang perindustrian dan perdagangan serta Menteri yang bertanggungjawab di bidang keuangan. BAB XI… - -",
+       "content": "Menteri menetapkan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -2456,9 +2449,10 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
+   "CAKUPAN RENDAH: hanya 87% judul pasal di PDF yang terbaca (54 di PDF) — kemungkinan terpotong",
    "PASAL GAP (nomor hilang dari 1..54): [5, 7, 8, 9, 22, 23, 43]"
   ],
   "publishMode": "QUARANTINE"

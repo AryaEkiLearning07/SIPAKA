@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta Pada tanggal 23 Juni 1975 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1975 NOMOR 27 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 21 TAHUN 1975 TENTANG SUMPAH/JANJI PEGAWAI NEGERI SIPIL PENJELASAN UMUM Pegawai Negeri Sipil adalah Aparatur Negara, Abdi Negara, dan Abdi Masyarakat untuk menyelenggarakan pemerintahan serta menggerakkan dan memperlancar pembangunan dalam rangka usaha mewujudkan tujuan Nasional yaitu masyarakat adil dan makmur yang merata dan berkesinambungan antara materiil dan spiritual berdasarkan Pancasila di dalam wadah Negara Kesatuan Republik Indonesia. Agar Pegawai Negeri Sipil sebagai Aparatur Negara, Abdi Negara dan Abdi Masyarakat dapat melaksanakan tugasnya dengan sebaik-baiknya maka Pegawai Negeri Sipil itu harus dibina sedemikian rupa sehingga mempunyai kesetiaan dan ketaatan penuh terhadap Pancasila, Undang-Undang Dasar 1945, Negara, dan Pemerintah serta bermental baik, bersatu padu, bersih, jujur, berdaya guna, berhasil guna, bermutu tinggi, dan penuh tanggungjawab terhadap tugasnya. Sebagai salah satu usaha pembinaan, maka pe",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-21-tahun-1975",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 14,
+  "bab": 9,
+  "pasal": 16,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -208,11 +210,56 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Pejabat yang mengambil Sumpah/Janji Pegawai Negeri Sipil membuat berita acara tentang pengambilan sumpah/janji tersebut, menurut salah satu contoh sebagai tersebut dalam",
+     "content": "Pejabat yang mengambil Sumpah/Janji Pegawai Negeri Sipil membuat berita acara tentang pengambilan sumpah/janji tersebut, menurut salah satu contoh sebagai tersebut dalam Lampiran I sampai dengan VI Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-21-tahun-1975/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Berita … Berita Acara yang dimaksud dalam ayat (1) ditandatangani oleh pejabat yang mengambil sumpah/janji, Pegawai Negeri Sipil yang mengangkat sumpah/janji, dan saksi-saksi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-21-tahun-1975/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Berita acara yang dimaksud dalam ayat (1) dibuat rangkat 3 (tiga), yaitu satu rangkap untuk pegawai Negeri, Sipil yang mengangkat sumpah/janji, satu rangkap untuk arsip instansi yang bersangkutan, dan satu rangkap untuk arsip Badan Administrasi Kepegawaian Negara.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-21-tahun-1975/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Pegawai Negeri Sipil yang pada saat berlakunya Peraturan Pemerintah ini belum mengangkat Sumpah/Janji Pegawai Negeri Sipil harus mengangkat Sumpah/Janji Pegawai Negeri Sipil berdasarkan Peraturan Pemerintah ini",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-21-tahun-1975/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Ketentuan-ketentuan teknis pelaksanaan pengambilan Sumpah/Janji Pegawai Negeri Sipil, diatur lebih lanjut oleh Kepala Badan. Administrasi Kepegawaian Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-21-tahun-1975/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar … Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 23 Juni 1975 PRESIDEN REPUBLIK INDONESIA, TTD SOEHARTO JENDERAL TNI. Diundangkan di Jakarta Pada tanggal 23 Juni 1975 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1975 NOMOR 27",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

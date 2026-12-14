@@ -27,18 +27,74 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-34-tahun-1950/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dengan menunggu Undang-Undang tentang Perguruan Tinggi, yang mengatur pula adanya fakultit Agama sepenuhnya, maka pada hari peraturan ini diundangkan, Fakultit Agama dari universitit Islam Indonesia di Jogyakarta dijadikan Perguruan Tinggi Agama Islam Negeri, yang bertempat kedudukan di Jogyakarta. Apabila kelak Undang-Undang tentang Perguruan Tinggi, yang mengatur juga adanya fakultit Agama atau Perguruan Tinggi Agama seluruhnya, maka dengan sendirinya Perguruan Tinggi Agama Islam akan disesuaikan dengan Undang-Undang itu. Cukup jelas",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-34-tahun-1950/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-34-tahun-1950/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perguruan Tinggi Agama Islam bermaksud untuk memberi pengajaran tinggi dan menjadi pusat untuk memperkembangkan dan memperdalam ilmu pengetahuan tentang Agama Islam.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-34-tahun-1950/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyelenggaraan dan penetapan hari pembukaan Perguruan Tinggi Agama Islam diserahkan pada Menteri Agama Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-34-tahun-1950/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Penglaksanaan Peraturan Pemerintah ini dan lain-lain peraturan yang mengenai Perguruan Tinggi Agama Islam ditetapkan oleh Menteri Agama bersama-sama dengan Menteri Pendidikan, Pengajaran dan Kebudayaan Republik Indonesia. Ketentuan dalam pasal ini perlu diadakan, untuk menjaga, supaya derajat. dan sifat Perguruan Tinggi ini, yang menjadi milik Negara, tidak berbeda dengan Perguruan Tinggi lainnya dari Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-34-tahun-1950/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan ini mulai berlaku pada hari. diundangkan. Agar Peraturan ini diketahui oleh umum, maka diperintahkan supaya diundangkan dalam \"Berita Negara\". MENTERI AGAMA, FAKIH USMAN Ditetapkan di Jogjakarta pada tanggal 14 Agustus 1950. PRESIDEN REPUBLIK INDONESIA, - (PEMANGKU DJABATAN SEMENTARA) ASSAAT. Diundangkan pada tanggal 14 Agustus 1950. MENTERI KEHAKIMAN; A. G. PRINGGODIGDO PENJELASAN UMUM TENTANG PERATURAN PEMERINTAH NO. 34 TAHUN 1950 TENTANG PEMBENTUKAN PERGURUAN TINGGI AGAMA ISLAM Umum. Dari pertimbangan-pertimbangan tersebut pada awal peraturan ini kiranya sudah cukup jelas, apa yang menjadi dorongan untuk mengadakan peraturan itu. Perlu diterangkan disini, bahwa tentang kebutuhan tenaga ahli dalam ilmu keagamaan tidak dibeda-bedakan antara agama satu dan lainnya. Akan tetapi pada dewasa ini, oleh karena rakyat Indonesia sebahagian terbesar menganut Agama Islam, yang sangat mendesak ialah kekurangan tenaga ahli dalam ilmu keagamaan Islam, misalnya tenaga hakim buat pengadilan-pengadilan Agama (Islam), tenaga pimpinan pada Jawatan Agama di Daerah-Daerah, dan kelak hila Undang-Undang No. 19 tahun.1948 telah berlaku, tenaga hakim yang akan ikut mengadili perkara-perkara di Pengadilan Negeri, yang harus diperiksa dan diputus menurut hukum Agama Islam; akhirnya pembangunan jiwa ummat Islam Indonesia yang lama diombang-ambingkan oleh keadaan pancaroba pada taraf yang terakhir hanya dapat dilaksanakan dengan tenaga- tenaga pelopor Islam yang sungguh mendalam dalam Ilmu keagamaannya. telah sekian Sepasal demi sepasal.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

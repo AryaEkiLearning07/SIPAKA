@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 26 Mei 1963. Sekretaris Negara, ttd A. W. SURJOADININGRAT S.H. LEMBARAN NEGARA TAHUN 1963 NOMOR 38",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpu-no-2-tahun-1963",
@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-2-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tarip bea-masuk termaktub pada pasal 1 Undang-undang tersebut dalam Staatsblad 1873 No. 35, ditetapkan seperti termaktub dalam Lampiran I dari Peraturan Pemerintah Pengganti Undang-undang ini, dengan ketentuan bahwa tarip-tarip dalam pos-pos yang diikat dan dimasukkan sebagai \"Schedule of concessions\" dari \"General Agreement on Tariffs and Trade (GATT) tetap seperti sediakala.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dengan Peraturan Pemerintah Pengganti Undang-undang ini dicabut Undang-undang No. 33 Prp tahun 1960 (Lembaran-Negara tahun 1960 No. 93) beserta semua peraturan pelaksanaannya. Pasal 3. Pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini diatur oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dan Menteri Urusan Bank Sentral.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Bea atas barang yang diimpor dengan S.I.V.A., yang masuknya sesudah tanggal tersebut dalam pasal 5 dihitung menurut aturan yang lama.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada tanggal 27 Mei 1963. Agar … Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 22 Mei 1963. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 26 Mei 1963. Sekretaris Negara, ttd A. W. SURJOADININGRAT S.H. LEMBARAN NEGARA TAHUN 1963 NOMOR 38",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -24,18 +24,111 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-15-tahun-1970/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Diatas penghasilan yang berhak diterima menurut peraturan-peraturan yang berlaku hingga 31 Maret 1970, kepada pejabat-pejabat Lembaga-lembaga Negara Tertinggi termaksud pada ayat (1), (2) dan (3) pasal 1, Peraturan Pemerintah Nomor 23 tahun 1969 (L.N. tahun 1969 Nomor 35) diberikan setiap bulan tunjangan- kerja sebesar 50% (lima puluh perseratus) dari penghasilan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang dimaksud dengan \"penghasilan\" dalam ayat (1) pasal ini ialah jumlah dari gaji/gaji-kehormatan ditambah dengan tunjangan-tunjangan keluarga, tunjangan-pelaksana dan jika ada tunjangan-jabatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jumlah penghasilan baru setelah ditambah menurut ketentuan ayat (1) pasal ini dibulatkan keatas menjadi rupiahan penuh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1970/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Besarnya iuran-iuran yang dipungut dari gaji Pejabat- pejabat Lembaga Negara Tertinggi untuk membiayai usaha-usaha dalam bidang Pemeliharaan Kesejahteraan Pegawai sebagaimana dimaksud dalam pasal 2 Peraturan Pemerintah Nomor 13 tahun 1967, ditetapkan menurut persentasi-persentasi dari penghasilan dan termaksud ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "pasal 1 Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1970/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Besarnya persentasi-persentasi termaksud ayat (1) pasal ini dan perincian penggunaannya diatur menurut ketentuan-ketentuan tentang hal-hal ini yang berlaku bagi pegawai Negeri Sipil.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1970/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan Peraturan Pemerintah ini lebih alnut diatur oleh Menteri Keuangan setelah mendengar Kepala Kantor Urusan Pegawai. Peraturan Pemerintah ini mulai berlaku tanggal 1 April 1970.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1970/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Jakarta. pada tanggal 31 Maret 1970. PRESIDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal TNI. Diundangkan di Jakarta. pada tanggal 31 Maret 1970. SEKRETARIS NEGARA REPUBLIK INDONESIA, ALAMSJAH. Mayor Jenderal TNI. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1970 YANG TELAH DICETAK ULANG Sumber: LN 1970/24",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

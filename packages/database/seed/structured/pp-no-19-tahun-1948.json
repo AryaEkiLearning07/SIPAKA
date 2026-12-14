@@ -22,40 +22,79 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 4,
+  "bab": 7,
+  "pasal": 10,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jika dipandang perlu untuk mengatasi kesukaran karena kurangnya uang kecil, maka dengan persetujuan Menteri Keuangan dapat diusahakan oleh Kepala-kepala Daerah Karesidenan, Kepala Daerah Istimewa Yogyakarta dan Kepala Daerah Kota Surakarta percetakan dan peredaran surat tanda penerimaan uang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jumlah surat yang dicetak, jenis harga dan bentuknya, ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-19-tahun-1948/pasal-2",
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 dapat ditukarkan dengan uang sah, dan uang sah dapat ditukarkan dengan surat tanda penerimaan uang, ditempat-tempat yang ditunjuk oleh Kepala-kepala Daerah Karesidenan, kepala Daerah Istimewa Yogyakarta atau Kepala Daerah Surakarta, dengan persetujuan Menteri Keuangan. Pasal 3.",
+   "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 dapat ditukarkan dengan uang sah, dan uang sah dapat ditukarkan dengan surat tanda penerimaan uang, ditempat-tempat yang ditunjuk oleh Kepala-kepala Daerah Karesidenan, kepala Daerah Istimewa Yogyakarta atau Kepala Daerah Surakarta, dengan persetujuan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "pp-no-19-tahun-1948/pasal-2/ayat-1",
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-3/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 harus ditukar kembali dengan uang sah atau dengan surat tanda penerimaan uang baru selambat-lambatnya dua bulan setelah mulai diperedarkan. Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 hanya dapat digunakan untuk pembayaran dalam daerah kekuasaan Kepala Daerah yang mengusahakan pengeluarannya, atau daerah yang lebih kecil, menurut petunjuk Menteri Keuangan. Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 hanya boleh dikeluarkan untuk menukarkan uang sah atau tanda penerimaan uang yang dikeluarkan terakhir.",
+     "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 harus ditukar kembali dengan uang sah atau dengan surat tanda penerimaan uang baru selambat-lambatnya dua bulan setelah mulai diperedarkan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-19-tahun-1948/pasal-2/ayat-2",
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-3/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Tiap lembar surat tanda penerimaan uang tersebut harus memuat dengan jelas tanggal mulai diperedarkan dan tanggal selambat- lambatnya untuk menukar kembali dengan uang sah. Surat tanda tersebut tidak dapat digunakan untuk pembayaran kepada kas-kas Negara dan kas-kas lain yang dilarang menerimanya oleh Menteri Keuangan. Pasal 5. Uang sah atau surat tanda penerimaan uang yang dikeluarkan terakhir, yang diterima karena penukaran, harus disimpan dan dibukukan menurut petunjuk Menteri Keuangan. Pasal 6. Peraturan lain untuk menjalankan Peraturan Pemerintah ini, ditetapkan oleh Menteri Keuangan. Pasal 7. Peraturan Pemerintah ini mulai berlaku pada hari diumumkan. Diumumkan pada tanggal 26 Agustus 1948. Ditetapkan di Yogyakarta pada tanggal 26 Agustus 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Wakil Sekretaris Negara, RATMOKO Menteri Keuangan a.i. MOHAMMAD HATTA. Menteri Dalam Negeri, SOEKIMAN.",
+     "content": "Tiap lembar surat tanda penerimaan uang tersebut harus memuat dengan jelas tanggal mulai diperedarkan dan tanggal selambat- lambatnya untuk menukar kembali dengan uang sah.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-19-tahun-1948/pasal-2/ayat-3",
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-3/ayat-3",
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
@@ -64,23 +103,95 @@
      "children": []
     },
     {
-     "canonicalPath": "pp-no-19-tahun-1948/pasal-2/ayat-4",
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-3/ayat-4",
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Bon yang maksudnya sama dengan surat tanda tersebut, yang pada hari pengumuman Peraturan Pemerintah ini telah diperedarkan, harus diganti dengan uang sah atau dengan surat tanda penerimaan, yang memenuhi syarat-syarat yang diadakan dengan atau berdasarkan atas Peraturan Pemerintah ini, selambat-lambatnya pada tanggal 15 September 1948. Pasal 4.",
+     "content": "Bon yang maksudnya sama dengan surat tanda tersebut, yang pada hari pengumuman Peraturan Pemerintah ini telah diperedarkan, harus diganti dengan uang sah atau dengan surat tanda penerimaan, yang memenuhi syarat-syarat yang diadakan dengan atau berdasarkan atas Peraturan Pemerintah ini, selambat-lambatnya pada tanggal 15 September 1948.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 hanya dapat digunakan untuk pembayaran dalam daerah kekuasaan Kepala Daerah yang mengusahakan pengeluarannya, atau daerah yang lebih kecil, menurut petunjuk Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Surat tanda tersebut tidak dapat digunakan untuk pembayaran kepada kas-kas Negara dan kas-kas lain yang dilarang menerimanya oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Surat tanda penerimaan uang sebagai termaksud dalam pasal 1 hanya boleh dikeluarkan untuk menukarkan uang sah atau tanda penerimaan uang yang dikeluarkan terakhir.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1948/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Uang sah atau surat tanda penerimaan uang yang dikeluarkan terakhir, yang diterima karena penukaran, harus disimpan dan dibukukan menurut petunjuk Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan lain untuk menjalankan Peraturan Pemerintah ini, ditetapkan oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diumumkan. Diumumkan pada tanggal 26 Agustus 1948. Ditetapkan di Yogyakarta pada tanggal 26 Agustus 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Wakil Sekretaris Negara, RATMOKO Menteri Keuangan a.i. MOHAMMAD HATTA. Menteri Dalam Negeri, SOEKIMAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..2): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

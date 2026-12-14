@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-3-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pada Peraturan Pemerintah No. 57 tahun 1954 tentang Pendirian Universitas Airlangga (Lembaran Negara tahun 1954 No. 99) diadakan perubahan dan tambahan sebagai berikut: 1. Dalam pasal 1 ayat (2) kata-kata \"Fakultit Hukum, Sosial dan Politik\" diubah menjadi \"Fakultit Hukum, Ekonomi, Sosial dan Politik.\" Pasal 2 diubah sehingga berbunyi sebagai berikut : 2.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-3-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Di Surabaya didirikan Universitas Airlangga, yang meliputi : a. b. c. fakultas Kedokteran di Surabaya, fakultas Kedokteran Gigi di Surabaya, fakultas Hukum di Surabaya, a, b dan c ialah yang dimaksud dalam pasal 1, Perguruan Tinggi Pendidikan Guru di Malang, fakultas-fakultas lain yang jenis dan tempatnya ditentukan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan (selanjutnya disebut Menteri).\" d. e. 3. Sesudah pasal 3 ditambahkan pasal 4 baru, yang berbunyi sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-3-tahun-1955/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Sebelum pelaksanaan pemisahan Fakultet Kedokteran serta Lembaga Kedokteran Gigi dan Cabang Bagian Hukum dari Fakultit Hukum, Ekonomi, Sosial dan Politik selesai, segala sesuatu, termasuk pelajaran-pelajaran dan ujian-ujian, masih tetap diselenggarakan masing-masing oleh Universitas Indonesia dan Universitas Negeri Gajah Mada.\" 4. Pasal 4 lama menjadi pasal 5.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-3-tahun-1955/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 10 Nopember 1954. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 27 Januari 1955. Presiden Republik Indonesia, ttd. SOEKARNO. Diundangkan pada tanggal 4 Pebruari 1955. Menteri Kehakiman, ttd. DJODY GONDOKUSUMO. Menteri Pendidikan, Pengajaran dan Kebudayaan, ttd. Muhammad Yamin.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

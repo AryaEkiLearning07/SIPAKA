@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 13,
+  "bab": 5,
+  "pasal": 14,
   "ayat_angka": 4,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 0.833
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-71-tahun-2008/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 48 Tahun 1994 tentang Pembayaran Pajak Penghasilan atas Penghasilan dari Pengalihan Hak atas Tanah dan/atau Bangunan (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 77, Tambahan Lembaran Negara Republik Indonesia Nomor 3580) sebagaimana telah beberapa kali diubah dengan Peraturan Pemerintah: a. Nomor ... a. Nomor 27 Tahun 1996 tentang Perubahan atas Peraturan Pemerintah Nomor 48 Tahun 1994 tentang Pembayaran Pajak Penghasilan atas Penghasilan dari Pengalihan Hak atas Tanah dan/atau Bangunan (Lembaran Negara Republik Indonesia Tahun 1996 Nomor 44, Tambahan Lembaran Negara Republik Indonesia Nomor 3634); b. Nomor 79 Tahun 1999 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 48 Tahun 1994 tentang Pembayaran Pajak Penghasilan atas Penghasilan dari Pengalihan Hak atas Tanah dan/atau Bangunan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 170, Tambahan Lembaran Negara Republik Indonesia Nomor 3891); diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-71-tahun-2008/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 4 ayat (1) diubah, dan ditambah 2 (dua) ayat yakni ayat (5) dan ayat (6), sehingga Pasal 4 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-71-tahun-2008/pasal-4",
    "type": "PASAL",
@@ -172,12 +193,22 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Dihapus. Pasal II",
+     "content": "Dihapus.",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-2008/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "pp-no-71-tahun-2008/pasal-8/angka-1",
+     "canonicalPath": "pp-no-71-tahun-2008/pasal-11/angka-1",
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
@@ -185,7 +216,7 @@
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-71-tahun-2008/pasal-8/angka-1/huruf-a",
+       "canonicalPath": "pp-no-71-tahun-2008/pasal-11/angka-1/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
@@ -194,7 +225,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-71-tahun-2008/pasal-8/angka-1/huruf-b",
+       "canonicalPath": "pp-no-71-tahun-2008/pasal-11/angka-1/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
@@ -205,7 +236,7 @@
      ]
     },
     {
-     "canonicalPath": "pp-no-71-tahun-2008/pasal-8/angka-2",
+     "canonicalPath": "pp-no-71-tahun-2008/pasal-11/angka-2",
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
@@ -217,10 +248,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..8): [1, 2, 3, 6, 7]"
+   "CAKUPAN RENDAH: hanya 83% judul pasal di PDF yang terbaca (6 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 6, 7, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

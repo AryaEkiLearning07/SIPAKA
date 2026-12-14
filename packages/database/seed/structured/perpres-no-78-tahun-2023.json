@@ -25,12 +25,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
-  "pasal": 11,
+  "bab": 8,
+  "pasal": 14,
   "ayat_angka": 22,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 0.889
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-78-tahun-2023/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 62 Tahun 2Ol8 tentang Penanganan Dampak Sosial Kemasyarakatan dalam rangka Penyediaan Tanah untuk Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 13O) diubah sebagai berikut: Ketentuan angka 1 Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut: Dalam Peraturan Presiden ini yang dimaksud dengan:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-78-tahun-2023/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Masyarakat adalah orang perseorangan warga negara Indonesia yang menguasai tanah yang akan digunakan untuk pembangunan nasional.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-78-tahun-2023/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Penyediaan Tanah adalah pengadaan tanah yang diperlukan untuk digunakan dalam pelaksanaan pembangunan nasional.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-78-tahun-2023/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Penanganan Dampak Sosial Kemasyarakatan adalah penanganan masalah sosial berrrpa pemberian santunan untuk pemindahan masyarakat yang menguasai tanah yang akan digunakan untuk pembangunan nasional. 2.Ketentuan... SK No l9l137 A Ketentuan ayat (2) Pasal 3 diubah sehingga Pasal 3 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-78-tahun-2023/pasal-3",
    "type": "PASAL",
@@ -376,18 +415,38 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Dalam hal pelaksanaan kewenangan gubernur dilaksanakan oleh bupati/wali kota sebagaimana dimaksud pada ayat (1) atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas sebagaimana dimaksud pada ayat (1a), susunan ketua dan anggota Tim Terpadu sebagaimana dimaksud dalam Pasal 8 ayat (41 disesuaikan dengan perangkat daerah pada kabupaten/kota atau organisasi Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas. 7.Di antara. . . SK No 191141 A Erilt{;rTn K INDONESIA Di antara Pasal 14 dan Pasal 15 disisipkan 2 (dua) pasal, yakni Pasal 14A dan Pasal 14B sehingga berbunyi sebagai berikut: Pasal 14A Kementerian/lembaga dan/atau pemerintah daerah melakukan penyediaan hibah tanah dan rumah pengganti dalam rangka permukiman kembali dan pembangunan infrastruktur dasar, fasilitas pemerintahan, fasilitas sosial, dan/atau fasilitas umum sesuai kebutuhan sebagaimana dimaksud dalarn Pasal 8 ayat (2) huruf i. Pasal 14El Ketentuan teknis pelaksanaan Penanganan Dampak Sosial Kemasyarakatan yang dilaksanakan oleh gubernur, bupati/wali kota, atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas diatur dengan Peraturan Gubernur, Peraturan Bupati/Wali Kota, atau Peraturan Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas sesuai dengan kewenangan masing-masing dengan mempedomani Peraturan Menteri yang membidangi penyelenggaraan urusan pertanahan sebagaimana dimaksud dalam Pasal 14. Pasal II Penetapan gubernur, bupati/wali kota, atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas mengenai besaran nilai santunan, daftar penduduk penerima santunan, dan tim yang ditetapkan sebelum diundangkannya Peraturan Presiden ini, dapat dilanjutkan dan dokumen yang telah ada menjadi bagian dokumen Penanganan Dampak Sosial Kemasyarakatan sebagaimana diatur dalam Peraturan Presiden ini. Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No l9ll42A PRES!DEN REPUELIK INDONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Presiden ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 8 Desember 2023 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 8 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 153 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Perundang-undangan Hukum, Djaman SK No 198316A",
+     "content": "Dalam hal pelaksanaan kewenangan gubernur dilaksanakan oleh bupati/wali kota sebagaimana dimaksud pada ayat (1) atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas sebagaimana dimaksud pada ayat (1a), susunan ketua dan anggota Tim Terpadu sebagaimana dimaksud dalam Pasal 8 ayat (41 disesuaikan dengan perangkat daerah pada kabupaten/kota atau organisasi Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas. 7.Di antara. . . SK No 191141 A Erilt{;rTn K INDONESIA Di antara Pasal 14 dan Pasal 15 disisipkan 2 (dua) pasal, yakni Pasal 14A dan Pasal 14B sehingga berbunyi sebagai berikut: Pasal 14A Kementerian/lembaga dan/atau pemerintah daerah melakukan penyediaan hibah tanah dan rumah pengganti dalam rangka permukiman kembali dan pembangunan infrastruktur dasar, fasilitas pemerintahan, fasilitas sosial, dan/atau fasilitas umum sesuai kebutuhan sebagaimana dimaksud dalarn Pasal 8 ayat (2) huruf i. Pasal 14El Ketentuan teknis pelaksanaan Penanganan Dampak Sosial Kemasyarakatan yang dilaksanakan oleh gubernur, bupati/wali kota, atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas diatur dengan Peraturan Gubernur, Peraturan Bupati/Wali Kota, atau Peraturan Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas sesuai dengan kewenangan masing-masing dengan mempedomani Peraturan Menteri yang membidangi penyelenggaraan urusan pertanahan sebagaimana dimaksud dalam",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-78-tahun-2023/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-78-tahun-2023/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Penetapan gubernur, bupati/wali kota, atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas mengenai besaran nilai santunan, daftar penduduk penerima santunan, dan tim yang ditetapkan sebelum diundangkannya Peraturan Presiden ini, dapat dilanjutkan dan dokumen yang telah ada menjadi bagian dokumen Penanganan Dampak Sosial Kemasyarakatan sebagaimana diatur dalam Peraturan Presiden ini. Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No l9ll42A PRES!DEN REPUELIK INDONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Presiden ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 8 Desember 2023 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 8 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 153 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Perundang-undangan Hukum, Djaman SK No 198316A",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 40,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..12): [1, 2, 4, 7, 9, 10, 11]"
+   "CAKUPAN RENDAH: hanya 88% judul pasal di PDF yang terbaca (9 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..14): [2, 4, 7, 9, 10, 13]",
+   "PASAL KOSONG: 1 (['perpres-no-78-tahun-2023/pasal-14'])"
   ],
   "publishMode": "QUARANTINE"
  }

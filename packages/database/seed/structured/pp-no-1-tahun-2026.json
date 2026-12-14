@@ -24,12 +24,258 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 36,
-  "pasal": 112,
+  "bab": 40,
+  "pasal": 140,
   "ayat_angka": 68,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 43,
+  "cakupan": 0.93
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-1-tahun-2026/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor g6 Tahun 2019 tentang Keamanan Pangan (Lembaran Negara Republik Indonesia Tahun 2O19 Nomor 249, Tambahart Lembaran Negara Republik Indonesia Nomor 6442) diubah sebagai berikut: I Ketentuan angka l, angka 5, angka 6, angka 13, angka 20, dan angka 24 PasaL I diubah dan di antara angka 25 dan angka 26 disisipkan I (satu) angka yakni angka 2SA, sehingga Pasal 1 berbunyi sebagai berikut: Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pangan SK No 275708 A REPUBUK INDONESIA Pangan adalah segala sesuatu yang berasal dari sumber hayati produk pertanian, perkebunan, kehutanan, perikanan, peternakan, perairan, dan air, baik yang diolah maupun tidak diolah yang diperuntukkan sebagai makanan atau minuman bagi konsumsi manusia, termasuk bahan tambahan Pangan, bahan baku Pangan, dan bahan lainnya yang digunakan dalam penyiapan, pengolahan, dan/ atau pembuatan makanan atau minuman. Keamanan Pangan adalah kondisi dan upaya yang diperlukan untuk mencegah Pangan dari kemungkinan cemaran biologis, kimia, dan benda lain yang dapat mengganggu, merugikan, dan membahayakan kesehatan manusia serta tidak bertentangan dengan agama, keyalinan, dan budaya masyarakat sehingga arnan untuk dikonsumsi. Rantai Pangan adalah urutan tahapan dan operasi di dalam produksi, pengolahan, distribusi, penyimpanan, dan penanganan suatu Pangan dan bahan bakunya mulai dari produksi ' hingga konsumsi, termasuk bahan yang berhubungan dengan Pangan hingga Pangan siap dikonsumsi. Produksi Pangan adalah kegiatan atau proses menghasilkan, menyiapkan, mengolah, membuat, mengawetkan, mengemas, mengemas kembali, dan/atau mengubah bentuk Pangan. Penyimpanan Pangan adalah proses, cara, dan/ atau kegiatan menyimpan Pangan, baik pada sarana produksi maupun sarana distribusi. Pengangkutan Pangan adalah setiap kegiatan atau serangkaian kegiatan dalam rangka memindahkan Pangan dari satu tempat ke tempat lain dengan cara atau sarana angkutan dalam rangka Produksi Pangan, Peredaran Pangan, dan/atau Perdagangan Pangan. Peredaran Pangan adalah setiap kegiatan atau serangkaian kegiatan dalam rangka penyaluran Pangan kepada masyarakat, baik diperdagangkan maupun tidak. 8.Perdagangan... SK No265996A rfi:EIEEN",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Perdagangan Pangan adalah setiap kegiatan atau serangkaian kegiatan dalam rangka penjualan dan/ atau pembelian Pangan termasuk penawaran untuk menjual Pangan dan kegiatan lain yang berkenaan dengan pemindahtanganan Pangan dengan memperoleh imbalan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Pangan Segar adalah Pangan yang belum mengalami pengolahan yang dapat dikonsumsi langsung dan/ atau yang dapat menjadi bahan baku pengolahan Pangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Pangan Olahan adalah makanan atau minuman hasil proses dengan cara atau metode tertentu dengan atau tanpa bahan tambahan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Pangan Olahan Siap Saji adalah makanan dan/atau minuman yang sudah diolah dan siap untuk langsung disajikan di tempat usaha atau di luar tempat usaha seperti Pangan yang disajikan dijasa boga, hotel, restoran, rumah makan, kafetaria, kantin, kaki lima, gerai makanan keliling (food truck), dar: penjaja makanan keliling atau usaha sejenis.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Bahan Tambahan Pangan adalah bahan yang ditambahkan ke dalam Pangan untuk mempengaruhi sifat atau bentuk Pangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Sertifikasi adalah rangkaian kegiatan penilaian kesesuaian yang berkaitan dengan pemberian jaminan tertulis bahwa Pangan, sistem, proses, atau personal telah memenuhi standar Keamanan Pangan dan Mutu Pangan dan/ atau sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Impor Pangan adalah kegiatan memasukkan Pangan ke dalam daerah pabean negara Republik Indonesia yang meliputi wilayah darat, perairan, dan ruang udara di atasnya, tempat-tempat tertentu di zona ekonomi eksklusif, dan landas kontinen.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Sanitasi Pangan adalah upaya untuk menciptakan dan mempertahankan kondisi Pangan yang sehat dan higienis yang bebas dari bahaya cemaran biologis, kimia, dan benda lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Persyaratan . . . SK No265995A F.EPUBUK INDONESIA Persyaratan Sanitasi adalah standar kebersihan dan kesehatan yang harus dipenuhi untuk menjamin Sanitasi Pangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Iradiasi Pangan adalah metode penanganan Pangan, baik dengan menggunakan zat radioaktif maupun akselerator untuk mencegah terjadinya pembusukan dan kerusakan, membebaskan Pangan dari jasad renik patogen, serta mencegah pertumbuhan tunas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Rekayasa Genetik Pangan adalah suatu proses yang melibatkan pemindahan gen (pembawa sifat) dari suatu jenis hayati ke jenis hayati lain yang berbeda atau sama untuk mendapatkan jenis baru yang mampu menghasilkan produk Pangan yang lebih unggul.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Pangan Produk Rekayasa Genetik adalah Pangan yang diproduksi atau yang menggunakan bahan baku, Bahan Tambahan Pangan, dan/ atau bahan lain yang dihasilkan dari proses rekayasa genetik.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Cemaran Pangan adalah bahan yang tidak sengaja ada dan/atau tidak dikehendaki dalam Pangan yang berasal dari lingkungan atau sebagai akibat proses di sepanjang Rantai Pangan, baik berupa cemaran biologis, cemaran kimia (logam berat, mikotoksin, zat radioaktif, dan cemaran kimia lainnya), residu obat hewan dan pestisida maupun benda lain yang dapat mengganggu, merugikan, dan membahayakan kesehatan manusia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Kemasan Pangan adalah bahan yang digunakan untuk mewadahi dan/ atau membungkus Pangan, baik yang bersentuhan langsung dengan Pangan maupun tidak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Zat Kontak Pangan adalah zat pen5rusun Kemasan Pangan yang dalam penggunaannya bersentuhan langsung dengan Pangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Mutu Pangan adalah nilai yang ditentukan atas dasar kriteria keamanan dan kandun gan Gizi Pangan. 24.Gi2i... SK No265994A EiI{Jf.I{Il REPUEUK INDONESIA 24. 25. Gizi Pangan adalah zat atau senyawa yang terdapat dalam Pangan yang terdiri atas karbohidrat, protein, lemak, vitamin, mineral, serat, air, dan komponen lain yang bermanfaat begi pertumbuhan dan kesehatan manusia. Setiap Orang adalah orang perseorangan atau korporasi, baik yang berbadan hukum maupun yang tidak berbadan hukum. 25A. Kepala Badan Pangan Nasional adalah lembaga pemerintah yang mempunyai melaksanakan tugas pemerintahan di Pangan. kepala tugas bidang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-26",
+     "type": "ANGKA",
+     "orderIndex": 26,
+     "label": "Angka 26",
+     "content": "Kepala Badan adalah kepala lembaga pemerintah nonkementerian yang melaksanakan tugas pemerintahan di bidang pengawasan obat dan makanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-27",
+     "type": "ANGKA",
+     "orderIndex": 27,
+     "label": "Angka 27",
+     "content": "Komisi adalah Komisi Keamanan Hayati produk Rekayasa Genetik sebagaimana dimaksud dalam peraturan perundang-undangan di bidang keamanan hayati produk rekayasa genetik.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-28",
+     "type": "ANGKA",
+     "orderIndex": 28,
+     "label": "Angka 28",
+     "content": "Kejadian Luar Biasa Keracunan pangan yang selanjutnya disebut KLB Keracunan pangan adalah suatu kejadian yang terdapat dua orang atau lebih yang menderita sakit dengan gejala yang sama atau hampir sama setelah mengonsumsi pangan, dan berdasarkan analisis epidemiologi, pangan tersebut terbukti sebagai sumber keracunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-29",
+     "type": "ANGKA",
+     "orderIndex": 29,
+     "label": "Angka 29",
+     "content": "Kajian Risiko Keamanan Pangan adalah bagian analisis risiko dalam bentuk kegiatan kajian ilmiah aspek Keamanan Pangan yang mencakup identifikasi bahaya, karakterisasi bahaya, kajian paparan, dan karakterisasi risiko.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-30",
+     "type": "ANGKA",
+     "orderIndex": 30,
+     "label": "Angka 30",
+     "content": "Pelaku Usaha Pangan adalah Setiap Orang yang bergerak pada satu atau lebih subsistem agribisnis Pangan, yaitu penyedia masukan produksi, proses produksi, pengolahan, pemasaran, perdagangan, dan penunjang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-31",
+     "type": "ANGKA",
+     "orderIndex": 31,
+     "label": "Angka 31",
+     "content": "Standar Nasional Indonesia yang selanjutnya disingkat SNI adalah standar yang ditetapkan oleh Badan Standardisasi Nasional dan berlaku di wilayah Negara Kesatuan Republik Indonesia. 32.Fasilitas... SK No275709A FRESIDEN REFUEUK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-32",
+     "type": "ANGKA",
+     "orderIndex": 32,
+     "label": "Angka 32",
+     "content": "Fasilitas Pelayanan Kesehatan adalah tempat yang digunakan untuk menyelenggarakan upaya pelayanan kesehatan, baik promotif, preventif, kuratif maupun rehabilitatif yang dilakukan oleh Pemerintah Pusat, pemerintah daerah, dan/ atau masyarakat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-33",
+     "type": "ANGKA",
+     "orderIndex": 33,
+     "label": "Angka 33",
+     "content": "Kedaruratan Keamanan Pangan adalah suatu kondisi serius yang diakibatkan oleh risiko Keamanan Pangan yang berdampak terhadap kesehatan masyarakat yang memerlukan tindakan segera, baik disengaja maupun tidak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan ayat (4) Pasal 4 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-1-tahun-2026/pasal-4",
    "type": "PASAL",
@@ -181,7 +427,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Dalam hal Pangan Olahan sebagaimana dimaksud pada ayat (2) berupa Pangan Olahan Siap Saji, persyaratan Cemaran Pangan ditetapkan oleh menteri yang menyelenggarakan urLlsan pemerintahan di bidang kesehatan. Ketentuan mengenai batas maksimal penggunaan Bahan Tambahan Pangan sebagaimana dimaksud pada ayat (1) dalam Pangan Segar diatur dengan Peraturan Kepala Badan Pangan Nasional.",
+     "content": "Dalam hal Pangan Olahan sebagaimana dimaksud pada ayat (2) berupa Pangan Olahan Siap Saji, persyaratan Cemaran Pangan ditetapkan oleh menteri yang menyelenggarakan urLlsan pemerintahan di bidang kesehatan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -190,12 +436,31 @@
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Persyaratan Cemaran Pangan sebagaimana dimaksud pada ayat (l), ayat (2), dan ayat (3) ditetapkan berdasarkan Kajian Risiko Keamanan Pangan. Ketentuan Pasal 1l diubah sehingga berbunyi sebagai berikut: Pasal l1 (l) Penggunaan Bahan Tambahan Pangan sebagaimana dimaksud dalam Pasal 9 dan Pasal l0 dilarang melebihi batas maksimal penggunaan Bahan Tambahan Pangan dalam kategori Pangan. (21 Ketentuan mengenai batas maksimal penggunaan Bahan Tambahan Pangan sebagaimana dimaksud pada ayat (1) dalam Pangan Olahan diatur dengan Peraturan Kepala Badan.",
+     "content": "Persyaratan Cemaran Pangan sebagaimana dimaksud pada ayat (l), ayat (2), dan ayat (3) ditetapkan berdasarkan Kajian Risiko Keamanan Pangan. Ketentuan Pasal 1l diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2026/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "(l) Penggunaan Bahan Tambahan Pangan sebagaimana dimaksud dalam Pasal 9 dan Pasal l0 dilarang melebihi batas maksimal penggunaan Bahan Tambahan Pangan dalam kategori Pangan. (21 Ketentuan mengenai batas maksimal penggunaan Bahan Tambahan Pangan sebagaimana dimaksud pada ayat (1) dalam Pangan Olahan diatur dengan Peraturan Kepala Badan. Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No265961A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 Januari 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 5 Januari 2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 2 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK IND ONESIA D rundang-undangan dan trasi Hukum, S vanna Djaman SK No2757ll A REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan mengenai batas maksimal penggunaan Bahan Tambahan Pangan sebagaimana dimaksud pada ayat (1) dalam Pangan Segar diatur dengan Peraturan Kepala Badan Pangan Nasional.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "pp-no-1-tahun-2026/pasal-5/angka-5",
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-11/angka-5",
      "type": "ANGKA",
      "orderIndex": 5,
      "label": "Angka 5",
@@ -421,12 +686,22 @@
      "type": "ANGKA",
      "orderIndex": 11,
      "label": "Angka 11",
-     "content": "Ketentuan . . . SK No265987A NEPUBUK INDONESIA Ketentuan Pasal 30 diubah sehingga berbunyi sebagai berikut: Pasal 3O (U Menteri yang urllsan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya dan/atau lembaga Sertifikasi yang teralreditasi oleh Pemerintah Pusat dapat memberikan sertifikat jaminan Keamanan Pangan dan Mutu Pangan melalui pelayanan perizinan berusaha berbasis risiko dan/atau sesuai dengan ketentuan peraturan perundang-undangan. Pemberian sertilikat jaminan Keamanan Pangan dan Mutu Pangan sebagaimana dimaksud pada ayat (l) dilakukan secara bertahap sesuai dengan jenis Pangan dan/ atau skala usaha. Pemberian sertifikat jaminan Keamanan Pangan dan Mutu Pangan sebagaimana dimaksud pada ayat (2) dilakukan melalui Sertifikasi oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya atau dapat dilakukan oleh lembaga Sertifikasi yang terakreditasi oleh Pemerintah Pusat, sesuai dengan ketentuan peraturan perundang-undangan. (2t (3) SK No265986A",
+     "content": "Ketentuan . . . SK No265987A NEPUBUK INDONESIA Ketentuan Pasal 30 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2026/pasal-30",
+   "type": "PASAL",
+   "orderIndex": 30,
+   "label": "Pasal 30",
+   "content": "(U Menteri yang urllsan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya dan/atau lembaga Sertifikasi yang teralreditasi oleh Pemerintah Pusat dapat memberikan sertifikat jaminan Keamanan Pangan dan Mutu Pangan melalui pelayanan perizinan berusaha berbasis risiko dan/atau sesuai dengan ketentuan peraturan perundang-undangan. Pemberian sertilikat jaminan Keamanan Pangan dan Mutu Pangan sebagaimana dimaksud pada ayat (l) dilakukan secara bertahap sesuai dengan jenis Pangan dan/ atau skala usaha. Pemberian sertifikat jaminan Keamanan Pangan dan Mutu Pangan sebagaimana dimaksud pada ayat (2) dilakukan melalui Sertifikasi oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya atau dapat dilakukan oleh lembaga Sertifikasi yang terakreditasi oleh Pemerintah Pusat, sesuai dengan ketentuan peraturan perundang-undangan. (2t (3) SK No265986A",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "pp-no-1-tahun-2026/pasal-29/ayat-4",
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-30/ayat-4",
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
@@ -435,7 +710,7 @@
      "children": []
     },
     {
-     "canonicalPath": "pp-no-1-tahun-2026/pasal-29/angka-12",
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-30/angka-12",
      "type": "ANGKA",
      "orderIndex": 12,
      "label": "Angka 12",
@@ -1380,37 +1655,9 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Setiap Orang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 4 ayal (1), Pasal 6 ayat (1), Pasal 7, Pasal 13 ayat (1), Pasal 14 ayat (1), Pasal 15 ayat (l) dan ayat (2), Pasal 22 ayat (2), Pasal 23 ayat (2), Pasal 24 ayat (l) dan ayat(21, Pasal 25 ayat (1), Pasal 26 ayat (1), Pasal 28 ayat (1), Pasal 31 ayat (1), Pasal 38 ayat (l) dan ayat (2), Pasal 4l ayat (1) dan ayat (1a), Pasal 42 ayat (1), Pasal 43, dan/atau Pasal 44 ayat (l) dikenai sanksi administratif. Pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 59 dilaksanakan: dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya.",
+     "content": "Setiap Orang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 4 ayal (1), Pasal 6 ayat (1), Pasal 7, Pasal 13 ayat (1), Pasal 14 ayat (1), Pasal 15 ayat (l) dan ayat (2), Pasal 22 ayat (2), Pasal 23 ayat (2), Pasal 24 ayat (l) dan ayat(21, Pasal 25 ayat (1), Pasal 26 ayat (1), Pasal 28 ayat (1), Pasal 31 ayat (1), Pasal 38 ayat (l) dan ayat (2), Pasal 4l ayat (1) dan ayat (1a), Pasal 42 ayat (1), Pasal 43, dan/atau Pasal 44 ayat (l) dikenai sanksi administratif.",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "pp-no-1-tahun-2026/pasal-59/ayat-1/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "bertahap;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-1-tahun-2026/pasal-59/ayat-1/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "tidak bertahap; dan/atau",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-1-tahun-2026/pasal-59/ayat-1/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "kumulatif. l2l Pengenaan sanksi sebagaimana dimaksud pada ayat",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
+     "children": []
     },
     {
      "canonicalPath": "pp-no-1-tahun-2026/pasal-59/ayat-2",
@@ -1481,12 +1728,59 @@
      "type": "ANGKA",
      "orderIndex": 38,
      "label": "Angka 38",
-     "content": "Ketentuan ayat (2) Pasal 60 diubah sehingga berbunyi sebagai berikut: Pasal 6O",
+     "content": "Ketentuan ayat (2) Pasal 60 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
      "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2026/pasal-60",
+   "type": "PASAL",
+   "orderIndex": 60,
+   "label": "Pasal 60",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-60/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 59 dilaksanakan: dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian, menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian, Kepala Badan Pangan Nasional, Kepala Badan, gubernur, atau bupati/wali kota sesuai dengan kewenangannya.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-1-tahun-2026/pasal-60/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bertahap;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2026/pasal-60/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "tidak bertahap; dan/atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2026/pasal-60/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "kumulatif. l2l Pengenaan sanksi sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     },
     {
-     "canonicalPath": "pp-no-1-tahun-2026/pasal-59/angka-39",
+     "canonicalPath": "pp-no-1-tahun-2026/pasal-60/angka-39",
      "type": "ANGKA",
      "orderIndex": 39,
      "label": "Angka 39",
@@ -2017,16 +2311,17 @@
    "type": "PASAL",
    "orderIndex": 82,
    "label": "Pasal 82",
-   "content": "Dalam rangka memberikan kemudahan, pemberian perizinan berusaha sebagaimana diatur dalam Peraturan Pemerintah ini dilakukan melalui pelayanan perizinan berusaha berbasis risiko sesuai dengan ketentuan peraturan perundang-undangan. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No265961A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 Januari 2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 5 Januari 2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 2 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK IND ONESIA D rundang-undangan dan trasi Hukum, S vanna Djaman SK No2757ll A REPUBLIK INDONESIA",
+   "content": "Dalam rangka memberikan kemudahan, pemberian perizinan berusaha sebagaimana diatur dalam Peraturan Pemerintah ini dilakukan melalui pelayanan perizinan berusaha berbasis risiko sesuai dengan ketentuan peraturan perundang-undangan.",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..82): [1, 2, 3, 6, 7, 8, 9, 10, 11, 13]…"
+   "CAKUPAN RENDAH: hanya 93% judul pasal di PDF yang terbaca (43 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..82): [2, 3, 6, 7, 8, 9, 10, 13, 15, 16]…"
   ],
   "publishMode": "QUARANTINE"
  }

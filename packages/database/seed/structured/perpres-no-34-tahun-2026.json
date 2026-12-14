@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 4,
-  "pasal": 18,
-  "ayat_angka": 9,
-  "huruf": 16
+  "pasal": 20,
+  "ayat_angka": 19,
+  "huruf": 16,
+  "pasal_di_pdf": 20,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -38,7 +40,108 @@
    "title": "KETENTUAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpres-no-34-tahun-2026/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Presiden ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pendidik Klinis adalah tenaga medis dan tenaga kesehatan yang melaksanakan pelayanan kesehatan pada fasilitas pelayanan kesehatan yang bermitra dengan perguman tinggi atau rumah sakit pendidikan penyelenggara utama dan menjalankan tugas pendidikan, serta dapat melaksanakan penelitian dan/ atau pengabdian kepada masyarakat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pendidikan. . . SK No292508A REPUELIK TNDONESIA Pendidikan Klinis adalah pendidikan profesi atau vokasi untuk tenaga medis dan tenaga kesehatan yang berlangsung di fasilitas pelayanan kesehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Tenaga Medis adalah setiap orang yang mengabdikan diri dalam bidang kesehatan serta memiliki sikap profesional, pengetahuan, dan keterampilan melalui pendidikan profesi kedokteran atau kedokteran gigr yang memerlukan kewenangan untuk melakukan upaya kesehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Tenaga Kesehatan adalah setiap orang yang mengabdikan diri dalam bidang kesehatan serta memiliki sikap profesional, pengetahuan, dan keterampilan melalui pendidikan tinggi yang untuk jenis tertentu memerlukan kewenangan untuk melakukan upaya kesehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Fasilitas Pelayanan Kesehatan adalah tempat dan/ atau alat yang digunakan untuk menyelenggarakan pelayanan kesehatan kepada perseorangan ataupun masyarakat dengan pendekatan promotif, preventif, kuratif, rehabilitatif, dan/atau paliatif yang dilakukan oleh pemerintah pusat, pemerintah daerah, dan/ atau masyarakat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Rumah Sakit adalah Fasilitas Pelayanan Kesehatan yang menyelenggarakan pelayanan kesehatan perseorangan secara paripurna melalui pelayanan kesehatan promotif, preventif, kuratif, rehabilitatif, dan/ atau paliatif dengan menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Rumah Sakit Pendidikan adalah Rumah Sakit yang mempunyai fungsi sebagai tempat pendidikan, penelitian, dan pelayanan kesehatan secara terpadu dalam bidang pendidikan Tenaga Medis dan Tenaga Kesehatan serta pendidikan berkelanjutan secara multiprofesi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Rumah Sakit Pendidikan Penyelenggara Utama yang selanjutnya disingkat RSPPU adalah Rumah Sakit Pendidikan yang menjadi penyelenggara utama pendidikan tinggi Tenaga Medis dan Tenaga Kesehatan spesialis dan subspesialis.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Wahana Pendidikan adalah Fasilitas Pelayanan Kesehatan selain Rumah Sakit Pendidikan yang digunakan sebagai tempat pendidikan, penelitian dan pengembangan, serta pelayanan kedokteran dan/ atau kesehatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan. BABII ... SK No292509A REPUBLIK INDONESI,A -3",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "perpres-no-34-tahun-2026/bab-ii",
@@ -281,15 +384,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "perpres-no-34-tahun-2026/pasal-1l",
+     "canonicalPath": "perpres-no-34-tahun-2026/pasal-11",
      "type": "PASAL",
-     "orderIndex": 1.1,
-     "label": "Pasal 1l",
+     "orderIndex": 11,
+     "label": "Pasal 11",
      "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-34-tahun-2026/pasal-1l/ayat-1",
+       "canonicalPath": "perpres-no-34-tahun-2026/pasal-11/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -463,7 +566,16 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Peraturan pelaksanaan dari Peraturan Presiden ini harus ditetapkan paling lama 1 (satu) tahun terhitung sejak Peraturan Presiden ini diundangkan. Pasal 2O Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar . . . SK No2925l4A Er{{TITII Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 15 Juni 2O26 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 15 Juni 2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 61 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA K INDONESIA Perundang-undangan dan strasi H Djaman SK No292519A",
+     "content": "Peraturan pelaksanaan dari Peraturan Presiden ini harus ditetapkan paling lama 1 (satu) tahun terhitung sejak Peraturan Presiden ini diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-34-tahun-2026/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar . . . SK No2925l4A Er{{TITII Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 15 Juni 2O26 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 15 Juni 2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 61 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA K INDONESIA Perundang-undangan dan strasi H Djaman SK No292519A",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -471,11 +583,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..19): [1, 11]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

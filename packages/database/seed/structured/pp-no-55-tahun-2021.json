@@ -28,9 +28,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 30,
-  "ayat_angka": 61,
-  "huruf": 42
+  "pasal": 35,
+  "ayat_angka": 66,
+  "huruf": 42,
+  "pasal_di_pdf": 35,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -604,7 +606,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pengelolaan hasil serah simpan Karya Cetak dan Karya Rekam dilakukan sesuai dengan standar pengelolaan Koleksi Serah Simpan yang ditetapkan oleh Perpustakaan Nasional. (21 Pengelolaan hasil serah simpan Karya Cetak dan Karya Rekam sebagaimana dimaksud pada ayat (1) meliputi: Sl( irlo 099909 A Penerimaan Karya Cetak dan Karya Rekam dilakukan oleh Perpustakaan Nasional dan Perpustakaan Provinsi melalui penyerahan langsung atau pengiriman. (21 Penerimaan sebagaimana dimaksud pada ayat (1) sesuai dengan kebutuhan dan perkembangan teknologi.",
+       "content": "Pengelolaan hasil serah simpan Karya Cetak dan Karya Rekam dilakukan sesuai dengan standar pengelolaan Koleksi Serah Simpan yang ditetapkan oleh Perpustakaan Nasional. (21 Pengelolaan hasil serah simpan Karya Cetak dan Karya Rekam sebagaimana dimaksud pada ayat (1) meliputi: Sl( irlo 099909 A",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -675,11 +677,30 @@
          "type": "HURUF",
          "orderIndex": 8,
          "label": "Huruf h",
-         "content": "pengawasan. Bagian Kedua Penerimaan Pasal 1 1",
+         "content": "pengawasan. Bagian Kedua Penerimaan",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2021/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penerimaan Karya Cetak dan Karya Rekam dilakukan oleh Perpustakaan Nasional dan Perpustakaan Provinsi melalui penyerahan langsung atau pengiriman. (21 Penerimaan sebagaimana dimaksud pada ayat (1) sesuai dengan kebutuhan dan perkembangan teknologi.",
+       "versionTag": "ORIGINAL",
+       "children": []
       }
      ]
     },
@@ -911,7 +932,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pendayagunaan Koleksi Serah Simpan sebagaimana dimaksud pada ayat (1) dilakukan dalam rangka: Pelestarian fisik secara preventif dilakukan melalui pengamanan koleksi dan kondisi ruangan penyimpanan untuk pencegahan kerusakan.",
+       "content": "Pendayagunaan Koleksi Serah Simpan sebagaimana dimaksud pada ayat (1) dilakukan dalam rangka:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -928,32 +949,51 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "untuk mendukung pelaksanaan layanan perpustakaan. Bagian Kedelapan Pelestarian Pasal 2O",
+         "content": "untuk mendukung pelaksanaan layanan perpustakaan. Bagian Kedelapan Pelestarian",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2021/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "pp-no-55-tahun-2021/pasal-19/ayat-1",
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-20/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pelestarian fisik dan isi Koleksi Serah Simpan yang dapat digunakan pada masa kini dan masa yang akan datang dilakukan oleh Perpustakaan Nasional dan Perpustakaan Provinsi. Pengawasan terhadap pelaksanaan kewajiban serah simpan Karya Cetak dan Karya Rekam dilaksanakan oleh Perpustakaan Nasional dan Perpustakaan Provinsi.",
+       "content": "Pelestarian fisik dan isi Koleksi Serah Simpan yang dapat digunakan pada masa kini dan masa yang akan datang dilakukan oleh Perpustakaan Nasional dan Perpustakaan Provinsi.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-55-tahun-2021/pasal-19/ayat-2",
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-20/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pelestarian SK No 082843 A REFUBUK INDONESIA Pelestarian fisik sebagaimana dimaksud pada ayat (1) dilakukan secara preventif dan kuratif sesuai dengan perkembangan teknologi. Pengawasan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara terkoordinasi dengan instansi terkait.",
+       "content": "Pelestarian SK No 082843 A REFUBUK INDONESIA Pelestarian fisik sebagaimana dimaksud pada ayat (1) dilakukan secara preventif dan kuratif sesuai dengan perkembangan teknologi.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-55-tahun-2021/pasal-19/ayat-4",
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-20/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pelestarian fisik secara preventif dilakukan melalui pengamanan koleksi dan kondisi ruangan penyimpanan untuk pencegahan kerusakan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-20/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -962,11 +1002,39 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-55-tahun-2021/pasal-19/ayat-5",
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-20/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Pelestarian isi sebagaimana dimaksud pada ayat (1) dilakukan secara preventif dan kuratif melalui pengalihbentukkan ke dalam media lain meliputi bentuk mikro dan/atau digital. Bagian Kesembilan Pengawasan Pasal 2 1",
+       "content": "Pelestarian isi sebagaimana dimaksud pada ayat (1) dilakukan secara preventif dan kuratif melalui pengalihbentukkan ke dalam media lain meliputi bentuk mikro dan/atau digital. Bagian Kesembilan Pengawasan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2021/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-21/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pengawasan terhadap pelaksanaan kewajiban serah simpan Karya Cetak dan Karya Rekam dilaksanakan oleh Perpustakaan Nasional dan Perpustakaan Provinsi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-21/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pengawasan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara terkoordinasi dengan instansi terkait.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -1048,6 +1116,15 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-55-tahun-2021/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Peran serta masyarakat dalam pelaksanaan serah simpan Karya Cetak dan Karya Rekam bertujuan untuk: a. meningkatkan kepedulian dalam pelestarian hasil budaya bangsa berupa Karya Cetak dan Karya Rekam; b. membangun kemandirian dan keberdayaan masyarakat dalam pelaksanaan serah simpan Karya Cetak dan Karya Rekam; dan c. menumbuhkembangkan budayaliterasi masyarakat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "pp-no-55-tahun-2021/pasal-25",
      "type": "PASAL",
@@ -1261,7 +1338,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Sanksi administratif berupa teguran sebagaimana dimaksud dalam Pasal 28 diberikan paling banyak 3 (tiga) ka1i. tertulis huruf a (21 Setiap pengenaan sanksi administratif berupa teguran tertuiis sebagaimana dimaksud pada ayat (1) diberikan dalam jangka waktu paling lama 40 (empat puluh) hari' Apabila sanksi teguran tertulis ketiga tidak dilaksanakan sampai dengan berakhirnya batas waktu pengenaan sanksi, Penerbit Karya Cetak dan Produsen Karya Rekam dikenai sanksi administratif berupa pembekuan kegiatan usaha sebagaimana dimaksud dalam Pasal 28 huruf b. (21 Pengenaan sanksi administratif berupa pembekuan kegiatan usaha sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pejabat/badan yang berwenang berdasarkan rekomendasi dari Perpustakaan Nasional atau Perpustakaan Provinsi.",
+       "content": "Sanksi administratif berupa teguran sebagaimana dimaksud dalam Pasal 28 diberikan paling banyak 3 (tiga) ka1i. tertulis huruf a (21 Setiap pengenaan sanksi administratif berupa teguran tertuiis sebagaimana dimaksud pada ayat (1) diberikan dalam jangka waktu paling lama 40 (empat puluh) hari'",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1270,7 +1347,26 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pengenaan sanksi administratif berupa teguran tertulis dilaksanakan oleh pejabat Perpustakaan Nasional dan/ atau Perpustakaan Provinsi. Pasal 30. . . SK No 082863 A PRESTDEN REPUBUK INDONESIA -t7- Pasal 3O",
+       "content": "Pengenaan sanksi administratif berupa teguran tertulis dilaksanakan oleh pejabat Perpustakaan Nasional dan/ atau Perpustakaan Provinsi. Pasal 30. . . SK No 082863 A PRESTDEN REPUBUK INDONESIA -t7-",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-2021/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-55-tahun-2021/pasal-30/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Apabila sanksi teguran tertulis ketiga tidak dilaksanakan sampai dengan berakhirnya batas waktu pengenaan sanksi, Penerbit Karya Cetak dan Produsen Karya Rekam dikenai sanksi administratif berupa pembekuan kegiatan usaha sebagaimana dimaksud dalam Pasal 28 huruf b. (21 Pengenaan sanksi administratif berupa pembekuan kegiatan usaha sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pejabat/badan yang berwenang berdasarkan rekomendasi dari Perpustakaan Nasional atau Perpustakaan Provinsi.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -1357,11 +1453,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..35): [11, 20, 21, 24, 30]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

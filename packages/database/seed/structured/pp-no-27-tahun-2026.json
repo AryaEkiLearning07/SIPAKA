@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 15,
+  "bab": 16,
   "pasal": 91,
   "ayat_angka": 116,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 25,
+  "cakupan": 0.64
  },
  "nodes": [
   {
@@ -37,7 +39,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan: Badan Penyelenggara Jaminan Sosial I Ketenagakerjaan yang selanjutnya disingkat BPJS Ketenagakerjaan adalah badan hukum yang dibentuk untuk menyelenggarakan program jaminan kecelakaan kerja, jaminan hari tua, jaminan pensiun, dan jaminan kematian. Dana Jaminan Sosial Ketenagakerjaan adalah Dana Jaminan Sosial Kecelakaan Kerja, Dana Jaminan Sosial Kematian, Dana Jaminan Sosial Hari T\\ra, dan Dana Jaminan Sosial Pensiun. Dana Jaminan Sosial Kecelakaan Kerja adalah dana amanat milik peserta jaminan kecelakaan kerja yang merupakan himpunan iuran jaminan kecelakaan kerja beserta hasil pengembangannya yang dikelola oleh BPJS Ketenagakerjaan untuk pembayaran manfaat kepada peserta dan pembiayaan operasional penyelenggaraan program jaminan kecelakaan kerja. Dana Jaminan Sosial Kematian adalah dana amanat milik peserta jaminan kematian yang merupakan himpunan iuran jaminan kematian beserta hasil pengembangannya yang dikelola oleh BPJS Ketenagakerjaan untuk pembayaran manfaat kepada pembiayaan operasional peserta dan penyelenggaraan program jaminan kematian. SK No294123A",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 99 Tahun 2Ol3 tentang Pengelolaan Aset Jaminan Sosial Ketenagakerjaan (kmbaran Negara Republik Indonesia Tahun 2013 Nomor 256, Tambahan Lembaran Negara Republik Indonesia Nomor 5486) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 55 Tahun 2Ol5 tentang Perubahan atas Peraturan Pemerintah Nomor 99 Tahun 2013 tentang Pengelolaan Aset Jaminan Sosial Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 179, Tambahan Lembaran Negara Republik Indonesia Nomor 5724), diubah sebagai berikut: Ketentuan Pasal 1 berikut: diubah sehingga berbunyi sebagai Dalam Peraturan Pemerintah ini yang dimaksud dengan: Badan Penyelenggara Jaminan Sosial I Ketenagakerjaan yang selanjutnya disingkat BPJS Ketenagakerjaan adalah badan hukum yang dibentuk untuk menyelenggarakan program jaminan kecelakaan kerja, jaminan hari tua, jaminan pensiun, dan jaminan kematian. Dana Jaminan Sosial Ketenagakerjaan adalah Dana Jaminan Sosial Kecelakaan Kerja, Dana Jaminan Sosial Kematian, Dana Jaminan Sosial Hari T\\ra, dan Dana Jaminan Sosial Pensiun. Dana Jaminan Sosial Kecelakaan Kerja adalah dana amanat milik peserta jaminan kecelakaan kerja yang merupakan himpunan iuran jaminan kecelakaan kerja beserta hasil pengembangannya yang dikelola oleh BPJS Ketenagakerjaan untuk pembayaran manfaat kepada peserta dan pembiayaan operasional penyelenggaraan program jaminan kecelakaan kerja. Dana Jaminan Sosial Kematian adalah dana amanat milik peserta jaminan kematian yang merupakan himpunan iuran jaminan kematian beserta hasil pengembangannya yang dikelola oleh BPJS Ketenagakerjaan untuk pembayaran manfaat kepada pembiayaan operasional peserta dan penyelenggaraan program jaminan kematian. SK No294123A",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -1996,7 +1998,7 @@
      "type": "ANGKA",
      "orderIndex": 18,
      "label": "Angka 18",
-     "content": "Di antara Pasal 4O dan Pasal 41 disisipkan 3 (tiga) pasal, yakni Pasal 40A, Pasal 4OB, dan Pasal 4OC sehingga berbunyi sebagai berikut: Pasal 40A Dalam hal jumlah Investasi melebihi batasan sebagaimana dimaksud dalam Pasal 37 ayat (1) dan ayat (21 dan Pasal 40 ayat (1) dan ayat (21 karena terjadi kenaikan dan/ atau penurunan nilai instrumen Investasi sebagaimana dimaksud dalam Pasal 35 dan Pasal 38, BPJS Ketenagakerjaan wajib kembali jumlah Investasi tersebut dalam jangka waktu 1 (satu) tahun sejak terjadinya kelebihan batasan tersebut. Pasal 4OB... SK No 075763 A REPUELIK INDONESIA Pasal 4OB Dalam melakukan Investasi aset Dana Jaminan Sosial Ketenagakerjaan, BPJS Ketenagakerjaan dilarang menempatkan dana pada perusahaan yang sahamnya dimiliki anggota Direksi, anggota Dewan Pengawas, pegawai BPJS Ketenagakerjaan, pegawai lembaga pengawas BPJS Ketenagakerjaan, anggota Dewan Jaminan Sosial Nasional, atau pihak yang mempunyai hubungan keluarga karena perkawinan dan keturunan sampai derajat ketiga dengan anggota Direksi, anggota Dewan Pengawas, anggota Dewan Jaminan Sosial Nasional, pegawai BPJS Ketenagakerjaan, dan pegawai lembaga pengawas BPJS Ketenagalerjaan. Pasal 40C",
+     "content": "Di antara Pasal 4O dan Pasal 41 disisipkan 3 (tiga) pasal, yakni Pasal 40A, Pasal 4OB, dan Pasal 4OC sehingga berbunyi sebagai berikut: Pasal 40A Dalam hal jumlah Investasi melebihi batasan sebagaimana dimaksud dalam Pasal 37 ayat (1) dan ayat (21 dan Pasal 40 ayat (1) dan ayat (21 karena terjadi kenaikan dan/ atau penurunan nilai instrumen Investasi sebagaimana dimaksud dalam Pasal 35 dan Pasal 38, BPJS Ketenagakerjaan wajib kembali jumlah Investasi tersebut dalam jangka waktu 1 (satu) tahun sejak terjadinya kelebihan batasan tersebut. Pasal 4OB... SK No 075763 A REPUELIK INDONESIA Pasal 40B Dalam melakukan Investasi aset Dana Jaminan Sosial Ketenagakerjaan, BPJS Ketenagakerjaan dilarang menempatkan dana pada perusahaan yang sahamnya dimiliki anggota Direksi, anggota Dewan Pengawas, pegawai BPJS Ketenagakerjaan, pegawai lembaga pengawas BPJS Ketenagakerjaan, anggota Dewan Jaminan Sosial Nasional, atau pihak yang mempunyai hubungan keluarga karena perkawinan dan keturunan sampai derajat ketiga dengan anggota Direksi, anggota Dewan Pengawas, anggota Dewan Jaminan Sosial Nasional, pegawai BPJS Ketenagakerjaan, dan pegawai lembaga pengawas BPJS Ketenagalerjaan. Pasal 40C",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -2069,18 +2071,28 @@
      "type": "ANGKA",
      "orderIndex": 22,
      "label": "Angka 22",
-     "content": "Di antara Pasal 64A dan Pasal 65 disisipkan 1 (satu) pasal, yakni Pasal 648 sehingga berbunyi sebagai berikut: Pasal 64El Peraturan Menteri sebagaimana dimaksud dalam Pasal 28 ayat (1b), Pasal 36 ayat (lb), dan Pasal 39 ayat (3) harus ditetapkan paling lama 3 (tiga) bulan sejak Peraturan Pemerintah ini diundangkan. Peraturan Pemerintah ini mulai berlalu pada tanggal Pasal II Agar SK No258616A NEPUELIK INOONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 29 Juni2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 29 Juni2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESI.A TAHUN 2026 NOMOR 67 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Perundang-undangan dan istrasi Hukum, S vanna Djaman SK No258652A REPUELIK INDONESIA",
+     "content": "Di antara Pasal 64A dan Pasal 65 disisipkan 1 (satu) pasal, yakni Pasal 648 sehingga berbunyi sebagai berikut: Pasal 64El Peraturan Menteri sebagaimana dimaksud dalam Pasal 28 ayat (1b), Pasal 36 ayat (lb), dan Pasal 39 ayat (3) harus ditetapkan paling lama 3 (tiga) bulan sejak Peraturan Pemerintah ini diundangkan. Peraturan Pemerintah ini mulai berlalu pada tanggal",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-27-tahun-2026/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar SK No258616A NEPUELIK INOONESIA Agar setiap pengundangan penempatannya Indonesia. orang mengetahuinya, memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 29 Juni2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO Diundangkan di Jakarta pada tanggal 29 Juni2026 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESI.A TAHUN 2026 NOMOR 67 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Perundang-undangan dan istrasi Hukum, S vanna Djaman SK No258652A REPUELIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..44): [2, 4, 5, 6, 7, 8, 9, 10, 11, 12]…"
+   "CAKUPAN RENDAH: hanya 64% judul pasal di PDF yang terbaca (25 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..44): [2, 4, 5, 6, 7, 8, 9, 10, 12, 15]…"
   ],
   "publishMode": "QUARANTINE"
  }

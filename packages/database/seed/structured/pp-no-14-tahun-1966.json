@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-14-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Retribusi yang dimaksud dalam pasal 12 \"Kapok belangen Ordonnantie 1935\", untuk mengeluarkan kapok menurut izin ekspor oleh atau atas nama Kepala Direktorat Ekspor untuk Tahun lisensi, 1965/1966 ditetapkan sebesar Rp 2,- (dua rupiah U.B.) untuk tiap 100 kg kapok yang diekspor.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-14-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Hasil retribusi yang dimaksud pada pasal 1 di atas dimasukkan dalam Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-14-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkan dan berlaku surut sampai tanggal 7 Mei 1966. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 15 September 1966. PRESIDEN REPUBLIK INDONESIA, ttd. Diundangkan di Jakarta pada tanggal 15 September 1966. SEKRETARIS NEGARA, SUKARNO MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1966 YANG TELAH DICETAK ULANG Sumber:LN 1966/27",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

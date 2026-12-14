@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 91,
-  "ayat_angka": 174,
-  "huruf": 194
+  "pasal": 107,
+  "ayat_angka": 181,
+  "huruf": 201,
+  "pasal_di_pdf": 108,
+  "cakupan": 0.991
  },
  "nodes": [
   {
@@ -733,6 +735,34 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Pengembangan WPPI sebagaimana dimaksud dalam Pasal 4 huruf a bertujuan untuk: a. mendorong efektivitas pendayagunaan Sumber Daya Industri antar-Wilayah dalam pengembangan Industri; b. mendorong penguatan infrastruktur Industri; dan c. memperkuat konektivitas yang memiliki keterkaitan ekonomi kuat dengan Wilayah di sekitarnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "WPPI sebagaimana dimaksud dalam Pasal 4 huruf a dapat diusulkan Menteri untuk ditetapkan sebagai kawasan strategis nasional. (21 Penetapan usulan WPPI sebagai kawasan strategis nasional sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan di bidang penataan ruang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
      "canonicalPath": "pp-no-20-tahun-2024/pasal-12",
      "type": "PASAL",
      "orderIndex": 12,
@@ -1041,7 +1071,25 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Pemerintah R.rsat dan Pemerintah Daerah sesuai dengan kewenangannya melaksanakan penyediaan dan pemanfaatan sumber daya alam terbarukan dan tidak terbarukan sebagai bahan baku Industri dan penyediaan energi dalam WPPI sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2O Pemsahaan Industri dan Perusahaan Kawasan Industri wajib memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan. Pasal21... SK No 170467 A REPUBLIK INDONESTA Pasal 2 1 Perusahaan Industri dan Perusahaan Kawasan lndustri yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 20 dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan mengenai pembangunan Sumber Daya Industri. Paragraf 3 Pembangunan Sumber Daya Manusia Industri",
+     "content": "Pemerintah R.rsat dan Pemerintah Daerah sesuai dengan kewenangannya melaksanakan penyediaan dan pemanfaatan sumber daya alam terbarukan dan tidak terbarukan sebagai bahan baku Industri dan penyediaan energi dalam WPPI sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Pemsahaan Industri dan Perusahaan Kawasan Industri wajib memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan. Pasal21... SK No 170467 A REPUBLIK INDONESTA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Perusahaan Industri dan Perusahaan Kawasan lndustri yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 20 dikenai sanksi administratif sesuai dengan ketentuan peraturan perundang-undangan mengenai pembangunan Sumber Daya Industri. Paragraf 3 Pembangunan Sumber Daya Manusia Industri",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1270,7 +1318,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Untuk meningkatkan investasi dalam WPPI, Pemerintah Pusat dan Pemerintah Daerah melakukan penguatan iklim investasi. (21 Penguatan iklim investasi sebagaimana dimaksud pada ayat (1) dilakukan oleh: Pemerintah Pusat dan Pemerintah Daerah dapat melakukan pemberian fasilitas kepada Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang berlokasi di dalam WPPI. (21 Perusahaan Industri dan/atau Pemsahaan Kawasan Industri yang dapat menerima fasilitas sebagaimana dimaksud pada ayat (1) merupakan:",
+       "content": "Untuk meningkatkan investasi dalam WPPI, Pemerintah Pusat dan Pemerintah Daerah melakukan penguatan iklim investasi. (21 Penguatan iklim investasi sebagaimana dimaksud pada ayat (1) dilakukan oleh:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -1278,52 +1326,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "Pemerintah Pusat melalui: Perusahaan Industri yang melakukan penanaman modal untuk memperoleh dan meningkatkan nilai tambah sebesar-besarnya atas pemanfaatan sumber daya nasional dalam rangka pendalaman struktur Industri dan peningkatan daya saing Industri;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-29/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "Perusahaan Industri yang melakukan penelitian dan pengembangan teknologi Industri dan produk;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-29/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang berada di Wilayah perbatasan atau daerah tertinggal;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-29/ayat-1/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang mengoptimalkan penggunaan barang dan/atau jasa dalam negeri;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-29/ayat-1/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "Perusahaan Industri dan/atau Pertrsahaan Kawasan Industri yang mengembangkan sumber daya manusia di bidang Industri;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-29/ayat-1/huruf-f",
-         "type": "HURUF",
-         "orderIndex": 6,
-         "label": "Huruf f",
-         "content": "Perusahaan. . . SK No 170M5 A REPUBLIK INDONESIA _20_ f. ob' h. i. j. Perusahaan Industri yang berorientasi ekspor; perusahaan IKM yang menerapkan standar nasional Indonesia, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib; perusahaan IKM yang memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan; Perusahaan Industri yang melaksanakan upaya untuk mewujudkan Industri hijau; dan/atau Perusahaan Industri yang mengutamakan penggunaan produk Industri kecil sebagai komponen dalam proses produksi.",
+         "content": "Pemerintah Pusat melalui:",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -1334,7 +1337,7 @@
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
-       "content": "penyusunan peta potensi investasi Industri dalam WPPI; penyusunan peta potensi investasi Industri provinsi dan kabupaten/kota; dan 2.fasilitasi... SK No 189133 A REPUELIK TNDONESI'I fasilitasi penanaman modal bagi Perusahaan Kawasan Industri dan Perusahaan Industri yang berlokasi di dalam Wilayah provinsi dan kabupaten/kota yang termasuk WPPI. Paragraf 7 Pemberian Fasilitas Pasal 3O",
+       "content": "penyusunan peta potensi investasi Industri dalam WPPI; penyusunan peta potensi investasi Industri provinsi dan kabupaten/kota; dan 2.fasilitasi... SK No 189133 A REPUELIK TNDONESI'I fasilitasi penanaman modal bagi Perusahaan Kawasan Industri dan Perusahaan Industri yang berlokasi di dalam Wilayah provinsi dan kabupaten/kota yang termasuk WPPI. Paragraf 7 Pemberian Fasilitas",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1370,6 +1373,80 @@
          "orderIndex": 2,
          "label": "Huruf b",
          "content": "Pemerintah Daerah provinsi dan Pemerintah Daerah kabupaten/ kota melalui:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah Pusat dan Pemerintah Daerah dapat melakukan pemberian fasilitas kepada Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang berlokasi di dalam WPPI. (21 Perusahaan Industri dan/atau Pemsahaan Kawasan Industri yang dapat menerima fasilitas sebagaimana dimaksud pada ayat (1) merupakan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Perusahaan Industri yang melakukan penanaman modal untuk memperoleh dan meningkatkan nilai tambah sebesar-besarnya atas pemanfaatan sumber daya nasional dalam rangka pendalaman struktur Industri dan peningkatan daya saing Industri;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Perusahaan Industri yang melakukan penelitian dan pengembangan teknologi Industri dan produk;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang berada di Wilayah perbatasan atau daerah tertinggal;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Perusahaan Industri dan/atau Perusahaan Kawasan Industri yang mengoptimalkan penggunaan barang dan/atau jasa dalam negeri;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "Perusahaan Industri dan/atau Pertrsahaan Kawasan Industri yang mengembangkan sumber daya manusia di bidang Industri;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-30/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "Perusahaan. . . SK No 170M5 A REPUBLIK INDONESIA _20_ f. ob' h. i. j. Perusahaan Industri yang berorientasi ekspor; perusahaan IKM yang menerapkan standar nasional Indonesia, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib; perusahaan IKM yang memanfaatkan sumber daya alam secara efisien, ramah lingkungan, dan berkelanjutan; Perusahaan Industri yang melaksanakan upaya untuk mewujudkan Industri hijau; dan/atau Perusahaan Industri yang mengutamakan penggunaan produk Industri kecil sebagai komponen dalam proses produksi.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -1726,48 +1803,29 @@
      "type": "PASAL",
      "orderIndex": 39,
      "label": "Pasal 39",
-     "content": "Perencanaan pengembangan KPI dilakukan melalui RTRW. Bagian Keempat Pelaksanaan Pengembangan KPI Pasal 4O",
+     "content": "Perencanaan pengembangan KPI dilakukan melalui RTRW. Bagian Keempat Pelaksanaan Pengembangan KPI",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-1",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pelaksanaan pengembangan KPI dilakukan dengan mewujudkan penyediaan infrastruktur I ndustri. (21 Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya menjamin tersedianya infrastruktur Industri sebagaimana dimaksud pada ayat (1) di dalam dan/atau di luar KPI. Untuk pengembangan KPI, Pemerintah hrsat melakukan pembinaan kepada Pemerintah Daerah sesuai dengan ketentuan peraturan perundang- undangan. (21 Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan dalam:",
+       "content": "Pelaksanaan pengembangan KPI dilakukan dengan mewujudkan penyediaan infrastruktur I ndustri. (21 Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya menjamin tersedianya infrastruktur Industri sebagaimana dimaksud pada ayat (1) di dalam dan/atau di luar KPI.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "penetapan KPI;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "perencanaan pengembangan KPI; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "pelaksanaan pengembangan KPI. Bagian Keenam Pemantauan dan Evaluasi Pengembangan KPI",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -1775,7 +1833,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1784,7 +1842,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1793,7 +1851,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3/huruf-d",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -1802,7 +1860,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3/huruf-e",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -1811,7 +1869,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-3/huruf-g",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-3/huruf-g",
          "type": "HURUF",
          "orderIndex": 7,
          "label": "Huruf g",
@@ -1822,7 +1880,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-4",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -1830,7 +1888,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-4/huruf-a",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-4/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1839,7 +1897,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-4/huruf-b",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-4/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1848,11 +1906,58 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-39/ayat-4/huruf-c",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-40/ayat-4/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "pengadaan yang dibiayai sepenuhnya oleh swasta. Bagian Kelima Pembinaan Pengembangan KPI Pasal 4 1",
+         "content": "pengadaan yang dibiayai sepenuhnya oleh swasta. Bagian Kelima Pembinaan Pengembangan KPI",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-41/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk pengembangan KPI, Pemerintah hrsat melakukan pembinaan kepada Pemerintah Daerah sesuai dengan ketentuan peraturan perundang- undangan. (21 Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan dalam:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-41/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "penetapan KPI;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-41/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "perencanaan pengembangan KPI; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-41/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "pelaksanaan pengembangan KPI. Bagian Keenam Pemantauan dan Evaluasi Pengembangan KPI",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -2095,7 +2200,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "perseroan terbatas. Pasal 49 . SK No 170443 A",
+         "content": "perseroan terbatas.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -2108,11 +2213,20 @@
      "type": "PASAL",
      "orderIndex": 49,
      "label": "Pasal 49",
-     "content": "Kawasan Industri sebagaimana dimaksud dalam Pasal 48 dibangun dengan luas lahan paling sedikit 50 (lima puluh) hektar dalam satu hamparan. Pasal 5O",
+     "content": "SK No 170443 A Kawasan Industri sebagaimana dimaksud dalam Pasal 48 dibangun dengan luas lahan paling sedikit 50 (lima puluh) hektar dalam satu hamparan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-50",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 50",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-1",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -2121,7 +2235,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -2129,7 +2243,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2/huruf-a",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -2138,7 +2252,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2/huruf-b",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -2147,7 +2261,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2/huruf-c",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -2156,7 +2270,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2/huruf-d",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -2165,7 +2279,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-2/huruf-e",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-2/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -2176,7 +2290,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-49/ayat-3",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-50/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -2634,7 +2748,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Perusahaan Kawasan Industri wajib menyediakan lahan bagi kegiatan IKM. (21 Luasan lahan untuk kegiatan IKM ditetapkan dari luas kaveling Industri. dan ayat l2l diatur dalam Peraturan Menteri. Pasal 6O (U Perusahaan Kawasan Industri wajib memitiki rencana induk (ma.sterplanl Kaw asan Industri. (21 Penyusunan rencana induk (masterplanl Kawasan Industri sebagaimana dimaksud pada ayat (1) disusun sesuai dengan ketentuan peraturan perundang- undangan.",
+       "content": "Perusahaan Kawasan Industri wajib menyediakan lahan bagi kegiatan IKM. (21 Luasan lahan untuk kegiatan IKM ditetapkan dari luas kaveling Industri. dan ayat l2l diatur dalam Peraturan Menteri.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -2648,6 +2762,15 @@
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "(U Perusahaan Kawasan Industri wajib memitiki rencana induk (ma.sterplanl Kaw asan Industri. (21 Penyusunan rencana induk (masterplanl Kawasan Industri sebagaimana dimaksud pada ayat (1) disusun sesuai dengan ketentuan peraturan perundang- undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-20-tahun-2024/pasal-61",
@@ -2997,7 +3120,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Untuk mendukung pencapaian pembangunan Kawasan Industri, dibentuk Komite Kawasan Industri. (21 Keanggotaan Komite Kawasan Industri sebagaimana dimaksud pada ayat (1) terdiri dari: a.Pemerintah... SK No 166470 A REPUBUK INDONESIA -4t- Komite Kawasan Industri sebagaimana dimaksud dalam Pasal 69 ayat (1) bertugas:",
+       "content": "Untuk mendukung pencapaian pembangunan Kawasan Industri, dibentuk Komite Kawasan Industri. (21 Keanggotaan Komite Kawasan Industri sebagaimana dimaksud pada ayat (1) terdiri dari: a.Pemerintah... SK No 166470 A REPUBUK INDONESIA -4t-",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -3005,7 +3128,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "Pemerintah F\\rsat; memberikan usulan dan masukan kepada Menteri sebagai bahan penyusunan perumusan kebijakan;",
+         "content": "Pemerintah F\\rsat;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3014,7 +3137,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "Pemerintah Daerah; dan memberikan rekomendasi upaya percepatan pembangunan Kawasan Industri kepada Menteri; dan",
+         "content": "Pemerintah Daerah; dan",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3023,7 +3146,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "perwakilan asosiasi Kawasan Industri. melakukan tugas akreditasi Kawasan Industri yang diberikan oleh Menteri. (21 Komite Kawasan Industri wajib melaporkan tugasnya kepada Menteri paling sedikit 2 (dua) kali dalam 1 (satu) tahun.",
+         "content": "perwakilan asosiasi Kawasan Industri.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -3034,7 +3157,63 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Keanggotaan Komite Kawasan Industri sebagaimana dimaksud pada ayat (21diangkat dan ditetapkan oleh Menteri. Pasal 7O Ketentuan lebih lanjut mengenai tata cara penyampaian laporan sebagaimana dimaksud pada ayat l2l diatur dalam Peraturan Menteri. Bagian Kesepuluh Standar Kawasan lndustri",
+       "content": "Keanggotaan Komite Kawasan Industri sebagaimana dimaksud pada ayat (21diangkat dan ditetapkan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-70",
+     "type": "PASAL",
+     "orderIndex": 70,
+     "label": "Pasal 70",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-70/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Komite Kawasan Industri sebagaimana dimaksud dalam Pasal 69 ayat (1) bertugas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-70/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "memberikan usulan dan masukan kepada Menteri sebagai bahan penyusunan perumusan kebijakan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-70/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "memberikan rekomendasi upaya percepatan pembangunan Kawasan Industri kepada Menteri; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-70/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "melakukan tugas akreditasi Kawasan Industri yang diberikan oleh Menteri. (21 Komite Kawasan Industri wajib melaporkan tugasnya kepada Menteri paling sedikit 2 (dua) kali dalam 1 (satu) tahun.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-70/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Ketentuan lebih lanjut mengenai tata cara penyampaian laporan sebagaimana dimaksud pada ayat l2l diatur dalam Peraturan Menteri. Bagian Kesepuluh Standar Kawasan lndustri",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -3220,11 +3399,20 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Tanah yang diberikan hak pengelolaan sebagaimana dimaksud dalam Pasal 75 ayat (3) dapat dimanfaatkan oleh Perusahaan Industri dengan perjanjian tertulis. (21 Perjanjian tertulis sebagaimana dimaksud pada ayat paling sedikit memuat: identitas para pihak; a. b. c. d e. f. oD' letak, batas, dan luas tanah; jenis penggunaan, pemanfaatan tanah, dan/atau bangunan yang akan didirikan; ketentuan mengenai jenis hak, jangka waktu, perpanjangan, pembaruan, peralihan, pembebanan, perubahan, dan/atau hapus/batalnya hak yang diberikan di atas tanah hak pengelolaan, dan ketentuan pemilikan tanah dan bangunan setelah berakhirnya hak atas tanah; besaran tarif dan /atau uang wajib tahunan dan tata cara pembayarannya; persyaratan dan ketentuan yang mengikat para pihak, pelaksanaan pembangunan, denda atas wanprestasi termasuk klausul sanksi, dan pembatalan / pemutusan perjanjian; dan hak dan kewajiban para pihak. Pasal 77 .. . SK No 166466A FRESIDEN REPUBL|K INDONESIA Pasal77 Ketentuan mengenai pembangunan, perizinan, fasilitas, dan standar Kawasan Industri berlaku secara mutatis mutandis terhadap pembangunan Kawasan Industri yang diprakarsai oleh Pemerintah Pusat. Bagian Kedua Belas Kawasan Industri Tertentu",
+       "content": "Tanah yang diberikan hak pengelolaan sebagaimana dimaksud dalam Pasal 75 ayat (3) dapat dimanfaatkan oleh Perusahaan Industri dengan perjanjian tertulis. (21 Perjanjian tertulis sebagaimana dimaksud pada ayat paling sedikit memuat: identitas para pihak; a. b. c. d e. f. oD' letak, batas, dan luas tanah; jenis penggunaan, pemanfaatan tanah, dan/atau bangunan yang akan didirikan; ketentuan mengenai jenis hak, jangka waktu, perpanjangan, pembaruan, peralihan, pembebanan, perubahan, dan/atau hapus/batalnya hak yang diberikan di atas tanah hak pengelolaan, dan ketentuan pemilikan tanah dan bangunan setelah berakhirnya hak atas tanah; besaran tarif dan /atau uang wajib tahunan dan tata cara pembayarannya; persyaratan dan ketentuan yang mengikat para pihak, pelaksanaan pembangunan, denda atas wanprestasi termasuk klausul sanksi, dan pembatalan / pemutusan perjanjian; dan hak dan kewajiban para pihak. Pasal 77 .. . SK No 166466A FRESIDEN REPUBL|K INDONESIA",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-77",
+     "type": "PASAL",
+     "orderIndex": 77,
+     "label": "Pasal 77",
+     "content": "Ketentuan mengenai pembangunan, perizinan, fasilitas, dan standar Kawasan Industri berlaku secara mutatis mutandis terhadap pembangunan Kawasan Industri yang diprakarsai oleh Pemerintah Pusat. Bagian Kedua Belas Kawasan Industri Tertentu",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-20-tahun-2024/pasal-78",
@@ -3295,7 +3483,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Perusahaan Kawasan Industri dapat menjadi Kawasan Industri berwawasan lingkungan. (21 Kawasan Industri berwawasan lingkungan sebagaimana dimaksud pada ayat (1) paling sedikit memenuhi aspek: a.manajemen... SK No 166465 A REPUBLIK INDOI{ESIA Pemerintah Rrsat melaksanakan pengawasan dan pengendalian terhadap kegiatan usaha Kawasan Industri.",
+       "content": "Perusahaan Kawasan Industri dapat menjadi Kawasan Industri berwawasan lingkungan. (21 Kawasan Industri berwawasan lingkungan sebagaimana dimaksud pada ayat (1) paling sedikit memenuhi aspek: a.manajemen... SK No 166465 A REPUBLIK INDOI{ESIA",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -3341,7 +3529,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Aspek pengelolaan lingkungan sebagaimana dimaksud pada ayat (21huruf b meliputi: Pemenuhan dan kepatuhan terhadap peraturan perundang-undangan di bidang perindustrian yang dilaksanakan oleh Penrsahaan Kawasan Industri sebagaimana dimaksud pada ayat (2) paling sedikit meliputi:",
+       "content": "Aspek pengelolaan lingkungan sebagaimana dimaksud pada ayat (21huruf b meliputi:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -3349,7 +3537,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "penggunaan energi; standar Kawasan Industri;",
+         "content": "penggunaan energi;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3358,7 +3546,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "penggunaan air baku; data Kawasan Industri; dan",
+         "content": "penggunaan air baku;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3367,7 +3555,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "pengelolaan limbah; dan Perizinan Bemsaha untuk kegiatan usaha Kawasan Industri.",
+         "content": "pengelolaan limbah; dan",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3424,12 +3612,31 @@
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Ketentuan lebih lanjut mengenai Kawasan Industri berwawasan lingkungan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Bagian Ketiga Belas Pengawasan dan Pengendalian Kawasan Industri Pasal 8O",
+       "content": "Ketentuan lebih lanjut mengenai Kawasan Industri berwawasan lingkungan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Bagian Ketiga Belas Pengawasan dan Pengendalian Kawasan Industri",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-80",
+     "type": "PASAL",
+     "orderIndex": 80,
+     "label": "Pasal 80",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah Rrsat melaksanakan pengawasan dan pengendalian terhadap kegiatan usaha Kawasan Industri.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-79/ayat-2",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -3438,7 +3645,44 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-79/ayat-4",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemenuhan dan kepatuhan terhadap peraturan perundang-undangan di bidang perindustrian yang dilaksanakan oleh Penrsahaan Kawasan Industri sebagaimana dimaksud pada ayat (2) paling sedikit meliputi:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "standar Kawasan Industri;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "data Kawasan Industri; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Perizinan Bemsaha untuk kegiatan usaha Kawasan Industri.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-80/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -3789,7 +4033,16 @@
      "type": "PASAL",
      "orderIndex": 89,
      "label": "Pasal 89",
-     "content": "Fasilitasi percepatan pengembangan Sentra IKM oleh Pemerintah Pusat dan/atau Pemerintah Daerah provinsi sebagaimana dimaksud dalam Pasal 88 dapat dilakukan melalui kerja sama Pemerintah Rrsat dan/atau Pemerintah Daerah provinsi dengan badan usaha. Pasal 9O Ruang lingkurp pengembangan Sentra IKM meliputi: a. penetapan Sentra IKM; b. pelaksanaan pengembangan Sentra IKM; c. pengelolaan Sentra IKM; d. pembinaan pengembangan Sentra IKM; dan e, pemantauan dan evaluasi pengembangan Sentra IKM. Bagian Kedua Penetapan Sentra IKM",
+     "content": "Fasilitasi percepatan pengembangan Sentra IKM oleh Pemerintah Pusat dan/atau Pemerintah Daerah provinsi sebagaimana dimaksud dalam Pasal 88 dapat dilakukan melalui kerja sama Pemerintah Rrsat dan/atau Pemerintah Daerah provinsi dengan badan usaha.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-90",
+     "type": "PASAL",
+     "orderIndex": 90,
+     "label": "Pasal 90",
+     "content": "Ruang lingkurp pengembangan Sentra IKM meliputi: a. penetapan Sentra IKM; b. pelaksanaan pengembangan Sentra IKM; c. pengelolaan Sentra IKM; d. pembinaan pengembangan Sentra IKM; dan e, pemantauan dan evaluasi pengembangan Sentra IKM. Bagian Kedua Penetapan Sentra IKM",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -4074,7 +4327,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "mengelola sarana dan prasarana di dalam Sentra IKM; koperasi;",
+         "content": "mengelola sarana dan prasarana di dalam Sentra IKM;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -4083,7 +4336,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "mengelola penggunaan fasilitas bersama di dalam Sentra IKM; unit pelaksana teknis daerah; atau",
+         "content": "mengelola penggunaan fasilitas bersama di dalam Sentra IKM;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -4092,7 +4345,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "membantu IKM dalam pengadaan bahan baku, pemasaran produk, pelatihan IKM, serta fasilitasi pembiayaan dengan lembaga keuangan; badan usaha milik daerah. sebagaimana",
+         "content": "membantu IKM dalam pengadaan bahan baku, pemasaran produk, pelatihan IKM, serta fasilitasi pembiayaan dengan lembaga keuangan;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -4137,7 +4390,7 @@
          "type": "HURUF",
          "orderIndex": 8,
          "label": "Huruf h",
-         "content": "melaksanakan kegiatan lain dalam rangka menunjang fungsi Sentra IKM. Pasal 10O Bentuk lembaga pengelola Sentra IKM dimaksud dalam Pasal 99 dapat berupa:",
+         "content": "melaksanakan kegiatan lain dalam rangka menunjang fungsi Sentra IKM.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -4146,15 +4399,33 @@
      ]
     },
     {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-100",
+     "type": "PASAL",
+     "orderIndex": 100,
+     "label": "Pasal 100",
+     "content": "Bentuk lembaga pengelola Sentra IKM dimaksud dalam Pasal 99 dapat berupa: a. koperasi; b. unit pelaksana teknis daerah; atau c. badan usaha milik daerah. sebagaimana",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "pp-no-20-tahun-2024/pasal-101",
      "type": "PASAL",
      "orderIndex": 101,
      "label": "Pasal 101",
-     "content": "Ketentuan lebih lanjut mengenai pengelolaan Sentra IKM diatur dalam Peraturan Menteri. Bagian Kelima Pembinaan Pengembangan Sentra IKM Pasal 1O2",
+     "content": "Ketentuan lebih lanjut mengenai pengelolaan Sentra IKM diatur dalam Peraturan Menteri. Bagian Kelima Pembinaan Pengembangan Sentra IKM",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-102",
+     "type": "PASAL",
+     "orderIndex": 102,
+     "label": "Pasal 102",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-101/ayat-1",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-102/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -4162,7 +4433,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-101/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-102/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -4171,7 +4442,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-20-tahun-2024/pasal-101/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-20-tahun-2024/pasal-102/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -4182,7 +4453,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-101/ayat-3",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-102/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -4191,7 +4462,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-20-tahun-2024/pasal-101/ayat-5",
+       "canonicalPath": "pp-no-20-tahun-2024/pasal-102/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -4346,6 +4617,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "pp-no-20-tahun-2024/pasal-106",
+     "type": "PASAL",
+     "orderIndex": 106,
+     "label": "Pasal 106",
+     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pemndang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor t42 Tahun 2Ol5 tentang Kawasan Industri (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 365, Tambahan I-embaran Negara Republik Indonesia Nomor 5806), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "pp-no-20-tahun-2024/pasal-107",
      "type": "PASAL",
      "orderIndex": 107,
@@ -4370,7 +4650,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..108): [10, 11, 20, 21, 30, 40, 41, 50, 60, 70]…"
+   "PASAL GAP (nomor hilang dari 1..108): [72]"
   ],
   "publishMode": "QUARANTINE"
  }

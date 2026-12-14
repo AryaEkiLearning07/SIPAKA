@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 24 Februari 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 36 PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 6 TAHUN 2015 TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA BADAN PENGKAJIAN DAN PENERAPAN TEKNOLOGI I. UMUM Untuk mengoptimalkan Penerimaan Negara Bukan Pajak guna menunjang pembangunan nasional, Penerimaan Negara Bukan Pajak pada Badan Pengkajian dan Penerapan Teknologi sebagai salah satu sumber penerimaan negara perlu dikelola dan dimanfaatkan untuk peningkatan pelayanan kepada masyarakat. Badan Pengkajian dan Penerapan Teknologi telah memiliki jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana diatur dalam Peraturan Pemerintah Nomor 36 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengkajian dan Penerapan Teknologi, namun untuk melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak pada Badan Pengkajian dan Penerapan Teknologi, perlu mengatur kembali jenis dan tarif atas jenis Penerimaan Negara Bukan Paja",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-6-tahun-2015",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 15,
-  "huruf": 0
+  "bab": 10,
+  "pasal": 19,
+  "ayat_angka": 26,
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -190,11 +192,354 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Jenis dan Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1), huruf a sampai dengan huruf r ditetapkan dalam",
+     "content": "Jenis dan Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1), huruf a sampai dengan huruf r ditetapkan dalam Lampiran Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf s dan huruf t sebesar nilai nominal yang tercantum dalam kontrak kerja sama.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Selain Jenis Penerimaan Negara Bukan Pajak sebagaimana ditetapkan dalam Lampiran, Jenis Penerimaan Negara Bukan Pajak yang berasal dari jasa Teknologi Ethanol dan Derivat Pati sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf d, meliputi juga jasa:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "teknologi budi daya ubikayu; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "teknologi budi daya tanaman tebu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tarif . . . Tarif atas Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf a, dihitung berdasarkan formula sebagai berikut: Π = 0,4 {(N x P ) – C}",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tarif atas Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf b, dihitung berdasarkan formula sebagai berikut: Π = 0,8 {(B x P ) – C}",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Formula sebagaimana dimaksud pada ayat (3), berlaku dalam hal mitra kerja memberikan kontribusi berupa:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "biaya atau modal kerja;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "menyediakan tenaga kerja; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "sarana produksi pertanian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Dalam hal jasa teknologi budidaya tebu (3), mitra kerja sebagaimana dimaksud pada ayat menambah kontribusi berupa mengkoordinir tenaga kerja di lapangan, formula dihitung 0,5 (nol koma lima) dari tarif sebagaimana dimaksud pada ayat (3). tanaman",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Selain Jenis Penerimaan Negara Bukan Pajak sebagaimana ditetapkan dalam Lampiran, Jenis Penerimaan Negara Bukan Pajak yang berasal dari Jasa Jaringan Informasi Ilmu Pengetahuan dan Teknologi sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf f, meliputi juga jasa penggunaan jaringan internet di atas 100 Mbps.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tarif atas Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1), dihitung berdasarkan formula sebagai berikut: a = 300.000.000 + {3.000.000 x (n - 100 (Mbps))}",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf f sampai dengan huruf k, huruf n, dan huruf r kepada pihak tertentu dapat dikenakan tarif sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Mahasiswa . . . Mahasiswa sampai dengan program S1: 50% (lima puluh persen);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Mahasiswa program S2/S3: 60% (enam puluh persen);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Usaha skala mikro dan kecil: 65% (enam puluh lima persen); dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Usaha skala menengah: 75% (tujuh puluh lima persen); dari tarif sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Selain ketentuan sebagaimana dimaksud pada ayat (1) terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf i untuk pelajar berlaku ketentuan pengenaan tarif 40% (empat puluh persen) dari tarif sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan lebih lanjut mengenai tata cara dan persyaratan pengenaan tarif sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan Pengkajian dan Penerapan Teknologi setelah mendapat persetujuan Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tarif atas jenis pelayanan sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf c, huruf f, huruf g, huruf h, dan huruf l sampai dengan huruf r tidak termasuk biaya konsumsi, transportasi, akomodasi, dan/atau asuransi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Biaya konsumsi, dan/atau asuransi sebagaimana dimaksud pada ayat (1) dibebankan kepada wajib bayar. transportasi, akomodasi,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf b, huruf c, huruf g, huruf l, dan huruf o tidak termasuk biaya bahan bakar minyak. dibebankan kepada wajib bayar. Pasal 7 . . .",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Biaya bahan bakar minyak sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berasal dari:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-7/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "jasa Survei Laut dan Operasi Kapal Baruna Jaya sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf c berupa jasa survei; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-6-tahun-2015/pasal-7/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "jasa Pengkajian Dinamika sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf g berupa jasa survei dan pengukuran; Pantai tidak termasuk biaya penggunaan kapal/perahu dan pengolahan data.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-6-tahun-2015/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Biaya penggunaan kapal/perahu dan pengolahan data sebagaimana dimaksud pada ayat (1) dibebankan kepada wajib bayar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Seluruh Penerimaan Negara Bukan Pajak yang berlaku pada Badan Pengkajian dan Penerapan Teknologi wajib disetor langsung secepatnya ke Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 36 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengkajian dan Penerapan Teknologi (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 4853) dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-2015/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 24 Februari 2015 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 24 Februari 2015 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2015 NOMOR 36",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

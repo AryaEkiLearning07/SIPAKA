@@ -24,12 +24,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-20-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "a. b. c. d. Pejabat Negara; Pegawai Negeri Sipil termasuk pegawai Daerah dengan Pegawai- harian; Anggota A.B.R.I.; Penerima Pensiun atau tunjangan yang bersifat pensiun sebagai: 1. bekas pejabat Negeri termaksud huruf a s/d d, pasal ini, janda atau anak yatim/piatu dari mereka termaksud huruf a s/d d dan angka 1 huruf ini, terhitung mulai bulan Januari 1967 diberikan kenaikan penghasilan sedemikian, 2. sehingga jumlah gaji, gaji kehormatan atau uang kehormatan ditambah jika ada dengan tunjangan-tunjangan bulanan menurut peraturan gaji atau peraturan tentang kedudukan keuangan yang berlaku bagi mereka masing- masing, menjadi 2 (dua) kali jumlah yang mereka berhak menerima untuk bulan Desember 1966, berdasarkan ketentuan-ketentuan dalam Peraturan Pemerintah Nomor 13 tahun 1966.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Ketentuan-ketentuan dalam pasal 1 Peraturan ini: a. tidak berlaku bagi mereka yang menerima dalam mata uang rupiah Irian Barat, tidak berlaku bagi mereka yang ditempatkan di luar negeri c.q. menerima pembayaran penghasilan dalam mata uang Asing, berlaku pula bagi Pegawai Negeri Bangsa Asing, termaksud dalam Peraturan Pemerintah Nomor 10 Tahun 1951. b. c.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan ketentuan-ketentuan Peraturan Pemerintah ini, diatur oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 15 Desember 1966. PRESIDEN REPUBLIK INDONESIA, SUKARNO Diundangkan di Jakarta pada tanggal 15 Desember 1966. SEKRETARIS NEGARA, MOHD. ICHSAN, S.H. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1966 YANG TELAH DICETAK ULANG Sumber:LN 1966/41",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

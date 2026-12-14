@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 9,
+  "bab": 4,
+  "pasal": 10,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 0.667
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-126-tahun-2012/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional yang telah beberapa kali diubah dengan Peraturan Presiden: a. Nomor 35 Tahun 2010 tentang Perubahan Atas Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional; dan b. Nomor 67 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional; diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-126-tahun-2012/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan ayat (2) dan ayat (3) Pasal 3 diubah, sehingga Pasal 3 berbunyi sebagai berikut: Pasal 3 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-126-tahun-2012/pasal-3",
    "type": "PASAL",
@@ -136,7 +157,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Masa … Masa berlaku KTP non elektronik sebagaimana dimaksud pada ayat (2) sampai dengan penduduk yang bersangkutan menerima KTP Elektronik. Instansi ... Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan, dan Swasta tetap memberikan pelayanan kepada penduduk yang memiliki KTP non Elektronik dengan lingkup kabupaten/kota tempat penerbitan KTP non Elektronik sampai dengan tanggal 31 Desember 2013. Ketentuan mengenai pelaporan atas penyelenggaraan pelayanan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Menteri. Pasal II Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 2012 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 30 Desember 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 293127 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Plh. Deputi Bidang Politik, Hukum, dan Keamanan, Fadlansyah Lubis",
+     "content": "Masa … Masa berlaku KTP non elektronik sebagaimana dimaksud pada ayat (2) sampai dengan penduduk yang bersangkutan menerima KTP Elektronik. Instansi ... Instansi Pemerintah, Pemerintah Daerah, Lembaga Perbankan, dan Swasta tetap memberikan pelayanan kepada penduduk yang memiliki KTP non Elektronik dengan lingkup kabupaten/kota tempat penerbitan KTP non Elektronik sampai dengan tanggal 31 Desember 2013. Ketentuan mengenai pelaporan atas penyelenggaraan pelayanan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Menteri.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -145,7 +166,7 @@
      "type": "ANGKA",
      "orderIndex": 3,
      "label": "Angka 3",
-     "content": "Ketentuan ayat (3) Pasal 10 B diubah, sehingga Pasal 10 B berbunyi sebagai berikut: Pasal 10 B",
+     "content": "Ketentuan ayat (3) Pasal 10 B diubah, sehingga Pasal 10 B berbunyi sebagai berikut: Pasal 10B",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -154,18 +175,28 @@
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
-     "content": "Ketentuan ayat (1) dan ayat (3) Pasal 10 E diubah, sehingga Pasal 10 E berbunyi sebagai berikut: Pasal 10 E",
+     "content": "Ketentuan ayat (1) dan ayat (3) Pasal 10 E diubah, sehingga Pasal 10 E berbunyi sebagai berikut: Pasal 10E",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-126-tahun-2012/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 2012 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 30 Desember 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 293127 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Plh. Deputi Bidang Politik, Hukum, dan Keamanan, Fadlansyah Lubis",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..10): [1, 2, 4, 5, 6, 7, 8, 9]"
+   "CAKUPAN RENDAH: hanya 66% judul pasal di PDF yang terbaca (6 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 4, 5, 6, 7, 8, 9]"
   ],
   "publishMode": "QUARANTINE"
  }

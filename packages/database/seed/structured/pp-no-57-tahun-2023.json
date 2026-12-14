@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 27 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 162 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Plh Perundang-undangan dan i Hukum, c wati Lestari * SK No 188948A PRESIDEN REPUELIK TNDONESIA LAMPIRAN PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 57 TAHUN 2023 TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DAI.AM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT AVIASI PARIWISATA INDONESIA DAFTAR RINCIAN DAN NILAI PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT AVIASI PAzuWISATA INDONESIA NO URAIAN APBN TAHUN ANGGARAN voLUME/ JUMIAH 1 2 3 4 5 6 7 8 9 Airfield Lighting Sg stem (AFL) Confrol Desk Pagar Permanen l,andasan Pacu (RuruD agl Pesawat Terbang Permukaan Aspal Jalan Khusus Lainnya Jalan Khusus Lainnya Taxhtag Apron Saluran Sekunder Bangunan Talud Penahan 20t7 20t7 2017 20t7 20t7 2077 2077 2014,2015, 2077 20t7 JUMLAH 1 10.560,00 150.000,00 10.587,50 2.339,r2 123.300,00 46.976,OO 14.672,20 2.400,00 SATUAN Buah/ Paket M2 M2 M2 M2 M2 M2 M2 M2 NII,AI (Rp) 50.",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-57-tahun-2023",
@@ -24,12 +24,23 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 3,
   "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-57-tahun-2023/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Negara Republik Indonesia melakukan penambahan penyertaan modal negara ke dalam modal saham Perusahaan Perseroan (Persero) PI Aviasi Pariwisata Indonesia yang statusnya sebagai Perusahaan Perseroan (Persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor 48 Tahun 1991 tentang Pengalihan Bentuk Perusahaan Umum (Perum) Survai Udara (Penas) Menjadi Perusahaan Perseroan (Persero) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 72 Tahrun 2O2l tentang Perubahan atas Peraturan Pemerintah Nomor 48 Tahun 1991 tentang Pengalihan Bentuk Perusahaan Umum (Perum) Survai Udara (Penas) Menjadi Perusahaan Perseroan (Persero). Pasal Menetapkan SK No 189837A I I Trfl TrJrlITIr.I.TIrf;Tn",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "pp-no-57-tahun-2023/pasal-2",
    "type": "PASAL",
@@ -52,19 +63,26 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Perhubungan di Bandar Udara Kertajati Jawa Barat yang pengadaannya bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014,2015, dan 2OLT dengan rincian sebagaimana tercantum dalam",
+     "content": "Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Perhubungan di Bandar Udara Kertajati Jawa Barat yang pengadaannya bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2014,2015, dan 2OLT dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-57-tahun-2023/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No 189838A REPIIBLIK INDONESTA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 27 Desember 2023 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 27 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 162 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Plh Perundang-undangan dan i Hukum, c wati Lestari * SK No 188948A REPUELIK TNDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..2): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

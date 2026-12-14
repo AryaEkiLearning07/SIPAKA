@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 16 Oktober 1975 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1975 NOMOR 35",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-25-tahun-1975",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
+  "bab": 4,
+  "pasal": 3,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -44,11 +46,56 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Penyertaan Negara Republik Indonesia dalam modal saham Perseroan Terbatas \"Perusahaan Hotel dan Tourist Nasional\" (\"Natour Ltd.\") sebagaimana telah diadakan penambahannya dengan Peraturan Pemerintah Nomor 4 Tahun 1973, dengan Peraturan Pemerintah ini ditambah lagi dengan memasukkan sebuah hotel milik Negara, yakni Hotel Garuda yang berkedudukan di Yogyakarta, ke dalam Perseroan Terbatas tersebut, sehingga oleh karena itu mencantumkan Hotel Garuda pada nomor urut kelima belas dalam",
+     "content": "Penyertaan Negara Republik Indonesia dalam modal saham Perseroan Terbatas \"Perusahaan Hotel dan Tourist Nasional\" (\"Natour Ltd.\") sebagaimana telah diadakan penambahannya dengan Peraturan Pemerintah Nomor 4 Tahun 1973, dengan Peraturan Pemerintah ini ditambah lagi dengan memasukkan sebuah hotel milik Negara, yakni Hotel Garuda yang berkedudukan di Yogyakarta, ke dalam Perseroan Terbatas tersebut, sehingga oleh karena itu mencantumkan Hotel Garuda pada nomor urut kelima belas dalam Lampiran Peraturan Pemerintah Nomor 4 Tahun 1973.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1975/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Berdasarkan ketentuan tersebut pada ayat (1) menetapkan status Hotel Garuda di Yogyakarta sebagai kekayaan negara yang dipisahkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1975/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Nilai dari kekayaan negara yang dipisahkan tersebut pada ayat (2) ditentukan oleh Menteri Keuangan.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1975/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dengan memperhatikan ketentuan tersebut dalam Pasal 5 Peraturan Pemerintah Nomor 12 Tahun 1969, pelaksanaan hal-hal yang berhubungan dengan perubahan Anggaran Dasar Perseroan Terbatas \"Perusahaan Hotel dan Tourist Nasional\" (\"Natour Ltd.\") sebagai akibat dari penambahan penyertaan Negara Republik Indonesia dimaksud dalam Pasal 1 ayat (1), dilakukan oleh Menteri Keuangan atau dilimpahkannya kepada Menteri Perhubungan dengan disertai hak substitusi, segala sesuatunya sesuai dengan peraturan perundang-undangan yang berlaku. Pasal 3 …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1975/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini diatur tersendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1975/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 16 Oktober 1975 PRESIDEN REPUBLIK INDONESIA, TTD SOEHARTO JENDERAL TNI Diundangkan di Jakarta pada tanggal 16 Oktober 1975 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, TTD SUDHARMONO, SH. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1975 NOMOR 35",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

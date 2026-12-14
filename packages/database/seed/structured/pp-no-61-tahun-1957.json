@@ -23,9 +23,11 @@
  },
  "stats": {
   "bab": 4,
-  "pasal": 16,
+  "pasal": 24,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 24,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -51,7 +53,7 @@
      "type": "PASAL",
      "orderIndex": 2,
      "label": "Pasal 2",
-     "content": "Untuk tujuan yang sama di Jakarta dibentuk Panitia Perkebunan Pusat yang terdiri dari : a. Kepala jawatan Perkebunan Kementerian Pertanian, sebagai anggota merangkap Ketua, Kepala Urusan Politik Agraria dan Perencana dari Kementerian Agraria, sebagai anggota merangkap Wakil Ketua, Direktur Pusat Perkebunan Negara, sebagai anggota, Kepala Jawatan Hubungan Perburuhan Kementerian Perburuhan, sebagai anggota, seorang pejabat Biro Ekonomi Pertanian dari Kementerian Pertanian yang ditunjuk oleh Menteri Pertanian, sebagai anggota merangkap Sekretaris, satu atau dua orang wakil serikat-serikat buruh yang ditunjuk oleh atau atas nama Menteri Perburuhan, sebagai anggota, satu atau dua orang wakil perusahaan perkebunan besar yang ditunjuk oleh atau atas nama Menteri Pertanian, sebagai anggota, satu atau dua orang wakil organisasi-organisasi tani yang ditunjuk oleh Menteri Pertanian, sebagai anggota, b. c. d. e. f. g. h. i. seorang wakil dari golongan veteran, yang ditunjuk oleh Menteri Urusan Veteran, sebagai anggota, (2) Anggota-anggota tersebut sub a s/d d karena jabatannya menjadi anggota Panitya Perkebunan Pusat. Anggota-anggota tersebut sub e s/d i diberhentikan oleh Menteri yang bersangkutan.",
+     "content": "Untuk tujuan yang sama di Jakarta dibentuk Panitia Perkebunan Pusat yang terdiri dari : a. Kepala jawatan Perkebunan Kementerian Pertanian, sebagai anggota merangkap Ketua, Kepala Urusan Politik Agraria dan Perencana dari Kementerian Agraria, sebagai anggota merangkap Wakil Ketua, Direktur Pusat Perkebunan Negara, sebagai anggota, Kepala Jawatan Hubungan Perburuhan Kementerian Perburuhan, sebagai anggota, seorang pejabat Biro Ekonomi Pertanian dari Kementerian Pertanian yang ditunjuk oleh Menteri Pertanian, sebagai anggota merangkap Sekretaris, satu atau dua orang wakil serikat-serikat buruh yang ditunjuk oleh atau atas nama Menteri Perburuhan, sebagai anggota, satu atau dua orang wakil perusahaan perkebunan besar yang ditunjuk oleh atau atas nama Menteri Pertanian, sebagai anggota, satu atau dua orang wakil organisasi-organisasi tani yang ditunjuk oleh Menteri Pertanian, sebagai anggota, b. c. d. e. f. g. h. i. seorang wakil dari golongan veteran, yang ditunjuk oleh Menteri Urusan Veteran, sebagai anggota, (2) Anggota-anggota tersebut sub a s/d d karena jabatannya menjadi anggota Panitya Perkebunan Pusat. Anggota-anggota tersebut sub e s/d i diberhentikan oleh Menteri yang bersangkutan. Pejabat-pejabat tersebut dalam Pasal 1 dan Pasal 2 dapat menunjuk wakilnya untuk duduk dalam Panitya.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -60,7 +62,7 @@
      "type": "PASAL",
      "orderIndex": 3,
      "label": "Pasal 3",
-     "content": "Pejabat-pejabat tersebut dalam Pasal 1 dan Pasal 2 dapat menunjuk wakilnya untuk duduk dalam Panitya.",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -98,7 +100,16 @@
      "type": "PASAL",
      "orderIndex": 6,
      "label": "Pasal 6",
-     "content": "Panitya Perkebunan Daerah menyampaikan surat permohonan termaksud dalam Pasal 5 kepada Menteri Agraria dan tembusannya kepada Menteri Pertanian, Menteri Perburuhan dan Panitya Perkebunan Pusat disertai dengan pertimbangan Panitya Perkebunan Daerah. Dalam hal antara anggota-anggota Panitya Perkebunan Daerah tidak tercapai kata sepakat tentang pertimbangan termaktud dalam ayat (1), maka surat permohonan tersebut di atas disertai dengan pelaporan tentang pendapat anggota Panitya masing-masing. (1) (2) (1) (2) Pasal 7. (1) Setelah menerima surat permohonan termaksud dalam Pasal 5, Panitya Perkebunan Pusat menyampaikan pertimbangannya kepada Menteri Agraria dan Menteri Pertanian. (2) Ketentuan pada Pasal 6 ayat (2) berlaku pula terhadap Panitya Perkebunan Pusat.",
+     "content": "Panitya Perkebunan Daerah menyampaikan surat permohonan termaksud dalam Pasal 5 kepada Menteri Agraria dan tembusannya kepada Menteri Pertanian, Menteri Perburuhan dan Panitya Perkebunan Pusat disertai dengan pertimbangan Panitya Perkebunan Daerah. Dalam hal antara anggota-anggota Panitya Perkebunan Daerah tidak tercapai kata sepakat tentang pertimbangan termaktud dalam ayat (1), maka surat permohonan tersebut di atas disertai dengan pelaporan tentang pendapat anggota Panitya masing-masing. (1) (2) (1) (2)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "(1) Setelah menerima surat permohonan termaksud dalam Pasal 5, Panitya Perkebunan Pusat menyampaikan pertimbangannya kepada Menteri Agraria dan Menteri Pertanian. (2) Ketentuan pada Pasal 6 ayat (2) berlaku pula terhadap Panitya Perkebunan Pusat.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -199,7 +210,25 @@
      "type": "PASAL",
      "orderIndex": 17,
      "label": "Pasal 17",
-     "content": "Di dalam hal tanah perkebunan yang haknya dibatalkan atau dikuasai oleh Negara termaksud dalam Pasal 16 dipertahankan sebagai perusahaan perkebunan, maka tanah ditetapkan pula oleh Menteri Agraria surat keputusan penyerahan perkebunan itu kepada Pusat Perkebunan Negara (PPN) untuk dilanjutkan pengusahaannya. Pengusahaan oleh Pusat Perkebunan Negara tersebut dalam ayat (1) di atas bersifat sementara dan dibiayai dari mata anggaran yang khusus untuk itu serta dilakukan scara terpisah dari pengusahaan perusahaan-perusahaan perkebunan Pusat Perkebunan Negara lainnya. Pengusahaan termaksud dalam ayat (2) di atas berakhir jika atas usul Menteri Pertanian tanah perkebunan yang bersangkutan oleh Menteri Agraria secara tetap diserahkan kepada Pusat Perkebunan Negara untuk diusahakan sebagai salah satu perkebunan dalam lingkungan \"Indonesische Bedrijven Wet\" (Staatsblad 1927 No. 419) atau diberikan dengan sesuatu hak kepada pihak lain. (4) Sebelum mengajukan usulnya kepada Menteri Agraria tersebut pada ayat (3) di atas, Menteri Pertanian minta pertimbangan Panitia Perkebunan Daerah yang bersangkutan dan Panitia Perkebunan Pusat. Pasal 18. (1) Dalam hal-hal yang khusus dapat dipertimbangkan pemberian kerugian kepada bekas pemegang hak tanah perkebunan yang bersangkutan untuk bangunan termaksud dalam pasal 16 ayat (1) sejumlah yang ditetapkan oleh Panitia Perkebunan Daerah. (2) (3) Jika ada, pembayaran ganti kerugian termaksud dalam ayat (1) kepada bekas tanah pemegang hak, menjadi beban pihak yang menerima penyerahan perkebunan yang bersangkutan termaksud dalam pasal 17 ayat (3). Selama ganti kerugian itu belum dibayarkan maka bekas pemegang hak atas sewa bangunan termaksud dalam ayat (1) sebesar yang ditetapkan oleh Panitia Perkebunan Daerah. (4) Untuk tanaman-tanaman yang dikuasai oleh Negara berdasarkan pasal 16 tidak diberikan ganti kerugian dalam bentuk apapun juga. Pasal 19. Bekas pemegang hak atas tanah perkebunan yang dibatalkan tidak berhak mengambil tanaman dan bangunan-bangunan yang masih ada di atas tanah perkebunan itu.",
+     "content": "Di dalam hal tanah perkebunan yang haknya dibatalkan atau dikuasai oleh Negara termaksud dalam Pasal 16 dipertahankan sebagai perusahaan perkebunan, maka tanah ditetapkan pula oleh Menteri Agraria surat keputusan penyerahan perkebunan itu kepada Pusat Perkebunan Negara (PPN) untuk dilanjutkan pengusahaannya. Pengusahaan oleh Pusat Perkebunan Negara tersebut dalam ayat (1) di atas bersifat sementara dan dibiayai dari mata anggaran yang khusus untuk itu serta dilakukan scara terpisah dari pengusahaan perusahaan-perusahaan perkebunan Pusat Perkebunan Negara lainnya. Pengusahaan termaksud dalam ayat (2) di atas berakhir jika atas usul Menteri Pertanian tanah perkebunan yang bersangkutan oleh Menteri Agraria secara tetap diserahkan kepada Pusat Perkebunan Negara untuk diusahakan sebagai salah satu perkebunan dalam lingkungan \"Indonesische Bedrijven Wet\" (Staatsblad 1927 No. 419) atau diberikan dengan sesuatu hak kepada pihak lain. (4) Sebelum mengajukan usulnya kepada Menteri Agraria tersebut pada ayat (3) di atas, Menteri Pertanian minta pertimbangan Panitia Perkebunan Daerah yang bersangkutan dan Panitia Perkebunan Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "(1) Dalam hal-hal yang khusus dapat dipertimbangkan pemberian kerugian kepada bekas pemegang hak tanah perkebunan yang bersangkutan untuk bangunan termaksud dalam pasal 16 ayat (1) sejumlah yang ditetapkan oleh Panitia Perkebunan Daerah. (2) (3) Jika ada, pembayaran ganti kerugian termaksud dalam ayat (1) kepada bekas tanah pemegang hak, menjadi beban pihak yang menerima penyerahan perkebunan yang bersangkutan termaksud dalam pasal 17 ayat (3). Selama ganti kerugian itu belum dibayarkan maka bekas pemegang hak atas sewa bangunan termaksud dalam ayat (1) sebesar yang ditetapkan oleh Panitia Perkebunan Daerah. (4) Untuk tanaman-tanaman yang dikuasai oleh Negara berdasarkan pasal 16 tidak diberikan ganti kerugian dalam bentuk apapun juga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "Bekas pemegang hak atas tanah perkebunan yang dibatalkan tidak berhak mengambil tanaman dan bangunan-bangunan yang masih ada di atas tanah perkebunan itu.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -210,18 +239,64 @@
    "type": "BAB",
    "orderIndex": 4,
    "label": "BAB IV",
-   "title": "(1)",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "(1) (2) Panitia Perkebunan Daerah dan Panitia Perkebunan Pusat berhak memasuki tanah perkebunan untuk memeriksa keadaan perusahaan perkebunan itu. Pemegang hak atau pengurus tanah perkebunan wajib dalam waktu yang ditetapkan oleh Panitia Perkebunan yang bersangkutan memberikan keterangan dan bantuan seperlunya untuk kelacaran pemeriksaan termaksud dalam ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Oleh para Menteri yang bersangkutan diberikan pedoman mengenai hal-hal yang harus diperhatikan di dalam memberikan pertimbangan- pertimbangan termaksud dalam Bab II dan III.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Untuk membantu pembiayaan pengusahaan tanah-tanah perkebunan yang diserahkan kepada sesuatu pihak dalam pasal 17 akan didirikan suatu Bank Kultur yang akan diatur di dalam peraturan lain. Dipidana dengan hukuman selama-lamanya 3 bulan dan/atau denda",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-23",
+     "type": "PASAL",
+     "orderIndex": 23,
+     "label": "Pasal 23",
+     "content": "sebanyak-banyaknya Rp. 5.000 a. Pemohon yang tidak memberikan keterangan sebagai yang dimaksud dalam pasal 5 ayat (2); Pemegang hak atau pengurus kewajibannya termaksud dalam pasal 20 ayat (2). tanah perkebunan yang tidak memenuhi b. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1957/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 3 Desember 1957. Presiden Republik Indonesia, ttd. SOEKARNO. Menteri Pertanian, ttd. SADJARWO. Menteri Agraria, ttd. SOENARJO Diundangkan pada tanggal 20 Desember 1957. Menteri Kehakiman, ttd. G.A. MAENGKOM.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..17): [7]"
+   "PASAL KOSONG: 1 (['pp-no-61-tahun-1957/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

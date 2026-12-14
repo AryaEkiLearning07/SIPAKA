@@ -28,9 +28,11 @@
  },
  "stats": {
   "bab": 9,
-  "pasal": 20,
-  "ayat_angka": 28,
-  "huruf": 19
+  "pasal": 23,
+  "ayat_angka": 37,
+  "huruf": 19,
+  "pasal_di_pdf": 23,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -42,6 +44,97 @@
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-36-tahun-2023/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Penduduk adalah orang, badan hukum, atau badan lainnya, yang berdomisili atau berencana berdomisili di Indonesia sekurang-kurangnya 1 (satu) tahun, termasuk perwakilan dan staf diplomatik Republik Indonesia di luar negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Devisa ada-lah aset dan kewajiban finansial yang digunakan dalam transaksi internasional.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Devisa SK No 176937A REPUBLIT( TNDONESIA Devisa Hasil Ekspor dari Barang Ekspor Sumber Daya Alam yang selanjutnya disingkat DHE SDA adalah Devisa hasil kegiatan ekspor barang yang berasal dari kegiatan pengusahaan, pengelolaan, dan/atau pengolahan sumber daya alam.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Rekening Khusus DHE SDA adalah rekening eksportir di Lembaga Pembiayaan Ekspor Indonesia dan/ atau bank yang melakukan kegiatan usaha dalam valuta asing, yang ditujukan khusus untuk menerima dan menyimpan DHE SDA.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Bank yang Melakukan Kegiatan Usaha dalam Valuta Asing adalah bank yang memperoleh persetujuan dari Otoritas Jasa Keuangan untuk melakukan kegiatan usaha dalam valuta asing, namun tidak termasuk kantor cabang luar negeri dari bank yang berkantor pusat di Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Ekspor adalah kegiatan mengeluarkan barang dari daerah pabean sebagaimana dimaksud dalam Undang-Undang tentang Kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Eksportir adalah orang perseorangan atau lembaga atau badan usaha, baik yang berbentuk badan hukum maupun bukan badan hukum, yang melakukan Ekspor.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Pemberitahuan Pabean Ekspor yang selanjutnya disingkat PPE adalah pernyataan yang dibuat oleh perseorangan atau badan hukum untuk melaksanakan kewajiban pabean Ekspor dalam bentuk dan syarat sesuai dengan ketentuan peraturan perundang-undangan mengenai kepabeanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-1/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Bank Indonesia adalah Bank Sentral Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945. 1O. Otoritas Jasa Keuangan adalah lembaga negara yang independen yang mempunyai fungsi, tugas, dan wewenang pengaturan, pengawasan, pemeriksaan, dan penyidikan sebagaimana dimaksud dalam Undang-Undang tentang Otoritas Jasa Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
     {
      "canonicalPath": "pp-no-36-tahun-2023/pasal-2",
      "type": "PASAL",
@@ -317,11 +410,20 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "Dalam hal terjadi permasalahan stabilitas makroekonomi dan/ atau stabilitas sistem keuangan, dapat dilakukan konversi atas DHE SDA yang ditempatkan dalam Rekening Khusus DHE SDA sesuai dengan ketentuan peraturan perundang- undangan. Pasal 1O",
+     "content": "Dalam hal terjadi permasalahan stabilitas makroekonomi dan/ atau stabilitas sistem keuangan, dapat dilakukan konversi atas DHE SDA yang ditempatkan dalam Rekening Khusus DHE SDA sesuai dengan ketentuan peraturan perundang- undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-36-tahun-2023/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-36-tahun-2023/pasal-9/ayat-1",
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-10/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -330,7 +432,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-36-tahun-2023/pasal-9/ayat-3",
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-10/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -338,7 +440,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-36-tahun-2023/pasal-9/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-36-tahun-2023/pasal-10/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -349,7 +451,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-36-tahun-2023/pasal-9/angka-1",
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-10/angka-1",
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
@@ -358,7 +460,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-36-tahun-2023/pasal-9/angka-2",
+       "canonicalPath": "pp-no-36-tahun-2023/pasal-10/angka-2",
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
@@ -366,7 +468,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-36-tahun-2023/pasal-9/angka-2/huruf-b",
+         "canonicalPath": "pp-no-36-tahun-2023/pasal-10/angka-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -741,7 +843,16 @@
      "type": "PASAL",
      "orderIndex": 21,
      "label": "Pasal 21",
-     "content": "Peraturan pelaksanaan dari Peraturan Pemerintah ini ditetapkan paling lambat pada saat Peraturan Pemerintah ini mulai berlaku. Pasal22 Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 1 Tahun 2019 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/ atau Pengolahan Sumber Daya Alam (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor 63O2), dicabut dan dinyatakan tidak berlaku.",
+     "content": "Peraturan pelaksanaan dari Peraturan Pemerintah ini ditetapkan paling lambat pada saat Peraturan Pemerintah ini mulai berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-36-tahun-2023/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 1 Tahun 2019 tentang Devisa Hasil Ekspor dari Kegiatan Pengusahaan, Pengelolaan, dan/ atau Pengolahan Sumber Daya Alam (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor 63O2), dicabut dan dinyatakan tidak berlaku.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -758,11 +869,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..23): [1, 10, 22]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

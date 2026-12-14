@@ -25,18 +25,121 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-18-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang disebut lektur dalam Peraturan Presiden ini ialah buku wajib, buku yang dianjurkan dan lain-lain bacaan yang ditentukan oleh Perguruan Tinggi bagi mahasiswa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Lektur tersebut pada ayat (1) pasal ini diperoleh dari a. impor dengan devisen Pemerintah; b. bantuan luar negeri kepada Perguruan Tinggi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah menyediakan lektur tersebut dalam pasal 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan ketentuan pada ayat (1) pasal ini dilakukan bersama-sama oleh Menteri Perguruan Tinggi dan Ilmu Pengetahuan, Menteri Perdagangan dan Menteri Pendapatan, Pembiayaan dan Pengawaasan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Semua lektur tersebut pada pasal 2 ayat (1) dipergunakan untuk melalui mahasiswa yang perlengkapan perpustakaan masing-masing Perguruan Tinggi. bersangkutan pelajaran",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1963/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan ketentuan pada ayat (1) pasal ini diatur lebih lanjut oleh Menteri Perguruan Tinggi dan Ilmu Pengetahuan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dengan ditetapkannya Peraturan Presiden ini, maka semua ketentuan- ketentuan yang bertentangan dengan Peraturan ini tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalani Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 Agustus 1963. Pj. Presiden Republik Indonesia, ttd. DJUANDA. Diundangkan di Jakarta pada tanggal 5 Agustus 1963. Menteri/Pj. Sekretaris Negara, ttd. A.W. SURJOADININGRAT (S.H.).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

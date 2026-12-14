@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -71,7 +73,25 @@
    "type": "PASAL",
    "orderIndex": 5,
    "label": "Pasal 5",
-   "content": "(1) (2) (3) (4) (5) Barangsiapa melanggar peraturan-peraturan tersebut dalam pasal 1 sampai dengan pasal 3, dihukum dengan hukuman denda sebesar-besarnya Rp. 1.000.000,- atau hukuman penjara selama-lamanya 1 tahun. Barangsiapa menerima pembayaran dari pihak yang melanggar pasal 1 dihukum dengan hukuman denda sebesar-besarnya Rp. 1.000.000,- atau hukuman penjara selama-lamanya 1 tahun. Perbuatan termaksud dalam ayat (1) dan (2) dianggap sebagai kejahatan. Uang yang digunakan untuk melakukan kejahatan tersebut ditetapkan menjadi milik Negara. Disamping pegawai-pegawai yang pada umumnya berhak mengusut kejahatan, maka yang juga berhak mengusut kejahatan dalam pasal ini ialah pegawai- pegawai Badan Pemeriksa Keuangan Negara dan pegawai-pegawai Jawatan Pajak. Pasal 6. Peraturan ini tidak berlaku bagi Kas-kas Negara, Kantor-kantor Pos dan Bank- bank yang termaksud dalam pasal 1. Pasal 7. Peraturan ini mulai berlaku bagi Jawa dan Madura pada hari diumumkan. Hari berlakunya buat daerah diluar Jawa akan diumumkan kemudian oleh Menteri keuangan. Diumumkan pada tanggal 29 September 1948 Wakil Sekretaris Negara, RATMOKO. Ditetapkan di Yogyakarta pada tanggal 29 September 1948 PRESIDEN REPUBLIK INDONESIA, SOEKARNO.",
+   "content": "(1) (2) (3) (4) (5) Barangsiapa melanggar peraturan-peraturan tersebut dalam pasal 1 sampai dengan pasal 3, dihukum dengan hukuman denda sebesar-besarnya Rp. 1.000.000,- atau hukuman penjara selama-lamanya 1 tahun. Barangsiapa menerima pembayaran dari pihak yang melanggar pasal 1 dihukum dengan hukuman denda sebesar-besarnya Rp. 1.000.000,- atau hukuman penjara selama-lamanya 1 tahun. Perbuatan termaksud dalam ayat (1) dan (2) dianggap sebagai kejahatan. Uang yang digunakan untuk melakukan kejahatan tersebut ditetapkan menjadi milik Negara. Disamping pegawai-pegawai yang pada umumnya berhak mengusut kejahatan, maka yang juga berhak mengusut kejahatan dalam pasal ini ialah pegawai- pegawai Badan Pemeriksa Keuangan Negara dan pegawai-pegawai Jawatan Pajak.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-34-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan ini tidak berlaku bagi Kas-kas Negara, Kantor-kantor Pos dan Bank- bank yang termaksud dalam pasal 1.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-34-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan ini mulai berlaku bagi Jawa dan Madura pada hari diumumkan. Hari berlakunya buat daerah diluar Jawa akan diumumkan kemudian oleh Menteri keuangan. Diumumkan pada tanggal 29 September 1948 Wakil Sekretaris Negara, RATMOKO. Ditetapkan di Yogyakarta pada tanggal 29 September 1948 PRESIDEN REPUBLIK INDONESIA, SOEKARNO.",
    "versionTag": "ORIGINAL",
    "children": []
   }

@@ -24,18 +24,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1) (2) Untuk memperlancar pembangunan perumahan, Menteri Pekerjaan Umum dan Tenaga menyediakan pola dasar berupa contoh-contoh rumah yang sehat, nikmat, tahan lama dan memenuhi norma-norma kesusilaan. Agar pembangunan perumahan dapat berjalan secara teratur Kepala Daerah mengumumkan secara luas rencana pembangunan kota/desa dengan menunjuk tanah-tanah yang disediakan guna pembangunan perumahan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepala Daerah yang bersangkutan memberi ijin membangun serta fasilitas-fasilitas yang diperlukan bagi pembangunan perumahan menurut peraturan yang ditetapkan oleh Menteri Sosial.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Kepala Daerah tingkat I menetapkan harga sewa yang layak untuk daerahnya dengan mendengar pertimbangan Panitya Perumahan Setempat sesuai dengan pedoman yang akan diatur dalam Peraturan Pemerintah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(1) Semua kekuasaan serta wewenang Pemerintah Daerah tingkat I dalam urusan perumahan berdasarkan Peraturan Pemerintah No. 6 tahun 1958 tentang penyerahan tugas urusan perumahan kepada Pemerintah Daerah tingkat I (Lembaran-Negara tahun 1958 No. 10) tetap (2) (3) (4) (1) berlaku dan pelaksanaan selanjutnya disesuaikan dengan Peraturan Pemerintah Pengganti Undang-undang tentang Pokok-pokok Perumahan dan Peraturan Pemerintah ini. Ditempat-ditempat yang dipandang perlu Pemerintah Daerah dapat mendirikan Kantor Urusan Perumahan sebagai pembantu Kepala Daerah dalam melaksanakan tugasnya mengenai perumahan. Kantor-kantor Urusan Perumahan yang telah diserahkan kepada Pemerintah Daerah dianggap telah didirikan semenjak berlakunya Peraturan Pemerintah ini. Urusan Perumahan yang masih dipegang oleh Penguasa Keadaan Bahaya Daerah diserahkan kepada Kepala Daerah. kecuali bila masih terdapat alasan-alasan termaktub dalam Undang- undang No. 23 Prp tahun 1959 tentang Keadaan-Bahaya (Lembaran-Negara tahun 1959 No. 139).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Semua perumahan yang pemakaiannya sebelum berlakunya Peraturan Pemerintah Pengganti Undang-undang tentang Pokok-pokok Perumahan menggunakan Surat Ijin Perumahan dari Kantor Urusan Perumahan Setempat untuk sementara waktu dikuasai oleh Kepala Daerah, terkecuali ; a. perumahan Pemerintah/umum yang dipergunakan oleh Pe merintah sesuai dengan ketentuan-ketentuan dalam Burgerlijke woning Regeling (Stbl. 1934 No. 147 jo Stbl. 1949 No. 338); perumahan yang telah dikuasai oleh Negara atau Pemerintah Daerah. b. Kepala Daerah dapat melanjutkan pemakaian perumahan yang dikuasainya tersebut pada ayat (1) diatas dengan surat ijin perumahan, sampai dianggap tidak diperlukan lagi.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-17-tahun-1963/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Menteri Sosial memberi petunjuk dalam menetapkan waktu tidak berlakunya lagi pemakaian (2) perumahan sebagaimana dimaksud dalam ayat (2).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1963/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundang kan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 26 April 1963. Presiden Republik Indonesia, SUKARNO. Diundangkan di Jakarta pada tanggal 26 April 1963. Sekretaris Negara, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -22,12 +22,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-47-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "1. 2. di Diatas pensiun dan/atau tunjangan yang bersifat pensiun yang dibayarkan di Indonesia kepada yang berhak menerimanya yang bertempat-tinggal Indonesia, kemahalan-daerah dan tunjangan-keluarga untuk anggota-anggota keluarganya yang bertempat-tinggal di Indonesia menurut daftar terlampir pada peraturan ini. Pemberian tunjangan kemahalan-daerah dan/atau tunjangan- keluarga diatas pensiun dan/atau tunjangan yang dibayarkan di Indonesia, dalam hal yang berhak menerimanya bertempat- tinggal diluar wilayah Indonesia, diatur tersendiri oleh Menteri Keuangan setelah bermufakat dengan Menteri Urusan Pegawai. diberikan tunjangan-",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-47-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "1. 2. Pensiun dan/atau tunjangan yang bersifat pensiun termaksud pasal 1 ialah jumlah pensiun dan/atau tunjangan yang bersifat pensiun menurut perhitungan sebenarnya. Untuk menetapkan besarnya tunjangan-kemahalan-daerah dan tunjangan keluarga, maka jumlah pensiun dan/atau tunjangan termaksud, terlebih dahulu dibulatkan keatas menjadi rupiah penuh.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-47-tahun-1952/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Oktober 1952. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 20 Oktober 1952. Presiden Republik Indonesia, Ttd. SOEKARNO. Menteri Urusan Pegawai, Ttd. SOEROSO. Menteri Keuangan, Ttd. SUMITRO DJOJOHADIKUSUMO. Diundangkan pada tanggal 25 Oktober 1952. Menteri Kehakiman, Ttd. LOEKMAN WIRIADINATA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

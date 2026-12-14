@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 6,
+  "bab": 3,
+  "pasal": 7,
   "ayat_angka": 12,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 12,
+  "cakupan": 0.25
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-91-tahun-2011/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 47 Tahun 2009 tentang Pembentukan dan Organisasi Kementerian Negara yang telah beberapa kali diubah, terakhir dengan Peraturan Prsiden Nomor 77 Tahun 2011, diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-91-tahun-2011/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 32 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-91-tahun-2011/pasal-32",
    "type": "PASAL",
@@ -61,7 +82,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Masing-masing Bagian terdiri atas paling banyak 3 (tiga) Subbagian. Tenaga fungsional sebagaimana dimaksud pada ayat (2), secara administratif merupakan tenaga fungsional di bawah unit pelaksana dan/atau unit pendukung Kementerian. Pasal II ... Pasal II Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 21 Desember 2011 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 22 Desember 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 142 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum, dan Keamanan, Bistok Simbolon",
+     "content": "Masing-masing Bagian terdiri atas paling banyak 3 (tiga) Subbagian. Tenaga fungsional sebagaimana dimaksud pada ayat (2), secara administratif merupakan tenaga fungsional di bawah unit pelaksana dan/atau unit pendukung Kementerian. Pasal II ...",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -203,13 +224,23 @@
      ]
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2011/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 21 Desember 2011 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 22 Desember 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 142 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum, dan Keamanan, Bistok Simbolon",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..32): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 25% judul pasal di PDF yang terbaca (12 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..32): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

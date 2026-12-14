@@ -26,18 +26,65 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-61-tahun-1959/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-61-tahun-1959/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Minyak wangi, alat-alat kecantikan dan obat-obatan yang mengandung lebih dari 5 liter alkohol-etil dalam tiap hektoliter pada suhu 15 derajat Celsius pada impor tidak akan dibebani sebagai barang-barang alkohol-sulingan, akan tetapi menurut pos tarip, dalam mana barang-barang tadi akan termasuk, jika sekiranya barang-barang itu untuk pengenaan bea tidak dipandang sebagai barang alkohol-sulingan, bilamana barang-barang tersebut berhubung dengan pembungkusannya atau oleh karena hal lain, mempunyai harga impor untuk setiap liter yang melebihi jumlah harga impor yang akan ditetapkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-61-tahun-1959/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Minuman mengandung alkohol-sulingan, yang dapat diminum secara langsung semata-mata atau terutama untuk kesenangan dan begitu pula elixe untuk membuat bitter, pada impor tidak akan dibebani sebagai barang alkohol-sulingan, akan tetapi menurut pos tarip, dalam mana barang-barang tadi akan termasuk, jika sekiranya barang-barang itu untuk pengenaan bea dipandang sebagai tidak mengandung alkohol-etil, bilamana buat barang-barang tersebut dengan jalan demikian akan diperoleh jumlah bea-masuk yang lebih tinggi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-1959/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Menteri Keuangan akan menetapkan maksimum jumlah harga impor yang termaksud pada ayat (1) pasal 1 dan begitu pula peraturan untuk melaksanakan ketentuan termaksud pada ayat (2) pasal 1 tersebut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-61-tahun-1959/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Januari 1960. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 21 Desember 1959. Presiden Republik Indonesia, ttd. SOEKARNO. Diundangkan di Jakarta pada tanggal 21 Desember 1959. Menteri Muda Kehakiman, ttd. SAHARDJO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

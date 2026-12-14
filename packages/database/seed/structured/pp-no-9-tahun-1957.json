@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
+  "bab": 4,
   "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -43,11 +45,29 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Dengan menyimpang dari ketentuan dalam ayat (1) huruf b di atas, maka anak piatu/yatim itu berhak menerima sokongan selama ia masih belajar pada Sekolah Menengah. dan belum mencapai umur 25 tahun penuh.\" 5. 6. 7. Pasal-pasal 2, 3 dan 4. Dalam pasal-pasal tersebut, di muka jumlah-jumlah sokongan semua tanda huruf \"f\" diubah menjadi \"Rp.\". Pasal 5. a. b. Ayat-ayat (1) dan (2) dihapuskan. Tanda angka/ayat \"(3)\" lama dihapuskan. Pasal 13. Di belakang kalimat pertama, tanda \".\" diubah menjadi \",\", dan selanjutnya ditambah anak kalimat yang berbunyi \"dan mempunyai daya surut hingga tanggal 1 Januari 1950\".",
+     "content": "Dengan menyimpang dari ketentuan dalam ayat (1) huruf b di atas, maka anak piatu/yatim itu berhak menerima sokongan selama ia masih belajar pada Sekolah Menengah. dan belum mencapai umur 25 tahun penuh.\" 5. 6. 7. Pasal-pasal 2, 3 dan 4. Dalam pasal-pasal tersebut, di muka jumlah-jumlah sokongan semua tanda huruf \"f\" diubah menjadi \"Rp.\".",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-9-tahun-1957/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "a. b. Ayat-ayat (1) dan (2) dihapuskan. Tanda angka/ayat \"(3)\" lama dihapuskan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-9-tahun-1957/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Di belakang kalimat pertama, tanda \".\" diubah menjadi \",\", dan selanjutnya ditambah anak kalimat yang berbunyi \"dan mempunyai daya surut hingga tanggal 1 Januari 1950\".",
+   "versionTag": "ORIGINAL",
+   "children": []
   },
   {
    "canonicalPath": "pp-no-9-tahun-1957/pasal-2",
@@ -60,9 +80,11 @@
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..13): [3, 4, 6, 7, 8, 9, 10, 11, 12]"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

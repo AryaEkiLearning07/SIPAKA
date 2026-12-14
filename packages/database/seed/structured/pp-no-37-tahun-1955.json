@@ -24,12 +24,78 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kekuasaan dan kewajiban mengenai urusan sebagai termaksud dalam pasal 1 dari peraturan ini yang termaktub dalam Undang- undang dan lain-lain Peraturan Pemerintah pindah dari Menteri Perekonomian kepada Menteri Luar Negeri. Direktorat Hubungan Ekonomi Luar Negeri dari Kementerian Perekonomian dimasukkan dalam Kementerian Luar Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Kekuasaan untuk menyelenggarakan dan mempergunakan semua mata anggaran dari Pos 2. Bab I dan II dari Bagian V B Anggaran Republik Indonesia untuk tahun Dinas 1955 pindah dari Menteri Perekonomian pada Menteri Luar Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Semua pegawai dan pekerja dari Direktorat Hubungan Ekonomi Luar Negeri Kementerian Perekonomian dipindahkan pada Kementerian Luar Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pelaksanaan Peraturan ini diserahkan kepada Menteri Perekonomian, Menteri Luar Negeri dan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1955/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Nopember 1955. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 12 Desember 1955. WAKIL PRESIDEN REPUBLIK INDONESIA. ttd. MOHAMMAD HATTA MENTERI PEREKONOMIAN, ttd. I.J. KASIMO MENTERI LUAR NEGERI, a.i. ttd. BOERHANOEDIN HARAHAP MENTERI KEUANGAN, ttd. SUMITRO DJOJOHADIKUSUMO Diundangkan pada tanggal 31 Desember 1955. MENTERI KEHAKIMAN, ttd. LOEKMAN WIRIADINATA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1955 NOMOR 82",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

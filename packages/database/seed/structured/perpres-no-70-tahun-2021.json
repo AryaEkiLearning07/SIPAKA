@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 12,
+  "bab": 5,
+  "pasal": 13,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 0.714
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-70-tahun-2021/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "SK No 092660 A REPUBLIK INDONESIA Beberapa ketentuan dalam Peraturan Presiden Nomor 104 Tahun 2OO7 tentang Penyediaan, Pendistribusian, dan Penetapan Harga Liquefied Petroleum Gas Tabung 3 Kilogram diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-70-tahun-2021/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 8 ayat (2) dan ayat (3) dihapus, sehingga Pasal 8 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-70-tahun-2021/pasal-8",
    "type": "PASAL",
@@ -190,18 +211,28 @@
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
-     "content": "Di antara Pasal 16 dan Pasal 17 disisipkan 1(satu) pasal, yakni Pasal 16A sehingga berbunyi sebagar berikut: Pasal 16A Pada saat Peraturan Presiden ini mulai berlaku, penugasan penyediaan dan per-rdistribusian LPG Tabung 3 Kg yang telah diberikan sebelum berlakunya Peraturan Presiden ini tetap berlaku. Pasal Ii Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 092663 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam [,embaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 3 Agustus 2O2l PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 3 Agustus 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 170 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLTK INDONESIA ang Perundang-undangan dan Hukum, vanna Djaman SK No 096160 A",
+     "content": "Di antara Pasal 16 dan Pasal 17 disisipkan 1(satu) pasal, yakni Pasal 16A sehingga berbunyi sebagar berikut: Pasal 16A Pada saat Peraturan Presiden ini mulai berlaku, penugasan penyediaan dan per-rdistribusian LPG Tabung 3 Kg yang telah diberikan sebelum berlakunya Peraturan Presiden ini tetap berlaku.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-70-tahun-2021/pasal-1i",
+   "type": "PASAL",
+   "orderIndex": 1.1,
+   "label": "Pasal 1i",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 092663 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam [,embaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 3 Agustus 2O2l PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 3 Agustus 2O2l MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 170 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLTK INDONESIA ang Perundang-undangan dan Hukum, vanna Djaman SK No 096160 A",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..98): [1, 2, 3, 4, 5, 6, 7, 10, 11, 12]…"
+   "CAKUPAN RENDAH: hanya 71% judul pasal di PDF yang terbaca (7 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..98): [2, 3, 4, 5, 6, 7, 10, 11, 12, 13]…"
   ],
   "publishMode": "QUARANTINE"
  }

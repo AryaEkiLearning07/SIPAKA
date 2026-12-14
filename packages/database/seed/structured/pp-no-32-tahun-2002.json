@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 20 Mei 2002 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2002 NOMOR 57 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 32 TAHUN 2002 TENTANG TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA LEMBAGA ADMINISTRASI NEGARA UMUM Dalam rangka mengoptimalkan Penerimaan Negara Bukan Pajak guna menunjang pembangunan nasional, Penerimaan Negara Bukan Pajak pada Lembaga Administrasi Negara sebagai salah satu sumber Penerimaan Negara perlu dikelola dan dimanfaatkan untuk peningkatan pelayanan kepada masyarakat. Sehubungan dengan hal tersebut dan untuk memenuhi ketentuan Undang-undang Nomor 20 Tahun 1997 tentang Penerimaan Negara Bukan Pajak, perlu ditetapkan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara dengan Peraturan Pemerintah. PASAL DEMI PASAL Pasal 1 Cukup jelas Pasal 2 Cukup jelas Pasal 3 Pengertian Kas Negara adalah sebagaimana dimaksud dalam Undang-undang Nomor 20 Tahun 1997 tentang Penerimaan Negara Bukan Pajak. Pasal 4 Cukup jelas TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 4204 PRESIDEN",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-32-tahun-2002",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
+  "bab": 4,
+  "pasal": 3,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -43,11 +45,56 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara sebagaimana dimaksud dalam",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara sebagaimana dimaksud dalam Lampiran IIB Angka (2) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, adalah sebagaimana ditetapkan dalam Lampiran Peraturan Pemerintah ini. - - adalah dari penyelenggaraan jasa pendidikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-32-tahun-2002/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penerimaan... Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-32-tahun-2002/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara yang belum tercakup dalam Lampiran Peraturan Pemerintah ini, akan disusulkan sebagai bagian yang tidak terpisahkan dalam Lampiran Peraturan Pemerintah ini dan pencantumannya dilakukan dengan Peraturan Pemerintah tersendiri.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-32-tahun-2002/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) mempunyai tarif dalam bentuk satuan rupiah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-32-tahun-2002/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Seluruh Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara sebagaimana dimaksud dalam Pasal 1 wajib disetor langsung secepatnya ke Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-32-tahun-2002/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Pemerintah ini berlaku sejak tanggal diundangkan. setiap orang mengetahuinya, memerintahkan pengundangan Agar Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 20 Mei 2002 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 20 Mei 2002 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2002 NOMOR 57",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

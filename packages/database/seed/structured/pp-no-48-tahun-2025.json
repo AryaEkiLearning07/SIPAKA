@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 46,
+  "pasal": 48,
   "ayat_angka": 70,
-  "huruf": 61
+  "huruf": 59,
+  "pasal_di_pdf": 50,
+  "cakupan": 0.96
  },
  "nodes": [
   {
@@ -582,31 +584,22 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Inventarisasi tanah terindikasi telantar dilaksanakan oleh Pasal 1O Menteri. (21 Inventarisasi sebagaimana dimaksud pada ayat (1) dilaksanakan paling cepat 2 (dua) tahun sejak:",
+       "content": "Inventarisasi tanah terindikasi telantar dilaksanakan oleh",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "diterbitkannya Hak Atas Tanah atau Hak Pengelolaan; atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "diterbitlannya atau dibuatnya Dasar Penguasaan Atas Tanah.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
-      },
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-48-tahun-2025/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Menteri. (21 Inventarisasi sebagaimana dimaksud pada ayat (1) dilaksanakan paling cepat 2 (dua) tahun sejak: a. diterbitkannya Hak Atas Tanah atau Hak Pengelolaan; atau b. diterbitlannya atau dibuatnya Dasar Penguasaan Atas Tanah.",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3",
+       "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -614,7 +607,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -623,7 +616,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -632,7 +625,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3/huruf-c",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -641,7 +634,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3/huruf-d",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -650,7 +643,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-9/ayat-3/huruf-e",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-10/ayat-3/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -1487,11 +1480,20 @@
      "type": "PASAL",
      "orderIndex": 39,
      "label": "Pasal 39",
-     "content": "Ketentuan lebih lanjut mengenai pendayagunaan Kawasan Telantar diatur dalam Peraturan Menteri. Bagian SK No264661A REPUBUK INDONESIA Bagian Kedua Pendayagunaan Tanah Cadangan Umum Negara Pasal 4O",
+     "content": "Ketentuan lebih lanjut mengenai pendayagunaan Kawasan Telantar diatur dalam Peraturan Menteri. Bagian SK No264661A REPUBUK INDONESIA Bagian Kedua Pendayagunaan Tanah Cadangan Umum Negara",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-48-tahun-2025/pasal-40",
+     "type": "PASAL",
+     "orderIndex": 40,
+     "label": "Pasal 40",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1",
+       "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1499,7 +1501,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1508,7 +1510,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1517,7 +1519,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1/huruf-c",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -1526,7 +1528,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1/huruf-d",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -1535,7 +1537,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-1/huruf-e",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-1/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -1546,7 +1548,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-3",
+       "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -1554,7 +1556,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1563,7 +1565,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1572,7 +1574,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-3/huruf-c",
+         "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-3/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -1583,7 +1585,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-48-tahun-2025/pasal-39/ayat-4",
+       "canonicalPath": "pp-no-48-tahun-2025/pasal-40/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -1780,7 +1782,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..50): [3, 10, 22, 40]"
+   "PASAL GAP (nomor hilang dari 1..50): [3, 22]"
   ],
   "publishMode": "QUARANTINE"
  }

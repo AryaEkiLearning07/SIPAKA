@@ -22,12 +22,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-6-tahun-1946/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Mahkamah Tentara Agung Luar Biasa menjalankan kekuasaan dan kewajiban Mahkamah Tentara Agung. Mahkamah Tentara Agung Luar Biasa berkedudukan di kota Yogyakarta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Mahkamah Tentara Agung Luar Biasa bersidang dengan seorang ahli hukum sebagai Ketua, 3 orang ahli hukum sebagai anggota. 3 orang Opsir tentara sebagai anggota, advokat-fiskal dan seorang panitera.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan ini mulai berlaku pada tanggal 19 Juli 1946.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-6-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 18 Juli 1946. PRESIDEN REPUBLIK INDONESIA, ttd. SOEKARNO. Diumumkan pada tanggal 19 juli 1946. Sekretaris Negara, ttd. A.G. PRINGGODIGDO. ditjen Peraturan Perundang-undangan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

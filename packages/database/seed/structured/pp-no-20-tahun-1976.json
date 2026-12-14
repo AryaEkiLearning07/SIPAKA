@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 7 Agustus 1976. MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, S.H. PRESIDEN REPUBLIK INDONESIA - 7 - PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 20 TAHUN 1976 TENTANG KEANGGOTAAN PEGAWAI NEGERI SIPIL DALAM PARTAI POLITIK ATAU GOLONGAN KARYA UMUM Undang-Undang Nomor 3 Tahun 1975 mengatur keanggotaan Pegawai Negeri Sipil dalam Partai Politik atau Golongan Karya. Undang-undang tersebut disamping membuka kemungkinan bagi Pegawai Negeri Sipil untuk menjadi anggota Partai Politik atau Golongan Karya dengan sepengetahuan pejabat yang berwenang, juga menetapkan tidak dapatnya Pegawai Negeri Sipil yang memegang jabatan-jabatan tertentu menjadi anggota Partai Politik atau Golongan Karya kecuali dengan izin tertulis dari pejabat yang berwenang. Berhubung dengan kedudukan dan tugasnya dalam pemerintahan serta untuk menjamin terlaksananya pembinaan Aparatur Negara dengan sebaik-baiknya, maka perlu diatur tatacara dan ketentuan- ketentuan lainnya bagi keanggotaan Pegawai Negeri Sipil dalam Partai Politik atau Golongan Karya. Pegawai Negeri Sipil bukan saja unsur Aparatur Negara, tetapi juga adalah Abdi Negara dan Abdi Masyarakat, ",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-20-tahun-1976",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 2,
-  "ayat_angka": 3,
-  "huruf": 2
+  "bab": 6,
+  "pasal": 14,
+  "ayat_angka": 9,
+  "huruf": 4,
+  "pasal_di_pdf": 14,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -110,11 +112,239 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pegawai Negeri Sipil tersebut dalam ayat (1), ialah sebagaimana tercantum dalam daftar",
+       "content": "Pegawai Negeri Sipil tersebut dalam ayat (1), ialah sebagaimana tercantum dalam daftar Lampiran Peraturan Pemerintah ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-2/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Presiden dapat menambah daftar Pegawai Negeri Sipil dimaksud dalam ayat (2).",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk memperoleh izin yang dimaksud dalam Pasal 2 ayat (1), Pegawai Negeri Sipil yang bersangkutan wajib mengajukan permintaan secara tertulis kepada pejabat yang berwenang melalui saluran hierarki.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pejabat … Pejabat yang berwenang mengambil keputusan tentang permintaan izin Pegawai Negeri Sipil yang dimaksud dalam ayat (1) dalam waktu selambat-lambatnya 3 (tiga) bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Pejabat yang berwenang dapat menolak permintaan izin Pegawai Negeri Sipil dalam lingkungan kewenangannya untuk menjadi anggota Partai Politik atau Golongan Karya, apabila keanggotaan tersebut akan dapat mengganggu kelancaran pelaksanaan tugas Pegawai Negeri Sipil yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Pegawai Negeri Sipil yang dimaksud dalam Pasal 3 ayat (1), baru dapat menjadi anggota Partai Politik atau Golongan Karya setelah ia menerima izin tertulis dari pejabat yang berwenang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "(1) Izin yang telah diberikan untuk menjadi anggota Partai Politik atau Golongan Karya dapat dicabut kembali oleh pejabat yang berwenang apabila menurut pertimbangannya keanggotaan tersebut ternyata mengganggu kelancaran pelaksanaan tugas Pegawai Negeri Sipil yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pencabutan izin yang dimaksud dalam ayat (1) dilakukan secara tertulis.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1976/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KEANGGOTAAN DALAM PARTAI POLITIK",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Pegawai Negeri Sipil yang tidak memegang jabatan-jabatan dimaksud dalam Pasal 2 ayat (2) dan (3), dan hendak menjadi anggota Partai Politik atau Golongan Karya, wajib memberitahukan maksudnya secara tertulis kepada pejabat yang berwenang. Pasal 8 …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pejabat yang berwenang yang menerima pemberitahuan tertulis untuk menjadi anggota Partai Politik atau Golongan Karya dari Pegawai Negeri Sipil dalam lingkungan kewenangannya, memberitahukan secara tertulis pula kepada Pegawai Negeri Sipil yang bersangkutan, bahwa surat pemberitahuannya telah diterima.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-20-tahun-1976/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pegawai Negeri Sipil yang dimaksud dalam Pasal 8 sudah dapat menjadi anggota Partai Politik atau Golongan Karya apabila :",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-20-tahun-1976/pasal-8/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "pejabat yang berwenang menyatakan telah menerima adanya pemberitahuan dari pegawai yang bersangkutan atau apabila telah lampau 21 (dua puluh satu) hari terhitung tanggal pengiriman pemberitahuan tersebut dengan pembuktian yang sah ; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-20-tahun-1976/pasal-8/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "apabila telah lampau 21 (dua puluh satu) hari terhitung tanggal diterimanya tembusan pemberitahuan tersebut oleh atasan langsung Pegawai Negeri Sipil yang bersangkutan ; atau c. apabila telah lampau 21 (dua puluh satu) hari terhitung tanggal pemberitahuan dimaksud diterima oleh atasan langsung Pegawai Negeri Sipil yang bersangkutan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1976/bab-iv",
+   "type": "BAB",
+   "orderIndex": 4,
+   "label": "BAB IV",
+   "title": "LAIN - LAIN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Setiap pimpinan lembaga/instansi memelihara daftar nama dan berkas Pegawai Negeri Sipil yang menjadi anggota Partai Politik atau Golongan Karya dalam lingkungan kewenangannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Pelanggaran terhadap ketentuan-ketentuan Peraturan Pemerintah ini adalah perbuatan yang melalaikan kewajiban/pelanggaran jabatan. BAB V …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1976/bab-v",
+   "type": "BAB",
+   "orderIndex": 5,
+   "label": "BAB V",
+   "title": "KETENTUAN PERALIHAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Pegawai Negeri Sipil yang pada saat berlakunya Peraturan Pemerintah ini telah menjadi anggota Partai Politik atau Golongan Karya wajib menyesuaikan diri dengan ketentuan-ketentuan Peraturan Pemerintah ini dalam waktu 6 (enam) bulan sejak diundangkannya Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1976/bab-vi",
+   "type": "BAB",
+   "orderIndex": 6,
+   "label": "BAB VI",
+   "title": "PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini diatur lebih lanjut dengan Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Ketentuan-ketentuan teknis pelaksanaan Peraturan Pemerintah ini ditetapkan oleh Kepala Badan Administrasi Kepegawaian Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-20-tahun-1976/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 7 Agustus 1976 PRESIDEN REPUBLIK INDONESIA, SOEHARTO Diundangkan di Jakarta pada tanggal 7 Agustus 1976. MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, S.H.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }

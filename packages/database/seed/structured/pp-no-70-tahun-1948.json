@@ -25,18 +25,185 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 6,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Instruksi yang dikeluarkan oleh Dewan Pertahanan Negara bersama-sama dengan Panglima Besar pada tanggal 20 Nopember 1947 tentang Pertahanan Rakyat tidak berlaku lagi untuk daerah-daerah di Jawa.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dengan tidak mengurangi tugasnya termuat dalam peraturan-peraturan lain, Komandan Sub Territorium menyusun kembali Pertahanan Rakyat menurut Instruksi Markas Besar Angkatan Perang tertanggal 8 Nopember 1948 dan Instruksi-instruksi lain yang akan dikeluarkannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dalam menyelenggarakan Pertahanan Rakyat, Residen/Kepala Daerah Istimewa Yogyakarta, Bupati dan Camat masing-masing berada dibawah Pemerintah Komandan Sub Territorium, Komandan District Militer dan Komandan Onderdistrict Militer yang bersangkutan. BAB II. Kekuasaan Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan mengingat apa yang termuat dalam pasal-pasal 2 dan 7 dari Peraturan Pemerintah Nomor 33 tahun 1948, maka kekuasaan Dewan-dewan Pertahanan Daerah di Jawa, yang berdasar atas pasal 12 Peraturan Pemerintah Nomor 33 tertanggal 28 September 1948 telah dihentikan, diberikan kepada Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan-peraturan, Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta termaksud dalam ayat (1) pasal ini tidak boleh bertentangan dengan: perintah-perintah lain-lain dari dan",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-70-tahun-1948/pasal-4/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Undang-Undang dan Peraturan-peraturan lain yang kekuasaannya sama dengan Undang-Undang;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-70-tahun-1948/pasal-4/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Peraturan Pemerintah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-70-tahun-1948/pasal-4/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Instruksi-instruksi dari pimpinan, baik militer maupun sipil, yang diperatas.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta dalam menjalankan kekuasaannya termuat dalam pasal 4 ayat (1) berada dalam pengawasan Gubernur Militer yang bersangkutan dan bertanggung jawab kepada Presiden. BAB III. Hubungan antara Komandan Sub Territorium dan Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Bilamana menurut pendapat Komandan Sub Territorium sesuatu hal yang tidak mengenai keamanan dan ketertiban umum perlu diatur, maka hal itu diteruskannya kepada Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta untuk diaturnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika dalam hal tersebut dalam pasal ini ayat (1) terdapat perselisihan faham antara Komandan Sub Territorium dan Kepala Daerah Karesidenan/Kepala Daerah Istimewa Yogyakarta, maka hal itu diajukan oleh Gubernur Militer dengan disertai pertimbangan-pertimbangannya kepala Presiden untuk diputuskannya. BAB IV. Pelaksanaan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Untuk dapat melaksanakan apa yang ditentukan dalam pasal 4 ayat (1) dari peraturan ini, Sekretariat Dewan kepada Kepala Daerah Karesidenan/kepala Daerah Istimewa Yogyakarta. Pertahanan Daerah diperbantukan BAB V. TAMBAHAN",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Dalam menjalankan peraturan ini jo. Peraturan Pemerintah Nomor 33 tertanggal 28 September 1948, maka kekuasaan Dewan Pertahanan Negara dipegang oleh Presiden, sedang Sekretariat Dewan Pertahanan Negara diperbantukan kepada Sekretariat Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-70-tahun-1948/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Peraturan ini hanya berlaku didaerah-daerah di Jawa.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-70-tahun-1948/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan ini mulai berlaku pada tanggal 10 Nopember 1948. Ditetapkan di Yogyakarta pada tanggal 26 Nopember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diumumkan pada tanggal 29 Nopember 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

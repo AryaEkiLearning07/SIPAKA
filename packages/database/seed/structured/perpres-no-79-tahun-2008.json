@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
-  "pasal": 5,
+  "bab": 8,
+  "pasal": 8,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -100,7 +102,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Penetapan nilai bagi Pegawai Negeri yang diangkat sebagai pengelola pengamanan persandian untuk masing-masing tingkat pengamanan persandian ditetapkan berdasarkan nilai yang bersangkutan yang diperoleh dari hasil penjumlahan nilai dari masing-masing unsur penilaian sebagai berikut : adalah sebagaimana tercantum dalam",
+     "content": "Penetapan nilai bagi Pegawai Negeri yang diangkat sebagai pengelola pengamanan persandian untuk masing-masing tingkat pengamanan persandian ditetapkan berdasarkan nilai yang bersangkutan yang diperoleh dari hasil penjumlahan nilai dari masing-masing unsur penilaian sebagai berikut : adalah sebagaimana tercantum dalam Lampiran I Peraturan Presiden ini.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -140,8 +142,72 @@
      "content": "Nilai masing-masing unsur penilaian sebagaimana dimaksud pada ayat",
      "versionTag": "ORIGINAL",
      "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-79-tahun-2008/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan lebih lanjut mengenai tata cara penilaian dan penetapan nilai bagi Pegawai Negeri yang diangkat sebagai pengelola pengamanan persandian untuk masing-masing tingkat pengamanan persandian diatur oleh Kepala Lembaga Sandi Negara. Pasal 5 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-79-tahun-2008/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-79-tahun-2008/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Besarnya tunjangan pengamanan persandian menurut tingkat pengamanan persandian sebagaimana dimaksud dalam Pasal 3 adalah sebagaimana tercantum dalam Lampiran II Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-79-tahun-2008/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan Pengamanan Persandian sebagaimana dimaksud pada ayat (1), diberikan terhitung mulai tanggal 1 Januari 2009.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-79-tahun-2008/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dengan berlakunya Peraturan Presiden ini, Keputusan Presiden Nomor 59 Tahun 2001 tentang Tunjangan Kompensasi Kerja di Bidang Persandian, dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-79-tahun-2008/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini, diatur oleh Menteri Keuangan, Kepala Lembaga Sandi Negara, dan/atau Kepala Badan Kepegawaian Negara, baik secara bersama-sama maupun secara sendiri-sendiri menurut bidang tugasnya masing-masing. Pasal 8 ...",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-79-tahun-2008/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 30 Desember 2008 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya Deputi Sekretaris Kabinet Bidang Hukum, Dr. M. Iman Santoso",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

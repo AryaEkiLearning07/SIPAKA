@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 28,
-  "ayat_angka": 34,
-  "huruf": 23
+  "pasal": 32,
+  "ayat_angka": 37,
+  "huruf": 25,
+  "pasal_di_pdf": 32,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -296,37 +298,46 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "SK No267302A REPUEUK INDONESIA Ketentuan lebih lanjut mengenai Peserta Didik sebagaimana dimaksud dalam Pasal 7 dan Pasal 8 diatur dengan Peraturan Menteri. Bagian Ketiga Guru dan Tenaga Kependidikan Pasal 1O",
+     "content": "SK No267302A REPUEUK INDONESIA Ketentuan lebih lanjut mengenai Peserta Didik sebagaimana dimaksud dalam Pasal 7 dan Pasal 8 diatur dengan Peraturan Menteri. Bagian Ketiga Guru dan Tenaga Kependidikan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-120-tahun-2025/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-1",
+       "canonicalPath": "perpres-no-120-tahun-2025/pasal-10/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Guru dan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 6 huruf b dilakukan pemenuhan kebutuhan sesuai dengan penyelenggaraan Sekolah Ralryat. (21 Pemenuhan kebutuhan Guru dan Tenaga Kependidikan sesuai dengan penyelenggaraan Sekolah Ralryat sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Menteri setelah berkoordinasi dengan: Pemenuhan kebutuhan Guru dan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 10 dilaksanakan melalui:",
+       "content": "Guru dan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 6 huruf b dilakukan pemenuhan kebutuhan sesuai dengan penyelenggaraan Sekolah Ralryat. (21 Pemenuhan kebutuhan Guru dan Tenaga Kependidikan sesuai dengan penyelenggaraan Sekolah Ralryat sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Menteri setelah berkoordinasi dengan:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-1/huruf-a",
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-10/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "menteri yang menyelenggarakan suburusan pemerintahan pendidikan dasar dan pendidikan menengah yang merupakan lingkup urusan pemerintahan di bidang pendidikan; pemerintahan di bidang agama; redistribusi aparatur sipil negara; dan/ atau",
+         "content": "menteri yang menyelenggarakan suburusan pemerintahan pendidikan dasar dan pendidikan menengah yang merupakan lingkup urusan pemerintahan di bidang pendidikan; pemerintahan di bidang agama;",
          "versionTag": "ORIGINAL",
          "children": []
         },
         {
-         "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-1/huruf-b",
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-10/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "menteri yang menyelenggarakan urusan pengadaan pegawai aparatur sipil negara. (21 Guru dan Tenaga Kependidikan sebagaimana dimaksud pada ayat (1) berstatus aparatur sipil negara di bawah Kementerian atau penugasan dari instansi asal.",
+         "content": "menteri yang menyelenggarakan urusan",
          "versionTag": "ORIGINAL",
          "children": []
         },
         {
-         "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-1/huruf-c",
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-10/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -335,18 +346,56 @@
          "children": []
         },
         {
-         "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-1/huruf-d",
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-10/ayat-1/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
-         "content": "kepala lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, pengendalian atas pelaksanaan kebijakan teknis manajemen aparatur sipil negara, dan pelaksanaan pengawasan penerapan sistem merit. Pasal 1 I",
+         "content": "kepala lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, pengendalian atas pelaksanaan kebijakan teknis manajemen aparatur sipil negara, dan pelaksanaan pengawasan penerapan sistem merit.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-120-tahun-2025/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-120-tahun-2025/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemenuhan kebutuhan Guru dan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 10 dilaksanakan melalui:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-11/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "redistribusi aparatur sipil negara; dan/ atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-120-tahun-2025/pasal-11/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pengadaan pegawai aparatur sipil negara. (21 Guru dan Tenaga Kependidikan sebagaimana dimaksud pada ayat (1) berstatus aparatur sipil negara di bawah Kementerian atau penugasan dari instansi asal.",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
       },
       {
-       "canonicalPath": "perpres-no-120-tahun-2025/pasal-9/ayat-3",
+       "canonicalPath": "perpres-no-120-tahun-2025/pasal-11/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -558,7 +607,16 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Bahan pembelajaran sebagaimana dimaksud dalam Pasal 18 ayat (21huruf a merupakan segala bentuk dan jenis materi yang digunakan dalam proses pembelajaran. Pasal 2O Alat pembelajaran sebagaimana dimaksud dalam Pasal 18 ayat (21huruf b merupakan segala bentuk dan jenis benda yang digunakan dalam proses pembelajaran termasuk media untuk menyampaikan pesan dan informasi.",
+     "content": "Bahan pembelajaran sebagaimana dimaksud dalam Pasal 18 ayat (21huruf a merupakan segala bentuk dan jenis materi yang digunakan dalam proses pembelajaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-120-tahun-2025/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Alat pembelajaran sebagaimana dimaksud dalam Pasal 18 ayat (21huruf b merupakan segala bentuk dan jenis benda yang digunakan dalam proses pembelajaran termasuk media untuk menyampaikan pesan dan informasi.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -750,7 +808,36 @@
    "title": "PEMANTAUAN DAN EVALUASI",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpres-no-120-tahun-2025/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-120-tahun-2025/pasal-27/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Menteri melakukan pemantauan dan evaluasi untuk menjamin sinergi, kesinambungan, dan efektivitas langkah secara terpadu dalam penyelenggaraan Sekolah Rakyat. l2l Dalam. . . SK No 267307 A PRESIOEN REPUELIK INDONESIA (21 Dalam melaksanakan pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1), Menteri dapat melibatkan kementerian/lembaga terkait. Menteri melaporkan hasil pelaksanaan penyelenggaraan Sekolah Ratryat kepada Presiden dan berkoordinasi dengan menteri yang menyelenggarakan sinkronisasi dan koordinasi serta pengendalian pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang pemberdayaan masyarakat. (21 Pelaporan hasil pelaksanaan penyelenggaraan Sekolah Rakyat kepada Presiden sebagaimana dimaksud pada ayat (1) dilakukan paling sedikit 6 (enam) bulan sekali dan sewaktu-waktu apabila diperlukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-120-tahun-2025/pasal-27/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemantauan dan evaluasi dilakukan paling sedikit 1 (satu) kali dalam 1 (satu) tahun dan sewaktu-waktu sesuai dengan kebutuhan. Pasa] 28",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "perpres-no-120-tahun-2025/bab-vii",
@@ -930,7 +1017,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..34): [10, 11, 20, 22, 27, 28]"
+   "PASAL GAP (nomor hilang dari 1..34): [22, 28]"
   ],
   "publishMode": "QUARANTINE"
  }

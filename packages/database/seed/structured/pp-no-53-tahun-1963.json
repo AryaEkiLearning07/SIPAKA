@@ -28,18 +28,85 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1) Badan Pimpinan Umum Pelabuhan, Badan Pimpinan Umum Maritim dan Badan Pimpinan Umum Pelayaran Niaga dinyatakan bubar.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-53-tahun-1963/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Menteri Perhubungan Laut ditunjuk sebagai likwidatur. Semua kekayaan Badan Pimpinan Umumum Pelabuhan, Badan Pimpinan Umum Maritim dan Badan Pimpinan Umum Pelayaran Niaga setelah diadakan likwidasi menjadi milik Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pengawasan dan koordinasi terhadap Perusahaan-perusahaan Negara dalam lingkungan Departemen Perhubungan Laut dilakukan oleh Menteri Perhubungan Laut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan-peraturan untuk melaksanakan Peraturan Pemerintah ini ditetapkan lebih lanjut oleh Menteri Perhubungan Laut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan-peraturan Pemerintah No. 104, No. 105 dan No. 106 tahun 1961 dengan Peraturan Pemerintah ini dicabut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1963/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Januari 1964. Agar setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 26 Desember 1963, Presiden Republik Indonesia, SUKARNO. Diundangkan di Jakarta pada tanggal 26 Desember 1963. Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1963 YANG TELAH DICETAK ULANG Sumber: LN 1963/120",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-53-tahun-1963/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

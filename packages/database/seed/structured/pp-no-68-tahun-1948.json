@@ -24,18 +24,56 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-68-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 3 ayat (2) dari Undang-Undang Nomor 29 tahun 1948 tentang Penimbunan Barang Penting diubah, hingga ayat ini berbunyi:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-68-tahun-1948/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jumlah beras, gabah, padi, menir dan tepung beras sebesar masing-masing 500 kg., jagung pipilan sebesar 500 kg., gaplek sebesar 1000 kg., tepung gaplek dan tapioka sebesar masing-masing 500 kg., kopi biji sebesar 200 kg., teh sebesar 100 kg., gula sebesar 500 kg., dan minyak tanah sebesar 100 liter termaksud dalam ayat (1) tidak mengenai beras, gabah, padi, menir, tepung beras, jagung, gaplek, tepung gaplek, tapioka, gula dan minyak tanah yang didapat oleh pedagang dengan ijin Kepala Jawatan P.P.B.M. Pusat atau pegawai yang ditunjuknya, menurut syarat-syarat yang ditentukan dalam Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-68-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pasal 6 dari Undang-Undang Nomor 29 tahun 1948 tentang Penimbunan Barang Penting diubah, hingga pasal ini berbunyi: \"Perbuatan termaksud dalam pasal 5 dianggap sebagai kejahatan\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-68-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diumumkan. Ditetapkan di Yogyakarta pada tanggal 18 Nopember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diumumkan pada tanggal 18 Nopember 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

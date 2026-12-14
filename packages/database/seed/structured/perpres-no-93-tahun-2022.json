@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 7,
-  "pasal": 18,
+  "bab": 8,
+  "pasal": 19,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 0.8
  },
  "nodes": [
   {
@@ -35,9 +37,18 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 106 Tahun 2OO7 tentang Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah sebagaimana telah diubah dengan Peraturan Presiden Nomor 757 Tahun 2Ol4 tentang Perubahan atas Peraturan Presiden Nomor 1O6 Tahun 2OOT (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 314), diubah sebagai berikut:",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "perpres-no-93-tahun-2022/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 diubah sehingga Pasal 1 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "perpres-no-93-tahun-2022/pasal-1/ayat-1",
      "type": "AYAT",
@@ -256,18 +267,28 @@
      "type": "AYAT",
      "orderIndex": 5,
      "label": "Ayat (5)",
-     "content": "Kepala Subbidang, Kepala Seksi, dan Kepala Subbagian merupakan Jabatan Pengawas. 11.Di antara Pasal 38 dan Pasal 39 disisipkan 1 (satu) pasal, yakni Pasal 38A sehingga berbunyi sebagai berikut: Pasal 38A Kepala LKPP diberikan hak keuangan dan fasilitas setingkat menteri. Pasal II Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 144864A Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 17 Juni 2022 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 17 Juni 2022 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATTKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 144 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Bidang Perundang-undangan Administrasi Hukum, jlln sir Djaman SK No 144694 A",
+     "content": "Kepala Subbidang, Kepala Seksi, dan Kepala Subbagian merupakan Jabatan Pengawas. 11.Di antara Pasal 38 dan Pasal 39 disisipkan 1 (satu) pasal, yakni Pasal 38A sehingga berbunyi sebagai berikut: Pasal 38A Kepala LKPP diberikan hak keuangan dan fasilitas setingkat menteri.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-93-tahun-2022/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No 144864A Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 17 Juni 2022 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 17 Juni 2022 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATTKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 144 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA Bidang Perundang-undangan Administrasi Hukum, jlln sir Djaman SK No 144694 A",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..36): [2, 4, 6, 7, 8, 9, 10, 11, 12, 13]…"
+   "CAKUPAN RENDAH: hanya 80% judul pasal di PDF yang terbaca (10 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..36): [2, 4, 6, 7, 8, 9, 10, 12, 13, 17]…"
   ],
   "publishMode": "QUARANTINE"
  }

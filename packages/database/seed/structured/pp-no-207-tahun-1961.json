@@ -24,12 +24,106 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Jumlah gaji Menteri Pertama, Wakil Menteri Pertama dan Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-207-tahun-1961/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Menteri Pertama Republik Indonesia - untuk selanjutnya dalam Peraturan Pemerintah ini disebut Menteri Pertama- mendapat gaji sejumlah Rp. 7.000,- (Tujuhribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-207-tahun-1961/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Wakil Menteri Pertama Republik Indonesia - untuk selanjutnya dalam Peraturan Pemerintah ini disebut Wakil Menteri Pertama - mendapat gaji sejumlah Rp. 6.000,- (Enamribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-207-tahun-1961/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Menteri Republik Indonesia - untuk selanjutnya dalam Peraturan Pemerintah ini disebut Menteri - mendapat gaji sejumlah, Rp. 5.000,- (Limaribu rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Tunjangan-keluarga dan tunjangan-kemahalan Di atas gaji termaksud dalam pasal 1 di atas kepada Menteri Pertama, Wakil Menteri Pertama dan Menteri diberikan tunjangan-keluarga dan tunjangan-kemahalan menurut peraturan- peraturan yang ditetapkan untuk Pegawai Negeri Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Rumah kediaman, rumah jabatan dan alat kendaraan (1) a. Untuk Menteri Pertama, Wakil Menteri Pertama dan Menteri disediakan sebuah rumah kediaman dan sebuah kendaraan mobil dengan pengemudinya. Disamping itu untuk Menteri Pertama dan Menteri Luar Negeri masing-masing disediakan pula sebuah rumah jabatan. Ongkos pemakaian untuk keperluan dinas dan pemeliharaan mobil itu semuanya ditanggung oleh Negara. Rumah jabatan untuk Menteri Pertama dan Menteri Luar Negeri diperlengkapi dengan perabot rumah. b. (2) Untuk menutupi ongkos-ongkos pemeliharaan rumah kediaman/jabatan dan pekarangannya serta pelayanan kepada Menteri Pertama, Wakil Menteri Pertama dan Menteri diberikan tunjangan. Besarnya tunjangan tersebut ditentukan oleh Menteri Pertama Umum dan Tenaga. dan Menteri Pekerjaan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Tunjangan-representasi, Menteri Pertama, Wakil Menteri Pertama dan Menteri. (1) Kepada Menteri Pertama diberikan tunjangan-representasi sejumlah Rp. 1.500,- (Seribu limaratus rupiah) sebulan. Kepada Wakil Menteri Pertama diberikan tunjangan-representasi sejumlah Rp. 1.250,- (Seribu duaratus limapuluh rupiah) sebulan. Kepada Menteri diberikan tunjangan-representasi sejumlah Rp. 1.000,- (Seribu rupiah) sebulan. Jika Menteri Pertama, Wakil Menteri Pertama dan Menteri terpaksa mengeluarkan ongkos representasi yang selayaknya tidak dapat dicukupi dari jumlah tunjangan-tunjangan- representasi yang diberikan, dapatlah yang berkepentingan mengajukan pertelaan pengeluaran ongkos-ongkos itu kepada Menteri Keuangan agar mendapat penggantian. (2) (3) (4)",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Tunjangan merangkap jabatan Jika Menteri Pertama, Wakil Menteri Pertama atau Menteri disamping tugasnya merangkap memimpin suatu Departemen lain, maka selama merangkap kepadanya diberikan tunjangan merangkap jabatan sejumlah Rp. 1.500,- (Seribu limaratus rupiah) sebulan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Biaya perjalanan dinas Menteri Pertama, Wakil Menteri Pertama dan Menteri. (1) Ongkos perjalanan dan ongkos penginapan untuk dinas bagi Menteri Pertama, Wakil Menteri Pertama dan Menteri diganti menurut Peraturan Perjalanan Dinas yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-207-tahun-1961/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Menteri Pertama, Wakil Menteri Pertama dan Menteri tidak terbatas dalam memilih alat-alat perjalanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-207-tahun-1961/pasal-7",
    "type": "PASAL",
@@ -53,17 +147,24 @@
    "type": "PASAL",
    "orderIndex": 9,
    "label": "Pasal 9",
-   "content": "Biaya kematian dan tunjangan kematian. (1) (2) 1. 2. Apabila Menteri Pertama, Wakil Menteri Pertama atau Menteri meninggal dunia, maka biaya pengangkutan dan pemakaman jenazahnya ditanggung oleh Negara. Apabila Menteri Pertama, Wakil Menteri Pertama atau Menteri meninggal dunia, maka kepada ahli-warisnya dibayarkan penghasilan bersih untuk bulan dalam mana ia itu meninggal dunia disamping tunjangan kematian sebesar 3 (tiga) kali gaji bulanan. Pasal 10. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1961 Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Juni 1961 Pejabat Presiden Republik Indonesia, JUANDA Diundangkan di Jakarta, Pada tanggal 30 Juni 1961, Pejabat Sekretaris Negara, SANTOSO",
+   "content": "Biaya kematian dan tunjangan kematian. (1) (2) 1. 2. Apabila Menteri Pertama, Wakil Menteri Pertama atau Menteri meninggal dunia, maka biaya pengangkutan dan pemakaman jenazahnya ditanggung oleh Negara. Apabila Menteri Pertama, Wakil Menteri Pertama atau Menteri meninggal dunia, maka kepada ahli-warisnya dibayarkan penghasilan bersih untuk bulan dalam mana ia itu meninggal dunia disamping tunjangan kematian sebesar 3 (tiga) kali gaji bulanan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-207-tahun-1961/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan mempunyai daya surut sampai tanggal 1 Januari 1961 Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Juni 1961 Pejabat Presiden Republik Indonesia, JUANDA Diundangkan di Jakarta, Pada tanggal 30 Juni 1961, Pejabat Sekretaris Negara, SANTOSO",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

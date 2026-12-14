@@ -30,12 +30,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 8,
-  "pasal": 38,
+  "bab": 11,
+  "pasal": 39,
   "ayat_angka": 5,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 21,
+  "cakupan": 0.524
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-3-tahun-2013/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Kementerian, yang telah beberapa kali diubah dengan: a. Keputusan Presiden Nomor 3 Tahun 2002; b. Keputusan Presiden Nomor 46 Tahun 2002; c. Keputusan Presiden Nomor 30 Tahun 2003; d. Keputusan Presiden Nomor 9 Tahun 2004; e. Peraturan Presiden Nomor 11 Tahun 2005; f. Peraturan Presiden Nomor 64 Tahun 2005; diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 3 diubah, sehingga Pasal 3 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-3-tahun-2013/pasal-3",
    "type": "PASAL",
@@ -168,11 +189,20 @@
    "type": "PASAL",
    "orderIndex": 44,
    "label": "Pasal 44",
-   "content": "Dalam melaksanakan tugas se bagaimana dimaksud dalam Pasal 43, BKKBN menyelenggarakan fungsi: a. perumusan kebijakan nasional di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; b. penetapan norma, standar, prosedur, dan kriteria di bidang pengendalian berencana; c. pelaksanaan pengendalian berencana; penduduk dan penyelenggaraan keluarga advokasi dan koordinasi di penduduk dan penyelenggaraan bi dang keluarga d. penyelenggaraan ... , I \\\\ \\ ., REPUBLIK INDONESIA d. penyelenggaraan komunikasi, informasi, dan edukasi di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; e. penyelenggaraan pemantauan dan evaluasi di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana; f. pembinaan, pembimbingan, clan fasilitasi di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana. Pasal45 Selain menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 44, BKKBN juga menyelenggarakan fungsi: a. penyelenggaraan pelatihan, penelitian, dan pengembangan di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; b. pembinaan clan koordinasi pelaksanaan tugas administrasi umum di lingkungan BKKBN; c. pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawab BKKBN; d. pengawasan atas pelaksanaan tugas di lingkungan BKKBN; clan e. penyampaian laporan, saran, dan pertimbangan di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana.",
+   "content": "Dalam melaksanakan tugas se bagaimana dimaksud dalam Pasal 43, BKKBN menyelenggarakan fungsi: a. perumusan kebijakan nasional di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; b. penetapan norma, standar, prosedur, dan kriteria di bidang pengendalian berencana; c. pelaksanaan pengendalian berencana; penduduk dan penyelenggaraan keluarga advokasi dan koordinasi di penduduk dan penyelenggaraan bi dang keluarga d. penyelenggaraan ... , I \\\\ \\ ., REPUBLIK INDONESIA d. penyelenggaraan komunikasi, informasi, dan edukasi di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; e. penyelenggaraan pemantauan dan evaluasi di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana; f. pembinaan, pembimbingan, clan fasilitasi di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-2013/pasal-45",
+   "type": "PASAL",
+   "orderIndex": 45,
+   "label": "Pasal 45",
+   "content": "Selain menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 44, BKKBN juga menyelenggarakan fungsi: a. penyelenggaraan pelatihan, penelitian, dan pengembangan di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana; b. pembinaan clan koordinasi pelaksanaan tugas administrasi umum di lingkungan BKKBN; c. pengelolaan barang milik/kekayaan negara yang menjadi tanggung jawab BKKBN; d. pengawasan atas pelaksanaan tugas di lingkungan BKKBN; clan e. penyampaian laporan, saran, dan pertimbangan di bidang pengendalian penduduk clan penyelenggaraan keluarga berencana.",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-3",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-3",
      "type": "ANGKA",
      "orderIndex": 3,
      "label": "Angka 3",
@@ -181,7 +211,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-1",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-1",
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
@@ -190,7 +220,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-2",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-2",
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
@@ -199,7 +229,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-4",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-4",
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
@@ -208,7 +238,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/ayat-1",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
@@ -217,7 +247,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/ayat-2",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
@@ -226,7 +256,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/ayat-3",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/ayat-3",
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
@@ -235,16 +265,16 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-5",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-5",
      "type": "ANGKA",
      "orderIndex": 5,
      "label": "Angka 5",
-     "content": "Diantara Pasal 95 dan Pasal 96 disisipkan 1 (satu) Pasal, yakni Pasal 95A, yang berbunyi sebagai berikut: Pasal95A (1) Inspektorat Utama terdiri atas paling banyak 3 (tiga) Inspektorat dan 1 (satu) Bagian Tata Usaha.",
+     "content": "Diantara Pasal 95 dan Pasal 96 disisipkan 1 (satu) Pasal, yakni Pasal 95A, yang berbunyi sebagai berikut: Pasal 95A (1) Inspektorat Utama terdiri atas paling banyak 3 (tiga) Inspektorat dan 1 (satu) Bagian Tata Usaha.",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-3-tahun-2013/pasal-44/angka-6",
+     "canonicalPath": "perpres-no-3-tahun-2013/pasal-45/angka-6",
      "type": "ANGKA",
      "orderIndex": 6,
      "label": "Angka 6",
@@ -498,16 +528,26 @@
    "type": "PASAL",
    "orderIndex": 1178,
    "label": "Pasal 1178",
-   "content": "Pada saat mulai berlakunya Peraturan Presiden ini, Unit Pelaksana Teknis Badan Koordinasi Keluarga Berencana Nasional yang dibentuk berdasarkan Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Kementerian sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 64 Tahun 2005 dan Keputusan Presiden Nomor 110 Tahun '·; tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah ... REPUBLIK INDONESIA - Pemerintah Non Kementerian sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 52 Tahun 2005, menjadi Unit Pelaksana Teknis BKKBN dan tetap menjalankan tugas dan fungsinya sesuai dengan ketentuan peraturan perundang-undangan sampai dengan diatur kembali berdasarkan Peraturan Presiden ini. Pasal l l 7C Peraturan pelaksanaan Peraturan Presiden Nomor 62 Tahun tentang Badan Kependudukan dan Keluarga Berencana Nasional masih tetap berlaku sepanjang belum diubah dan/ atau diganti dengan peraturan yang baru bersasarkan Peraturan Presiden ini. Pasal 117D Dengan berlakunya Peraturan Presiden ini, maka Peraturan Presiden Nomor 62 Tahun tentang Badan Kependudukan dan Keluarga Berencana Nasional dicabut dan dinyatakan tidak berlaku. Pasal II Peraturan Presiden mi mulai berlaku pada tanggal diundangkan. Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 4 Januari 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Januari 2013 MENTER! HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 10 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum,",
+   "content": "Pada saat mulai berlakunya Peraturan Presiden ini, Unit Pelaksana Teknis Badan Koordinasi Keluarga Berencana Nasional yang dibentuk berdasarkan Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Kementerian sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 64 Tahun 2005 dan Keputusan Presiden Nomor 110 Tahun '·; tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah ... REPUBLIK INDONESIA - Pemerintah Non Kementerian sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 52 Tahun 2005, menjadi Unit Pelaksana Teknis BKKBN dan tetap menjalankan tugas dan fungsinya sesuai dengan ketentuan peraturan perundang-undangan sampai dengan diatur kembali berdasarkan Peraturan Presiden ini. Pasal l l 7C Peraturan pelaksanaan Peraturan Presiden Nomor 62 Tahun tentang Badan Kependudukan dan Keluarga Berencana Nasional masih tetap berlaku sepanjang belum diubah dan/ atau diganti dengan peraturan yang baru bersasarkan Peraturan Presiden ini. Pasal 117D Dengan berlakunya Peraturan Presiden ini, maka Peraturan Presiden Nomor 62 Tahun tentang Badan Kependudukan dan Keluarga Berencana Nasional dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden mi mulai berlaku pada tanggal diundangkan. Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 4 Januari 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Januari 2013 MENTER! HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 10 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum,",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..1178): [1, 2, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 52% judul pasal di PDF yang terbaca (21 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..1178): [2, 4, 5, 6, 7, 8, 9, 10, 12, 13]…"
   ],
   "publishMode": "QUARANTINE"
  }

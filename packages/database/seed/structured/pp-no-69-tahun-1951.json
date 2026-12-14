@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-69-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "1. 2. 3. Untuk melaksanakan peraturan-peraturan yang dikeluarkan karena atau berdasarkan \"Ordonansi Devisen 1940\", perwakilan- perwakilan diplomatik dan konsulair Negara-negara asing di Negara ini dipandang sebagai penduduk. Perwakilan-perwakilan termaksud dalam ayat pertama dibebaskan dari kewajiban-kewajiban yang berdasarkan pasal 8 \"Ordonansi Devisen 1940\", dapat dibebankan kepada penduduk. Terhadap perwakilan-perwakilan termaksud dalam ayat pertama tidak berlaku apa yang ditentukan dalam pasal 9 sub a 1'. dan 2' a s/d d, dari Ordonansi Devisen 1940, semuanya yang sekedar bermaksud bagi kepentingan atau keperluan Negara yang. diwakilinya, yang diperuntukkan bagi memenuhi penarikan uang yang ditetapkan karena atau berdasarkan aturan Undang- undang yang dikeluarkan oleh Negara itu, bagi dinas atau pekerjaan-pekerjaan Negara tersebut dalam lingkungan tugas yang berdasarkan hukum publik.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "1. Untuk melaksanakan peraturan-peraturan yang dikeluarkan karena atau berdasarkan \"Ordonansi Devisen 1940\", pegawai- pegawai diplomatik pada perwakilan-perwakilan diplomatik dan konsulair tersebut dalam pasal 1 ayat 1, pegawai-pegawai konsulair tetap dan administratip yang berkebangsaan asing, isteri-isteri serta anak-anaknya yang berdiam pada mereka dipandang sebagai bukan penduduk, tetapi, dengan ketentuan, bahwa yang ditentukan pada pasal 9 sub b 1b dan 1c dari Ordonansi Devisen 1940 tidak akan berlaku bagi mereka, sehingga mereka dengan tiada izin dapat memakai alat-alat pembayaran dan surat-surat berharga lainnya dalam transaksi dengan penduduk devisen yang diterimanya dinegeri ini. 2. Mereka termaksud dalam ayat pertama dibebaskan dari kewajiban-kewajiban yang berdasarkan pasal 8 dari \"Ordonansi Devisen 1940\", dapat dibebankan atas bukan-penduduk, kecuali bila mereka di dalam Indonesia menjalankan perusahaan atau pekerjaan tertentu (beroep), dan dengan syarat timbal-balik, jika oleh Negara, di mana wakil-wakil itu termasuk, diadakan peraturan semacam itu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 27 Desember 1949. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 17 Nopember 1951. WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA. PERDANA MENTERI, ttd. SUKIMAN WIRJOSANDJOJO. Diundangkan Pada tanggal 28 Nopember 1951. MENTERI KEHAKIMAN, ttd. MOEHAMMAD NASROEN. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1951 YANG TELAH DICETAK ULANG Sumber : LN 1951/114",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

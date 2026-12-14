@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 11 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 216 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI PRESIDEN REPUBLIK INDONESIA LAM PIRAN PERATURAN PRESIDEN REPUBLIK INDONESIA NOM OR : 97 Tahun 2013 TANGGAL : 11 Desember 2013 TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN BADAN NASIONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA INDONESIA KELASJABATAN ?;; ...... , TUNJANGAN KINERJA PER KELAS JABATAN 2 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 3 Rp. 19.360.000,00 Rp. 14.131.000,00 Rp. 10.315.000,00 Rp. 7.529.000,00 Rp. 6.023.000,00 Rp. 4.819.000,00 Rp. 3.855.000,00 Rp. 3.352.000,00 Rp. 2.915.000,00 Rp. 2.535.000,00 Rp. 2.304.000,00 Rp. 2.095.000,00 Rp. Rp. Rp. Rp. Rp. 1.904.000,00 1.814.000,00 1.727.000,00 1.645.000,00 1.563.000,00 I' . No ' •.J 1 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-97-tahun-2013",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 4,
+  "bab": 8,
+  "pasal": 9,
   "ayat_angka": 6,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -53,20 +55,39 @@
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
-     "content": "Pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia adalah Pegawai Negeri dan Pegawai lainnya yang berdasarkan Keputusan Pejabat yang berwenang diangkat dalam suatu jabatan dan bekerja secara penuh pada satuan organisasi di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia. Pasal2 Kepada pegawai yang mempunyai jabatan tertentu di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia, selain diberikan penghasilan sesuai ketentuan peraturan perundang-undangan, diberikan Tunjangan Kinerja setiap bulan. Pasal3",
+     "content": "Pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia adalah Pegawai Negeri dan Pegawai lainnya yang berdasarkan Keputusan Pejabat yang berwenang diangkat dalam suatu jabatan dan bekerja secara penuh pada satuan organisasi di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia.",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepada pegawai yang mempunyai jabatan tertentu di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia, selain diberikan penghasilan sesuai ketentuan peraturan perundang-undangan, diberikan Tunjangan Kinerja setiap bulan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1",
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, tidak diberikan kepada:",
+     "content": "Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, tidak diberikan kepada: Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, dibayarkan terhitung mulai bulan Juli 2013.",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-a",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
@@ -75,7 +96,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-b",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
@@ -84,7 +105,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-c",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-c",
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
@@ -93,7 +114,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-d",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-d",
        "type": "HURUF",
        "orderIndex": 4,
        "label": "Huruf d",
@@ -102,7 +123,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-e",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-e",
        "type": "HURUF",
        "orderIndex": 5,
        "label": "Huruf e",
@@ -111,7 +132,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-1/huruf-f",
+       "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-1/huruf-f",
        "type": "HURUF",
        "orderIndex": 6,
        "label": "Huruf f",
@@ -122,21 +143,115 @@
      ]
     },
     {
-     "canonicalPath": "perpres-no-97-tahun-2013/pasal-1/ayat-2",
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-3/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Ketentuan lebih lanjut mengenai Pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia yang tidak diberikan Tunjangan Kinerja sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia. Pasa14 Besarnya Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2 tercantum dalam",
+     "content": "Ketentuan lebih lanjut mengenai Pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia yang tidak diberikan Tunjangan Kinerja sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia. Pasa14 Besarnya Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2 tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini. Pasa15 Tunjangan Kinerja sebagaimana dimaksud pada ayat (1) ,.?ib~rikan dengan memperhitungkan capaian kinerja pegawai setiap bulannya. Pasal ... ,I, \" , _ .i",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pajak Penghasilan atas Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, dibebankan pada Anggaran Pendapatan dan Belanja Negara pada Tahun Anggaran bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk pertama kali, penetapan kelas jabatan dari para pemangku jabatan di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia ditetapkan oleh Kepala Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia sesuai dengan hasil validasi yang telah dilakukan Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal terjadi perubahan terhadap kelas jabatan dari para pemangku jabatan di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia sebagaimana dimaksud pada ayat (1), kelas jabatan ditetapkan oleh Kepala Badan Nasicnal Penempatan dan Perlindungan Tenaga Kerja Indonesia setelah mendapat persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi se bagaimana dimaksud pada ayat (2) akan berakibat terhadap perubahan anggaran, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi berkoordinasi dengan Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Bagi Pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia yang diangkat sebagai pejabat fungsional dan mendapatkan tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih an tara tunjangan kinerja pada kelas jabatannya dengan tunjangan profesi pada jenjangnya. Pada saat Peraturan Presiden ini mulai berlaku, seluruh pegawai di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia wajib melaksanakan agenda reformasi birokrasi sesuai ketentuan peraturan perundang- undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-97-tahun-2013/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila ... Apabila tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) lebih besar dari pada tunjangan kinerja pada kelas jabatannya, maka yang dibayarkan adalah tunjangan profesi pada jenjangnya. Pasa19 Pelaksanaan agenda reformasi birokrasi sebagaimana dimaksud pada ayat (1), dimonitor dan dievaluasi secara berkala oleh Kepala Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia dan Tim Reformasi Birokrasi Nasional, baik secara sendiri-sendiri maupun bersama -sarna.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Ketentuan teknis pelaksanaan Peraturan Presiden ini, diatur lebih lanjut oleh Kepala Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi, dan Menteri Keuangan, baik secara sendiri-sendiri maupun bersama-sama menurut bidang tugasnya masmg-masmg. Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-97-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": ";:, ' Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerin tahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 Desember PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 11 Desember MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 216 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI REPUBLIK INDONESIA LAM PIRAN PERATURAN PRESIDEN REPUBLIK INDONESIA NOM OR : 97 Tahun 2013 TANGGAL : 11 Desember 2013 TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN BADAN NASIONAL PENEMPATAN DAN PERLINDUNGAN TENAGA KERJA INDONESIA KELASJABATAN ?;; ...... , TUNJANGAN KINERJA PER KELAS JABATAN Rp. 19.360.000,00 Rp. 14.131.000,00 Rp. 10.315.000,00 Rp. 7.529.000,00 Rp. 6.023.000,00 Rp. 4.819.000,00 Rp. 3.855.000,00 Rp. 3.352.000,00 Rp. 2.915.000,00 Rp. 2.535.000,00 Rp. 2.304.000,00 Rp. 2.095.000,00 Rp. Rp. Rp. Rp. Rp. 1.904.000,00 1.814.000,00 1.727.000,00 1.645.000,00 1.563.000,00 I' . No ' •.J 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..11): [4, 5, 9]"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

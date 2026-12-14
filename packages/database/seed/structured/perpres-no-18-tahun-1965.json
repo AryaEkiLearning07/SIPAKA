@@ -24,12 +24,78 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "1. 2. Yang dimaksudkan dengan penguasaan persediaan dan penyaluran ialah: Pengaturan penyaluran barang-barang tertentu dengan menetapkan syarat-syarat yang harus ditaati oleh badan/ perusahaan yang bersangkutan. Penguasaan penyaluran barang-barang tertentu dengan penempatan pejabat oleh Pemerintah pada badan/perusahaan dengan wewenang secara langsung menetapkan penyalurannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Yang dikenakan pengendalian penyaluran sebagaimana dimaksud dalam pasal 1 Peraturan Presiden ini, adalah barang-barang pokok untuk memenuhi kebutuhan sehari- hari seperti pangan, sandang dan pemeliharaan kesehatan yang akan diperinci lebih lanjut dengan suatu keputusan Presidium Kabinet Dwikora.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1) (2) Pelaksanaan penguasaan barang-barang dan pengendalian penyaluran dapat ditugaskan kepada badan/perusahaan negara, koperasi maupun perusahaan swasta yang ditunjuk oleh Pemerintah. Pengawasan atas badan/perusahaan yang ditugaskan melaksanakan penyaluran seperti tersebut pada ayat (1) pasal ini dilakukan oleh Badan Koordinasi Distribusi Nasional dibantu oleh Gabungan V KOTI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Penyaluran barang yang dimaksud dalam pasal 2 Peraturan Presiden ini oleh tunduk kepada ketetapan-ketetapan yang badan/perusahaan yang ditunjuk, wajib ditentukan tentang: Harga. a. Jumlah yang dialokasikan menurut daerah. b. Jumlah penyaluran kepada golongan-golongan masyarakat tertentu. c. Ketetapan ini akan diatur lebih lanjut oleh Wakil Perdana Menteri II/Menko Distribusi setelah mendengar Menteri-menteri yang bersangkutan. Atas pelanggaran terhadap ketetapan-ketetapan yang ditentukan dalam Peraturan Presiden ini dapat dikenakan pensitaan barang atau denda.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Pelaksanaan dari pada ketentuan-ketentuan dalam Peraturan Presiden ini dilakukan oleh Wakil Perdana Menteri II/Menko Distribusi dibantu oleh Menteri-menteri yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-18-tahun-1965/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 13 Desember 1965. Presiden Republik Indonesia, SUKARNO. Diundangkan di Jakarta pada tanggal 13 Desember 1965 Menteri/Sekretaris Negara, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/105",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

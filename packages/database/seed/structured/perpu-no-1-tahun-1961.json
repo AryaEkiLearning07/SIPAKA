@@ -28,18 +28,314 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 12,
+  "pasal": 16,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 12,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Dalam Peraturan Pemerintah Pengganti Undang-undang ini dan ketentuan- ketentuan selanjutnya yang diadakan berdasarkan Peraturan Pemerintah Pengganti Undang-undang ini yang dimaksud dengan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Barang-barang ialah: Semua barang yang diperdagangkan atau ditujukan untuk diperdagangkan dan ditunjuk dengan atau atas kuasa Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Menteri ialah : Menteri yang ditugaskan untuk melaksanakan Peraturan tugas mana ditetapkan dengan Pemerintah Pengganti Undang-undang ini, Peraturan Pemerintah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Dalam Peraturan Pemerintah Pengganti Undang-undang ini dan ketentuan- ketentuan selanjutnya yang diadakan berda sarkan Peraturan Pemerintah Pengganti Undang-undang ini, maka disamakan dengan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "\"Menjual\" barang: menyajikan di tempat-tempat penjualan, menyerahkan, memiliki, persediaan di tempat-tempat penjual an, dalam rumah-rumah makan di pabrik-pabrik dimana barang-barang itu dihasilkan, dan juga memiliki persediaan di ruang-ruang perusahaan, lain daripada yang tersebut di atas, di halaman-halaman, dalam kenderaan-kenderaan dan perahu-perahu kecuali jika adanya persediaan di tempat-tempat yang disebut belakangan ini ternyata semata-mata untuk dipergunakan sendiri;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-1-tahun-1961/pasal-1/angka-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Menghasilkan barang: membuat, mengolah, memelihara, memadu, mengubah dan membungkus.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dengan atau atas kuasa Peraturan Pemerintah dapat diadakan peraturan-peraturan tentang:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Susunan bahan, bentuk dan kegunaan dari barang-barang bahan-bahan baku dan bahan-bahan penolong serta alat-alat yang dipergunakan untuk menghasilkan dan/atau menjual barang-barang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Penyelidikan/pemeriksaan/pengawasan barang-barang, sepanjang mengenai sifat, serta kegunaan, pengolahan, penandaan bentuk susunan bahan, pembungkusannya;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Pembungkusan barang, serta sifat susunan bahan, bentuk dan pemakaian alat pembungkus;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Pemberian nama dan/atau tanda-tanda yang menunjukkan asal sifat, susunan bahan, bentuk banyaknya dan/atau kegunaan barang-barang yang baik diharuskan maupun tidak diperbolehkan dibubuhkan atau dilekatkan para barang, pembungkusannya tempat-tempat dimana barang-barang itu diperdagangkan dan alat-alat reklame pun cara pembubuhan atau melekatkan nama/atau tanda-tanda itu;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Pencegahan perdagangan dan ekspor barang-barang yang tidak memenuhi ini, pun barang-barang yang serta pembuatannya peraturan-peraturan yang dimaksud oleh pasal pemasukannya pengeksporannya dilarang untuk kepentingan kesehatan atau politik ekspor: (pengimporannya), penjualannya,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-2/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Hal-hal yang berhubungan dengan penggunaan pelaksanaan, penegakan dan pentaatan peraturan-peraturan yang diadakan dengan atau atas kuasa Peraturan Pemerintah Pengganti Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Barang-barang yang mempunyai sifat yang sangat khusus, da pat diatur dengan Peraturan Pemerintah Pengganti Undang-undang tersendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan-peraturan termaksud dalam Pasal 2 ayat (5) dapat menentukan larangan mengimpor, menghasilkan, menjual dan/ atau mengekspor barang-barang : a. b. c. d. e. guna kepentingan kesehatan atau politik ekspor; jika barang itu dan/atau pembungkusannya tidak selalu menda pat pengawasan dari Jawatan Kesehatan dan Departemen Perindustrian Rakyat yang dimaksud dalam Pasal 5; jika barang itu tidak dibungkus menurut cara yang ditetapkan seperti dimaksud oleh Pasal 2 ayat 3. jika barang itu dan/atau pembungkusannya tidak dibubuhi dengan tanda seperti ditetapkan dengan/atau atas kuasa Per aturan Pemerintah; jika barang-barang tersebut dan/atau pembungkusannya tidak mendapat pengawasan dari Jawatan Keselamatan Kerja dalam hal yang dimaksud Pasal 5 ayat 5. Penyelidikan/pemeriksaan/pengawasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-5/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Penyelidikan pemeriksaan barang dilakukan oleh Balai-balai/Badan-badan Penyelidikan yang ditunjuk atau diakui dengan atau atas kuasa Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-5/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Balai-balai/Badan-badan Penyelidikan tersebut pada ayat (1)pasal ini mengerjakan penyelidikan/pemeriksaan menurut ke tentuan-ketentuan yang ditetapkan dengan atau atas kuasa Pera turan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-5/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Balai-balai/Badan-badan Penyelidikan tersebut pada ayat (1) pasal ini mengerjakan penyelidikan/pemeriksaan atas perminta an setiap orang, yang diajukan dengan sukarela ataupun berdasarkan ketentuan dalam Pasal 4 sub b, dengan syarat-syarat dan penggantian jasa menurut ketentuan yang ditetapkan oleh Menteri, 4. Jawatan Kesehatan dan Departemen Perindustrian Rakyat melakukan pengawasan menurut ketentuan-ketentuan yang ditetapkan dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-5/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Di samping instansi-instansi yang tersebut dalam ayat (5), Jawatan Keselamatan Kerja melakukan pengawasan dalam hal-hal yang akan ditetapkan dengan Peraturan Pemerintah. Pemungutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Untuk membiayai pengeluaran-pengeluaran yang dilakukan guna kepentingan pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini, dapat ditarik pemungutan dari pihak yang ber kepentingan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Besarnya pemungutan, cara menariknya dan cara menghitung nya diatur dengan/atau atas kuasa Peraturan Pemerintah. Panitia barang.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Peraturan Pemerintah. seperti dimaksud oleh Pasal 1 sub a dan b Pasal 2, Pasal 4, Pasal 5 ayat (1), (2), (3), (4) dan (5), Pasal 7 hanya boleh ditetapkan diubah atau dicabut, sesudah didengar nasehat dari Panitia Barang, yang susunan serta cara kerjanya ditetapkan dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Panitia Barang dapat mengajukan usul-usul yang berhu-bungan dengan tindakan- tindakan yang menurut pendapatnya perlu bagi pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini. Ketentuan hukuman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Perbuatan-perbuatan yang bertentangan dengan atau melang gar ketentuan yang ditetapkan berdasarkan Peraturan Pemerintah Pengganti Undang-undang ini atau peraturan-peraturan pelaksana annya dianggap sebagai tindakan pidana ekonomi, dan dihukum sesuai dengan ketentuan-ketentuan dalam Undang-undang Darurat No. 7 Tahun l955 sebagai diubah dengan Undang-undang Darurat No. 8 Tahun l958. Ketentuan peralihan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan pelaksanaan dari Verpakkingsordonnantie (Staats blad 1935 No. 161), tetap berlaku dan dianggap sebagai peraturan- peraturan pelaksanaan dari Peraturan Pemerintah Pengganti Un dang-undang ini, selama peraturan tersebut belum diganti oleh Peraturan-peraturan yang diadakan berdasarkan Peraturan Peme rintah Pengganti Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Hal-hal yang belum diatur dalam Peraturan Pemerintah Pengganti Undang-undang ini, dan dianggap perlu untuk memperlancar pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini, akan diatur dengan Peraturan Pemerintah. Penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1961/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-12/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Peraturan ini disebut : Peraturan Pemerintah Pengganti Undang-undang dan mulai berlaku pada hari diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-1-tahun-1961/pasal-12/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Agar supaya setiap orang dapat mengetahuinya memerin tahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Disahkan di Jakarta pada tanggal 17 Pebruari 1961 PRESIDEN REPUBLIK INDONESIA SUKARNO Diundangkan di Jakarta pada tanggal 17 Pebruari 1961 SEKRETARIS NEGARA MOHD. ICHSAN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1961 NOMOR 8",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

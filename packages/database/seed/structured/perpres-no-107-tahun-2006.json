@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -53,7 +55,43 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "Besarnya tunjangan Penguji Kendaraan Bermotor sebagaimana dimaksud dalam Pasal 2 adalah sebagaimana tercantum dalam",
+   "content": "Besarnya tunjangan Penguji Kendaraan Bermotor sebagaimana dimaksud dalam Pasal 2 adalah sebagaimana tercantum dalam Lampiran Peraturan Presiden ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-107-tahun-2006/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Tunjangan Penguji Kendaraan Bermotor sebagaimana dimaksud dalam Pasal 3, diberikan terhitung mulai tanggal 1 Januari 2007.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-107-tahun-2006/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pemberian tunjangan Penguji Kendaraan Bermotor dihentikan apabila Pegawai Negeri Sipil sebagaimana dimaksud dalam Pasal 2, diangkat dalam jabatan struktural atau jabatan fungsional lain atau karena hal lain yang mengakibatkan pemberian tunjangan dihentikan sesuai dengan ketentuan peraturan perundang-undangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-107-tahun-2006/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini, diatur oleh Menteri Keuangan dan/atau Kepala Badan Kepegawaian Negara, baik secara bersama-sama maupun secara sendiri- sendiri menurut bidang tugasnya masing-masing.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-107-tahun-2006/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 28 Desember 2006 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO",
    "versionTag": "ORIGINAL",
    "children": []
   }

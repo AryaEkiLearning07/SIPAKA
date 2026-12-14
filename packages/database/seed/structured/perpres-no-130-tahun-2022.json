@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 3O November 2O22 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 215 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETAzuAT NEGARA REPUBLIK INDONESIA Perundang-undangan dan trasi Hukum, E UJ, * tK sil Djaman SK No 157806A",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-130-tahun-2022",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 13,
+  "pasal": 23,
+  "ayat_angka": 40,
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -44,17 +46,695 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Rincian Anggaran Pendapatan Negara sebagaimana dimaksud dalam Pasal t huruf a terdiri atas rincian: a. Penerimaan Perpajakan tercantum dalam",
+   "content": "Rincian Anggaran Pendapatan Negara sebagaimana dimaksud dalam Pasal t huruf a terdiri atas rincian: a. Penerimaan Perpajakan tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini; dan b. Penerimaan Negara Bukan Pajak tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Rincian Anggaran Belanja Negara sebagaimana dimaksud dalam Pasal I huruf b terdiri atas rincian: a. Anggaran Belanja Pemerintah Pusat; dan b, Anggaran Transfer ke Daerah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(l) Rincian Anggaran Belanja Pemerintah Pusat sebaga.imana dimaksud dalam Pasal 3 huruf a terdiri atas rincian: a. Anggaran Belanja Pemerintah Pusat pada Bagran Anggaran kementerian negara/ lembaga; dan b. Anggaran Belanja Pemerintah Pusat pada Bagian Anggaran Bendahara Umum Negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Rincian Anggaran Belanja Pemerintah Pusat pada Bagian Anggaran kementerian negara/lembaga sebagaimana dimaksud pada ayat (l) huruf a tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian . . . SK No 157686 A PRESlDEN REPUBLIK INDONESIA Rincian Anggaran Belanja Pemerintah Pusat pada Bagian Anggaran Bendahara Umum Negara sebagaimana dimaksud pada ayat (1) huruf b tercantum dalam Lampiran IV yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini, kecuali anggaran progr€rm pengelolaan belanja lainnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Rincian Anggaran program pengeloLaan belanja lainnya sebagaimana dimalsud pada ayat (3) ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Rincian Anggaran Transfer ke Daerah sebagaimana dima-ksud dalam Pasal 3 huruf b terdiri atas rincian: a, p611a Bagi Hasil;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dana Alokasi Umum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Dana Alokasi Khusus;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Dana Otonomi Khusus;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Dana Keistimewaan Daerah Istimewa Yoryakarta; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Dana Desa.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Rincian Anggaran Transfer ke Daerah sebagaimana dimaksud pada ayat (1) termasuk alokasi untuk Insentif Fiskal.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian Anggaran untuk Dana Alokasi Umum sebagaimana dimalsud pada ayat (1) huruf b menjadi dasar bagi Pemerintah Daerah dalam penganggaran Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2023 sesuai dengan Urusan Pemerintahan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dana Alokasi Khusus sebagaimana dimaksud pada ayat (l) huruf c terdiri atas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Dana Alokasi Khusus Fisik;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Dana Alokasi Khusus Non Fisik; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-4/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Hibah kepada Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Menteri... SK No 157687A REPUBLIK INDONESIA (s) (6t (71 (8) (e) (10) (l l) Menteri teknis/pimpinan lembaga menetapkan petunjuk teknis masing-masing jenis Dana Alokasi Khusus Nonlisik sebagaimana dimaksud pada ayat (4) huruf b paling lama 1 (satu) bulan setelah Peraturan Presiden ini diundangkan. Rincian Anggaran Transfer ke Daerah sebagaimana dimaksud pada ayat (1) menurut provinsi/ kabupaten/ kota tercantum dalam Lampiran V yang merupakan bagran tidak terpisahkan dari Peraturan Presiden ini. Rincian Dana Bagi Hasil sebagaimana dimaksud pada ayat (1) huruf a, untuk Dana Bagi Hasil Perkebunan Sawit dan Kurang Bayar Dana Bagi Hasil menurut provinsi/kabupaten/kota ditetapkan oleh Menteri Keuangan. Rincian Dana Desa sebagaimana dimaksud ayat (1) huruf f, untuk setiap desa dan tambahan Dana Desa yang dialokasikan pada tahun anggaran 2A23 ditetapkan oleh Menteri Keuangan. Rincian Anggaran Transfer ke Daerah untuk daerah baru di wilayah Papua yang undang-undang pembentukannya diundangkan setelah penetapan undang-undang Anggaran Pendapatan dan Belanja Negara tahun anggaran 2023 diperhitungkan secara proporsional dari daerah induk. Tata cara perhitungan Tlansfer ke Daerah sebagaimana dimaksud pada ayat (9) dan hasil perhitungan berupa rincian Anggaran Transfer ke Daerah untuk daerah induk dan daerah baru ditetapkan dalam Peraturan Menteri Keuangan. Insentif Fiskal diberikan kepada daerah yang berkinerja baik untuk kinerja tahun sebelumnya dan tahun be{alan dengan rincian:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-5/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "untuk pengharga€ur kinerja tahun sebelumnya sebesar Rp3.00O.OOO.0O0.OO0,OO (tiga triliun rupiah);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-5/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "untuk penghargaan kinerja tahun berjalan sebesar Rp4.O00.0O0.O0O.000,00 (empat triliun rupiah); dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-5/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "untuk . . . SK No 157836 A BLIK INDONESIA untuk penghargaan kinerja tahun sebelumnya tertinggal sebesar kepada daerah Rp 1. 000.000. 000.000,00 (satu triliun rupiah).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-12",
+     "type": "AYAT",
+     "orderIndex": 12,
+     "label": "Ayat (12)",
+     "content": "Rincian Insentif Fiskal sebagaimana dimaksud pada ayat (11) huruf a menurut provinsi/ kabupaten / kota sebagaimana terlampir dalam l,ampiran V yang merupakan bagran tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-13",
+     "type": "AYAT",
+     "orderIndex": 13,
+     "label": "Ayat (13)",
+     "content": "Rincian Insentif Fiskal sebagaimana dimaksud pada ayat (11) huruf b dan huruf c menurut provinsi/ kabupaten/ kota ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-14",
+     "type": "AYAT",
+     "orderIndex": 14,
+     "label": "Ayat (14)",
+     "content": "Perubahan rincian Anggaran Ttansfer ke Daerah sebagais16114 dimaksud pada ayat (1) sebagai akibat dari:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-14/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perubahan data;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-14/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "kesalahan hitung;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-14/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "selisih nilai alokasi dengan Rencana Kegiatan DAK Fisik; dan/atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-5/ayat-14/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "perubahan perjanjian pinjaman atau hibah luar negeri dan/ atau percepatan penarikan pinjaman atau hibah luar negeri, ditetapkan oleh Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Rincian Anggaran Pendidikan tercantum dalam Lampiran VI yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini. termasuk investasi pemerintah pada pos pembiayaan untuk dana abadi di bidang pendidikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Anggaran Pendidikan sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Bentuk, skema, dan cakupan bidang yang dapat dibiayai menggunakan hasil pengelolaan dana abadi sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang- undangan. Pasal 7... SK No 157838A REPUBLIK INOONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Rincian Pembiayaan Anggaran sebagaimana dimaksud dalam Pasal t huruf c tercantum dalam Lampiran VII yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pembiayaan Anggaran yang belum dirinci dalam Lampiran VII sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pergeseran rincian Pembiayaan Anggaran dan penggunaannya ditetapkan oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perubahan anggaran Belaqja Negara berupa: .",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perubahan anggaran belanja yang bersumber dari Penerimaan Negara Bukan Pajak termasuk penggunaan saldo kas Badan Layanan Umum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "perubahan anggaran belanja yang bersumber dari perhitungan PNBP tahun anggaran sebelumnya yang belum digunakan pada Otorita lbu Kota Nusantara dan/atau perhitungan sisa klaim asuransi BMN tahun anggaran sebelumnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "perubahan anggaran belanja yang bersumber dari pinjaman termasuk pinjaman baru untuk penanggulangan bencana;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pergeseran anggaran antarprogram dalam 1 (satu) Bagian Anggaran untuk penanggulangan bencana;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "perubahan anggaran belanja yang bersumber dari hibah termasuk hibah yang diterushibahkan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "perubahan anggaran belanja dalam rangka penanggulangan bencana;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "perubahan angg€rran cadangan kompensasi dalam Program PengeloLaan Belanja Lainnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "pergeseran dari Bagian Anggaran 999.08 (Bendahara Umum Negara Pengelola Belanja Lainnya) ke Bagian Anggaran kementerian negara/ lembaga atau sebaliknya atau pergeseran antarsubbagian anggaran dalam Bagian Anggaran e9s (BA BUN);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-i",
+       "type": "HURUF",
+       "orderIndex": 9,
+       "label": "Huruf i",
+       "content": "pergeseran . . . SK No 157690A pergeseran anggaran belanja yang dibiayai dari Penerimaan Negara Bukan Pajak antarsatuan kerja dalam 1 (satu) program yang sama atau antarprogram dalam satu Bagian Anggaran;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-j",
+       "type": "HURUF",
+       "orderIndex": 10,
+       "label": "Huruf j",
+       "content": "perubahan anggaran belanja yang bersumber dari Surat Berharga Syariah Negara untuk pembiayaan kegiatan/proyek kementerian negara/lembaga termasuk penggunaan sisa dana penerbitan Surat Berharga Syariah Negara yang tidak terserap pada tahun 2022 untuk membiayai pelaksanaan lanjutan kegiatan / proyek tersebut pada Tahun Anggaran 2023 termasuk dalam rangka penyelesaian kegiatan / proyek yang diberikan penambahan waktu sebagai dampak pandemi Corona Virus Disease 2019 (covrD-re);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-1/huruf-k",
+       "type": "HURUF",
+       "orderIndex": 11,
+       "label": "Huruf k",
+       "content": "pergeseran anggaran antarprogram dalam I (satu) Bagian Anggaran yang bersumber dari rupiah murni untuk memenuhi kebutuhan belanja operasional;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "pergeseran anggaran antarprogram dalam I (satu) Bagran Anggaran untuk memenuhi kebutuhan pengeluaran yang tidak diperkenankan (ineligible expenditurel atas kegiatan yang dibiayai dari pinjaman dan/ atau hibah luar negeri;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "pergeseran anggaran antarprogram dalam rangka penyelesaian restrukturisasi kementerian negara/ lembaga termasuk restrukturisasi di bidang riset dan inovasi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-n",
+       "type": "HURUF",
+       "orderIndex": 14,
+       "label": "Huruf n",
+       "content": "pergeseran anggaran antarprogram dalam unit eselon I yang sama;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-o",
+       "type": "HURUF",
+       "orderIndex": 15,
+       "label": "Huruf o",
+       "content": "perubahan anggaran belanja dalam rangka pembayaran tunggakan tatrun sebelumnya/ kewajiban Pemerintah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-p",
+       "type": "HURUF",
+       "orderIndex": 16,
+       "label": "Huruf p",
+       "content": "perubahan anggaran Belanja Negara berupa perubahan pagu untuk pengesahan belanja dan penerimaan pembiayaan dan/atau pendapatan hibah yang bersumber dari pinjamanlhibah termasuk pinjaman/hibah yang diterushibahkan yang telah closing date;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-q",
+       "type": "HURUF",
+       "orderIndex": 17,
+       "label": "Huruf q",
+       "content": "perubahan . . . SK No 157834A REPUBLIK INDONESIA perubahan anggaran Belanja Negara berupa penambahan pagu karena luncuran Rupiah Murni Pendamping dalam Daftar Isian Pelaksanaan Anggaran Tahun Anggaran 2022 yang tidak terserap untuk pembayaran uang muka kontrak kegiatan yang dibiayai pinjaman luar negeri;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-r",
+       "type": "HURUF",
+       "orderIndex": 18,
+       "label": "Huruf r",
+       "content": "perubahan pembayaran program pengelolaan subsidi berdasarkan perubahan asumsi dasar ekonomi makro, perubahan parameter, perubahan kebijakan, dan/atau pembayaran kekurangan subsidi tahun-tahun sebelumnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-s",
+       "type": "HURUF",
+       "orderIndex": 19,
+       "label": "Huruf s",
+       "content": "perubahan pembayaran investasi pada organisasi/lembaga keuangan internasional/ badan usaha internasional sebagai akibat dari perubahan selisih kurs;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-t",
+       "type": "HURUF",
+       "orderIndex": 20,
+       "label": "Huruf t",
+       "content": "perubahan kewajiban yang timbul dari penggunaan dana Saldo Anggaran Lebih, Penarikan Pinjaman Ttrnai, penerbitan Surat Berharga Negara, dan/ atau pemanfaatan saldo kas Badan Layanan Umum sebagai akibat tambahan pembiayaan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-u",
+       "type": "HURUF",
+       "orderIndex": 21,
+       "label": "Huruf u",
+       "content": "realokasi anggarar bunga utang sebagai dampak dari perubahan komposisi instrumen pembiayaan utang dalam rangka menjaga ketahanan ekonomi dan fiskal;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-v",
+       "type": "HURUF",
+       "orderIndex": 22,
+       "label": "Huruf v",
+       "content": "pefgeseran anggaran dalam satu atau antar provinsi/kabupaten/kota dan/atau antar kewenangan untuk kegiatan dalam rangka tugas pembantuan, urusan bersama, dan/atau dekonsentrasi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/angka-1/huruf-w",
+       "type": "HURUF",
+       "orderIndex": 23,
+       "label": "Huruf w",
+       "content": "penggunaan sisa dana penerbitan Surat Berharga Negara yang tidak terserap pada Tahun Anggaran 2022 untuk membiayai penanganan kesehatan dan kemanusiaan, dan/atau program masyarakat lainnya, ditetapkan oleh Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perubahan . . . SK No 157833 A REPUELIK INDONESIA (21 Perubahan anggaran sebagaimana dimaksud pada ayat (1) berupa perubahan anggaran yang disebabkan oleh penambahan atau pengurangan anggaran belanja kementerian negara/lembaga dan/atau Bagran Anggaran Bendahara Umum Negafa termasuk pergeseran rincian anggarannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-8/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan mengenai tata cara perubahan dan pergeseran anggaran Belanja Negara sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perubahan rincian dari Pembiayaan Anggaran yang berasal dari perubahan pagu Pemberian Pinjaman kepada Badan Usaha Milik Negara/Pemerintah Daerah sebagai akibat dari: a, pagu Pemberian Pinjaman karena percepatan atau lanjutan penarikan;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-9/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "penambahan pagu Pemberian Pinjaman di tahun anggaran 2022 yang tidak terserap;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-9/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pengurangan pagu Pemberian Pinjaman; dan/ atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-130-tahun-2022/pasal-9/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pengesahan atas Pemberian pinjaman luar negeri yang telah dosing date, (2) ditetapkan oleh Menteri Keuangan. Ketentuan mengenai tata cara perubahan pagu Pemberian Pinjaman kepada Badan Usaha Milik Negara/Pemerintah Daerah sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Rincian Anggaran Belanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 4 ayat (2) dan ayat (3), rincian Anggaran Tiansfer ke Daerah sebagaimana dimaksud dalam Pasal 5 ayat (1), dan rincian Pembiayaan Anggaran sebagaimana dimaksud dalam Pasal 7 menjadi dasar pen5rusunan dan pengesahan masing-masing Daftar Isian Pelaksanaan Anggaran Tahun Anggaran 2O23. Pasal 11... SK No 157694A BLIK INDONESIA - lo-",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "(l) Dalam hal terdapat pembentukan dan/atau perubahan kementerian negara/ lembaga, penyesuaian terhadap rincian alokasi angg.rran ditetapkan oleh Menteri Keuangan. (21 Penyesuaian terhadap rincian alokasi anggaran sebagai akibat pembentukan dan/atau perubahan kementerian negara/lembaga sebagaimana dimaksud pada ayat (1) merupakan pergeseran alokasi anggaran Belanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 4.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-130-tahun-2022/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rincian alokasi anggaran sebagaimana dimaksud pada ayat (1) menjadi dasar revisi Daftar Isian Pelaksanaan Anggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "(i) Dalam hal terdapat pengaturan yang diperlukan dalam pengelolaan keuangan berdasarkan Peraturan Presiden ini, ditetapkan oleh Menteri Keuangan. (21 Pengelolaan keuangan sebagaimana dimaksud pada ayat (1) dapat berupa: a. pengalihan anggaran antar kementerian/ lembaga; b. penyesuaian belanja negara secara otomatis; dan/atau c. earmarking belanja dalam rangka menghadapi ancaman terhadap perekonomian dan/atau instabilitas sistem keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-130-tahun-2022/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Peraturan Presiden ini diundangkan. mulai berlaku pada tanggal Agar SK No 157835 A REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 November 2022 PRESIDEN REPUBLIK INDONESI,A, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 3O November 2O22 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 215 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETAzuAT NEGARA REPUBLIK INDONESIA Perundang-undangan dan trasi Hukum, E UJ, * tK sil Djaman SK No 157806A",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,18 +24,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 3,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-25-tahun-1969/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Kepada warga-negara Indonesia yang dalam jangka waktu sejak 1 Januari 1969 sampai dengan tanggal 2 Agustus 1969 secara langsung dan aktip melakukan tugas dan berjasa dalam pelaksanaan Penentuan Pendapat Rakyat di Irian Barat sehingga telah berhasil dengan baik, diberikan tanda penghargaan berupa satyalancana dengan nama \"SATYALANCANA PEPERA.\"",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1969/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Bentuk dan ukuran.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-25-tahun-1969/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "SATYALANCANA PEPERA berbentuk sebagai berikut: Segi lima yaitu bersudut lima dengan sebuah lingkaran kecil pada sudut masing-masing, yang melambangkan falsafah hidup Bangsa Indonesia yang bersendikan dasar dan jiwa Panca Sila dengan ditengah- tengahnya terdapat lukisan pulau Irian Barat dan terpancang bendera Merah Putih dengan tulisan berbunyi: PEPERA TETAP R.I.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1969/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "SATYALANCANA PEPERA berukuran sebagai berikut: Panjang garis yang ditarik dari sudut kesatu kesudut ketiga dan dari sudut ketiga kesudut kelima berukuran masing-masing 40 mm.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-25-tahun-1969/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "SATYALANCANA PEPERA ialah seperti terlukis pada lampiran Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1969/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Ketentuan tentang pemberian, urutan tingkatan, pemakaian dan pencabutan satyalancana seperti tersebut dalam pasal 2 sampai dengan pasal 33 Undang-undang Nomor 78 tahun 1958 tentang Penetapan undang-undang Darurat Nomor 2 tahun 1958 tentang Tanda Penghargaan Khusus Militer sebagai Undang-undang, berlaku bagi SATYALANCANA PEPERA. Peraturan Pemerintah ini berlaku pada hari ditetapkan. Agar supaya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. mengetahuinya, setiap dapat orang",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-25-tahun-1969/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Jakarta pada tanggal 15 September 1969. Presiden Republik Indonesia, SOEHARTO Jenderal TNI Diundangkan di Jakarta pada tanggal 16 September 1969. Sekretaris Negara Republik Indonesia, Mewakili, MUHONO S.H.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

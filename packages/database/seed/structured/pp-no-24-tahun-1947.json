@@ -22,18 +22,178 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 9,
+  "pasal": 8,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1). Pegawai polisi yang berpangkat paling rendah komandan polisi pada menerima jabatannya harus bersumpah; (2). Kepala Kepolisian Negara untuk tiap-tiap karesidenan dapat menentukan, bahwa pegawai polisi lebih rendah dari pada yang berpangkat komandan polisi, tetapi lebih tinggi daripada yang berpangkat agen polisi klas III juga harus bersumpah pada menerima jabatannya. Bunyi sumpah itu adalah demikian: Demi Allah ! saya bersumpah:",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Bahwa saya akan setia dan ta'at kepada Negara Republik Indonesi; Bahwa saya akan menjunjung tinggi hukum, dan senantiasa akan mengerjakan jabatan saya ini dengan rajin, kejujuran, tidak sebelah-menyebelah, dengan tidak memandang orang, menurut peraturan serta perintah yang diberikan kepada saya; Bahwa saya tidak akan menerima hadiah atau sesuatu pemberian berupa apa saja dari siapapun juga, yang saya tahu atau patut dapat mengira, bahwa ia mempunyai atau akan mempunyai hal yang mungkin bersangkutan dengan jabatan yang saya jalankan ini; Bahwa saya dalam membuat proces-perbal atau keterangan lain hanya akan menyatakan apa yang sungguh-sungguh benar; Bahwa saya akan bekerja dengan cermat dan semangat untuk kepentingan Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1). Bagi orang yang dengan surat menyatakan keberatan untuk bersumpah, karena anggapannya tentang agama, sumpah itu dapat diganti dengan kesanggupan; (2). Bunyi kesanggupan itu sesuai dengan bunyi sumpah tersebut pada pasal 2, dengan perobahan, kalimat \"Demi Allah ! saya bersumpah\" : menjadi \"Saya sanggup dengan sungguh-sungguh\".",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sumpah pegawai polisi diangkat dihadapan residen dari daerah dimana pegawai polisi itu akan melakukan jabatannya. Residen dapat menunjuk pegawai polisi dalam daerahnya",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "sebagai wakilnya untuk penyumpahan itu;",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepala Kepolisian Negara, Wakil Kepala Kepolisian Negara dan pegawai polisi yang berpangkat komisaris besar bersumpah dihadapan Perdana Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sumpah diangkat dengan mengucapkan atau membacakan bunyi sumpah tersebut pada pasal 2 dihadapan pembesar yang menyumpah, dengan disaksikan oleh paling sedikit dua orang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada mengucapkan sumpah semua orang yang hadir pada upacara itu harus berdiri;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pembesar yang menyumpah berusaha sedapat mungkin supaya pengangkatan sumpah itu dilakukan dalam suasana hikmat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pembesar yang menyumpah membuat proces-perbal tentang penyumpahan itu. Surat keberatan dimaksudkan pada pasal 3 ayat 1 harus disimpan bersama-sama dengan proces-perbal ini;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Proces-perbal ditanda-tangani oleh pembesar yang menyumpah, oleh yang bersumpah dan oleh semua saksi-saksi;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-1947/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Proces-perbal itu dibuat rangkap tiga, satu diberikan kepada yang bersumpah, satu dikirimkan kepada Kepala Kepolisian Negara, dan satu lagi dikirimkan kepada Jaksa Agung. Proces-perbal penyumpahan dan surat keberatan tersebut pada pasal 3 ayat 1 bebas dari bea.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Pegawai polisi yang telah menjalankan jabatannya pada tanggal peraturan ini mulai berlaku, tetapi belum bersumpah, apabila bersumpah menurut peraturan ini, dianggap bahwa sumpah itu diangkat pada menerima jabatannya. Pegawai polisi yang pada tanggal peraturan ini mulai berlaku telah bersumpah sebagai pegawai polisi Negara Republik Indonesia, tidak perlu bersumpah lagi menurut peraturan ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-1947/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan ini mulai berlaku pada hari diumumkan. Pasal terakhir. Ditetapkan di Yogyakarta pada tanggal 4 September 1947. SOEKARNO Perdana Menteri, AMIR SJARIFOEDIN. Menteri Kehakiman, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 4 September 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-24-tahun-1947/pasal-7'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

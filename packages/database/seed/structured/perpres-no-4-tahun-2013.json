@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 15,
-  "ayat_angka": 18,
-  "huruf": 0
+  "bab": 5,
+  "pasal": 20,
+  "ayat_angka": 33,
+  "huruf": 0,
+  "pasal_di_pdf": 22,
+  "cakupan": 0.227
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Lembaga Pemerintah Non Kementerian terdiri dad:",
+   "content": "Beberapa ketentuan dalam Keputusan Presiden Nomor 110 Tahun tentang Unit Organisasi dan Tugas Eselon I Lembaga Pernerintah Non Kernenterian, yang telah beberapa kali diubah dengan: a. Keputusan Presiden Nomor 5 Tahun 2002; b. Keputusan Presiden Nomor 48 Tahun 2002; c. Keputusan Presiden Nomor 32 Tahun 2003; d. Keputusan Presiden Nomor 62 Tahun 2003; e. Keputusan Presiden Nomor 11 Tahun 2004; f. Peraturan Presiden Nomor 12 Tahun 2005; g. Peraturan Presiden Nomor 52 Tahun 2005; diubah sebagai berikut: Lembaga Pemerintah Non Kementerian terdiri dad:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -43,7 +45,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Lembaga Adrninistrasi Negara disingkat LAN;",
+     "content": "Ketentuan Pasal 1 diubah, sehingga Pasal 1 berbunyi sebagai berikut: Lembaga Adrninistrasi Negara disingkat LAN;",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -60,7 +62,7 @@
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "Kepala; koordinasi kegiatan di lingkungan BKKBN;",
+       "content": "Kepala;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -69,7 +71,7 @@
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "Sekretariat Utama; koordinasi dan penyusunan rencana dan program di lingkungan BKKBN;",
+       "content": "Sekretariat Utama;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -78,7 +80,7 @@
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
-       "content": "Deputi Bidang Pengendalian Penduduk; pembinaan dan pemberian dukungan administrasi yang meliputi ketatausahaan, kepegawaian, keuangan, kerumahtanggaan, BKKBN; arsip, dan dokumentasi di lingkungan",
+       "content": "Deputi Bidang Pengendalian Penduduk;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -87,7 +89,7 @@
        "type": "HURUF",
        "orderIndex": 4,
        "label": "Huruf d",
-       "content": "Deputi ... REPUBLIK INDONESIA Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi; pembinaan dan penyelenggaraan laksana, kerjasama, dan hubungan masyarakat; organisasi dan tata",
+       "content": "Deputi ... REPUBLIK INDONESIA Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -96,7 +98,7 @@
        "type": "HURUF",
        "orderIndex": 5,
        "label": "Huruf e",
-       "content": "Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga; koordinasi ... REPUBLIK INDONESIA koordinasi dan penyusunan peraturan perundang undangan dan bantuan hukum;",
+       "content": "Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -105,7 +107,7 @@
        "type": "HURUF",
        "orderIndex": 6,
        "label": "Huruf f",
-       "content": "Deputi Bidang Advokasi, Penggerakan, dan Informasi; penyelenggaraan pengelolaan barang milik/kekayaan negara; dan",
+       "content": "Deputi Bidang Advokasi, Penggerakan, dan Informasi;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -114,7 +116,7 @@
        "type": "HURUF",
        "orderIndex": 7,
        "label": "Huruf g",
-       "content": "Deputi Bidang Pelatihan, Penelitian, dan Pengembangan; dan pelaksanaan tugas lain yang diberikan oleh Kepala BKKBN. Paragraf 4 Deputi Bidang Pengendalian Penduduk Pasal 29 C",
+       "content": "Deputi Bidang Pelatihan, Penelitian, dan Pengembangan; dan",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -123,7 +125,7 @@
        "type": "HURUF",
        "orderIndex": 8,
        "label": "Huruf h",
-       "content": "Inspektorat Utama. Paragraf 2 Kepala Pasal29 Kepala BKKBNmempunyai tugas memimpin BKKBNdalam menjalankan tugas dan fungsi BKKBN. Paragraf 3 Sekretariat Utama Pasal29 A Sekretariat Utama mernpunyai tugas melaksanakan koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unit organisasi di lingkungan BKKBN. Pasal 29 B Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 A, Sekretariat Utama menyelenggarakan fungsi:",
+       "content": "Inspektorat Utama. Paragraf 2 Kepala",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -218,133 +220,358 @@
      "content": "Badan Pengawasan Obat dan Makanan disingkat BPOM;",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-4-tahun-2013/pasal-29",
+   "type": "PASAL",
+   "orderIndex": 29,
+   "label": "Pasal 29",
+   "content": "Kepala BKKBNmempunyai tugas memimpin BKKBNdalam menjalankan tugas dan fungsi BKKBN. Paragraf 3 Sekretariat Utama Pasal 29A Sekretariat Utama mernpunyai tugas melaksanakan koordinasi pelaksanaan tugas, pembinaan, dan pemberian dukungan administrasi kepada seluruh unit organisasi di lingkungan BKKBN. Pasal 29B Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 A, Sekretariat Utama menyelenggarakan fungsi: a. koordinasi kegiatan di lingkungan BKKBN; b. koordinasi dan penyusunan rencana dan program di lingkungan BKKBN; c. pembinaan dan pemberian dukungan administrasi yang meliputi ketatausahaan, kepegawaian, keuangan, kerumahtanggaan, BKKBN; arsip, dan dokumentasi di lingkungan d. pembinaan dan penyelenggaraan laksana, kerjasama, dan hubungan masyarakat; organisasi dan tata e. koordinasi ... REPUBLIK INDONESIA e. koordinasi dan penyusunan peraturan perundang undangan dan bantuan hukum; f. penyelenggaraan pengelolaan barang milik/kekayaan negara; dan g. pelaksanaan tugas lain yang diberikan oleh Kepala BKKBN. Paragraf 4 Deputi Bidang Pengendalian Penduduk Pasal 29C",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-1",
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Deputi Bidang Pengendalian Penduduk adalah un sur pelaksana sebagian tugas dan fungsi BKKBNdi bidang pengendalian penduduk yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN. meliputi pemaduan dan sinkronisasi kebijakan, perencanaan kebijakan, dan analisis dampak mengenai kependudukan serta kerjasama pendidikan kependudukan. Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi adalah unsur pelaksana sebagian tugas dan fungsi BKKBN di bidang keluarga berencana kesehatan bertanggung jawab kepada Kepala BKKBN. reproduksi berada yang di bawah dan dan Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga adalah un sur pelaksana fungsi BKKBN di bidang pemberdayaan bertanggung jawab kepada Kepala BKKBN. sebagian tugas dan dan sejahtera keluarga yang berada di bawah dan keluarga meliputi upaya pembinaan, dalam rangka ketahanan dan Deputi Bidang Advokasi, Penggerakan, dan Informasi adalah unsur pelaksana sebagian tugas dan fungsi BKKBNdi bidang advokasi, penggerakan, dan informasi yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN. Deputi Bidang Pelatihan, Penelitian, dan Pengembangan sebagian tugas dan fungsi adalah unsur BKKBN di dan pengembangan yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN. pelaksana bidang penelitian pelatihan, Inspektorat Utama adalah unsur pengawas yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN.",
+     "content": "Deputi Bidang Pengendalian Penduduk adalah un sur pelaksana sebagian tugas dan fungsi BKKBNdi bidang pengendalian penduduk yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN. meliputi pemaduan dan sinkronisasi kebijakan, perencanaan kebijakan, dan analisis dampak mengenai kependudukan serta kerjasama pendidikan kependudukan. Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi adalah unsur pelaksana sebagian tugas dan fungsi BKKBN di bidang keluarga berencana kesehatan bertanggung jawab kepada Kepala BKKBN. reproduksi berada yang di bawah dan dan",
      "versionTag": "ORIGINAL",
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2",
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Bidang pengendalian penduduk sebagaimana dimaksud pada ayat Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi dipimpin oleh Deputi. Pasal 29 G Deputi Reproduksi Bidang Keluarga Berencana dan Kesehatan mernpunyai tugas teknis merumuskan bidang di dan keluarga melaksanakan berencana dan kesehatan reproduksi. kebijakan Pasal 29 H Dalam melaksanakan tugas sebagaimana dimaksud dalam 29 G, Deputi Bidang Keluarga Berencana Pasal Kesehatan Reproduksi menyelenggarakan fungsi: dan Bidang keluarga sejahtera dan pemberdayaan keluarga akses sebagaimana dimaksud pada ayat pemberian bimbingan, dan pemberian pelayanan keluarga mewujudkan keluarga. berkualitas informasi, konseling, Deputi Bidang Advokasi, Penggerakan, dan Informasi dipimpin oleh Deputi. Pasal29 M Deputi Bidang Advokasi, Penggerakan, dan Informasi mempunyai tugas merumuskan dan melaksanakan kebijakan teknis di bidang advokasi dan penggerakan serta komunikasi, informasi, dan edukasi pengendalian penduduk, keluarga berencana dan kesehatan reproduksi, serta keluarga sejahtera dan pemberdayaan keluarga. Pasal ... REPUBLIK INDONESIA Pasal 29 N Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 M, Deputi Bidang Advokasi, Penggerakan, dan Informasi menyelenggarakan fungsi: Deputi ... REPUBLIK INDONESIA Deputi Bidang Pelatihan, Penelitian, dan Pengembangan dipimpin oleh Deputi. Pasal 29 P tugas merumuskan Deputi Bidang Pelatihan, Penelitian, dan Pengembangan dan melaksanakan mempunyai kebijakan dan penelitian, di bidang pelatihan, pengembangan pengendalian penduduk, keluarga berencana dan kesehatan sejahtera dan pemberdayaan keluarga. serta keluarga reproduksi, teknis Pasal29 Q Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 P, Deputi Bidang Pelatihan, Penelitian, dan Pengembangan menyelenggarakan fungsi: Inspektorat Utama dipimpin oleh Inspektur Utama. Pasa129 S Inspektorat Utama mempunyai tugas melaksanakan pengawasan intern di lingkungan BKKBN. Pasal 29 T Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 S, Inspektorat Utama menyelenggarakan fungsi:",
+     "content": "Bidang pengendalian penduduk sebagaimana dimaksud pada ayat Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi dipimpin oleh Deputi. Pasal 29G Deputi Reproduksi Bidang Keluarga Berencana dan Kesehatan mernpunyai tugas teknis merumuskan bidang di dan keluarga melaksanakan berencana dan kesehatan reproduksi. kebijakan Pasal 29H Dalam melaksanakan tugas sebagaimana dimaksud dalam 29 G, Deputi Bidang Keluarga Berencana Pasal Kesehatan Reproduksi menyelenggarakan fungsi: dan",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2/huruf-a",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "perumusan di kebijakan berencana dan kesehatan reproduksi; teknis bidang keluarga perumusan kebijakan penggerakan serta komunikasi, pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, serta teknis di bidang advokasi dan informasi, dan edukasi dan berencana dan sejahtera keluarga keluarga perumusan kebijakan teknis di bidang serta pelatihan pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, penelitian dan keluarga serta keluarga pendidikan dan pengembangan dan dan berencana sejahtera serta penyiapan perumusan kebijakan pengawasan intern di lingkungan BKKBN;",
+       "content": "perumusan di kebijakan berencana dan kesehatan reproduksi; teknis bidang keluarga",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2/huruf-b",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "pelaksanaan ... REPUBLIK INDONESIA pelaksanaan kebijakan teknis di bidang keluarga berencana dan kesehatan reproduksi; pelaksanaan kebijakan teknis di bidang advokasi dan informasi, dan edukasi dan berencana dan sejahtera penggerakan serta komunikasi, pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, keluarga keluarga serta pelaksanaan kebijakan teknis di bidang pendidikan dan pengembangan penelitian dan dan pelatihan pengendalian kesehatan pemberdayaan keluarga; berencana sejahtera dan keluarga reproduksi, penduduk, keluarga serta pelaksanaan pengawasan intern di lingkungan BKKBN terhadap kinerja dan keuangan melalui audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya;",
+       "content": "pelaksanaan ... REPUBLIK INDONESIA pelaksanaan kebijakan teknis di bidang keluarga berencana dan kesehatan reproduksi;",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2/huruf-c",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2/huruf-c",
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
-       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang keluarga berencana dan kesehatan reproduksi; penyusunan norma, standar, prosedur, dan kriteria di bidang advokasi dan penggerakan serta komunikasi, informasi, dan edukasi pengendalian penduduk, keluarga berencana serta keluarga dan kesehatan sejahtera dan pemberdayaan keluarga; reproduksi, penyusunan norma, standar, prosedur, dan kriteria di bidang pendidikan dan pelatihan serta penelitian dan pengembangan keluarga serta keluarga dan kesehatan berencana sejahtera dan pemberdayaan keluarga; pengendalian reproduksi, penduduk, dan pemantauan dan pelaksanaan pengawasan untuk tujuan tertentu atas penugasan Kepala BKKBN;",
+       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang keluarga berencana dan kesehatan reproduksi;",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2/huruf-d",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2/huruf-d",
        "type": "HURUF",
        "orderIndex": 4,
        "label": "Huruf d",
-       "content": "pelaksanaan pemantauan dan evaluasi di bidang keluarga berencana dan kesehatan reproduksi; dan pelaksanaan pemantauan dan evaluasi edukasi advokasi dan penggerakan serta komunikasi, dan berencana sejahtera dan pemberdayaan keluarga; dan dan kesehatan pengendalian reproduksi, penduduk, bidang di informasi, keluarga serta keluarga pelaksanaan pendidikan pelatihan pengembangan (pengendalian berencana sejahtera dan pemberdayaan keluarga; dan dan kesehatan reproduksi, serta evaluasi penduduk, penelitian di bidang dan keluarga serta keluarga penyusunan BKKBN;dan laporan hasil pengawasan di lingkungan",
+       "content": "pelaksanaan pemantauan dan evaluasi di bidang keluarga berencana dan kesehatan reproduksi; dan",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-2/huruf-e",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-2/huruf-e",
        "type": "HURUF",
        "orderIndex": 5,
        "label": "Huruf e",
-       "content": "pemberian bimbingan teknis dan fasilitasi di bidang keluarga berencana dan kesehatan reproduksi. Paragraf 6 Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga Pasal 29 I pemberian bimbingan advokasi dan penggerakan serta komunikasi, dan berencana dan kesehatan sejahtera dan pemberdayaan keluarga. teknis dan fasilitasi di bidang informasi, keluarga serta keluarga pengendalian reproduksi, penduduk, edukasi Paragraf 8 Deputi Bidang Pelatihan, Penelitian, dan Pengembangan Pasal29 0 pemberian ... REPUBLIK INDONESIA pemberian bimbingan teknis dan fasilitasi di bidang pendidikan dan pelatihan serta penelitian dan pengembangan pengendalian penduduk, keluarga berencana dan kesehatan reproduksi, serta keluarga sejahtera dan pemberdayaan keluarga. Paragraf 9 Inspektorat Utama Pasal 29 R pelaksanaan administrasi Inspektorat Utama. \" . ~: ,I Peraturan ini mulai berlaku pada tanggal diundangkan. PasalII Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerin tahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 4 Januari PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Januari MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 11 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum,",
+       "content": "pemberian bimbingan teknis dan fasilitasi di bidang keluarga berencana dan kesehatan reproduksi. Paragraf 6 Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     },
     {
-     "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3",
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3",
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Deputi Bidang Pengendalian Penduduk dipimpin oleh Deputi. Pasal 29 D Deputi Bidang Pengendalian Penduduk mempunyai tugas merumuskan dan melaksanakan kebijakan teknis di bidang pengendalian penduduk. Pasal 29 E Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 D, Deputi Bidang Pengendalian Penduduk menyelenggarakan fungsi: ,., Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga dipimpin oleh Deputi. Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Pasal29 J mempunyai dan Keluarga melaksanakan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga. merumuskan tugas Pasal ... REPUBLIK INDONESIA Pasal 29 K Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 J, Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga menyelenggarakan fungsi:",
+     "content": "Deputi Bidang Pengendalian Penduduk dipimpin oleh Deputi. Pasal 29D Deputi Bidang Pengendalian Penduduk mempunyai tugas merumuskan dan melaksanakan kebijakan teknis di bidang pengendalian penduduk. Pasal 29E Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 D, Deputi Bidang Pengendalian Penduduk menyelenggarakan fungsi: ,.,",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3/huruf-a",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "perumusan kebijakan teknis di bidang pengendalian penduduk; perumusan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "content": "perumusan kebijakan teknis di bidang pengendalian penduduk;",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3/huruf-b",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "pelaksanaan ... REPUBLIK INDONESIA pelaksanaan kebijakan teknis di bidang pengendalian penduduk; pelaksanaan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "content": "pelaksanaan ... REPUBLIK INDONESIA pelaksanaan kebijakan teknis di bidang pengendalian penduduk;",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3/huruf-c",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3/huruf-c",
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
-       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang pengendalian penduduk; penyusunan norma, standar, prosedur, dan kriteria di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang pengendalian penduduk;",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3/huruf-d",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3/huruf-d",
        "type": "HURUF",
        "orderIndex": 4,
        "label": "Huruf d",
-       "content": "pelaksanaan pemantauan dan evaluasi di bidang pengendalian penduduk;dan pelaksanaan pemantauan dan evaluasi di bidang keluarga sejahtera dan pemberdayaan keluarga; dan",
+       "content": "pelaksanaan pemantauan dan evaluasi di bidang pengendalian penduduk;dan",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-4-tahun-2013/pasal-1/ayat-3/huruf-e",
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-29/ayat-3/huruf-e",
        "type": "HURUF",
        "orderIndex": 5,
        "label": "Huruf e",
-       "content": "pemberian bimbingan teknis dan fasilitasi di bidang pengendalian penduduk. Paragraf 5 Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi Pasal 29 F pemberian bimbingan teknis dan fasilitasi di bidang keluarga sejahtera dan pemberdayaan keluarga. Paragraf 7 Deputi Bidang Advokasi, Penggerakan dan Informasi Pasal 29 L",
+       "content": "pemberian bimbingan teknis dan fasilitasi di bidang pengendalian penduduk. Paragraf 5 Deputi Bidang Keluarga Berencana dan Kesehatan Reproduksi Pasal 29F",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-4-tahun-2013/pasal-291",
+   "type": "PASAL",
+   "orderIndex": 291,
+   "label": "Pasal 291",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga adalah un sur pelaksana fungsi BKKBN di bidang pemberdayaan bertanggung jawab kepada Kepala BKKBN. sebagian tugas dan dan sejahtera keluarga yang berada di bawah dan keluarga meliputi upaya pembinaan, dalam rangka ketahanan dan Deputi Bidang Advokasi, Penggerakan, dan Informasi adalah unsur pelaksana sebagian tugas dan fungsi BKKBNdi bidang advokasi, penggerakan, dan informasi yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bidang keluarga sejahtera dan pemberdayaan keluarga akses sebagaimana dimaksud pada ayat pemberian bimbingan, dan pemberian pelayanan keluarga mewujudkan keluarga. berkualitas informasi, konseling, Deputi Bidang Advokasi, Penggerakan, dan Informasi dipimpin oleh Deputi. Pasal 29M Deputi Bidang Advokasi, Penggerakan, dan Informasi mempunyai tugas merumuskan dan melaksanakan kebijakan teknis di bidang advokasi dan penggerakan serta komunikasi, informasi, dan edukasi pengendalian penduduk, keluarga berencana dan kesehatan reproduksi, serta keluarga sejahtera dan pemberdayaan keluarga. Pasal ... REPUBLIK INDONESIA Pasal 29N Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 M, Deputi Bidang Advokasi, Penggerakan, dan Informasi menyelenggarakan fungsi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perumusan kebijakan penggerakan serta komunikasi, pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, serta teknis di bidang advokasi dan informasi, dan edukasi dan berencana dan sejahtera keluarga keluarga",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pelaksanaan kebijakan teknis di bidang advokasi dan informasi, dan edukasi dan berencana dan sejahtera penggerakan serta komunikasi, pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, keluarga keluarga serta",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang advokasi dan penggerakan serta komunikasi, informasi, dan edukasi pengendalian penduduk, keluarga berencana serta keluarga dan kesehatan sejahtera dan pemberdayaan keluarga; reproduksi,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pelaksanaan pemantauan dan evaluasi edukasi advokasi dan penggerakan serta komunikasi, dan berencana sejahtera dan pemberdayaan keluarga; dan dan kesehatan pengendalian reproduksi, penduduk, bidang di informasi, keluarga serta keluarga",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "pemberian bimbingan advokasi dan penggerakan serta komunikasi, dan berencana dan kesehatan sejahtera dan pemberdayaan keluarga. teknis dan fasilitasi di bidang informasi, keluarga serta keluarga pengendalian reproduksi, penduduk, edukasi Paragraf 8 Deputi Bidang Pelatihan, Penelitian, dan Pengembangan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga dipimpin oleh Deputi. Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Pasal 29J mempunyai dan Keluarga melaksanakan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga. merumuskan tugas Pasal ... REPUBLIK INDONESIA Pasal 29K Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 J, Deputi Bidang Keluarga Sejahtera dan Pemberdayaan Keluarga menyelenggarakan fungsi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perumusan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pelaksanaan kebijakan teknis di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang keluarga sejahtera dan pemberdayaan keluarga;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pelaksanaan pemantauan dan evaluasi di bidang keluarga sejahtera dan pemberdayaan keluarga; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-291/ayat-3/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "pemberian bimbingan teknis dan fasilitasi di bidang keluarga sejahtera dan pemberdayaan keluarga. Paragraf 7 Deputi Bidang Advokasi, Penggerakan dan Informasi Pasal 29L",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-4-tahun-2013/pasal-290",
+   "type": "PASAL",
+   "orderIndex": 290,
+   "label": "Pasal 290",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Deputi Bidang Pelatihan, Penelitian, dan Pengembangan sebagian tugas dan fungsi adalah unsur BKKBN di dan pengembangan yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN. pelaksana bidang penelitian pelatihan, Inspektorat Utama adalah unsur pengawas yang berada di bawah dan bertanggung jawab kepada Kepala BKKBN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Deputi ... REPUBLIK INDONESIA Deputi Bidang Pelatihan, Penelitian, dan Pengembangan dipimpin oleh Deputi. Pasal 29P tugas merumuskan Deputi Bidang Pelatihan, Penelitian, dan Pengembangan dan melaksanakan mempunyai kebijakan dan penelitian, di bidang pelatihan, pengembangan pengendalian penduduk, keluarga berencana dan kesehatan sejahtera dan pemberdayaan keluarga. serta keluarga reproduksi, teknis Pasal 29Q Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 P, Deputi Bidang Pelatihan, Penelitian, dan Pengembangan menyelenggarakan fungsi: Inspektorat Utama dipimpin oleh Inspektur Utama. Pasa129 S Inspektorat Utama mempunyai tugas melaksanakan pengawasan intern di lingkungan BKKBN. Pasal 29T Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 29 S, Inspektorat Utama menyelenggarakan fungsi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "perumusan kebijakan teknis di bidang serta pelatihan pengendalian kesehatan pemberdayaan keluarga; reproduksi, penduduk, penelitian dan keluarga serta keluarga pendidikan dan pengembangan dan dan berencana sejahtera serta penyiapan perumusan kebijakan pengawasan intern di lingkungan BKKBN;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "pelaksanaan kebijakan teknis di bidang pendidikan dan pengembangan penelitian dan dan pelatihan pengendalian kesehatan pemberdayaan keluarga; berencana sejahtera dan keluarga reproduksi, penduduk, keluarga serta pelaksanaan pengawasan intern di lingkungan BKKBN terhadap kinerja dan keuangan melalui audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "penyusunan norma, standar, prosedur, dan kriteria di bidang pendidikan dan pelatihan serta penelitian dan pengembangan keluarga serta keluarga dan kesehatan berencana sejahtera dan pemberdayaan keluarga; pengendalian reproduksi, penduduk, dan pemantauan dan pelaksanaan pengawasan untuk tujuan tertentu atas penugasan Kepala BKKBN;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "pelaksanaan pendidikan pelatihan pengembangan (pengendalian berencana sejahtera dan pemberdayaan keluarga; dan dan kesehatan reproduksi, serta evaluasi penduduk, penelitian di bidang dan keluarga serta keluarga penyusunan BKKBN;dan laporan hasil pengawasan di lingkungan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-4-tahun-2013/pasal-290/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "pemberian ... REPUBLIK INDONESIA pemberian bimbingan teknis dan fasilitasi di bidang pendidikan dan pelatihan serta penelitian dan pengembangan pengendalian penduduk, keluarga berencana dan kesehatan reproduksi, serta keluarga sejahtera dan pemberdayaan keluarga. Paragraf 9 Inspektorat Utama Pasal 29R pelaksanaan administrasi Inspektorat Utama. \" . ~: ,I Peraturan ini mulai berlaku pada tanggal diundangkan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-4-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerin tahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 4 Januari PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Januari MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 11 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Politik, Hukum,",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 45,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "CAKUPAN RENDAH: hanya 22% judul pasal di PDF yang terbaca (22 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..291): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

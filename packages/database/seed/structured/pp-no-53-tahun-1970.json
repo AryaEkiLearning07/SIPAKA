@@ -4,10 +4,7 @@
   "menimbang": [
    "bahwa di.Pandang perlu segera menetapkan kapal-kapal yang sekarang telah didalam penguasaan dan diusahakan oleh Perusahaan Negara \"JAKARTA LLOYD\" sebagaimana yang didirikan berdasarkan Peraturan Pemerintah Nomor 108 tahun 1961 sebagai kekayaan Negara yang dipisahkan untuk dijadikan penambahan modal kepada Perusahaan Negara tersebut;"
   ],
-  "mengingat": [
-   "2. Pasal 5 ayat (2) Undang-undang Dasar 1945; Undang-Undang Nomor 19 Prp. tahun 1960 (Lembaran-Negara Republik Indonesia tahun 1960 Nomor 53); Pasal 7 ayat (2) Peraturan Pemerintah Nomor 108 tahun 1961 (Lembaran-Negara Republik Indonesia tahun 1961 Nomor 132), Peraturan Pemerintah Nomor 26 tahun 1964 (Lembaran-Negara Republik Indonesia tahun 1964 Nomor 60).",
-   "4. MEMUTUSKAN:"
-  ]
+  "mengingat": []
  },
  "penutup": "",
  "source": {
@@ -27,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-53-tahun-1970/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Kapal-kapal seperti tersebut dalam lampiran Peraturan Pemerintah ini dinyatakan sebagai kekayaan Negara yang dipisahkan dan hak milik atas kapal-kapal tersebut diserahkan kepada Perusahaan Negara \"JAKARTA LLOYD\" sebagai tambahan modal Perusahaan Negara \"JAKARTA LLOYD\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1970/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Nilai (uang) daripada kapal-kapal tersebut pada pasal 1 Peraturan Pemerintah ini ditentukan bersama oleh Menteri Perhubungan dengan Menteri Keuangan berdasarkan hasil penilaian suatu Panitia, yang dibentuk oleh Menteri Keuangan dengan mengikut-sertakan wakil-wakil dari Departemen Perhubungan. Peraturan Pemerintah ini mulai berlaku pada hari tanggal diundangkan;",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-1970/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta, pada tanggal 23 Nopember 1970. Presiden Republik Indonesia. SOEHARTO Jenderal TNI Diundangkan di Jakarta, pada tanggal 23 Nopember 1970. Sekretaris Negara Republik Indonesia ALAMSJAH Mayor Jenderal TNI",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

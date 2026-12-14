@@ -24,18 +24,489 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 20,
+  "pasal": 31,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 20,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dimaksud dengan \"daerah swatantra propinsi\" dalam peraturan ini ialah propinsi-propinsi Jawa Timur, Jawa Tengah, Jawa Barat dan Daerah Istimewa Yogyakarta, selanjutnya dengan nama singkatan disebut \"propinsi\". BAB II. Tentang pemulihan kesehatan orang sakit.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan tidak mengurangi hak, tugas, kekuasaan dan kewajiban daerah-daerah swatantra kabupaten, kota besar dan kota kecil yang ada dalam lingkungan daerahnya, propinsi diserahi urusan mendirikan dan menyelenggarakan rumah-rumah sakit umum dan balai-balai pengobatan umum untuk kepentingan kesehatan dalam lingkungan daerahnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Rumah-rumah sakit umum dan balai-balai pengobatan umum tersebut dalam ayat (1), dipergunakan untuk pengobatan dan perawatan orang-orang sakit, terutama yang kurang dan yang tidak mampu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Rumah-rumah sakit umum pusat di Jakarta, Semarang dan Surabaya diselenggarakan oleh Kementerian Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jika dipandang perlu propinsi dapat mendirikan rumah-rumah sakit dan balai-balai pengobatan khusus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pemerintahan Daerah swatantra propinsi mengadakan pengawasan atas rumah-rumah sakit sipil dan usaha-usaha kesehatan lainnya yang diselenggarakan oleh Kementerian-kementerian lain atau badan- badan partikelir didalam lingkungan daerahnya, menurut petunjuk- petunjuk dari Menteri Kesehatan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kecuali ditempat-tempat, dimana oleh Pemerintah Pusat langsung diberikan pertolongan kedokteran dan kebidanan (genees-, heel- en verloskundige hulp) kepada mereka yang menurut peraturan-peraturan Pemerintah Pusat berhak menerima pertolongan tersebut dengan percuma, maka rumah sakit dan balai-balai pengobatan yang diselenggarakan oleh propinsi diwajibkan memberikan pertolongan dimaksud di atas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Untuk pertolongan tersebut dalam ayat (1) oleh Pemerintah Pusat tidak diberi pengganti kerugian kepada propinsi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Untuk pertolongan klinis kepada orang-orang hukuman, Kementerian Kehakiman membayar pengganti kerugian menurut tarip yang berlaku bagi rumah-rumah sakit yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Untuk kepentingan urusan kesehatan didalam lingkungan daerahnya, Dewan Pemerintah Daerah propinsi membeli obat-obat, sera, vaccin dan alat-alat kedokteran yang diperlukan, terutama dari persediaan Kementerian Kesehatan. BAB III. Tentang pencegahan penyakit. A. Usaha memperbaiki kesehatan dan mencegah timbulnya penyakit.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dengan tidak mengurangi hak, kekuasaan, kewajiban dan pekerjaan yang diserahkan kepada daerah-daerah swatantra kabupaten, kota besar atau kota kecil yang ada dalam lingkungan daerahnya, dalam keadaan istimewa, propinsi - jika perlu dengan bantuan Pemerintah Pusat - dapat menyelenggarakan usaha-usaha yang ditujukan untuk memperbaiki kesehatan rakyat dan untuk mencegah timbulnya penyakit-penyakit dalam lingkungan daerahnya. B. Dinas pencacaran.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Dewan Pemerintah Daerah propinsi menyelenggarakan urusan dinas pencacaran. BAB IV. Tentang urusan-urusan lain mengenai pemeliharaan kesehatan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Propinsi menyelenggarakan usaha pemberantasan dan pencegahan penyakit menular dan penyakit rakyat, kecuali usaha-usaha yang diselenggarakan oleh Kementerian Kesehatan tentang : a. pencegahan masuknya penyakit menular melalui darat, laut dan udara (karantina); pemberantasan dan pencegahan penyakit pes; pemberantasan dan pencegahan penyakit menular dan penyakit rakyat yang oleh Menteri Kesehatan ditentukan sebagai tugas kewajiban Kementerian Kesehatan. b. c. BAB V. Tentang pendidikan tenaga-tenaga tehnis.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Propinsi dapat menyelenggarakan pendidikan tenaga-tenaga medis-tehnis, baik tenaga tengahan maupun rendahan, untuk mendapat ijazah Pemerintah menurut peraturan-peraturan dan syarat-syarat yang ditentukan oleh Menteri Kesehatan. kepada daerah-daerah swatantra kabupaten, kota besar atau kota kecil yang ada dalam lingkungan daerahnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Propinsi dapat menyerahkan urusan yang dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-9/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Untuk mengadakan pendidikan tersebut dalam ayat (1) harus didapat izin lebih dahulu dari Menteri Kesehatan. BAB VI. Tentang penyerahan hak, tugas, kekuasaan dan kewajiban lain kepada propinsi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Urusan-urusan lain mengenai kesehatan, dengan mengingat keadaan akan diserahkan berangsur-angsur kepada propinsi dengan Peraturan Pemerintah. BAB VII. Tentang bentuk dan susunan Dinas Kesehatan Propinsi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Propinsi membentuk dan menyusun Dinas Kesehatan Propinsi, yang terdiri dari seorang dokter, sebagai Pemimpin Dinas Kesehatan dibantu oleh dokter-dokter dan pegawai-pegawai lain, menurut petunjuk-petunjuk dari Menteri Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dewan Pemerintah Daerah Propinsi menentukan wilayah pekerjaan dan tempat-tempat kedudukan dokter-dokter dan pegawai-pegawai lain dalam lingkungan daerahnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemimpin-Dinas Kesehatan Propinsi, administratif berada dibawah Pemerintahan Daerah Propinsi, medis-tehnis, di bawah Menteri Kesehatan. BAB VIII. Tentang hubungan dan kerja-sama antara pusat dan propinsi serta antara propinsi dan daerah-daerah swatantra kabupaten kota besar dan kota kecil.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-12/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jika disesuatu tempat atau daerah dalam lingkungan daerah swatantra propinsi timbul bencana alam, penyakit menular atau penyakit rakyat yang membahayakan, Menteri Kesehatan dapat meminta kepada Pemimpin-Dinas Kesehatan Propinsi agar pegawai-pegawai propinsi yang dibutuhkan diperintahkan guna membantu tempat atau daerah dimana peristiwa dimaksud di atas itu terjadi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-12/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Biaya untuk pegawai-pegawai guna keperluan tersebut dalam ayat (1) ditanggung oleh Kementerian Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-13/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dewan Pemerintah Daerah Propinsi memberi segala bantuan yang meminta oleh Menteri Kesehatan di dalam menyelenggarakan tugas kewajibannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-13/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Biaya untuk keperluan tersebut dalam ayat (1) ditanggung oleh Kementerian Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Dewan Pemerintah Daerah Propinsi memberikan bantuan kepada daerah-daerah swatantra kabupaten, kota besar dan kota kecil yang ada dalam lingkungan daerahnya, dalam menyelenggarakan tugas dan kewajiban yang bersangkutan dengan urusan kesehatan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-14/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemimpin Dinas Kesehatan Propinsi menjalankan petunjuk-",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "petunjuk yang diberikan oleh Menteri Kesehatan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-15/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintahan Daerah Propinsi memberi laporan-laporan dan keterangan-keterangan yang diminta oleh Menteri Kesehatan berkenaan dengan penyelenggaraan urusan kesehatan dalam daerahnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-15/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dewan Pemerintah Daerah Propinsi berusaha agar supaya Pemimpin Dinas Kesehatan Propinsi senantiasa dapat memenuhi panggilan-panggilan dari Menteri Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-15/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Biaya untuk memenuhi panggilan-panggilan yang dimaksud dalam ayat (3) ditanggung oleh Kementerian Kesehatan. BAB IX. Tentang tanah-tanah, bangun-bangunan, barang-barang lain dan hutang-piutang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-16/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tanah-tanah dan bangun-bangunan yang dibutuhkan untuk melaksanakan tugas-tugas yang diserahkan menurut ketentuan- ketentuan dalam peraturan ini, diserahkan kepada propinsi yang bersangkutan untuk dipakai dan diurus guna keperluannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-16/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang-barang inventaris serta barang-barang bergerak lainnya yang dibutuhkan untuk melaksanakan tugas-tugas yang diserahkan kepada propinsi diserahkan dalam hak milik untuk keperluan kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-16/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Segala hutang-piutang berhubung dengan keperluan urusan- urusan yang diserahkan kepada propinsi yang ada pada waktu penyerahan, menjadi tanggungan propinsi yang bersangkutan. BAB X. Tentang pegawai-pegawai.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-17",
+   "type": "PASAL",
+   "orderIndex": 17,
+   "label": "Pasal 17",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-17/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk menyelenggarakan tugas dalam urusan kesehatan yang diserahkan kepada propinsi : a. diserahkan pegawai-pegawai Negara untuk diangkat menjadi pegawai propinsi yang bersangkutan, diperbantukan pegawai-pegawai Negara untuk dipekerjakan kepada propinsi yang bersangkutan. b.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-17/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pegawai-pegawai Dinas Kesehatan Propinsi yang berijazah medis-tehnis terdiri dari pegawai-pegawai Kementerian Kesehatan yang diperbantukan menurut ketentuan ayat (1) sub b,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-17/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penempatan dan pemindahan pegawai-pegawai yang diperbantukan kepada propinsi yang dilakukan didalam lingkungan daerah swatantara propinsi diselenggarakan oleh Dewan Pemerintah daerah Propinsi yang bersangkutan dengan memberitahukan kepada Kementerian Kesehatan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-17/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pemindahan pegawai-pegawai yang diperbantukan kepada propinsi yang dilakukan dari sesuatu daerah swatantra propinsi kelain propinsi atau daerah-daerah swatantra kabupaten, kota besar dan kota kecil diselenggarakan oleh Kementerian Kesehatan setelah mendengar pertimbangan-pertimbangan Dewan Pemerintah Daerah Propinsi yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-17/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Penetapan dan kenaikan pangkat dan gaji dari pegawai-pegawai yang diperbantukan menurut ayat (1) sub b, diselenggarakan oleh Kementerian Kesehatan dengan memperhatikan pertimbangan- pertimbangan bersangkutan. Dewan Pemerintah Daerah Propinsi yang BAB XI. Tentang keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-18",
+   "type": "PASAL",
+   "orderIndex": 18,
+   "label": "Pasal 18",
+   "content": "Untuk penyelenggaraan urusan kesehatan dalam propinsi untuk tahun dinas yang berlaku diserahkan kepada propinsi uang sejumlah yang ditetapkan dalam ketetapan Menteri Kesehatan, sekedar perbelanjaan urusan-urusan tersebut termasuk dalam anggaran Kementerian Kesehatan. BAB XII. Penutup.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-19",
+   "type": "PASAL",
+   "orderIndex": 19,
+   "label": "Pasal 19",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-19/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Peraturan Pemerintah ini dinamakan : \"Peraturan pelaksanaan penyerahan urusan kesehatan kepada propinsi-propinsi di Jawa\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-49-tahun-1952/pasal-19/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada waktu berlakunya Peraturan Pemerintah ini maka segala ketentuan dalam peraturan-peraturan atau ketentuan-ketentuan tata-usaha yang bertentangan atau tidak sejalan dengan Peraturan Pemerintah ini dicabut c.q. diberhentikan berlakunya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-49-tahun-1952/pasal-20",
+   "type": "PASAL",
+   "orderIndex": 20,
+   "label": "Pasal 20",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik-Indonesia. Ditetapkan di Jakarta. pada tanggal 8 Desember 1952. Wakil Presiden Republik Indonesia, Ttd. MOHAMMAD HATTA. Menteri Dalam Negeri, Ttd. MOH. ROEM. Menteri Kesehatan, Ttd. LEIMENA. Diundangkan pada tanggal 10 Desember 1952. Menteri Kehakiman, Ttd. LOEKMAN WIRIADINATA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

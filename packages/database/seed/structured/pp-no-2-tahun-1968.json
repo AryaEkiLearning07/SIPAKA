@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 2,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 20,
+  "cakupan": 0.1
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-2-tahun-1968/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 20 angka 2 Peraturan Pemerintah Nomor 14 tahun 1967 (Lembaran-Negara tahun 1967 Nomor 26, Tambahan Lembaran-Negara Nomor 2834) diubah dan ditambah sehingga berbunyi sebagai berikut : Kepada anggota yang digaji menurut golongan II (Bintara), III (Pama) dan IV (Pamen-Pati) P.G.-ABRI 1968 diberikan tunjangan pangan dalam bentuk bahan (in natura) atau berupa uang sesuai dengan ketentuan pasal 13 Peraturan Pemerintah Nomor 14 tahun 1967 terhitung mulai bulan Januari 1968 sampai dengan Desember 1968.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1968/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkannya Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 1 Pebruari 1968. Pd. Presiden Republik Indonesia, SOEHARTO. Jenderal - TNI. Diundangkan di Jakarta , pada tanggal 1 Pebruari 1968. Kabinet Ampera Republik Indonesia Sekretaris, SUDHARMONO S.H. Brig. Jen. - TNI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

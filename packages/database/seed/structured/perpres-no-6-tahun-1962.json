@@ -25,18 +25,38 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-6-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua mahasiswa warga-negara Republik Indonesia diwajibkan mengucapkan \"Panca Dharma Bakti\" sebagai berikut : 1. KAMI MAHASISWA, WARGA-NEGARA KESATUAN REPUBLIK INDONESIA YANG BERDASARKAN PANCA SILA DAN BERHALUAN MANIPOL USDEK, WAJIB BERBAKTI, PERCAYA DAN TA'AT KEPADA TUHAN YANG MAHA ESA. KAMI MAHASISWA, WARGA-NEGARA KESATUAN REPUBLIK INDONESIA, WAJIB SETIA DAN TA'AT KEPADA KEPALA NEGARA KESATUAN REPUBLIK INDONESIA YANG BERDASARKAN PANCA SILA DAN BERHALUAN MANIPOL USEDK. KAMI MAHASISWA, PEMBELA DAN PENDUKUNG IDEOLOGI NEGARA \"PANCA SILA\" DAN HALUAN NEGARA \"MANIPOL USDEK\", WAJIB MENGHORMATI DAN SETIA KEPADA MARTABAT-GURU. KAMI MAHASISWA, PEMBELA DAN PENDUKUNG IDEOLOGI NEGARA \"PANCA SILA\" DAN HALUAN NEGARA \"MANIPOL USDEK\", WAJIB MENGHORMATTI DAN SETIA KEPADA GARBA ILMIAH (ALMA MATER). KAMI MAHASISWA, WARGA-NEGARA KESATUAN REPUBLIK INDONESIA WAJIB 2. 3. 4. 5. MENUNTUT DAN MENGABDI ILMU PENGETAHUAN UNTUK KEPENTINGAN BANGSA DAN NEGARA KESATUAN REPUBLIK INDONESIA DAN SELURUH UMMAT MANUSIA ATAS DASAR PERIKEMANUSIAAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "perpres-no-6-tahun-1962/pasal-2",
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Pelaksanaan ketentuan sebagaimana yang dimaksudkan dalam pasal 1 peraturan ini diserahkan kepada pimpinan dari pada lingkungan universitas masing-masing, baik Negeri, Subsidi maupun Swasta dan dilakukan sekurang-kurangnya satu kali dalam satu minggu. Pasal 3. Perataran Presiden ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 16 AGUSTUS 1962 Presiden Republik Indonesia. ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 16 AGUSTUS 1963 Sekretaris Negara, ttd. MOHD. ICHSAN.",
+   "content": "Pelaksanaan ketentuan sebagaimana yang dimaksudkan dalam pasal 1 peraturan ini diserahkan kepada pimpinan dari pada lingkungan universitas masing-masing, baik Negeri, Subsidi maupun Swasta dan dilakukan sekurang-kurangnya satu kali dalam satu minggu.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-6-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Perataran Presiden ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 16 AGUSTUS 1962 Presiden Republik Indonesia. ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 16 AGUSTUS 1963 Sekretaris Negara, ttd. MOHD. ICHSAN.",
    "versionTag": "ORIGINAL",
    "children": []
   }

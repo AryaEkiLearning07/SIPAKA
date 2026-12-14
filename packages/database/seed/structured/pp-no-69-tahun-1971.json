@@ -25,18 +25,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-69-tahun-1971/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-69-tahun-1971/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Memisahkan kekayaan Negara berupa gedung-gedung Hotel Indonesia, Hotel Bali Beach, Hotel Samudera Beach, Hotel Ambarukmo Palace dan Hotel Karya Wisata yang berada dalam lingkungan P.T. Hotel Indonesia Internasional (\"P.T. Hotel Indonesia International Corporation Limited\") untuk dipergunakan sebagai penambahan penyertaan Negara dalam modal saham P.T. 'Hotel Indonesia Internasional (\"P.T. Hotel Indonesia International Corporation Limited\") yang didirikan di Jakarta denga akta Notaris R. Kadiman Nomor 94 tertanggal 18 Maret 1960 jo. Akta Notaris Eliza Pondaag Nomor 17 tertanggal 17 Agustus 1966.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-69-tahun-1971/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Nilai uang dari kekayaan Negara yang dipisahkan sebagaimana yang dimaksudkan dalam ayat (1) Pasal ini adalah sebesar US. $. 20.460.000 (dua puluh juta empat ratus enam puluh ribu dollar Amerika Serikat) atau senilai dengan Rp.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1971/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pemisahan kekayaan Negara sebagaimana yang dimaksudkan dalam ayat (1) Pasal 1 Peraturan Pemerintah ini diatur lebih lanjut oleh Menteri Keuangan. BAB II. PELAKSANAAN PENYERTAAN MODAL.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1971/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan dari penyertaan Negara dalam modal saham P.T. Hotel Indonesia Internasional (\"P.T. Hotel Indonesia International Corporation Limited\") sebagaimana yang dimaksudkan dalam ayat (1) Pasal 1 Peraturan Pemerintah ini dilakukan menurut ketentuan- ketentuan Kitab Undang-undang Hukum Dagang Stbl. 1847 : 23 sebagaimana yang telah beberapa kali dirobah dan ditambah terakhir dengan Undang-undang Nomor 4 Tahun 1971 (Lembaran-Negara Republik Indonesia Tahun 1971 Nomor 20; Tambahan Lembaran-Negara Republik Indonesia Nomor 2959) dengan memperhatikan ketentuan yang termaktub dalam Peraturan Pemerintah Nomor 12 Tahun 1969 (Lembaran-Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran-Negara Republik Indonesia Nomor 2894). BAB III. KETENTUAN PENUTUP.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1971/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Hal-hal,yang belum cukup diatur dalam Peraturan Pemerintah ini akan diatur tersendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1971/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari tanggal diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Oktober 1971. Presiden Republik Indonesia, SOEHARTO. Jenderal T.N.I Diundangkan di Jakarta pada tanggal 30 Oktober 1971. Sekretaris Negara Republik Indonesia ALAMSJAH. Letnan Jenderal T.N.I. -------------------------------- CATATAN Kutipan : LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG Sumber : LN 1971/89",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

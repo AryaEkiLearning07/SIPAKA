@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
+  "bab": 4,
   "pasal": 12,
   "ayat_angka": 2,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.8
  },
  "nodes": [
   {
@@ -36,7 +38,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 59 Tahun 2OOl tentang Lembaga Perlindungan Konsumen Swadaya Masyarakat (Lembaran Negara Republik Indonesia Tahun 2001 Nomor IO4, Tambahan Lembaran Negara Republik Indonesia Nomor 4127), diubah sebagai berikut: J. Ketentuan angka 4 dan angka 5 Pasal 1 diubah, sehingga berbunyi sebagai berikut: Pasal 1 . . SK No 018002 A REPUBLIK INDONESIA Dalam Peraturan Pemerintah ini yang dimaksud dengan",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -182,18 +184,28 @@
      "type": "ANGKA",
      "orderIndex": 4,
      "label": "Angka 4",
-     "content": "Diantara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi sebagai berikut: BAB IVA KETENTUAN PERALIHAN Pasal 10A LPKSM yang telah terbentuk sebelum Peraturan Pemerintah ini berlaku tetap diakui sepanjang telah terdaftar pada Pemerintah Daerah Kabupaten/Kota. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No 018004 A PRESIOEN REPUBLIK INDONESTA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 2019 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2019 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OT9 NOMOR 258 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Bidang Hukum dan undangan, S vanna Djaman SK No 018005 A REPUBLIK INDONESIA",
+     "content": "Diantara BAB IV dan BAB V disisipkan 1 (satu) bab, yakni BAB IVA sehingga berbunyi sebagai berikut: BAB IVA KETENTUAN PERALIHAN Pasal 10A LPKSM yang telah terbentuk sebelum Peraturan Pemerintah ini berlaku tetap diakui sepanjang telah terdaftar pada Pemerintah Daerah Kabupaten/Kota.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-89-tahun-2019/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar SK No 018004 A PRESIOEN REPUBLIK INDONESTA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 2019 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2019 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OT9 NOMOR 258 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Bidang Hukum dan undangan, S vanna Djaman SK No 018005 A REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..9): [3, 4, 5, 6, 7, 8]"
+   "CAKUPAN RENDAH: hanya 80% judul pasal di PDF yang terbaca (5 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [3, 4, 5, 6, 7, 8, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

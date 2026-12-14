@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 10,
-  "pasal": 201,
-  "ayat_angka": 392,
-  "huruf": 362
+  "pasal": 208,
+  "ayat_angka": 398,
+  "huruf": 365,
+  "pasal_di_pdf": 227,
+  "cakupan": 0.916
  },
  "nodes": [
   {
@@ -931,30 +933,20 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "De.da. yang dibayarkan sebagaimana dimaksud pada ayat (3) merupakan penerimaan negara bukan pajak atau penerimaan daerah yang diatur sesuai dengan ketentuan peratu ran perundang-undangan. Pasal 1 1 Apabila dalam jangka .u\"i.t, paling lama 6 (enam) bulan terhitung sejak surat tagihan sebagaimana dimaksud dalam Pasal 10 ayat (3) diterima, Perusahaan perkebunan:",
+       "content": "De.da. yang dibayarkan sebagaimana dimaksud pada ayat (3) merupakan penerimaan negara bukan pajak atau penerimaan daerah yang diatur sesuai dengan ketentuan peratu ran perundang-undangan.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-10/ayat-5/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "telah membayar denda dan tidak memenuhi batasan luas",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-10/ayat-5/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "tidak membayar denda dan tidak memenuhi batasan,luas maksimirm atau luas minimum; atau maksimum atau luas minimum, dikenai sanksi pencabutan perizinan Berusaha perkebunan. Paragtaf 2 Fasilitasi Pembangunan Kebun Masyarakat",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Apabila dalam jangka .u\"i.t, paling lama 6 (enam) bulan terhitung sejak surat tagihan sebagaimana dimaksud dalam Pasal 10 ayat (3) diterima, Perusahaan perkebunan: a. telah membayar denda dan tidak memenuhi batasan luas b. tidak membayar denda dan tidak memenuhi batasan,luas maksimirm atau luas minimum; atau maksimum atau luas minimum, dikenai sanksi pencabutan perizinan Berusaha perkebunan. Paragtaf 2 Fasilitasi Pembangunan Kebun Masyarakat",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-26-tahun-2021/pasal-12",
@@ -1962,11 +1954,20 @@
      "type": "PASAL",
      "orderIndex": 40,
      "label": "Pasal 40",
-     "content": "Kegiatan pencarian dan pengumpulan SDG Tanaman Perkebunan dapat dilakukan di dalam dan/atau di luar habitat Tanaman Perkebunan. Pasal 4 1",
+     "content": "Kegiatan pencarian dan pengumpulan SDG Tanaman Perkebunan dapat dilakukan di dalam dan/atau di luar habitat Tanaman Perkebunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-40/ayat-1",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-41/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1975,7 +1976,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-40/ayat-2",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-41/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -3549,7 +3550,7 @@
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
-         "content": "dilengkapi salinan sah penclakan tlak PVT, dalam hal Hak PVT dimaksud pernah ditolak. (21 Dalanr hal surat permohonan Hak PVT sebagairnana dimaksud pada ayat (1) hunrf b tidak diterbitkan, dapat menggunakan surat keterangan dari pejabat yang berwenang di suatu negara Pasal 80 . SK No 094837 A REPUBLIK INDONESIA",
+         "content": "dilengkapi salinan sah penclakan tlak PVT, dalam hal Hak PVT dimaksud pernah ditolak. (21 Dalanr hal surat permohonan Hak PVT sebagairnana dimaksud pada ayat (1) hunrf b tidak diterbitkan, dapat menggunakan surat keterangan dari pejabat yang berwenang di suatu negara",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -3562,7 +3563,7 @@
      "type": "PASAL",
      "orderIndex": 80,
      "label": "Pasal 80",
-     "content": "",
+     "content": "SK No 094837 A REPUBLIK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -3849,7 +3850,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Setiap Orang atau badan hukum selama jangka waktu pengumuman sebagaimana dimaksud dalam Pasal 85 ayat (1), dapat mengajukan keberatan secara tertulis atas permohonan Hak PVT kepada Kantor PVT dengan , mencantumkan alasan keberatan. Pemohon terhadap Pasal 87.",
+       "content": "Setiap Orang atau badan hukum selama jangka waktu pengumuman sebagaimana dimaksud dalam Pasal 85 ayat (1), dapat mengajukan keberatan secara tertulis atas permohonan Hak PVT kepada Kantor PVT dengan , mencantumkan alasan keberatan. Pemohon terhadap",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -3953,7 +3954,7 @@
      "type": "PASAL",
      "orderIndex": 91,
      "label": "Pasal 91",
-     "content": "SK No 094841 A REPUBLIK INDONESIA -4t- Pasal 9 1",
+     "content": "SK No 094841 A REPUBLIK INDONESIA -4t-",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -4009,7 +4010,7 @@
      "type": "PASAL",
      "orderIndex": 94,
      "label": "Pasal 94",
-     "content": "",
+     "content": "(21 Kantor PVT dalam melaksanakan pemeriksaan dapat meminta bantuan ahli dan/atau fasilitas yang diperlukan termasuk inforniasi dari institusi lain baik di dalam negeri maupun di luar negeri.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -4027,6 +4028,24 @@
        "orderIndex": 2,
        "label": "Ayat (2)",
        "content": "Dalam hal Pemeriksaan Substantif secara teknis fia\"t dapat dilakukan sebagaimana dimaksud pada ayat (1), dapat dilakukan di luar fasilitas uji penreiiksaan Substantif milik Kantor PVT atas persetujuan kepala Kantor PVT. Pasal 95. . . SK No 094842 A REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-94/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Untuk pengamatan sifat tertentu, antara lain ketahanan hama dan/atau penyakit, kandungan senyawa kimia, dan pengujian laboratorium dapat dilakukan pengujian tambahan di tempat yang berbeda.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-94/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Pengujian sebagaimana dimaksud pada ayat (3) ditetapkan oleh kepala Kantor PVT dan diberitahukan kepada pemohon.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -4064,25 +4083,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Kantor PVT menentukan lokasi, waktu, dan pelaksanaan Pemeriksaan Substantif sebagaimana dimaksud dalam Pasal 94. (21 Kantor PVT dalam melaksanakan pemeriksaan dapat meminta bantuan ahli dan/atau fasilitas yang diperlukan termasuk inforniasi dari institusi lain baik di dalam negeri maupun di luar negeri.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-96/ayat-3",
-       "type": "AYAT",
-       "orderIndex": 3,
-       "label": "Ayat (3)",
-       "content": "Untuk pengamatan sifat tertentu, antara lain ketahanan hama dan/atau penyakit, kandungan senyawa kimia, dan pengujian laboratorium dapat dilakukan pengujian tambahan di tempat yang berbeda.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-96/ayat-4",
-       "type": "AYAT",
-       "orderIndex": 4,
-       "label": "Ayat (4)",
-       "content": "Pengujian sebagaimana dimaksud pada ayat (3) ditetapkan oleh kepala Kantor PVT dan diberitahukan kepada pemohon.",
+       "content": "Kantor PVT menentukan lokasi, waktu, dan pelaksanaan Pemeriksaan Substantif sebagaimana dimaksud dalam",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -4147,73 +4148,9 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Dalam hal permohonan Hak PVI diberikan sebagaimana dimaksud dalarn Pasal 98, kepala Kantor pVT memberitahukan secara resmi persetujuan pemberian Hak PYT kepada pemohon Hak PVT. Sertifikat Hak PVT sebagaimana dimaksud dalam Pasal 99 ayat (21paling sedikit memuat:",
+       "content": "Dalam hal permohonan Hak PVI diberikan sebagaimana dimaksud dalarn Pasal 98, kepala Kantor pVT memberitahukan secara resmi persetujuan pemberian Hak PYT kepada pemohon Hak PVT.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "nomor sertifikat Hak PVT;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "jenis tanaman;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "nama varietas tanaman;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "nama dan alamat perrregang Hak PVT;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "nama pemulia tanaman;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-f",
-         "type": "HURUF",
-         "orderIndex": 6,
-         "label": "Huruf f",
-         "content": "tanggal pemberian FIak PVT; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-1/huruf-g",
-         "type": "HURUF",
-         "orderIndex": 7,
-         "label": "Huruf g",
-         "content": "jangka waktu dan tanggal berakhirnya Hak PVT. (21 Sertifikat Hak PVT sebagaimana dimaksud pada ayat (1) ditetapkan oieh kepala Kantor PVT.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-26-tahun-2021/pasal-99/ayat-2",
@@ -4229,9 +4166,92 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Hak PVT yang telah diberikan sebagaimana dimaksud pada ayat (21 dicatat dalam daftar umum pVT dan diumumkan dalam berita resmi PVT. Pasal 100. . . SK No 094844 A REPUBLIK INDONESIA Pasal 10O",
+       "content": "Hak PVT yang telah diberikan sebagaimana dimaksud pada ayat (21 dicatat dalam daftar umum pVT dan diumumkan dalam berita resmi PVT. Pasal 100. . . SK No 094844 A REPUBLIK INDONESIA",
        "versionTag": "ORIGINAL",
        "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-100",
+     "type": "PASAL",
+     "orderIndex": 100,
+     "label": "Pasal 100",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Sertifikat Hak PVT sebagaimana dimaksud dalam Pasal 99 ayat (21paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "nomor sertifikat Hak PVT;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "jenis tanaman;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "nama varietas tanaman;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "nama dan alamat perrregang Hak PVT;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "nama pemulia tanaman;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "tanggal pemberian FIak PVT; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-100/ayat-1/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "jangka waktu dan tanggal berakhirnya Hak PVT. (21 Sertifikat Hak PVT sebagaimana dimaksud pada ayat (1) ditetapkan oieh kepala Kantor PVT.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
       }
      ]
     },
@@ -4454,7 +4474,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Lahan pengganti sebagaimana dimaksud dalam Pasal 103 ayat (3) huruf d harus memenuhi kriteria kesesuaian lahan dan dalam kondisi siap tanam. (21 Lahan pengganti sebagaimana. dimaksud pada ayat (1) dapat diperoleh dari: Lahan butdi'daya pertanian yang diahhfungsikan wajib diberikan ganti rugi oleh pihak yang mengalihfungsikan. t2\\ Selain ganti rugi sebagairnana dimaksud pada ayat (1) pihak yang mengalihfungsikan wajib mengganti nilai investasi infradtruktrrr pada lahan budi daya pertanian yang dialihfungsikan. (4)",
+       "content": "Lahan pengganti sebagaimana dimaksud dalam Pasal 103 ayat (3) huruf d harus memenuhi kriteria kesesuaian lahan dan dalam kondisi siap tanam. (21 Lahan pengganti sebagaimana. dimaksud pada ayat (1) dapat diperoleh dari:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -4491,7 +4511,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Penentuan lahan pengganti sebagaimana dimaksud pada ayat (1), harus mempertimbangkan: Penggantian nilai investasi infrastruktur sebagaimana dimaksud pada ayat (2) diperuntukkan bagi pembiayaan pernbangunan infrastruktur di lokasi lahan pengganti. Besaran nilai investasi infrastruktur sebagaimana dimalr'sudpada ayat (2) didasarkan ta.ksiran nilai investasi infqqstrukt-ur pada:",
+       "content": "Penentuan lahan pengganti sebagaimana dimaksud pada ayat (1), harus mempertimbangkan:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -4499,7 +4519,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "luasan hamparan lahan; . lahan yang dialihfungsikan yang telah dibangun; dan",
+         "content": "luasan hamparan lahan; .",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -4508,7 +4528,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "tingkat produktivitas lahan; dan lahan pengganti yang diperlukan. , SK No 094848 A",
+         "content": "tingkat produktivitas lahan; dan",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -4517,14 +4537,61 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "kondisi infrastruktur dasar. Pasal r 10 Alih fungsi lahan budi daya pertanian Calam rangka pengadaan tanah untuk kepentingan umum dan/atau proyek strategis nasional diusulkan oleh pihak yang akan mengalihfungsikan lahan budi daya pertanian kepada Pemerintah sesuai dengan ketentuan peraturan perLlndang-undangan. Pasal 1 1 1",
+         "content": "kondisi infrastruktur dasar. Pasal r 10 Alih fungsi lahan budi daya pertanian Calam rangka pengadaan tanah untuk kepentingan umum dan/atau proyek strategis nasional diusulkan oleh pihak yang akan mengalihfungsikan lahan budi daya pertanian kepada Pemerintah sesuai dengan ketentuan peraturan perLlndang-undangan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-111",
+     "type": "PASAL",
+     "orderIndex": 111,
+     "label": "Pasal 111",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Lahan butdi'daya pertanian yang diahhfungsikan wajib diberikan ganti rugi oleh pihak yang mengalihfungsikan. t2\\ Selain ganti rugi sebagairnana dimaksud pada ayat (1) pihak yang mengalihfungsikan wajib mengganti nilai investasi infradtruktrrr pada lahan budi daya pertanian yang dialihfungsikan. (4)",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Penggantian nilai investasi infrastruktur sebagaimana dimaksud pada ayat (2) diperuntukkan bagi pembiayaan pernbangunan infrastruktur di lokasi lahan pengganti. Besaran nilai investasi infrastruktur sebagaimana dimalr'sudpada ayat (2) didasarkan ta.ksiran nilai investasi infqqstrukt-ur pada:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "lahan yang dialihfungsikan yang telah dibangun; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "lahan pengganti yang diperlukan. , SK No 094848 A",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-109/ayat-5",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -4533,7 +4600,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-109/ayat-6",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
@@ -4541,7 +4608,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-109/ayat-6/huruf-a",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-6/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -4550,7 +4617,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-109/ayat-6/huruf-b",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-6/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -4559,7 +4626,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-109/ayat-6/huruf-c",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-111/ayat-6/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -6353,7 +6420,7 @@
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
-         "content": "pen!,arnonan lokasi. antarkandang; SK No 094870 A Pasal 169. REPUBLIK INDONESIA -70_",
+         "content": "pen!,arnonan lokasi. antarkandang; SK No 094870 A",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -6366,7 +6433,7 @@
      "type": "PASAL",
      "orderIndex": 169,
      "label": "Pasal 169",
-     "content": "Pengelolaan ternak dalam Kawasan penggembalaan Umum sebagaimana dimaksud dalam Pasal 167 huruf b dilakukan dengan memperhatikan: a. jenis dan jumlah ternak yang memanfaatkan Kawh.san Penggembalaan Umum disesuaikan dengan kapasitas tampung kawasan; b. pengaturan penggembalaan ternak melalui sistem rotasi untuk menghindari penurunan kuantitas dan kualitas Tpr; c. aspek kesejahteraan hewan; dan d. pemberian pelayanan peternakan dan kesehatan hewan - f. inseminasibuatan; paling kurang pelayanan:",
+     "content": "REPUBLIK INDONESIA -70_ Pengelolaan ternak dalam Kawasan penggembalaan Umum sebagaimana dimaksud dalam Pasal 167 huruf b dilakukan dengan memperhatikan: a. jenis dan jumlah ternak yang memanfaatkan Kawh.san Penggembalaan Umum disesuaikan dengan kapasitas tampung kawasan; b. pengaturan penggembalaan ternak melalui sistem rotasi untuk menghindari penurunan kuantitas dan kualitas Tpr; c. aspek kesejahteraan hewan; dan d. pemberian pelayanan peternakan dan kesehatan hewan - f. inseminasibuatan; paling kurang pelayanan:",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -6468,11 +6535,20 @@
      "type": "PASAL",
      "orderIndex": 171,
      "label": "Pasal 171",
-     "content": "Untuk mempertahankan keberlanjutan penyediaan pakan, Kawasan Penggembalaan Umum harus dilengkapi crengan kebun bibit dan kebun potong HpT. Paragraf 5 SK No 094871 A REPUBLIK INDONESIA -7t- Paragraf 5 Pengawasan Pasal I72 Pengawasan terhadap pengelolaan Kawasan Pengger,rbalaan Umum dilakukan oleh: a. bupati/wali kota; b. Menteri; c. menteri yang menyelenggarakan urllsan pemerintahan di d. menteri yang menyelenggarakan urusan pemerintahan di e. menteri yang menyelenggarakan urusan pemerintahan bidang lingkungan hidup; dan bidang kehutanan; dalam negeri, sesuai dengan kewenangannya. PasAl 173",
+     "content": "Untuk mempertahankan keberlanjutan penyediaan pakan, Kawasan Penggembalaan Umum harus dilengkapi crengan kebun bibit dan kebun potong HpT. Paragraf 5 SK No 094871 A REPUBLIK INDONESIA -7t- Paragraf 5 Pengawasan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-172",
+     "type": "PASAL",
+     "orderIndex": 172,
+     "label": "Pasal 172",
+     "content": "Pengawasan terhadap pengelolaan Kawasan Pengger,rbalaan Umum dilakukan oleh: a. bupati/wali kota; b. Menteri; c. menteri yang menyelenggarakan urllsan pemerintahan di d. menteri yang menyelenggarakan urusan pemerintahan di e. menteri yang menyelenggarakan urusan pemerintahan bidang lingkungan hidup; dan bidang kehutanan; dalam negeri, sesuai dengan kewenangannya. PasAl 173",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-1",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -6481,7 +6557,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-2",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -6489,7 +6565,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-2/huruf-a",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -6498,7 +6574,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-2/huruf-b",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -6509,7 +6585,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-3",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -6517,7 +6593,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -6526,7 +6602,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -6535,7 +6611,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-3/huruf-c",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-3/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -6546,7 +6622,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-4",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -6555,7 +6631,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-171/ayat-5",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-172/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -7997,55 +8073,9 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Penilaian kelayakan dokumen Obat Hewan sebagaimana dimaksud dalam Pasal 2O9 dilakukan oleh otoritas veteriner kesehatan Hewan. e..rgl'rii^r, Obat Hewan sebagaimana dimaksud dalam Pasal 2O9 dilakukan oleh laboratorium veteriner yang terakreditasi atau yang ditetapkan oleh Menteri. (21 Pengujian Obat Hewan sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan standar yang ditetapkan dalam Farmakope Obe.t Hewan Indonesia (FOHI) atau rujukan/acuarr/kompendium resmi yanb sejenis yang diakui secara internasional. Distribusi Obat Hewan di dalam negeri sebagaimana dimaksud dalam Pa.sal 2 13 huruf a dilakukan oleh Pelaku Usaha Obat Hewan meliputi:",
+       "content": "Penilaian kelayakan dokumen Obat Hewan sebagaimana dimaksud dalam Pasal 2O9 dilakukan oleh otoritas veteriner kesehatan Hewan.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "produsen; Bahan Baku Ctbat Hewan kepada produsen yang memproduksi Produk Jadi dan distributor Obat llewan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "importir; bahan setengah jadi Obat Hewan kepa-da produsen Obat Hewan; dan/atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "distributor; Produk Jadi kepada distribntor Obat Hewan. ,",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-1/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "depo; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-1/huruf-e",
-         "type": "HURUF",
-         "orderIndex": 5,
-         "label": "Huruf e",
-         "content": "apotek veteriner, pet shop, poultry shop, dan toko Obat Hewan. (21 Distribusi Obat Hewan sebagaimana dimaksud pada ayat (1) hun:f a dilakukan oleh produsen yang memproduksi:",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-2",
@@ -8061,11 +8091,85 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dalam hal Obat Hewan berasal dari PRG, Obat Hewan harus memenuhi ketentuan peraturan perundang- undangan di bidang keamanan hayati. Pasal 21 1 Setiap Obat Hewan yang telah memperoleh Nomor Pendaftaran Obat Heu'an dapat dirrji kembali mutu dan keamanannya setiap waktu. Distribusi Obat Hewan sebagaimana dimaksud pacla ayat (1) huruf b dilakukan oleh importir: Bahan Baku Obat Hewan dengan klasifikasi obat keras hanya dapat didistribusikan oleh produsen, importir, dan distributor Obat Hewan sebagaimana dimaksud dalam Pasal 214 ayaL (1) huruf a, huruf b, dan huruf c kepada produsen yang memproduksi Obat Hewan.",
+       "content": "Dalam hal Obat Hewan berasal dari PRG, Obat Hewan harus memenuhi ketentuan peraturan perundang- undangan di bidang keamanan hayati.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-211",
+     "type": "PASAL",
+     "orderIndex": 211,
+     "label": "Pasal 211",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "e..rgl'rii^r, Obat Hewan sebagaimana dimaksud dalam Pasal 2O9 dilakukan oleh laboratorium veteriner yang terakreditasi atau yang ditetapkan oleh Menteri. (21 Pengujian Obat Hewan sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan standar yang ditetapkan dalam Farmakope Obe.t Hewan Indonesia (FOHI) atau rujukan/acuarr/kompendium resmi yanb sejenis yang diakui secara internasional. Distribusi Obat Hewan di dalam negeri sebagaimana dimaksud dalam Pa.sal 2 13 huruf a dilakukan oleh Pelaku Usaha Obat Hewan meliputi:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "produsen; Bahan Baku Ctbat Hewan kepada produsen yang memproduksi Produk Jadi dan distributor Obat llewan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "importir; bahan setengah jadi Obat Hewan kepa-da produsen Obat Hewan; dan/atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "distributor; Produk Jadi kepada distribntor Obat Hewan. ,",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "depo; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "apotek veteriner, pet shop, poultry shop, dan toko Obat Hewan. (21 Distribusi Obat Hewan sebagaimana dimaksud pada ayat (1) hun:f a dilakukan oleh produsen yang memproduksi:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Setiap Obat Hewan yang telah memperoleh Nomor Pendaftaran Obat Heu'an dapat dirrji kembali mutu dan keamanannya setiap waktu. Distribusi Obat Hewan sebagaimana dimaksud pacla ayat (1) huruf b dilakukan oleh importir: Bahan Baku Obat Hewan dengan klasifikasi obat keras hanya dapat didistribusikan oleh produsen, importir, dan distributor Obat Hewan sebagaimana dimaksud dalam Pasal 214 ayaL (1) huruf a, huruf b, dan huruf c kepada produsen yang memproduksi Obat Hewan.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -8074,7 +8178,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -8083,7 +8187,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-3/huruf-c",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-3/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -8094,7 +8198,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-4",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -8102,7 +8206,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-4/huruf-a",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-4/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -8111,7 +8215,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-4/huruf-b",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-4/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -8120,7 +8224,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-4/huruf-c",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-4/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -8129,7 +8233,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-4/huruf-d",
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-4/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -8140,7 +8244,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-5",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -8149,7 +8253,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-26-tahun-2021/pasal-209/ayat-6",
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-211/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
@@ -8385,7 +8489,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Dalam melaksanakan pengawasan sebagairnana dimaksud dalarn Pasal 219, pengawas Obat Hewan berwenang untuk: Menteri,. gubernur, dan/at upati/rvali kota sesuai dengan kewenanga.nnya berkewajiban melakukan perrbinaan terhadap Penyediaarr Obat Hewan dan Peredaran Obat Hewan. (.21 Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan melalui:",
+       "content": "Dalam melaksanakan pengawasan sebagairnana dimaksud dalarn Pasal 219, pengawas Obat Hewan berwenang untuk:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -8393,7 +8497,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "melakukan perneriksaan terhadap dipenuhinya . ketentuan Perizioan Usaha Penyediaan Obat Hewan sosialisasi;",
+         "content": "melakukan perneriksaan terhadap dipenuhinya . ketentuan Perizioan Usaha Penyediaan Obat Hewan",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -8402,7 +8506,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "melakukan pemeriksaan terhadap pemenuhan ,atau dan Feredaran Obat llewan; penerapa.n CPOHB; pemantauan dan pendampingan kegiatan usahanya; dan",
+         "content": "melakukan pemeriksaan terhadap pemenuhan ,atau dan Feredaran Obat llewan; penerapa.n CPOHB;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -8411,7 +8515,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "melakukan pemeriksaan terhadap Obat Hewan, unit usaha Penyediaan Obat Hewan dan Peredaran Obat Hewan serta alat dan cara pengangkutannya; evaluasi pemenrrhan persyaratan dalam menlalankan usahanya. Ketentrrar, r,,.r,*.,L1t rlrft\"san obai, Hewan dan pembinaan sebagaimana dimaksud dalam Pasal 2 18, Pasal 2lg, Pasal 22O, dan Pasal22l diatur dengan Peraturan Menteri. BABVII ... SK No 094890 A REPUBLIK INDONESIA",
+         "content": "melakukan pemeriksaan terhadap Obat Hewan, unit usaha Penyediaan Obat Hewan dan Peredaran Obat Hewan serta alat dan cara pengangkutannya;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -8502,7 +8606,54 @@
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
-         "content": "pencabutanPerizinan Berusaha Obat Hewan. Paragraf 8 Pembinaan Pasal221",
+         "content": "pencabutanPerizinan Berusaha Obat Hewan. Paragraf 8 Pembinaan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-26-tahun-2021/pasal-221",
+     "type": "PASAL",
+     "orderIndex": 221,
+     "label": "Pasal 221",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-26-tahun-2021/pasal-221/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Menteri,. gubernur, dan/at upati/rvali kota sesuai dengan kewenanga.nnya berkewajiban melakukan perrbinaan terhadap Penyediaarr Obat Hewan dan Peredaran Obat Hewan. (.21 Pembinaan sebagaimana dimaksud pada ayat (1) dilakukan melalui:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-221/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "sosialisasi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-221/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pemantauan dan pendampingan kegiatan usahanya; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-26-tahun-2021/pasal-221/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "evaluasi pemenrrhan persyaratan dalam menlalankan usahanya. Ketentrrar, r,,.r,*.,L1t rlrft\"san obai, Hewan dan pembinaan sebagaimana dimaksud dalam Pasal 2 18, Pasal 2lg, Pasal 22O, dan Pasal22l diatur dengan Peraturan Menteri. BABVII ... SK No 094890 A REPUBLIK INDONESIA",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -8971,10 +9122,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..237): [11, 19, 41, 46, 72, 98, 100, 110, 111, 112]…"
+   "CAKUPAN RENDAH: hanya 91% judul pasal di PDF yang terbaca (227 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..237): [19, 46, 72, 98, 110, 112, 113, 114, 115, 116]…"
   ],
   "publishMode": "QUARANTINE"
  }

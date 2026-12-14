@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 2,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "pasal": 17,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 17,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -38,7 +40,17 @@
    "title": "PERATURAN PEMERINTAH TENTANG PEMBENTUKAN BADAN PIMPINAN UMUM",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "(1) (2) Dengan nama Badan Pimpinan Umum Asuransi, selanjutnya disebut B.P.U. tugas Asuransi, dibentuk suatu Badan Pimpinan Umum yang diserahi mengadakan kerjasama dan kesatuan tindakan dalam mengurus perusahaan negara yang berusaha dalam lapangan perasuransian serta mengawasi pekerjaan menguasai dan mengurus perusahaan negara tersebut, sebagai dimaksud dalam Pasal 20 ayat (1) sub c dan sub d Undang- undang Nomor. 19/Prp. Tahun 1960 tentang Perusahaan Negara. Perusahaan negara dimaksud dalam ayat (1) adalah : a. Perusahaan Negara Asuransi Kerugian Eka Chandra yang didirikan dengan Peraturan Pemerintah Nomor 14 Tahun 1961; Perusahaan Negara Asuransi Kerugian Eka Karya yang didirikan dengan b. c. d. Peraturan Pemerintah Nomor 15 Tahun 1961; Perusahaan Negara Asuransi Kerugian EKa Nusa yang didirikan dengan Peraturan Pemerintah Nomor 16 Tahun 1961; dan perusahaan negara dalam lapangan perasuransian lainnya yang akan ditunjuk oleh Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-13-tahun-1961/bab-ii",
@@ -48,15 +60,215 @@
    "title": "ANGGARAN DASAR",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan : a. b. c. d. e \"Pemerintah\" ialah Presiden Republik Indonesia; \"Menteri\" ialah Menteri Keuangan; \"B.P.U.\" ialah B.P.U. Asuransi; \"Perusahaan\" ialah perusahaan dimaksud dalam Pasal 1 ayat (2); .\"Direksi\" ialah direksi perusahaan dimaksud dalam Pasal 1 ayat (2). Tempat kedudukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "B.P.U. berkedudukan di Jakarta. Tugas dan Kewajiban.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "(1) (2) Tugas B.P.U. ialah: a. mengadakan kerjasama dan kesatuan perusahaan negara dimaksud dalam pasal 1 ayat (2); mengawasi pekerjaan menguasai dan mengurus perusahaan negara dimaksud dalam Pasal 1 ayat (2). tindakan dalam mengurus b. Yang dimaksud dengan mengadakan kerjasama dan kesatuan tindakan ialah kerjasama dan kesatuan tindakan dalam lapangan management, antara lain pembelanjaan, organisasi, administrasi, personalia, sosial, marketing termasuk sales promotion. Keanggotaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "(1) B.P.U. terdiri dari sekurang-kurangnya 3 dan sebanyak- banyaknya 7 anggota. Salah seorang anggota diangkat sebagai ketua B.P.U. (2)",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-5/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Gaji dan penghasilan lain para anggota B.P.U. ditetapkan oleh Menteri dengan mengingat ketentuan yang ditetapkan dengan atau berdasarkan Undang- undang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Anggota B.P.U. adalah warga negara Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "(1) (2) (1) (2) (3) (4) (5) Antara anggota B.P.U demikian juga antara anggota B.P.U. dan anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus, maupun menurut garis ke samping, termasuk menantu dan ipar, kecuali jika diizinkan oleh Pemerintah. Jika setelah pengangkatan mereka masuk periparan yang terlarang itu, maka untuk dapat melanjutkan jabatannya diperlukan izin Pemerintah. Anggota B.P.U tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung pada perkumpulan/perusahaan lain yang berusaha dalam lapangan yang bertujuan mencari laba.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "Anggota B.P.U. diangkat oleh Pemerintah atas usul Menteri untuk selama- lamanya 5 tahun. Setelah waktu itu berakhir anggota yang bersangkutan dapat diangkat kembali. Dalam hal-hal tersebut di bawah ini Pemerintah dapat memperhentikan anggota B.P.U., meskipun waktu tersebut dalam ayat (1) belum berakhir: a. b. c. atas permintaan sendiri; karena tindakan yang merugikan Perusahaan; karena tindakan atau sikap yang bertentangan dengan kepentingan Negara; karena meninggal dunia. d. Pemberhentian karena alasan tersebut dalam ayat (2) sub b dan c, jika merupakan suatu pelanggaran dari peraturan hukum pidana, merupakan pemberhentian tidak dengan hormat. Sebelum pemberhentian karena alasan tersebut dalam ayat (2) sub b dan sub c dilakukan, anggota B.P.U. yang bersangkutan diberi kesernpatan untuk membela diri, hal mana harus dilaksanakan dalam waktu satu bulan setelah anggota B.P.U yang bersangkutan diberitahukan tentang niat akan pemberhentian itu oleh Menteri. Selama persoalan tersebut dalam ayat (4) belum diputus, maka Menteri dapat memberhentikan untuk sementara waktu anggota B.P.U. yang bersangkutan. Jika dalam waktu dua bulan setelah pemberhentian sementara dijatuhkan belum ada keputusan mengenai pemberhentian anggota B.P.U. berdasarkan ayat (3), maka pemberhentian sementara itu menjadi batal dan anggota B.P.U. yang bersangkutan dapat segera menjalankan jabatannya lagi, kecuali bilamana untuk keputusan pemberhentian tersebut diperlukan keputusan pengadilan dalam hal mana hal itu harus diberitahukan kepada yang bersangkutan. Tata tertib.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Tata - tertib dan cara menjalankan pekerjaan B.P.U. diatur dalam suatu peraturan yang ditetapkan oleh B.P.U. Tanggung Jawab.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "(1) (2) B.P.U. wajib memberikan pendapatnya mengenai anggaran Perusahaan, perubahan anggaran Perusahaan, anggaran tambahan Perusahaan, laporan perhitungan hasil usaha berkala dan kegiatan perusahaan serta laporan perhitungan tahunan Perusahaan kepada Menteri. B.P.U. wajib memberikan laporan kepada Menteri mengenai segala kegiatan dan pekerjaan yang dilakukannya.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-10/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Mengenai pelaksanaan tugasnya B.P.U. bertanggungjawab kepada Menteri. Hubungan B.P.U. dengan Perusahaan dibawahnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "(1) (2) Dengan tidak mengurangi ketentuan dalam Pasal 12 dan Pasal 13, B.P.U. tugas dan pekerjaan antara menetapkan sifat hubungan, pembagian Perusahaan satu sama lain dan antara Perusahaan dengan B. P.U. Keputusan B.P.U. dimaksud dalam ayat (1) mengikat Perusahaan yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-12/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "B.P.U. mengawasi Direksi dalam menjalankan pekerjaan menguasai dan mengurus Perusahaan dan menjaga supaya keputusan B.P.U. dan ketentuan dalam Anggaran Dasar Perusahaan ditaati.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-12/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Untuk kepentingan pelaksanaan tugasnya anggota B.P.U. baik bersama maupun sendiri berhak: a. b. meminta segala keterangan mengenai Perusahaan dan memeriksa buku dan surat Perusahaan; memasuki bangunan, halaman dan tempat lain yang dipergunakan oleh Perusahaan; c.menghadiri rapat Direksi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-12/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "B.P.U. berhak memberi pendapatnya, baik diminta ataupun tidak Direksi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-13-tahun-1961/pasal-12/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "B.P.U. berhak mengajukan usul kepada Menteri mengenai pemberhentian anggota Direksi menurut Pasal 8 Undang-undang No. 19/Prp. Tahun 1960 tentang Perusahaan Negara. (5) (6) (1) (2) (3) B.P.U. berhak mengajukan saran kepada Menteri mengenai pengangkatan anggota Direksi. Untuk kepentingan pelaksanaan tugasnya B.P.U. berhak menggunakan tenaga ahli atas biaya Perusahaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "B.P.U menetapkan cara dan waktu pengiriman laporan perhitungan hasil usaha tahunan berkala dan kegiatan Perusahaan serta Perusahaan kepada Menteri. Direksi wajib memberikan segala keterangan dan bantuan yang diperlukan oleh anggota B.P.U dalam melaksanakan tugasnya dengan sebaik-baiknya. Untuk dapat melakukan tindakan dan tindakan hukum disebut di bawah ini Direksi harus mendapat persetujuan tertulis lebih dahulu dari B.P.U.: a. laporan perhitungan mendirikan atau menutup kantor cabang dan kantor perwakilan serta mengangkat dan memberhentikan agen dan koresponden di dalam dan/atau di luar negeri; mengadakan perubahan, perbaikan atau perluasan pada bangunan milik Perusahaan atau yang dipergunakan oleh Perusahaan/pegawai Perusahaan; memperoleh, memindahtangankan atau membebani harta tetap, alat inventaris, kendaraan bermotor, effek dan surat berharga yang lain serta perabot rumah tangga; mengadakan kontrak ko-asuransi dan re-asuransi dengan dan menerima keagenan dari perusahaan yang berkedudukan di dalam dan/atau di luar negeri; mengadakan perjanjian sebagai berikut: 1. 2. 3. menguasai dan mengurus cadangan umum yang dimaksud dalam Pasal 7 ayat (3) Peraturan Pemerintah tentang Pendirian Perusahaan. yang mengikat perusahaan untuk masa lebih dari 1 tahun; yang bersifat pinjam-meminjam; yang disertai dengan pengikatan Perusahaan sebagai jaminan; b. c. d. e. f. Pembiayaan B.P.U. dibebankan pada Perusahaan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Pembubaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "Pembubaran B.P.U. dan segala akibatnya diatur dengan Peraturan Pemerintah. BAB III. KETENTUAN PENUTUP.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini ditetapkan oleh Menteri. Peraturan Pemerintah ini mulai berlaku pada tanggal hari ditetapkan dan berlaku surut sampai tanggal 1 Januari 1961.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1961/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 24 Maret 1961 SUKARNO Diundangkan di Jakarta pada tanggal 24 Maret 1961. SEKRETARIS NEGARA MOHD. ICHSAN CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1961 YANG TELAH DICETAK ULANG SUMBER : LN 1961/34",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

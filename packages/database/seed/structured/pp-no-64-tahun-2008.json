@@ -25,12 +25,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 29,
+  "bab": 8,
+  "pasal": 30,
   "ayat_angka": 12,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 12,
+  "cakupan": 0.667
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-64-tahun-2008/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 54 Tahun 2004 tentang Majelis Rakyat Papua (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 165, Tambahan Lembaran Negara Republik Indonesia Nomor 4461), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-64-tahun-2008/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 57 ditambah 2 (dua) huruf, yakni huruf e dan huruf f, sehingga Pasal 57 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-64-tahun-2008/pasal-57",
    "type": "PASAL",
@@ -458,18 +479,28 @@
      "type": "ANGKA",
      "orderIndex": 9,
      "label": "Angka 9",
-     "content": "Diantara Pasal 67 dan Pasal 68 disisipkan 1 (satu) pasal, yakni Pasal 67A yang berbunyi sebagai berikut: Pasal 67A Penganggaran atau tindakan yang berakibat pengeluaran atas beban belanja MRP untuk tujuan lain di luar ketentuan yang ditetapkan dalam Peraturan Pemerintah ini, dinyatakan melanggar hukum. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Peraturan Pemerintah ini pada tanggal 9 Oktober 2008 PRESIDEN REPUBLIK INDONESIA, Ditetapkan di Jakarta ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 9 Oktober 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 140 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+     "content": "Diantara Pasal 67 dan Pasal 68 disisipkan 1 (satu) pasal, yakni Pasal 67A yang berbunyi sebagai berikut: Pasal 67A Penganggaran atau tindakan yang berakibat pengeluaran atas beban belanja MRP untuk tujuan lain di luar ketentuan yang ditetapkan dalam Peraturan Pemerintah ini, dinyatakan melanggar hukum.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-2008/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . setiap Agar pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Peraturan Pemerintah ini pada tanggal 9 Oktober 2008 PRESIDEN REPUBLIK INDONESIA, Ditetapkan di Jakarta ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 9 Oktober 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 140 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA RI Kepala Biro Peraturan Perundang-undangan Bidang Politik dan Kesejahteraan Rakyat, Wisnu Setiawan",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..65): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 66% judul pasal di PDF yang terbaca (12 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..65): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

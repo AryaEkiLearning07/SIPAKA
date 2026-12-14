@@ -24,18 +24,269 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 17,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Atas hukuman yang dijatuhkan oleh Mahkamah Agung, Pengadilan Tinggi, Pengadilan Negeri, Pengadilan Kepolisian, Mahkamah Tentera Agung, Mahkamah Tentara, dan pengadilan lain yang ditetapkan oleh Menteri Kehakiman, terhukum dapat mohon grasi kepada Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau terhukum memajukan permohonan grasi dalam waktu yang ditentukan, maka pemeriksaan ulangan menurut peraturan Jepang tidak dapat dilakukan atas terhukum itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jikalau hukuman mati dijatuhkan oleh pengadilan maka hukuman itu tidak boleh dijalankan sebelum lampau 14 hari dihitung mulai hari berikut hari keputusan diberitahukan kepada terhukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau terhukum dalam tempo tersebut pada ayat 1 tidak memajukan permohonan grasi, maka panitera tersebut pada pasal 6 ayat 1 harus memberitahukan hal itu kepada hakim atau ketua pengadilan dan jaksa tersebut pada pasal 7 ayat 1 dan 2. Ketentuan-ketentuan pada pasal 7 berlaku dalam hal ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Hukuman mati tidak dapat dijalankan sebelum keputusan Presiden sampai pada jaksa dimaksudkan pada pasal 7 ayat 2.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hukuman tutupan, penjara dan kurungan tidak boleh dijalankan, jikalau terhukum mohon supaya penjalanan hukuman ditunda karena permohonan grasi. Permohonan grasi atas hukuman denda tidak dapat menunda penjalanan hukuman itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau hukuman tersebut pada ayat 1 telah dijalankan, penjalanan hukuman itu tidak dapat diperhentikan karena pemajuan permohonan grasi. Hal ini harus diberitahukan oleh hakim atau ketua pengadilan kepada terhukum. Pemberian grasi atau hukuman denda harus menyatakan perintah pengembalian denda",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "yang telah dibayar, semua atau sebagian.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Permohonan grasi hanya dapat diajukan dalam tempo 14 hari terhitung mulai hari berikut hari keputusan diberitahukan kepada terhukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jikalau permohonan grasi diajukan setelah tempo tersebut pada ayat 1 lampau, maka permohonan itu harus ditolak oleh hakim atau ketua pengadilan tersebut pada pasal 7 ayat 1.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Permohonan grasi harus diajukan oleh terhukum atau orang lain atas kertas yang bermaterai pada panitera pengadilan yang memutus pada tingkat pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Permohonan grasi yang diajukan oleh orang lain dari pada terhukum hanya dapat diterima jikalau nyata bahwa terhukum setuju dengan pemajuan permohonan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Setelah menerima surat permohonan grasi panitera tersebut pada pasal 6 ayat 1 harus segera meneruskan surat itu beserta surat-surat pemeriksaan dan keputusan kepada hakim atau ketua pengadilan yang melakukan peradilan pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Hakim atau ketua pengadilan dengan segera menyertai pertimbangannya dan meneruskan surat-surat tersebut pada ayat 1 kepada jaksa yang melakukan penuntutan pada peradilan pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jaksa itu dengan segera menyertai pertimbangannya dan meneruskan surat-surat tadi kepada Ketua Mahkamah Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-7/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Ketua Mahkamah Agung dengan segera menertai pertimbangan dan meneruskan surat-surat tadi kepada Menteri Kehakiman. Jikalau perlu Ketua Mahkamah Agung dapat minta pertimbangan Jaksa Agung lebih dahulu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Dalam pemeriksaan permohonan grasi yang lebih dahulu harus diperiksa ialah permohonan yang mengenai terhukum yang ada dalam tahanan atau yang sedang menjalankan hukumannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam hal permohonan grasi diajukan atas hukuman yang dijatuhkan oleh pengadilan tentara, maka perkataan ketua pengadilan, Ketua Mahkamah Agung, Jaksa dan Jaksa Agung pada pasal 7 harus dibaca sebagai Ketua Pengadilan Tentara, Ketua Mahkamah Tentara Agung, Jaksa Tentara dan Jaksa Tentara Agung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-7-tahun-1947/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Atas keputusan Mahkamah Tentara waktu 14 hari tersebut pada pasal 2 ayat 1 dan pasal 5 ayat 1 dihitung mulai hari berikut keputusan menjadi tetap. Jika ada hal-hal tentang cara mengurus permohonan grasi yang tidak diatur dalam peraturan ini, maka hal-hal itu diatur oleh Menteri Kehakiman.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-7-tahun-1947/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Pasal terakhir. Peraturan ini mulai berlaku untuk Jawa-Madura dan Sumatera pada hari diumumkan dan untuk daerah lain pada hari yang ditentukan oleh Presiden. Ditetapkan di Yogyakarta pada tanggal 14 April 1947 SOEKARNO Menteri Kehakiman SOESANTO TIRTOPRODJO Diumumkan pada tanggal 15 April 1947. Sekretaris Negara, A.G. PRINGGODIGDO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

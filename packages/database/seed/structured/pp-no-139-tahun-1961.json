@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 24,
+  "pasal": 26,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 26,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -273,7 +275,16 @@
      "type": "PASAL",
      "orderIndex": 22,
      "label": "Pasal 22",
-     "content": "Dari laba bersih yang telah disahkan menurut Pasal 21 disisihkan untuk : a. b. dana pembangunan semesta sebesar 55%; untuk cadangan umum sebesar 20% sampai cadangan umum tersebut mencapai jumlah dua kali modal perusahaan dan untuk ganti rugi sebesar 3%, sedangkan sisanya dipisahkan untuk sumbangan dana pensiun dan sokongan pegawai, sosial dan pendidikan, dan jasa produksi yang jumlah persentasenya masing-masing ditetapkan oleh Pemerintah. Penggunaan laba untuk cadangan umum, bilamana telah tercapai tujuannya, dapat dialihkan kepada penggunaan lain dengan Peraturan Pemerintah. Cara mengurus dan menggunakan dana penyusutan dan cadangan tujuan termaksud pada Pasal 18 ayat (2) Undang-undang Nomor 19 Prp. Tahun 1960 (1) (2) (3) (4) (1) (2) (3) ditentukan dengan Peraturan Menteri. Pembubaran Pasal 23. (1) (2) (3) Pembubaran Perusahaan dan penunjukan likuidaturnya ditetapkan dengan Peraturan Pemerintah. Semua kekayaan Perusahaan setelah diadakan likuidasi menjadi milik Negara. Pertanggungan-jawab likuidasi oleh likuidatur dilakukan kepada Menteri yang memberi pembebasan tanggungan jawab tentang pekerjaan yang diselesaikan olehnya.",
+     "content": "Dari laba bersih yang telah disahkan menurut Pasal 21 disisihkan untuk : a. b. dana pembangunan semesta sebesar 55%; untuk cadangan umum sebesar 20% sampai cadangan umum tersebut mencapai jumlah dua kali modal perusahaan dan untuk ganti rugi sebesar 3%, sedangkan sisanya dipisahkan untuk sumbangan dana pensiun dan sokongan pegawai, sosial dan pendidikan, dan jasa produksi yang jumlah persentasenya masing-masing ditetapkan oleh Pemerintah. Penggunaan laba untuk cadangan umum, bilamana telah tercapai tujuannya, dapat dialihkan kepada penggunaan lain dengan Peraturan Pemerintah. Cara mengurus dan menggunakan dana penyusutan dan cadangan tujuan termaksud pada Pasal 18 ayat (2) Undang-undang Nomor 19 Prp. Tahun 1960 (1) (2) (3) (4) (1) (2) (3) ditentukan dengan Peraturan Menteri. Pembubaran",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-139-tahun-1961/pasal-23",
+     "type": "PASAL",
+     "orderIndex": 23,
+     "label": "Pasal 23",
+     "content": "(1) (2) (3) Pembubaran Perusahaan dan penunjukan likuidaturnya ditetapkan dengan Peraturan Pemerintah. Semua kekayaan Perusahaan setelah diadakan likuidasi menjadi milik Negara. Pertanggungan-jawab likuidasi oleh likuidatur dilakukan kepada Menteri yang memberi pembebasan tanggungan jawab tentang pekerjaan yang diselesaikan olehnya.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -302,7 +313,16 @@
      "type": "PASAL",
      "orderIndex": 25,
      "label": "Pasal 25",
-     "content": "Peraturan Pemerintah ini mulai berlaku pada hari ditetapkan dan berlaku surut hingga tanggal 1 Januari 1961. Pasal 26. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 17 April 1961 PEJABAT PRESIDEN REPUBLIK INDONESIA DJUANDA Diundangkan di Jakarta pada tanggal 17 April 1961 PEJABAT SEKRETARIS NEGARA SANTOSO CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1961 YANG TELAH DICETAK ULANG SUMBER : LN 1961/163",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari ditetapkan dan berlaku surut hingga tanggal 1 Januari 1961.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-139-tahun-1961/pasal-26",
+     "type": "PASAL",
+     "orderIndex": 26,
+     "label": "Pasal 26",
+     "content": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 17 April 1961 PEJABAT PRESIDEN REPUBLIK INDONESIA DJUANDA Diundangkan di Jakarta pada tanggal 17 April 1961 PEJABAT SEKRETARIS NEGARA SANTOSO CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1961 YANG TELAH DICETAK ULANG SUMBER : LN 1961/163",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -310,11 +330,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..25): [23]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

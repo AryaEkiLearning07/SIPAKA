@@ -24,17 +24,149 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 10,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 0.333
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-27-tahun-1996/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Mengubah beberapa ketentuan dan menambah satu ketentuan baru dalam Peraturan Pemerintah Nomor 48 Tahun 1994, sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 4 ayat (1) diubah, sehingga menjadi berbunyi sebagai berikut: \"Pasal 4… - - \"Pasal 4",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Besarnya Pajak Penghasilan sebagaimana dimaksud dalam Pasal 2 ayat (1) dan Pasal 3 ayat (1) adalah sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan hak atas tanah dan/atau bangunan, kecuali pengalihan hak atas rumah sederhana, rumah sangat sederhana, dan rumah susun sederhana yang dilakukan oleh Wajib Pajak badan yang usaha pokoknya melakukan transaksi pengalihan hak atas tanah dan/atau bangunan dikenakan Pajak Penghasilan sebesar 2% (dua persen) dari jumlah bruto nilai pengalihan.\" Bagi Wajib Pajak orad pribadi, yayasan atau organisasi yang sejenis, dan Wajib Pajak badan yang usaha pokoknya melakukan transaksi pengalihan hak atas tanah dan/atau bangunan apabila melakukan pengalihan hak atas tanah dan/atau bangunan dalam kegiatan usaha pokoknya, pembayaran Pajak Penghasilan sebagaimana dimaksud dalam Pasal 4 ayat (1) bersifat final. Orang pribadi yang melakukan pengalihan hak atas tanah dan/atau bangunan sebelum 1 Januari 1995 dan belum melaporkan penghasilan tersebut dalam Surat Pemberitahuan Tahunan Pajak Penghasilan, wajib membayar Pajak Penghasilan yang terutang:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan sebagaimana dimaksud dalam Pasal 4; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "sebesar 2% (dua persen) dari jumlah bruto nilai pengalihan sebagaimana dimaksud dalam Pasal 4 bagi yang telah membayar Pajak Penghasilan berdasarkan Peraturan Pemerintah Nomor 3 Tahun 1994.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 6 diubah, sehingga seluruhnya menjadi berbunyi sebagai \"Pasal 6 Tata cara pembayaran Pajak Penghasilan atas penghasilan yang diterima atau diperoleh Wajib Pajak badan yang usaha pokoknya melakukan transaksi pengalihan hak atas tanah dan/atau bangunan, ditetapkan lebih lanjut oleh Menteri Keuangan.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketentuan Pasal 8 diubah sehingga seluruhnya menjadi berbunyi sebagai berikut: \"Pasal 8… - - \"Pasal 8",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bagi Wajib Pajak badan lainnya dan bagi Wajib Pajak badan yang usaha pokoknya melakukan transaksi pengalihan hak atas tanah dan/atau bangunan apabila melakukan pengalihan hak atas tanah dan/atau bangunan diluar kegiatan usaha pokoknya, pembayaran Pajak Penghasilan sebagaimana dimaksud dalam Pasal 4 ayat (1) merupakan pembayaran Pajak Penghasilan Pasal 25 yang dapat diperhitungkan dengan Pajak Penghasilan yang terutang utntuk tahun pajak yang bersangkutan. Orang pribadi sebagaimana dimaksud dalam Pasal 8 ayat (3), yang melakukan pengalihan hak atas tanah dan/atau bangunan terhitung mulai tanggal 1 Januari 1995, terutang Pajak Penghasilan sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Bagi Wajib Pajak orang pribadi yang jumlah penghasilannya melebihi Penghasilan Tidak Kena Pajak (PTKP), apabila melakukan pengalihan hak atas tanah dan/atau bangunan yang jumlah brutonya kurang dari Rp 60.000.000,00 (enam puluh juta rupiah), penghasilan yang diperoleh dari pengalihan tersebut merupakan objek Pajak Penghasilan, dan Pajak Penghasilan terutang yang bersifat final sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan, wajib dibayar sendiri oleh Wajib Pajak dengan Surat Setoran Pajak Final sebelum akhir tahun pajak yang bersangkutan, kecuali penghasilan yang diperoleh dari pengalihan sebagaimana dimaksud dalam Pasal 1 ayat (2) huruf c.\" Yayasan atau organisasi yang sejenis yang melakukan pengalihan hak atas tanah dan/atau bangunan terhitung mulai tanggal 1 Januari 1995, terutang Pajak, Penghasilan sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Menambah... - - Menambah ketentuan baru diantara Pasal 11 dan Pasal 12 yang dijadikan Pasal 11A, yang berbunyi sebagai berikut: \"Pasal 11A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Wajib... - - Wajib Pajak badan yang usaha pokoknya melakukan transaksi pengalihan hak atas tanah dan/atau bangunan, apabila melakukan pengalihan hak atas tanah dan/atau banguan dalam kegiatan usaha pokoknya mulai tanggal 1 Januari 1996 sampai saat Peraturan Pemerintah ini berlaku, terutang Pajak Penghasilan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 4 ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Pajak Penghasilan sebagaimana dimaksud pada ayat (1), dan ayat (2), ayat (3) dan ayat (4), bersifat final.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-27-tahun-1996/pasal-1/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Orang pribadi sebagaimana dimaksud pada ayat (1), dan ayat (2) serta yayasan sebagaimana dimaksud pada ayat (3) serta Wajib Pajak badan sebagaimana dimaksud pada ayat (4) yang tidak menyetor Pajak Penghasilan yang terutang sesuai dengan ketentuan tersebut di atas sampai dengan tanggal 31 Desember 1996, maka atas penghasilan yang diterima atau diperoleh orang pribadi dari pengalihan hak atas tanah dan/atau bangunan tersebut dikenakan pajak berdasarkan tarif umum sesuai dengan Pasal 17 Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah terakhir dengan Undang-undang Nomor 10 Tahun 1994, berikut sanksi-sanksinya sesuai dengan ketentuan yang berlaku.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-27-tahun-1996/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkan. Agar... - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 16 April 1996 ttd. SOEHARTO Diundangkan di Jakarta pada tanggal 16 April 1996 MENTERI NEGARA SEKRETARIS NEGARA ttd. MOERDIONO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 33% judul pasal di PDF yang terbaca (6 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

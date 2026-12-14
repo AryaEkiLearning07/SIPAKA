@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 28 Mei 2009 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2009 NOMOR 77 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, SETIO SAPTO NUGROHO PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 38 TAHUN 2009 TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA DEPARTEMEN HUKUM DAN HAK ASASI MANUSIA I. UMUM Dalam rangka mengoptimalkan Penerimaan Negara Bukan Pajak guna menunjang Pembangunan Nasional, Penerimaan Negara Bukan Pajak pada Departemen Hukum dan Hak Asasi Manusia sebagai salah satu sumber penerimaan Negara perlu dikelola dan dimanfaatkan untuk peningkatan pelayanan kepada masyarakat. Departemen Hukum dan Hak Asasi Manusia telah memiliki tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana diatur dalam Peraturan Pemerintah Nomor 75 tahun 2005 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Hukum dan Hak Asasi Manusia sebagaimana telah diubah beberapa kali, ter",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-38-tahun-2009",
@@ -29,10 +29,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 3,
-  "huruf": 0
+  "bab": 6,
+  "pasal": 10,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -85,11 +87,158 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Jenis dan tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia sebagaimana dimaksud pada ayat (1) huruf a, huruf b, huruf c, dan huruf d adalah sebagaimana ditetapkan dalam",
+     "content": "Jenis dan tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia sebagaimana dimaksud pada ayat (1) huruf a, huruf b, huruf c, dan huruf d adalah sebagaimana ditetapkan dalam Lampiran Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tarif … Tarif atas jenis Penerimaan Negara Bukan Pajak yang berupa Jasa Tenaga Kerja Narapidana sebagaimana dimaksud pada ayat (1) huruf e adalah sebesar nilai nominal yang tercantum dalam kontrak kerjasama.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-2009/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 mempunyai tarif dalam bentuk satuan rupiah, dollar Amerika, dan persentase.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-2009/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Terhadap jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa: a. b. c. izin keimigrasian; visa; biaya beban;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Surat Perjalanan Republik Indonesia paspor biasa 24 halaman; dan e. Surat Indonesia, Perjalanan Laksana Paspor Republik dapat dikenakan tarif sebesar Rp0,00 (nol rupiah) atau USD 0,00 (nol dollar Amerika).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Atas jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa izin keimigrasian sebagaimana dimaksud pada ayat (1) huruf a dapat dikenakan tarif Rp0,00 (nol rupiah) kepada: a. b. orang majeure); asing dalam keadaan terpaksa (force tenaga ahli asing dalam rangka kerjasama bantuan program atau proyek dari luar negeri kepada Pemerintah Republik Indonesia;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "mahasiswa atau siswa asing yang menerima beasiswa dari Pemerintah Republik Indonesia; d. orang asing yang menetap di Indonesia dan tidak mampu;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "orang … e. f. g. orang asing di Indonesia dalam rangka pelaksanaan deportasi; orang asing dalam rangka repatriasi ke Indonesia; atau orang asing dalam rangka pelaksanaan asas timbal balik.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Atas jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa visa sebagaimana dimaksud pada ayat (1) huruf b dapat dikenakan tarif Rp0,00 (nol rupiah) atau USD 0,00 (nol dollar Amerika) oleh Menteri Keuangan berdasarkan rekomendasi Menteri Hukum dan Hak Asasi Manusia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Atas jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa biaya beban sebagaimana dimaksud pada ayat (1) huruf c dapat dikenakan tarif Rp0,00 (nol rupiah) kepada orang asing yang: a. b. c. d. e. f. terganggu jiwanya atau gila dan harus dirawat di rumah sakit; dalam keadaan terpaksa (force majeure); berada di Indonesia dan tidak mampu; berada di deportasi; Indonesia dalam rangka pelaksanaan dalam penanganan aparat penegak hukum; atau dalam rangka melaksanakan putusan pengadilan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Atas jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa Surat Perjalanan Republik halaman paspor sebagaimana dimaksud pada ayat (1) huruf d dikenakan tarif Rp0,00 (nol rupiah) kepada Tenaga Kerja Indonesia (TKI) untuk bekerja di luar negeri untuk jangka waktu tertentu. Indonesia biasa",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Atas jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Keimigrasian berupa Surat Perjalanan Laksana Paspor Republik Indonesia sebagaimana dimaksud pada ayat (1) huruf e dapat dikenakan tarif Rp0,00 (nol rupiah) kepada Warga Negara Indonesia yang selesai menjalani hukuman di luar negeri yang pulang atau dideportasi oleh pemerintah asing di luar negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-2009/pasal-3/ayat-7",
+     "type": "AYAT",
+     "orderIndex": 7,
+     "label": "Ayat (7)",
+     "content": "Ketentuan … Ketentuan lebih lanjut mengenai dan persyaratan pengenaan tarif sebagaimana dimaksud pada ayat (2), ayat (4), ayat (5) dan ayat (6) diatur dengan Peraturan Menteri Hukum dan Hak Asasi Manusia setelah mendapat persetujuan Menteri Keuangan. cara tata",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-2009/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Seluruh Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia wajib disetor langsung secepatnya ke Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-2009/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 75 Tahun 2005 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 161, Tambahan Lembaran Negara Republik Indonesia Nomor 4589) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 82 Tahun 2007 tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 75 Tahun 2005 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 171, Tambahan Lembaran Negara Republik Indonesia Nomor 4799), dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-2009/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah ini mulai berlaku 7 (tujuh) hari terhitung sejak tanggal diundangkan. Agar … orang mengetahuinya, memerintahkan Agar setiap pengundangan dengan penempatannya dalam Lembaran Negara Republik Indonesia. Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 28 Mei 2009 PRESIDEN REPUBLIK INDONESIA, ttd DR. H.SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 28 Mei 2009 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2009 NOMOR 77 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, SETIO SAPTO NUGROHO",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
+  "bab": 3,
+  "pasal": 5,
   "ayat_angka": 2,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -71,11 +73,60 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 10.511.983.643,00 (sepuluh milyar lima ratus sebelas juta sembilan ratus delapan puluh tiga ribu enam ratus empat puluh tiga rupiah) dengan perincian sebagaimana tercantum dalam",
+       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 10.511.983.643,00 (sepuluh milyar lima ratus sebelas juta sembilan ratus delapan puluh tiga ribu enam ratus empat puluh tiga rupiah) dengan perincian sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini. BAB II… - -",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-55-tahun-1993/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "- -",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-55-tahun-1993/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Pengembangan Pariwisata Bali sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 Nomor 23) sebagaimana telah beberapa kali diubah, terakhir dengan Undang- undang Nomor 4 Tahun 1971 dengan memperhatikan ketentuan- ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-55-tahun-1993/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-55-tahun-1993/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur oleh Menteri Keuangan dan Menteri Pariwisata, Pos dan Telekomunikasi baik secara bersama maupun sendirisendiri sesuai dengan bidang tugasnya masingmasing.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-55-tahun-1993/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar... - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 3 Desember 1993 ttd S O E H A R T O LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1993 NOMOR 96",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }

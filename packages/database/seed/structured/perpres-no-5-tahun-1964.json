@@ -27,18 +27,165 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dimaksudkan dengan Perintis Pergerakan Kebangsaan/ Kemerdekaan dalam peraturan ini, selanjutnya disebut Perintis, ialah mereka yang memenuhi ketentuan-ketentuan di bawah ini serta yang kemudian tidak menentang Republik Indonesia: a. mereka yang menjadi Pemimpin pergerakan yang membangkitkan kesadaran kebangsaan/kemerdekaan, dan/atau mereka yang pernah mendapat hukuman dari Pemerintah Kolonial karena giat dan aktif dalam pergerakan kebangsaan/ kemerdekaan dan/atau anggota-anggota Angkatan Bersenjata dalam ikatan kesatuan secara teratur, yang gugur atau mendapat hukuman sekurang- kurangnya 3 bulan karena berjuang melawan Pemerintah Kolonial, dan/atau mereka yang terus menerus secara aktif menentang Pemerintah Kolonial sampai saat Proklamasi Kemerdekaan Indonesia pada tanggal 17 Agustus 1945. b. c. d.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada seorang Perintis dapat diberikan tunjangan berupa uang sebagai penghargaan Pemerintah untuk selama hidupnya, baik atas permintaannya sendiri maupun atas permintaan fihak lain dengan persetujuan fihak yang bersangkutan yang diajukan kepada Menteri Sosial dengan perantaraan Menteri Dalam Negeri, sedang bagi anggota-anggota bersenjata permohonan diajukan dengan perantaraan Menteri Koordinator Kompartemen Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan tersebut diberikan oleh Menteri Sosial, setelah mendengar pertimbangan dan nasehat dari Menteri Dalam Negeri atau Menteri Koordinator Kompartemen Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Besarnya tunjangan ditetapkan sedikit-dikitnya Rp. 500,- dan sebanyak-banyaknya Rp. 1.250,- terhitung mulai tanggal satu dari bulan berikut setelah diterimanya surat permohonan oleh instansi yang berwenang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Tunjangan dihentikan jika ternyata Perintis yang bersangkutan menentang Pemerintah Republik Indonesia yang sah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Jika seorang Perintis meninggal dunia kepada janda atau ahli warisnya diberikan tunjangan sekaligus sebanyak tiga kali tunjangan termaksud dalam pasal 2.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Kepada janda Perintis yang tidak menikah lagi dapat diberikan tunjangan separuh dari jumlah tunjangan yang diberikan kepada suaminya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Kepada Perintis yang telah meninggal dunia sebelum menerima penghargaan berdasarkan peraturan-peraturan yang berlaku atas permintaan anaknya, dapat diberikan surat tanda penghargaan Perintis secara anumerta.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dalam melaksanakan Peraturan Presiden ini, Menteri Dalam Negeri, Menteri Koordinator Kompartimen Pertahanan/Keamanan serta Menteri Sosial dibantu oleh sebuah Badan Pertimbangan yang terdiri sebanyak-banyaknya dari 7 orang anggota yang diangkat oleh Presiden atas usul Menteri yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Kepada Perintis yang pada saat berlakunya Peraturan Presiden ini telah mendapat penghargaan dengan surat keputusan Menteri Sosial tanpa uang, dapat diberikan tunjangan penghargaan dengan uang, kecuali bila mereka nyata-nyata tidak menghendakinya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Semua permohonan yang belum memperoleh keputusan berdasarkan Peraturan Presiden No. 20 tahun 1960 jo No. 15 tahun 1961 diselesaikan menurut peraturan-peraturan tersebut sejauh-jauhnya sampai tanggal 17 September 1960.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-5-tahun-1964/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Semua tunjangan yang telah diberikan kepada Perintis berdasarkan peraturan-peraturan yang terdahulu disesuaikan dengan tunjangan yang ditetapkan dalam pasal 2 ayat (3).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Pelaksanaan Peraturan Presiden ini diatur oleh Menteri Sosial.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-5-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari ditetapkannya dan berlaku surut hingga tanggal 1 Mei 1963. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 26 Maret 1964. Presiden Republik Indonesia. Ttd. SUKARNO Diundangkan di Jakarta pada tanggal 26 Maret 1964. Sekretaris Negara, Ttd. MOHD. ICHSAN",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -26,12 +26,490 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 1,
-  "ayat_angka": 8,
-  "huruf": 10
+  "bab": 11,
+  "pasal": 68,
+  "ayat_angka": 61,
+  "huruf": 19,
+  "pasal_di_pdf": 34,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pada hari peraturan ini diumumkan didirikan sebuah Sekolah Tinggi Hukum bertempat di Surakarta.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Penetapan hari pembukaan Sekolah Tinggi Hukum dan penyelenggaraannya diserahkan kepada Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman. BAB I. Hal susunan pelajaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pada Sekolah Tinggi Hukum diberikan pengajaran dalam mata pelajaran: Pengantar Ilmu Hukum; Pelajaran bagian pertama adalah pengantar pelajaran bagian kedua, maka pada pokoknya",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Hukum Tatanegara dan Tatapemerintahan; Pelajaran pada Sekolah Tinggi Hukum lamanya empat tahun, dibagi atas bagian pertama selama dua tahun diakhiri dengan ujian candidat, yang didahului suatu ujian pengantar candidat sesudah satu tahun pelajaran, dan bagian kedua selama dua tahun diakhiri dengan ujian doctoral.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Hukum Adat;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Hukum Perdata dan Hukum Acara Perdata;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Hukum Dagang;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Hukum Pidana dan Hukum Acara Pidana;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Hukum Islam;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Hukum Intergentiel;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Economie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Sociologie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Ethnologie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Hukum Perdata Internasional;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Hukum Internasional;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Filsafat Hukum;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Criminologie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Statistiek;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-2/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Filsafat dan lain-lain lagi menurut putusan Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "bersifat teoritis dan terdiri atas:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "pengantar Ilmu Hukum;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ilmu Negara dan azas-azas Hukum Tatanegara; Faculteit menetapkan mata pelajaran-mata pelajaran yang sepenuhnya atau hanya sebagian termasuk dalam ujian pengantar candidat, dan dapat menetapkan Filsafat termasuk mata pelajaran ujian, tentamen atau testimonium dengan persetujuan Dewan Curator.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Azas-azas Hukum Adat, Hukum Perdata dan Hukum Pidana;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Peraturan Agama Islam dan azas-azas Hukum Islam;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Ethnologie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Azas-azas Economie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Sociologie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-3/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Filsafat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pelajaran bagian kedua pada pokoknya bersifat praktis dan terdiri atas: Hukum Tatanegara dan Tatapemerintahan; Hukum Internasional; Hukum Perdata Internasional; Criminologie; Sociolgie;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Hukum Adat; Filsafat Hukum; Filsafat Hukum; Filsafat Hukum; Filsafat Hukum;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Hukum Perdata dan Hukum Acara Perdata; Sociologie, atau Hukum Internasional atau Sociologie atau Ethnologie atau",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Hukum Dagang; suatu mata pelajaran lain dengan persetujuan Faculteit. Jika titik berat pelajaran diletakkan pada keperdataan, harus dipelajari pula dengan mendalam suatu bagian khusus dari Hukum Adat atau Hukum Perdata atau Hukum Dagang atau Hukum Islam dengan persetujuan docent yang bersangkutan, sedang mata pelajaran yang dipilih dapat: Suatu mata pelajaran lain dengan persetujuan Faculteit. Jika titik berat pelajaran diletakkan pada kepidanaan, harus dipelajari pula dengan mendalam suatu bagian khusus dari Hukum Pidana dengan persetujuan docent yang 2. 3. 4. 5. bersangkutan, sedang mata pelajaran yang dipilih dapat: suatu mata pelajaran lain dengan persetujuan Faculteit. Jika titik berat pelajaran diletakkan pada keeconomian, harus dipelajari pula Statistiek dan dengan mendalam suatu bagian khusus dari Economie atau Sociologie dengan persetujuan docent yang bersangkutan, sedang mata pelajaran yang dipilih dapat: suatu mata pelajaran lain dengan persetujuan Faculteit.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "Hukum Pidana dan Hukum Acara Pidana;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "Hukum Islam; Selain dari pada mata pelajaran yang memilihnya diharuskan, atas permintaan yang menempuh ujian, maka ujian doctoraal dapat ditambah mata pelajaran yang dipilihnya, akan tetapi hasil ujian dalam mata pelajaran ini tidak mempengaruhi ujiannya doctoral.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Hukum Intergentiel; Mereka yang lulus dalam ujian doctoral memperoleh sebutan Doctorandus dalam Ilmu Hukum. BAB II. Hal bagian Academie.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "Economie, dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-4/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "suatu mata pelajaran yang dipilih. Dalam pada itu titik beratnya dapat diletakkan pada mata pelajaran yang mengenai kenegaraan, keperdataan, kepidanaan atau keeconomian. Jika titik berat pelajaran diletakkan pada kenegaraan, harus dipelajari pula dengan mendalam suatu bagian khusus dari Hukum Tatanegara dan Tatapemerintahan dengan persetujuan docent yang bersangkutan, sedang mata pelajaran yang dipilih dapat:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-5/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pada Sekolah Tinggi Hukum diadakan bagian Academie.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-5/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Pelajaran bagian Academie dibagi atas bagian persiapan selama satu tahun, diakhiri dengan ujian persiapan, dan bagian keahlian selama satu tahun diakhiri dengan ujian keahlian, yang meliputi atas tiga jenis keahlian, keahlian Hukum Pidana, keahlian Hukum Perdata, dan keahlian Economie, serta bagian notariat selama satu tahun diakhiri dengan ujian notariat sebagai lanjutan bagian keahlian Hukum Perdata.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-5/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Mereka yang lulus dalam sesuatu ujian keahlian Hukum memperoleh sebutan Baccalaurous dalam Ilmu Hukum, yang lulus dalam ujian keahlian Economie sebutan Baccalaurous dalam Ilmu Economie.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-5/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Mereka yang lulus dalam ujian notariat memperoleh ijazah Notaris.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-6/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Pada bagian Academie diberikan pengajaran dalam mata pelajaran-mata pelajaran tersebut dalam pasal 2 ayat 1, bagi keahlian Hukum kecuali Ethnologie dan Filsafat, ditambah dengan Hukum Notariat dan Fiscal, bagi keahlian Economie kecuali Hukum Acara Perdata dan Pidana, Hukum Intergentiel, Ethonologi, Filsafat Hukum, Criminologie dan Filsafat, ditambah dengan Economie Perusahaan, Ilmu Bumi Economie dan Sejarah Economie.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-6/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Faculteit menetapkan mata pelajaran-mata pelajaran yang sepenuhnya atau hanya sebagaian termasuk dalam ujian persiapan dan mata pelajaran-mata pelajaran yang hanya merupakan mata pelajaran testimonium.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-7/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Selain dari pada pemegang ijazah keahlian Hukum jurusan Hukum Perdata, mereka yang telah lulus dalam ujian notariat bagian II sebelum tanggal 1 Maret 1942 dapat menempuh ujian notariat sesudah mengikuti pelajaran bagian notariat dan lulus dalam ujian penambahan dalam mata pelajaran Hukum Adat. Hukum Islam dan Hukum Intergentiel, dan memperoleh testimonium bagi mata pelajaran Hukum Perdata Internasional dan Hukum Tata pemerintahan. Pelajaran bagian Academie bersambung kepada pelajaran bagian doctoral bagi pemegang",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-73-tahun-1948/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "ijazah keahlian Hukum atau keahlian Economie atau pemegang ijazah Notaris yang: a. telah bekerja dalam sesuatu jabatan Negeri sekurang-kurangnya dua tahun lamanya, kecuali apabila dalam ujiannya keahlian Hukum atau keahlian Economie atau Notariat menunjukkan kecakapan luar biasa dan diperkenankan Faculteit dengan persetujuan Dewan Curator dan diijinkan Menteri Pendidikan, Pengajaran dan Kebudayaan, segera setelah lulus dalam ujiannya itu mengikuti pelajaran bagian doctoral; b. telah lulus dalam ujian penambahan dalam mata pelajaran - mata pelajaran ujian candidat yang tidak termasuk dalam ujian keahlian Hukum atau keahlian Economie atau belum pernah diujikan kepadanya, sepenuhnya atau hanya sebagian menurut ketetapan Faculteit dengan persetujuan Dewan Curator.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-8/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Faculteit membebaskan pemegang ijazah keahlian Hukum keahlian Economie dan pemegang ijazah Notaris dari ujian doctoral dalam mata pelajaran-mata pelajaran yang telah diujikann kepadanya dalam bagian Academi sepenuhnya atau hanya sebagian menurut ketetapan Faculteit dengan persetujuan Dewan Curator.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-73-tahun-1948/pasal-9",
    "type": "PASAL",
@@ -72,44 +550,16 @@
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
-       "content": "Kecuali yang tersebut dalam pasal 12 hanya orang yang telah mendaftarkan diri menjadi mahasiswa pada sekretariat Sekolah Tinggi Hukum berhak mengikuti pelajaran. Menteri Pendidikan, Pengajaran dan Kebudayaan, Menteri Kehakiman, para Curator, para dosen dan assistent, berhak untuk setiap waktu menghadiri pelajaran-pelajaran. Agar supaya diperkenankan menempuh ujian pada Sekolah Tinggi Hukum, orang harus mempunyai ijazah Sekolah Menengah Bagian Atas Negeri atau balai pendidikan yang dengan resmi dipersamakannya. Faculteit dapat membebaskan orang dari ujian dalam sesuatu mata pelajaran sepenuhnya atau sebagaian jika ia: Pemegang ijazah ujian doctoral pada Sekolah Tinggi Hukum, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat: Pelajaran pada Sekolah Tinggi Hukum diberikan oleh dosen terdiri atas: Pengangkatan tiap-tiap dosen disertai ketetapan tentang mata pelajaran yang menjadi wajibnya dengan disebutkan dalam surat pengangkatannya, yang di kemudia dapat diubah oleh Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan persetujuan dosen yang bersangkutan. Para dosen tersebut dalam pasal 18 ayat 1 huruf a tidak merangkap jabatan atau pekerjaan lain, jika tidak dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum semufakat dengan Menteri Kehakiman. Para guru besar dan guru besar luar biasa bersama-sama merupakan faculteit. Para dosen lainnya dapat atas undangan faculteit mengunjungi rapat faculteit dengan mempunyai suara pertimbangan. Hal-hal yang semata-mata mengenai ilmu pengetahuan dan yang intern mengenai pengajaran termasuk juga tata tertib para mahasiswa menjadi kewajiban faculteit. Pada Sekolah Tinggi Hukum dibentuk suatu Dewan Curator, terdiri atas Ketua, Wakil Ketua dan kecuali yang tersebut dalam ayat-ayat sebanyak-banyaknya sepuluh orang anggota, yang diangkat dan diberhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman. Dewan Curator memegang urusan umum dan menjalankan pengawasan atas Sekolah Tinggi Hukum, memperhatikan kepentingan Sekolah Tinggi Hukum, bilamana perlu memajukannya kepada Pemerintah, memberi pertimbangan, laporan dan keterangan kepada Pemerintah, merencanakan anggaran belanja Sekolah Tinggi Hukum dan menjaga terpeliharanya segala peraturan tentang Sekolah Tinggi Hukum. Pekerjaan tata usaha pada Sekolah Tinggi Hukum, termasuk juga penerimaan dan pengeluaran uang dijalankan oleh seorang Sekretaris Sekolah Tinggi Hukum dengan dibantu beberapa pegawai, menurut peraturan yang ditetapkan oleh Dewan Curator dengan pertimbangan Faculteit dan dibawah pengawasan serta atas petunjuk Ketua Faculteit. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan suatu yayasan, badan atau perhimpunan yang bersifat badan hukum, yang berminat memajukan ilmu pengetahuan untuk mengadakan pengajaran dalam satu atau beberapa mata pelajaran pada Sekolah Tinggi Hukum. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan suatu yayasan, badan atau perhimpunan yang bersifat badan hukum yang berminat memajukan ilmu pengetahuan:",
+       "content": "Kecuali yang tersebut dalam pasal 12 hanya orang yang telah mendaftarkan diri menjadi mahasiswa pada sekretariat Sekolah Tinggi Hukum berhak mengikuti pelajaran.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-1/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "telah lulus dalam ujian mata pelajaran itu pada suatu Sekolah Tinggi atau Academie Negeri atau balai pendidikan yang dengan resmi dipersamakannya atau menurut pendapat Faculteit dengan persetujuan Dewan Curator dapat dipersamakannya; dalam jabatan kejaksaan, kehakiman, tata usaha permerintahan dan perguruan; guru besar, lector, lector muda dan mengadakan suatu pendidikan keahlian pada Sekolah Tinggi Hukum;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "diperbolehkan menempuh ujian berdasarkan pasal 13 ayat 2; menjadi advocat dan procureur. dosen lain-lainnya. mengadakan uraian berturut-turut yang berilmu pengetahuan oleh orang-orang dan dalam soal-soal yang ditentukan dalam surat putusannya;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-1/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "dengan ijin Faculteit dan menurut pendapat Faculteit dengan hasil yang memuaskan telah melakukan penyelidikan atau membikin karangan tentang hal yang mengenai mata pelajaran itu. berusaha memelihara kepentingan yang tertentu dan memenuhi kebutuhan khusus dari Sekolah Tinggi Hukum.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-2",
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
-       "content": "Pendaftaran bagi pelajaran bagian Academie: Tiap-tiap dosen berhak memberi ijin kepada orang yang tidak mendaftarakan diri sebagai mahasiswa menghadiri pelajarannya sendiri untuk beberapa jam. BAB IV. Hal ujian. Pasal 13. Dewan Curator dapat membebaskan dari syarat tersebut dalam ayat 1 bagi orang yang berdasarkan sesuatu ijazah atau mempunyai kecerdasan istimewa, dapat dianggap tidak kurang kecakapannya dibandingkan dengan yang memenuhi syarat tersebut dalam ayat 1 untuk mengikuti pelajaran pada Sekolah Tinggi Hukum, atas pertimbangan Faculteit tentang pengetahuannya umum dan kecerdasannya akan ilmu pengetahuan. Faculteit dapat menetapkan, bahwa ujian dalam suatu mata pelajaran atau hanya sebagian dari padanya diganti dengan tentamen, akan tetapi yang demikian itu hanya dapat dilakukan bagi kurang lebih separo dari jumlah mata pelajaran yang termasuk suatu ujian. Jika tentaman dalam suatu mata pelajaran tidak berhasil baik, atas permintaannya, candidat akan diuji dalam mata pelajaran itu. 3. Pemegang ijazah Keahlian Hukum, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat: Para dosen diangkat dan diperhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum, semufakat dengan Menteri Kehakiman, diambilkan dari Acedemici yang cakap dan memenuhi syarat-syarat yang cukup untuk memberi pengharapan akan dapat melaksanakan tugas kewajiban dosen pada Perguruan Tinggi. Dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan para dosen dapat tukar menukar mata pelajaran yang menjadi wajibnya. Para dosen tersebut dalam pasal 18 ayat 1 huruf b, persetujuan sebagai tersebut dalam ayat 1 hanya diperlukan terhadap jabatan atau pekerjaan yang tidak dipangkunya pada waktu pengangkatannya menjadi dosen. Pasal 21. 1. Jika ada dosen berhalangan sementara waktu, Dewan Curator berusaha agar supaya pelajaran mata pelajaran yang bersangkutan dapat langsung. Terhadap dosen yang melalaikan kewajibannya atau perlakuan tidak patut Dewan Curator mengadakan tindakan yang perlu lekas diambil sampai pada pemberhentian sementara waktu, dan memajukan usul yang diperlukan kepada Menteri Pendidikan, Pengajaran Kebudayaan, termasuk pula pemecatan. Pasal 22. Dewan Curator dapat mengangkat assistent dan assistent luar biasa, diambilkan dari orang ahli yang cakap dan memenuhi syarat-syarat yang cukup untuk memberi pengharapan akan dapat melaksanakan tugas kewajibannya, atas usul guru besar yang bersangkutan, yang semufakat dengan faculteit mengatur pekerjaannya. BAB VIII. Hal Faculteit. Pasal 23. Pada waktu sebelum tahun pelajaran baru atau sewaktu-waktu ada lowongan, dengan suara yang terbanyak favulteit memilih ketua, wakil ketua dan sekretaris dari pada guru besar. Pekerjaan faculteit sehari-hari dijalankan oleh Ketua Faculteit, dibantu Wakil Ketua, yang dapat diserahi pekerjaan yang mengenai bagian Academie. Ketua, Wakil Ketua dan Sekretaris faculteit dengan sendirinya menjadi anggota Dewan Curator dan bersama-sama mempunyai satu suara. Dewan Curator dapat menyerahkan pekerjaannya yang minta penyelesaian dengan cepat pada Ketua Dewan Curator dengan dibantu Wakil Ketua, yang dalam menjalankannya apabila mengenai urusan Sekolah Tinggi Hukum memerlukan persetujuan Ketua Faculteit. Jika tidak diperoleh persetujuan, hal itu dapat diajukan kepada Dewan Curator. Sekretaris Sekolah Tinggi Hukum diangkat dan diberhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman dengan pertimbangan Dewan Curator, para pegawai oleh Ketua Dewan Curator. Permintaan tentang hal tersebut dalam ayat 1 harus disertai anggaran dasar yayasan, badan atau perhimpunannya dan peraturan tentang pengajaran yang dimaksudkan yang harus memuat juga syarat-syarat bagi pengangkatan dan pemberhentian para dosennya. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan seorang untuk mengadakan uraian berturut-turut yang berilmu pengetahuan dalam soal-soal yang ditentukan dalam surat putusannya.",
+       "content": "Pendaftaran bagi pelajaran bagian Academie:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -117,7 +567,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "untuk keahlian Hukum kecuali yang dibebaskan oleh Faculteit, disertai pernyataan ikatan dinas dilingkungan Kementerian Kehakiman sanggup bekerja dalam sekurang-kurangnya dua tahun lamanya, segera sesudah memperoleh ijazah kehalian Hukum, atau atas penunjukan Menteri Kehakiman; bagi mereka yang lulus dalam ujian bagian keahlian Hukum Pidana dalam jabatan kejaksaan dan kehakiman, termasuk kepaniteraan, dan dalam jabatan lain yang masuk lingkungan Kementerian Kehakiman atau dalam jabatan Negeri lain-lainnya yang selaras;",
+         "content": "untuk keahlian Hukum kecuali yang dibebaskan oleh Faculteit, disertai pernyataan ikatan dinas dilingkungan Kementerian Kehakiman sanggup bekerja dalam sekurang-kurangnya dua tahun lamanya, segera sesudah memperoleh ijazah kehalian Hukum, atau atas penunjukan Menteri Kehakiman;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -126,7 +576,7 @@
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "untuk keahlian Economie dapat disertai pernyataan sanggup bekerja dalam ikatan dinas menurut surat putusan Menteri pendidikan, Pengajaran dan Kebudayaan tanggal 1 Desember 1947 nomor 6852/A dengan perubahan-perubahannya, atau atas penunjukan Menteri yang berkepentingan. bagi mereka yang lulus dalam ujian bagian keahlian Hukum Perdata dalam jabatan yang masuk lingkungan Kementerian Kehakiman selain dari pada jaksa dan Hakim atau dalam jabatan Negeri lain-lainnya yang selaras.",
+         "content": "untuk keahlian Economie dapat disertai pernyataan sanggup bekerja dalam ikatan dinas menurut surat putusan Menteri pendidikan, Pengajaran dan Kebudayaan tanggal 1 Desember 1947 nomor 6852/A dengan perubahan-perubahannya, atau atas penunjukan Menteri yang berkepentingan.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -137,72 +587,25 @@
        "type": "ANGKA",
        "orderIndex": 3,
        "label": "Angka 3",
-       "content": "Pendaftaran menjadi mahasiswa dibagi atas pendaftaran biasa dan pendaftaran luar biasa dan kedua-duanya berlaku bagi tahun pelajaran yang berjalan. Hanya orang yang: Pemegang ijazah keahlian Economie, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat: Pengangkatan menjadi dosen tersebut dalam ayat 1 huruf b tidak dengan sendirinya memberi kedudukan sebagai pegawai Negeri, tetapi dapat disertai pemberian salah suatu sebutan tersebut dalam ayat 1 huruf a ditambah dengan perkataan \"luar biasa\". Dengan persetujuan Dewan Curator para dosen dapat memberi pelajaran dalam mata pelajaran selain dari pada yang menjadi wajibnya, Dewan Curator memberitahukan penetapannya, juga yang tidak memberikan persetujuannya, kepada Menteri Pendidikan, Pengajaran dan Kebudayaan yang dapat membatalkannya. Putusan Menteri Pendidikan, Pengajaran dan Kebudayaan tersebut dalam ayat 1, 2 dan 3, ditetapkan semufakat dengan Menteri Kehakiman, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum. Pasal 20. Ketua, wakil ketua dan sekretaris faculteit menerima tunjangan menurut ketetapan Menteri Pendidikan, Pengajaran dan Kebudayaan. Pasal 24. Untuk keperluan tata tertib diadakan peraturan seperlunya dan jika ada pelanggaran diadakan tindakan secara peringatan atau tegoran, dapat pula serupa larangan mengikuti pelajaran atau menjadi mahasiswa pada Sekolah Tinggi Hukum selama waktu yang tertentu yang tidak melebihi 5 tahun. Yang dijatuhi larangan itu dapat memanjat kepada Dewan Curator. Dalam melakukan pekerjaannya Dewan Curator dibantu Sekretaris Sekolah Tinggi Hukum. Pasal 26. Dewan Curator dapat menyerahkan pekerjaannya yang mengenai bagian Academie kepada suatu Panitia dari anggota-anggotanya, yang diketuai Wakil Ketua Dewan Curator. Sekretaris Sekolah Tinggi Hukum dapat diserahi mengurus perpustakaan Sekolah Tinggi Hukum. BAB XI. Hal usaha untuk memajukan ilmu pengetahuan. Pasal 28. Dengan mengingat persediaan belanja Faculteit dapat mengadakan: a. sayembara dengan memberi penghargaan berujud bintang mas kehormatan atau dengan cara lain; Pengangkatan dosennya harus disyahkan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit padahal selanjutnya dosennya ada dalam pengawasan Dewan Curator. Yayasan, badan atau perhimpunan tersebut dalam ayat 1 dan orang tersebut dalam ayat 2 harus tunduk kepada segala peraturan-peraturan Sekolah Tinggi Hukum dan mengindahkan segala petunjuk Menteri Pendidikan, Pengajaran dan Kebudayaan, Dewan Curator dan Faculteit.",
+       "content": "Pendaftaran menjadi mahasiswa dibagi atas pendaftaran biasa dan pendaftaran luar biasa dan kedua-duanya berlaku bagi tahun pelajaran yang berjalan.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-3/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "telah mendaftarakan diri sebagai mahasiswa; dalam jabatan tata usaha pemerintahan dan perguruan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-3/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "telah membayar uang college serta uang ujian, kecuali yang dibebaskan; dalam jabatan Negeri lain-lainnya yang selaras. kesempatan lain untuk memajukan ilmu pengetahuan. Pasal 29. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengadakan suatu pendidikan tenaga pengajar atau tenaga ahli pada Sekolah Tinggi Hukum. Pasal 30.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-3/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "pada umumnya selalu mengikuti pelajaran tentang mata pelajaran yang termasuk ujian; dapat diperkenankan menempuh suatu ujian.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-4",
        "type": "ANGKA",
        "orderIndex": 4,
        "label": "Angka 4",
-       "content": "Pendaftaran biasa memberi hak untuk mengikuti semua pelajaran pada Sekolah Tinggi Hukum tidak ada yang dikecualikan, lagi pula untuk mempergunakan perpustakaan atau lain perlengkapan yang disediakan bagi Sekolah Tinggi Hukum. Faculteit dapat membebaskan dari syarat tersebut dalam ayat 3 huruf c. Pasal 14. Faculteit menetapkan tentang berlakunya tentaman yang berhasil baik. BAB V. Hal Promotie. Pasal 15. Faculteit berhak melangsungkan promotie untuk memperoleh sebutan Doctor dalam Ilmu Hukum menurut peraturan yang ditetapkan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan terhadap orang yang telah lulus dalam ujian doctoral pada Sekolah Tinggi lain yang dengan resmi dipersamakannya atau menurut pendapat Faculteit dengan persetujuan Dewan Curator dapat dipersamakannya dan telah membikin suatu dissertatie yang memenuhi syarat-syarat tertentu. Pasal 16. Faculteit berhak melangsungkan promotie honoris causa terhadap orang yang berjasa menurut cara-cara yang ditetapkan oleh Faculteit. BAB VI. Hal effectus civilis. Pasal 17. Pemegang ijazah Notaris berhak untuk diangkat menjadi Notaris. BAB VII. Hal dosen Pasal 18. Untuk tiap-tiap pengangkatan Dewan Curator memajukan usul yang beralasan dengan disertai usul yang beralasan dari Faculteit kepada Menteri Pendidikan, Pengajaran dan Kebudayaan. Pasal 19. Urusan-urusan tertentu dan pemeliharaan tata tertib dapat diserahkan kepada seorang anggota atau Panitia anggota faculteit. Ketua dan Wakil Ketua Dewan Curator berhak mengunjungi segala rapat faculteit. Ketua Dewan Curator mengadakan rapat gabungan Dewan Curator dan Faculteit setiap waktu dipandang perlu, dan harus mengadakannya jika dipinta oleh sebagian besar dari anggota Dewan Curator atau oleh para anggota dosen bersama-sama. Jika para anggota dosen tidak mufakat dengan suatu putusan dari Dewan Curator mengenai suatu pertimbangan atau usul, mereka bersama-sama dapat mengajukan pendapatannya sendiri, jika mengenai hal yang termasuk kekuasaan Dewan Curator mereka bersama-sama dalam waktu seminggu dapat mohon putusan kepada Menteri Pendidikan, Pengajaran dan Kebudayaan. 5. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan seseorang menjadi privaat dosen untuk memberi pelajaran dalam suatu mata pelajaran pada Sekolah Tinggi Hukum. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit sewaktu-waktu dapat mencabut ijin tersebut dalam ayat 1 dan 2. BAB XII. Hal penyelenggaraan. Pasal 32. Kecuali tentang hal-hal yang telah ditentukan dalam peraturan ini Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman mengadakan peraturan tentang segala hal yang diperlukan guna melaksanakan penyelenggaraan Sekolah Tinggi Hukum. Aturan peralihan. Pasal 33. Pada permulaan penyelenggaraan Sekolak Tinggi Hukum Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman dapat:",
+       "content": "Pendaftaran biasa memberi hak untuk mengikuti semua pelajaran pada Sekolah Tinggi Hukum tidak ada yang dikecualikan, lagi pula untuk mempergunakan perpustakaan atau lain perlengkapan yang disediakan bagi Sekolah Tinggi Hukum.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-4/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "menetapkan peraturan yang menyimpang dari yang tersebut dalam pasal 23 ayat 1 dan 2 dari peraturan ini;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-4/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "menyimpang dari peraturan ini mengenai hal-hal yang memperlakukan pertimbangan atau usul dari Dewan Curator atau Dewan Curator dan Faculteit. Aturan penutup. Pasal 34. Peraturan ini mulai berlaku pada hari diumumkan. Diumumkan pada tanggal 8 Desember 1948. Sekretaris Negara, A.G. PRINGGODIGDO. Ditetapkan di Yogyakarta pada tanggal 8 Desember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Pendidikan, Pengajaran dan Kebudayaan, ALI SASTROAMIDJOJO, Menteri Kehakiman SOESANTO TIRTOPRODJO.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-73-tahun-1948/pasal-11/angka-5",
        "type": "ANGKA",
        "orderIndex": 5,
        "label": "Angka 5",
-       "content": "Hanya orang yang memenuhi syarat-sayarat untuk menempuh ujian pada Sekolah Tinggi Hukum sebagai tersebut dalam pasal 13 ayat 1, 2 dan 3, dan bagi pelajaran bagian Academie juga memenuhi syarat-syarat tersebut dalam ayat 2, dapat mendaftarkan diri menjadi mahasiswa secara pendaftaran biasa. Faculteit wajib memenuhi segala permintaan keterangan dan pertimbangan dari Dewan Curator dan berhak memajukan usul-usul kepadanya. Yayasan, badan atau perhimpunan tersebut dalam ayat 1 serta dosen yang diangkatnya dan privaat dosen tersebut dalam ayat 4 harus tunduk kepada segala peraturan Sekolah Tinggi Hukum dan mengindahkan segala petunjuk Menteri Pendidikan, Pengajaran dan Kebudayaan, Dewan Curator dan Faculteit.",
+       "content": "Hanya orang yang memenuhi syarat-sayarat untuk menempuh ujian pada Sekolah Tinggi Hukum sebagai tersebut dalam pasal 13 ayat 1, 2 dan 3, dan bagi pelajaran bagian Academie juga memenuhi syarat-syarat tersebut dalam ayat 2, dapat mendaftarkan diri menjadi mahasiswa secara pendaftaran biasa.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -211,7 +614,7 @@
        "type": "ANGKA",
        "orderIndex": 6,
        "label": "Angka 6",
-       "content": "Pendaftaran luar biasa untuk mengikuti semua pelajaran atau beberapa pelajaran sebelumnya harus mendapat ijin dari Faculteit. Faculteit mengadakan peraturan rumah tangga tentang pekerjaannya dengan persetujuan Dewan Curator. BAB IX. Hal Dewan Curator. Pasal 25. Dewan Curator mengadakan peraturan rumah tangga dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman. BAB X. Hal Sekretariat Sekolah Tinggi Hukum. Pasal 27. Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit sewaktu-waktu dapat mencabut ijin tersebut dalam ayat 1 dan 4. Pasal 31.",
+       "content": "Pendaftaran luar biasa untuk mengikuti semua pelajaran atau beberapa pelajaran sebelumnya harus mendapat ijin dari Faculteit.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -229,21 +632,878 @@
        "type": "ANGKA",
        "orderIndex": 8,
        "label": "Angka 8",
-       "content": "Setelah pendaftaran dilakukan, yang berkepentingan diberi tanda pendaftaran yang ditanda tangani oleh Ketua Faculteit. Pasal 12.",
+       "content": "Setelah pendaftaran dilakukan, yang berkepentingan diberi tanda pendaftaran yang ditanda tangani oleh Ketua Faculteit.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-12/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan, Menteri Kehakiman, para Curator, para dosen dan assistent, berhak untuk setiap waktu menghadiri pelajaran-pelajaran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-12/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Tiap-tiap dosen berhak memberi ijin kepada orang yang tidak mendaftarakan diri sebagai mahasiswa menghadiri pelajarannya sendiri untuk beberapa jam. BAB IV. Hal ujian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Agar supaya diperkenankan menempuh ujian pada Sekolah Tinggi Hukum, orang harus mempunyai ijazah Sekolah Menengah Bagian Atas Negeri atau balai pendidikan yang dengan resmi dipersamakannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Dewan Curator dapat membebaskan dari syarat tersebut dalam ayat 1 bagi orang yang berdasarkan sesuatu ijazah atau mempunyai kecerdasan istimewa, dapat dianggap tidak kurang kecakapannya dibandingkan dengan yang memenuhi syarat tersebut dalam ayat 1 untuk mengikuti pelajaran pada Sekolah Tinggi Hukum, atas pertimbangan Faculteit tentang pengetahuannya umum dan kecerdasannya akan ilmu pengetahuan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Hanya orang yang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "telah mendaftarakan diri sebagai mahasiswa;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "telah membayar uang college serta uang ujian, kecuali yang dibebaskan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "pada umumnya selalu mengikuti pelajaran tentang mata pelajaran yang termasuk ujian; dapat diperkenankan menempuh suatu ujian.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-13/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Faculteit dapat membebaskan dari syarat tersebut dalam ayat 3 huruf c.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Faculteit dapat membebaskan orang dari ujian dalam sesuatu mata pelajaran sepenuhnya atau sebagaian jika ia:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "telah lulus dalam ujian mata pelajaran itu pada suatu Sekolah Tinggi atau Academie Negeri atau balai pendidikan yang dengan resmi dipersamakannya atau menurut pendapat Faculteit dengan persetujuan Dewan Curator dapat dipersamakannya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "diperbolehkan menempuh ujian berdasarkan pasal 13 ayat 2;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "dengan ijin Faculteit dan menurut pendapat Faculteit dengan hasil yang memuaskan telah melakukan penyelidikan atau membikin karangan tentang hal yang mengenai mata pelajaran itu.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Faculteit dapat menetapkan, bahwa ujian dalam suatu mata pelajaran atau hanya sebagian dari padanya diganti dengan tentamen, akan tetapi yang demikian itu hanya dapat dilakukan bagi kurang lebih separo dari jumlah mata pelajaran yang termasuk suatu ujian. Jika tentaman dalam suatu mata pelajaran tidak berhasil baik, atas permintaannya, candidat akan diuji dalam mata pelajaran itu. 3.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-14/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Faculteit menetapkan tentang berlakunya tentaman yang berhasil baik. BAB V. Hal Promotie.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "Faculteit berhak melangsungkan promotie untuk memperoleh sebutan Doctor dalam Ilmu Hukum menurut peraturan yang ditetapkan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan terhadap orang yang telah lulus dalam ujian doctoral pada Sekolah Tinggi lain yang dengan resmi dipersamakannya atau menurut pendapat Faculteit dengan persetujuan Dewan Curator dapat dipersamakannya dan telah membikin suatu dissertatie yang memenuhi syarat-syarat tertentu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "Faculteit berhak melangsungkan promotie honoris causa terhadap orang yang berjasa menurut cara-cara yang ditetapkan oleh Faculteit. BAB VI. Hal effectus civilis.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pemegang ijazah ujian doctoral pada Sekolah Tinggi Hukum, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "dalam jabatan kejaksaan, kehakiman, tata usaha permerintahan dan perguruan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "menjadi advocat dan procureur.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pemegang ijazah Keahlian Hukum, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "bagi mereka yang lulus dalam ujian bagian keahlian Hukum Pidana dalam jabatan kejaksaan dan kehakiman, termasuk kepaniteraan, dan dalam jabatan lain yang masuk lingkungan Kementerian Kehakiman atau dalam jabatan Negeri lain-lainnya yang selaras;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "bagi mereka yang lulus dalam ujian bagian keahlian Hukum Perdata dalam jabatan yang masuk lingkungan Kementerian Kehakiman selain dari pada jaksa dan Hakim atau dalam jabatan Negeri lain-lainnya yang selaras.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Pemegang ijazah keahlian Economie, dengan tidak mengurangi yang ditentukan dalam peraturan ini atau peraturan lain tentang syarat pengangkatan dalam jabatan Negeri tersebut dibawah ini, berhak untuk diangkat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "dalam jabatan tata usaha pemerintahan dan perguruan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "dalam jabatan Negeri lain-lainnya yang selaras.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-17/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Pemegang ijazah Notaris berhak untuk diangkat menjadi Notaris. BAB VII. Hal dosen",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pelajaran pada Sekolah Tinggi Hukum diberikan oleh dosen terdiri atas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "guru besar, lector, lector muda dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "dosen lain-lainnya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Para dosen diangkat dan diperhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum, semufakat dengan Menteri Kehakiman, diambilkan dari Acedemici yang cakap dan memenuhi syarat-syarat yang cukup untuk memberi pengharapan akan dapat melaksanakan tugas kewajiban dosen pada Perguruan Tinggi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Pengangkatan menjadi dosen tersebut dalam ayat 1 huruf b tidak dengan sendirinya memberi kedudukan sebagai pegawai Negeri, tetapi dapat disertai pemberian salah suatu sebutan tersebut dalam ayat 1 huruf a ditambah dengan perkataan \"luar biasa\".",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-18/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Untuk tiap-tiap pengangkatan Dewan Curator memajukan usul yang beralasan dengan disertai usul yang beralasan dari Faculteit kepada Menteri Pendidikan, Pengajaran dan Kebudayaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-19/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pengangkatan tiap-tiap dosen disertai ketetapan tentang mata pelajaran yang menjadi wajibnya dengan disebutkan dalam surat pengangkatannya, yang di kemudia dapat diubah oleh Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan persetujuan dosen yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-19/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan para dosen dapat tukar menukar mata pelajaran yang menjadi wajibnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-19/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Dengan persetujuan Dewan Curator para dosen dapat memberi pelajaran dalam mata pelajaran selain dari pada yang menjadi wajibnya, Dewan Curator memberitahukan penetapannya, juga yang tidak memberikan persetujuannya, kepada Menteri Pendidikan, Pengajaran dan Kebudayaan yang dapat membatalkannya. Putusan Menteri Pendidikan, Pengajaran dan Kebudayaan tersebut dalam ayat 1, 2 dan 3, ditetapkan semufakat dengan Menteri Kehakiman, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-20/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Para dosen tersebut dalam pasal 18 ayat 1 huruf a tidak merangkap jabatan atau pekerjaan lain, jika tidak dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan, apabila mengenai dosen dalam mata pelajaran yang juga atau semata-mata termasuk dalam pelajaran bagian Academie jurusan keahlian Hukum semufakat dengan Menteri Kehakiman.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-20/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Para dosen tersebut dalam pasal 18 ayat 1 huruf b, persetujuan sebagai tersebut dalam ayat 1 hanya diperlukan terhadap jabatan atau pekerjaan yang tidak dipangkunya pada waktu pengangkatannya menjadi dosen.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "1. Jika ada dosen berhalangan sementara waktu, Dewan Curator berusaha agar supaya pelajaran mata pelajaran yang bersangkutan dapat langsung.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-21/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Terhadap dosen yang melalaikan kewajibannya atau perlakuan tidak patut Dewan Curator mengadakan tindakan yang perlu lekas diambil sampai pada pemberhentian sementara waktu, dan memajukan usul yang diperlukan kepada Menteri Pendidikan, Pengajaran Kebudayaan, termasuk pula pemecatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Dewan Curator dapat mengangkat assistent dan assistent luar biasa, diambilkan dari orang ahli yang cakap dan memenuhi syarat-syarat yang cukup untuk memberi pengharapan akan dapat melaksanakan tugas kewajibannya, atas usul guru besar yang bersangkutan, yang semufakat dengan faculteit mengatur pekerjaannya. BAB VIII. Hal Faculteit.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-23",
+     "type": "PASAL",
+     "orderIndex": 23,
+     "label": "Pasal 23",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-23/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Para guru besar dan guru besar luar biasa bersama-sama merupakan faculteit. Para dosen lainnya dapat atas undangan faculteit mengunjungi rapat faculteit dengan mempunyai suara pertimbangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-23/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pada waktu sebelum tahun pelajaran baru atau sewaktu-waktu ada lowongan, dengan suara yang terbanyak favulteit memilih ketua, wakil ketua dan sekretaris dari pada guru besar.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-23/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Ketua, wakil ketua dan sekretaris faculteit menerima tunjangan menurut ketetapan Menteri Pendidikan, Pengajaran dan Kebudayaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Hal-hal yang semata-mata mengenai ilmu pengetahuan dan yang intern mengenai pengajaran termasuk juga tata tertib para mahasiswa menjadi kewajiban faculteit.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Pekerjaan faculteit sehari-hari dijalankan oleh Ketua Faculteit, dibantu Wakil Ketua, yang dapat diserahi pekerjaan yang mengenai bagian Academie.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Untuk keperluan tata tertib diadakan peraturan seperlunya dan jika ada pelanggaran diadakan tindakan secara peringatan atau tegoran, dapat pula serupa larangan mengikuti pelajaran atau menjadi mahasiswa pada Sekolah Tinggi Hukum selama waktu yang tertentu yang tidak melebihi 5 tahun. Yang dijatuhi larangan itu dapat memanjat kepada Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Urusan-urusan tertentu dan pemeliharaan tata tertib dapat diserahkan kepada seorang anggota atau Panitia anggota faculteit.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Faculteit wajib memenuhi segala permintaan keterangan dan pertimbangan dari Dewan Curator dan berhak memajukan usul-usul kepadanya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-24/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Faculteit mengadakan peraturan rumah tangga tentang pekerjaannya dengan persetujuan Dewan Curator. BAB IX. Hal Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-25",
+     "type": "PASAL",
+     "orderIndex": 25,
+     "label": "Pasal 25",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-25/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pada Sekolah Tinggi Hukum dibentuk suatu Dewan Curator, terdiri atas Ketua, Wakil Ketua dan kecuali yang tersebut dalam ayat-ayat sebanyak-banyaknya sepuluh orang anggota, yang diangkat dan diberhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-25/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Ketua, Wakil Ketua dan Sekretaris faculteit dengan sendirinya menjadi anggota Dewan Curator dan bersama-sama mempunyai satu suara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-25/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Dalam melakukan pekerjaannya Dewan Curator dibantu Sekretaris Sekolah Tinggi Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-26",
+     "type": "PASAL",
+     "orderIndex": 26,
+     "label": "Pasal 26",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-26/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Dewan Curator memegang urusan umum dan menjalankan pengawasan atas Sekolah Tinggi Hukum, memperhatikan kepentingan Sekolah Tinggi Hukum, bilamana perlu memajukannya kepada Pemerintah, memberi pertimbangan, laporan dan keterangan kepada Pemerintah, merencanakan anggaran belanja Sekolah Tinggi Hukum dan menjaga terpeliharanya segala peraturan tentang Sekolah Tinggi Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-26/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Dewan Curator dapat menyerahkan pekerjaannya yang minta penyelesaian dengan cepat pada Ketua Dewan Curator dengan dibantu Wakil Ketua, yang dalam menjalankannya apabila mengenai urusan Sekolah Tinggi Hukum memerlukan persetujuan Ketua Faculteit. Jika tidak diperoleh persetujuan, hal itu dapat diajukan kepada Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-26/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Dewan Curator dapat menyerahkan pekerjaannya yang mengenai bagian Academie kepada suatu Panitia dari anggota-anggotanya, yang diketuai Wakil Ketua Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-26/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Ketua dan Wakil Ketua Dewan Curator berhak mengunjungi segala rapat faculteit. Ketua Dewan Curator mengadakan rapat gabungan Dewan Curator dan Faculteit setiap waktu dipandang perlu, dan harus mengadakannya jika dipinta oleh sebagian besar dari anggota Dewan Curator atau oleh para anggota dosen bersama-sama. Jika para anggota dosen tidak mufakat dengan suatu putusan dari Dewan Curator mengenai suatu pertimbangan atau usul, mereka bersama-sama dapat mengajukan pendapatannya sendiri, jika mengenai hal yang termasuk kekuasaan Dewan Curator mereka bersama-sama dalam waktu seminggu dapat mohon putusan kepada Menteri Pendidikan, Pengajaran dan Kebudayaan. 5.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-26/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Dewan Curator mengadakan peraturan rumah tangga dengan persetujuan Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman. BAB X. Hal Sekretariat Sekolah Tinggi Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-27/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Pekerjaan tata usaha pada Sekolah Tinggi Hukum, termasuk juga penerimaan dan pengeluaran uang dijalankan oleh seorang Sekretaris Sekolah Tinggi Hukum dengan dibantu beberapa pegawai, menurut peraturan yang ditetapkan oleh Dewan Curator dengan pertimbangan Faculteit dan dibawah pengawasan serta atas petunjuk Ketua Faculteit.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-27/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Sekretaris Sekolah Tinggi Hukum diangkat dan diberhentikan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman dengan pertimbangan Dewan Curator, para pegawai oleh Ketua Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-27/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Sekretaris Sekolah Tinggi Hukum dapat diserahi mengurus perpustakaan Sekolah Tinggi Hukum. BAB XI. Hal usaha untuk memajukan ilmu pengetahuan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-28",
+     "type": "PASAL",
+     "orderIndex": 28,
+     "label": "Pasal 28",
+     "content": "Dengan mengingat persediaan belanja Faculteit dapat mengadakan: a. sayembara dengan memberi penghargaan berujud bintang mas kehormatan atau dengan cara lain; b. kesempatan lain untuk memajukan ilmu pengetahuan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-29",
+     "type": "PASAL",
+     "orderIndex": 29,
+     "label": "Pasal 29",
+     "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengadakan suatu pendidikan tenaga pengajar atau tenaga ahli pada Sekolah Tinggi Hukum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan suatu yayasan, badan atau perhimpunan yang bersifat badan hukum, yang berminat memajukan ilmu pengetahuan untuk mengadakan pengajaran dalam satu atau beberapa mata pelajaran pada Sekolah Tinggi Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Permintaan tentang hal tersebut dalam ayat 1 harus disertai anggaran dasar yayasan, badan atau perhimpunannya dan peraturan tentang pengajaran yang dimaksudkan yang harus memuat juga syarat-syarat bagi pengangkatan dan pemberhentian para dosennya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Pengangkatan dosennya harus disyahkan oleh Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit padahal selanjutnya dosennya ada dalam pengawasan Dewan Curator.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan seseorang menjadi privaat dosen untuk memberi pelajaran dalam suatu mata pelajaran pada Sekolah Tinggi Hukum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Yayasan, badan atau perhimpunan tersebut dalam ayat 1 serta dosen yang diangkatnya dan privaat dosen tersebut dalam ayat 4 harus tunduk kepada segala peraturan Sekolah Tinggi Hukum dan mengindahkan segala petunjuk Menteri Pendidikan, Pengajaran dan Kebudayaan, Dewan Curator dan Faculteit.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-30/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit sewaktu-waktu dapat mencabut ijin tersebut dalam ayat 1 dan 4.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-31",
+     "type": "PASAL",
+     "orderIndex": 31,
+     "label": "Pasal 31",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan suatu yayasan, badan atau perhimpunan yang bersifat badan hukum yang berminat memajukan ilmu pengetahuan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "mengadakan suatu pendidikan keahlian pada Sekolah Tinggi Hukum;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "mengadakan uraian berturut-turut yang berilmu pengetahuan oleh orang-orang dan dalam soal-soal yang ditentukan dalam surat putusannya;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "berusaha memelihara kepentingan yang tertentu dan memenuhi kebutuhan khusus dari Sekolah Tinggi Hukum.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit dapat mengijinkan seorang untuk mengadakan uraian berturut-turut yang berilmu pengetahuan dalam soal-soal yang ditentukan dalam surat putusannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Yayasan, badan atau perhimpunan tersebut dalam ayat 1 dan orang tersebut dalam ayat 2 harus tunduk kepada segala peraturan-peraturan Sekolah Tinggi Hukum dan mengindahkan segala petunjuk Menteri Pendidikan, Pengajaran dan Kebudayaan, Dewan Curator dan Faculteit.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-73-tahun-1948/pasal-31/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Menteri Pendidikan, Pengajaran dan Kebudayaan dengan pertimbangan Dewan Curator dan Faculteit sewaktu-waktu dapat mencabut ijin tersebut dalam ayat 1 dan 2. BAB XII. Hal penyelenggaraan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-32",
+     "type": "PASAL",
+     "orderIndex": 32,
+     "label": "Pasal 32",
+     "content": "Kecuali tentang hal-hal yang telah ditentukan dalam peraturan ini Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman mengadakan peraturan tentang segala hal yang diperlukan guna melaksanakan penyelenggaraan Sekolah Tinggi Hukum. Aturan peralihan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-33",
+     "type": "PASAL",
+     "orderIndex": 33,
+     "label": "Pasal 33",
+     "content": "Pada permulaan penyelenggaraan Sekolak Tinggi Hukum Menteri Pendidikan, Pengajaran dan Kebudayaan semufakat dengan Menteri Kehakiman dapat: a. menetapkan peraturan yang menyimpang dari yang tersebut dalam pasal 23 ayat 1 dan 2 dari peraturan ini; b. menyimpang dari peraturan ini mengenai hal-hal yang memperlakukan pertimbangan atau usul dari Dewan Curator atau Dewan Curator dan Faculteit. Aturan penutup.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1948/pasal-34",
+     "type": "PASAL",
+     "orderIndex": 34,
+     "label": "Pasal 34",
+     "content": "Peraturan ini mulai berlaku pada hari diumumkan. Diumumkan pada tanggal 8 Desember 1948. Sekretaris Negara, A.G. PRINGGODIGDO. Ditetapkan di Yogyakarta pada tanggal 8 Desember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Pendidikan, Pengajaran dan Kebudayaan, ALI SASTROAMIDJOJO, Menteri Kehakiman SOESANTO TIRTOPRODJO.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..11): [1, 2, 3, 4, 5, 6, 7, 8]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

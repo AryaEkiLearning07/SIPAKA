@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 1,
-  "pasal": 1,
-  "ayat_angka": 4,
-  "huruf": 0
+  "pasal": 15,
+  "ayat_angka": 32,
+  "huruf": 0,
+  "pasal_di_pdf": 15,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -37,10 +39,220 @@
    "type": "BAB",
    "orderIndex": 1,
    "label": "BAB I",
-   "title": "BATAN,",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah membentuk suatu Dewan Tenaga Atom yang selanjutnya dalam Peraturan Pemerintah ini disebut Dewan, yang bertugas memberi pertimbangan kepada Presiden mengenai garis besar kebijaksanaan dalam bidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pemerintah membentuk Badan Tanaga Atom Nasional yang selanjutnya dalam Peraturan Pemerintah ini disingkat BATAN. BATAN sebagai badan penyelenggara dan pengawas yang tertinggi dalam. penggunaan tenaga atom di Indonesia bertugas merencanakan, melaksanakan,mengatur dan mengawasi kegiatan dalam bidang tenaga atom diseluruh Indonesia. BAB II. DEWAN TENAGA ATOM.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Keanggotaan dewan. Anggota Dewan diangkat dan diberhentikan oleh Presiden dengn Surat Keputusan Presiden Republik Indonesia. Sekretariat Dewan diselenggarakan oleh BATAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "BAB III. BATAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Pimpinan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "BATAN dikepalai oleh seorang Direktur Jenderal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Direktur Jenderal-BATAN mempunyai kedudukan sebagai Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-4/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Menteri/Direktur Jenderal BATAN bertanggung-jawab kepada Presiden.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Tugas dan wewenang.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Mengadakan dan meningkatkan kegiatan-kegiatan dalam bidang tenaga atom dalam penggunaan, penelitian dan pengembangan tenaga atom agar supaya Republik Indonesia dapat mencapai taraf dan kemampuan yang tinggi dalam bidang tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Mengatur dan mengawasi semua kegiatan-kegiatan dalam bidang tenaga atom diseluruh wilayah Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Membangun dan memelihara fasilitas-fasilitas penelitian, produksi dan penddiikan untuk menampung kegiatan-kegiatan dalam bidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Memperbanyak dan meningkatkan mutu tenaga ahli untuk kegiatan-kegiatan dibidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Membuat peralatan dan perlengkapan yang diperlukan untuk kegiatan-kegiatan dalam bidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Melaksanakan explorasi bahan-bahan tenaga atom diseluruh wilayah Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "content": "Memberikan penerangan-penerangan yang bersifat umum maupun ilmiah kepada seluruh lapisan masyarakat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-8",
+       "type": "AYAT",
+       "orderIndex": 8,
+       "label": "Ayat (8)",
+       "content": "Mengatur persoalan-persoalan hukum yang bersangkutan dengan kegiatan-kegiatan dalam bidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-9",
+       "type": "AYAT",
+       "orderIndex": 9,
+       "label": "Ayat (9)",
+       "content": "Mengadakan kerjasama dengan instansi-instansi lain agar kegiatan-kegiatan dalam bidang tenaga atom dapat berjalan secara efisien.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-10",
+       "type": "AYAT",
+       "orderIndex": 10,
+       "label": "Ayat (10)",
+       "content": "Mengadakan hubungan dan kerjasama dengan negara-negara lain selama kepentingan nasional tidak dirugikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-5/ayat-11",
+       "type": "AYAT",
+       "orderIndex": 11,
+       "label": "Ayat (11)",
+       "content": "Menyelenggarakan kegiatan-kegiatan lain dalam bidang tenaga atom.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Menteri/Direktur menetapkan susunan organisasi BATAN. usul Atas Jenderal BATAN,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Untuk melaksanakan tugas BATAN tersebut pada pasal 5 diatas, Menteri/Direktur Jenderal BATAN dapat menetapkan peraturan- peraturan tekhnis pelaksanaan dalam bidang tenaga atom.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "pp-no-33-tahun-1965/pasal-8",
      "type": "PASAL",
@@ -54,7 +266,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Kantor pusat BATAN berkedudukan di Jakarta. Pemerintah membentuk instansi yang diberi tugas pengamanan kegiatan-kegiatan BATAN demi keamanan nasional: Dalam hal kepegawaian, Menteri/Direktur Jenderal BATAN memegang ketentuan-ketentuan kepegawaian, sepanjang penggunaan wewenang tersebut tidak bertentangan dengan Undang-undang Nomor 21 tahun 1952. wewenang dengan sesuai Anggaran Belanja BATAN ditetapkan oleh Presiden atas usul Menteri/Direktur Jenderal BATAN, dengan persetujuan Menteri Koordinator Kompartimen Keuangan beserta Menteri Urusan Anggaran. Pegawai-pegawai pada Perusahaan-perusahaan Negara dalam lingkungan BATAN digaji menurut ketentuan-ketentuan yang berlaku pada Peraturan Pemerintah Nomor 14 tahun 1962 tentang Ketentuan-ketentuan Pokok Gaji Pegawai Perusahaan Negara. Pegawai BATAN adalah pegawai Negeri yang digaji menurut Peraturan Gaji Pegawai Negeri yang berlaku.",
+       "content": "Kantor pusat BATAN berkedudukan di Jakarta.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -63,7 +275,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "BATAN membangun proyek-proyek dibidang tenaga atom didalam maupun diluar lingkungan kantor pusat BATAN, Proyek-proyek yang sudah selesai dibangun menjadi fasilitas tenaga atom. Susunan organisasi, tugas dan kewajiban instansi pengamanan ditetapkan oleh Pemerintah setelah mendengar saran-saran Menteri/Direktur Jenderal BATAN. Dengan peraturan Menteri, Menteri Direktur Jenderal BATAN menentukan pejabat-pejabat BATAN yang diwajibkan mengangkat sumpah jabatannya, disamping sumpah Pegawai Negeri. Pasal 11. Keuangan. Dengan Peaturan Pemerintah dapat didirikan Perusahaan- perusahaan Negara dalam lingkungan BATAN sepanjang tidak menyimpang dari ketentuan-ketentuan yang ada pada Undang- undang Nomor 19 Prp tahun 1960 tentang Perusahaan Negara. Pasal 12. Gaji dan pensiun Pegawai Perusahaan Negara dalam lingkungan BATAN. Semua hal-hal yang mengenai pensiun pegawai, pensiun Janda dan tunjangan anak yatim piatu dari Perusahaan-perusahaan Negara dalam lingkungan BATAN adalah didasarkan atas ketentuan-ketentuan yang ada pada Peraturan Pemerintah Nomor 43 tahun 1964. Pasal 13. Gaji dan Tunjangan Pegawai BATAN. Dengan Peraturan Pemerintah pegawai BATAN dapat menerima tunjangan khusus bagi pegawai BATAN yang dinamakan tunjangan bahaya sesuai dengan pasal 11 ayat 2 huruf b jo. pasal 24 Peraturan Pemerintah Nomor 200 tahun 1961 (Lembaran-Negara tahun 1961 Nomor 239). BAB IV. KETENTUAN PENUTUP. Pasal 14. Segala sesuatu yang belum diatur dalam Peraturan Pemerintah ini akan diatur kemudian lebih lanjut. Pasal 15. Peraturan Pemerintah ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 14 Oktober 1965. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta. pada tanggal 14 Oktober 1965. Menteri/Sekretaris Negara, MOHD. ICHSAN -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/88",
+       "content": "BATAN membangun proyek-proyek dibidang tenaga atom didalam maupun diluar lingkungan kantor pusat BATAN, Proyek-proyek yang sudah selesai dibangun menjadi fasilitas tenaga atom.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -72,7 +284,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "BATAN dapat membentuk kantor-kantor cabang BATAN diseluruh wilayah Republik Indonesia. Pemerintah mengeluarkan peraturan-peraturan dan prosedur pengamanan sebagai termaksud pada ayat (1) pasal ini.",
+       "content": "BATAN dapat membentuk kantor-kantor cabang BATAN diseluruh wilayah Republik Indonesia.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -81,21 +293,195 @@
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
-       "content": "Dengan persetujuan Presiden, Menteri/Direktur Jenderal BATAN dapat menempatkan wakil-wakil BATAN diluar negeri. Pasal 9. Pengamanan. Pemerintah memberkan Clearance kepada pejabat BATAN tertentu setelah memperhatikan peraturan-peraturan pengamanan. Pasal 10. Kepegawaian.",
+       "content": "Dengan persetujuan Presiden, Menteri/Direktur Jenderal BATAN dapat menempatkan wakil-wakil BATAN diluar negeri.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Pengamanan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah membentuk instansi yang diberi tugas pengamanan kegiatan-kegiatan BATAN demi keamanan nasional:",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Susunan organisasi, tugas dan kewajiban instansi pengamanan ditetapkan oleh Pemerintah setelah mendengar saran-saran Menteri/Direktur Jenderal BATAN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pemerintah mengeluarkan peraturan-peraturan dan prosedur pengamanan sebagai termaksud pada ayat (1) pasal ini.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-9/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Pemerintah memberkan Clearance kepada pejabat BATAN tertentu setelah memperhatikan peraturan-peraturan pengamanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Kepegawaian.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal kepegawaian, Menteri/Direktur Jenderal BATAN memegang ketentuan-ketentuan kepegawaian, sepanjang penggunaan wewenang tersebut tidak bertentangan dengan Undang-undang Nomor 21 tahun 1952. wewenang dengan sesuai",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan peraturan Menteri, Menteri Direktur Jenderal BATAN menentukan pejabat-pejabat BATAN yang diwajibkan mengangkat sumpah jabatannya, disamping sumpah Pegawai Negeri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Anggaran Belanja BATAN ditetapkan oleh Presiden atas usul Menteri/Direktur Jenderal BATAN, dengan persetujuan Menteri Koordinator Kompartimen Keuangan beserta Menteri Urusan Anggaran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan Peaturan Pemerintah dapat didirikan Perusahaan- perusahaan Negara dalam lingkungan BATAN sepanjang tidak menyimpang dari ketentuan-ketentuan yang ada pada Undang- undang Nomor 19 Prp tahun 1960 tentang Perusahaan Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Gaji dan pensiun Pegawai Perusahaan Negara dalam lingkungan BATAN.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-12/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pegawai-pegawai pada Perusahaan-perusahaan Negara dalam lingkungan BATAN digaji menurut ketentuan-ketentuan yang berlaku pada Peraturan Pemerintah Nomor 14 tahun 1962 tentang Ketentuan-ketentuan Pokok Gaji Pegawai Perusahaan Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-12/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Semua hal-hal yang mengenai pensiun pegawai, pensiun Janda dan tunjangan anak yatim piatu dari Perusahaan-perusahaan Negara dalam lingkungan BATAN adalah didasarkan atas ketentuan-ketentuan yang ada pada Peraturan Pemerintah Nomor 43 tahun 1964.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Gaji dan Tunjangan Pegawai BATAN.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-13/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pegawai BATAN adalah pegawai Negeri yang digaji menurut Peraturan Gaji Pegawai Negeri yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-33-tahun-1965/pasal-13/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan Peraturan Pemerintah pegawai BATAN dapat menerima tunjangan khusus bagi pegawai BATAN yang dinamakan tunjangan bahaya sesuai dengan pasal 11 ayat 2 huruf b jo. pasal 24 Peraturan Pemerintah Nomor 200 tahun 1961 (Lembaran-Negara tahun 1961 Nomor 239). BAB IV. KETENTUAN PENUTUP.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Segala sesuatu yang belum diatur dalam Peraturan Pemerintah ini akan diatur kemudian lebih lanjut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-33-tahun-1965/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 14 Oktober 1965. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta. pada tanggal 14 Oktober 1965. Menteri/Sekretaris Negara, MOHD. ICHSAN -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/88",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..8): [1, 2, 3, 4, 5, 6, 7]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

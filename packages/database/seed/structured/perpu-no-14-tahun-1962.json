@@ -24,18 +24,177 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 6,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dalam Peraturan Pemerintah Pengganti Undang-undang ini dan dalam peraturan pelaksanaan yang didasarkan padanya dimaksudkan dengan : a. kendaraan bermotor : alat-alat kendaraan beroda dua atau lebih yang mempunyai daya penggerak sendiri dan yang tidak berjalan diatas rel, termasuk juga yang tidak seluruhnya lengkap, baik dalam keadaan ckd (completely knocked down) maupun dalam keadaan skd (semi knocked down); b. daerah pabean : bagian-bagian dari Republik Indonesia yang merupakan wilayah dimana dipungut bea masuk dan bea keluar; c. impor : pemasukan untuk dipakai kedalam daerah pabean.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Atas kendaraan bermotor yang diimpor dari luar daerah pabean dipungut \"Sumbangan Wajib Istimewa\" sebanyak : a. 25% dari harga entrepot, jika mengenai kendaraan bermotor yang beroda dua atau tiga dan kendaraan bermotor truck dan bus untuk 14 orang atau lebih dan mobil penarik, montage, tangki, penyiram, penyapu, kotoran dan faecali.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-14-tahun-1962/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "100% dari harga entrepot, jika mengenai kendaraan bermotor lainnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Semua ketentuan dari atau berdasarkan Undang-undang Tarip Bea Indonesia (Lembaran-Negara tahun 1924 No. 487) sebagaimana telah diubah dan ditambah mengenai pemungutan, pengembalian dan pembebasan bea masuk berlaku terhadap Sumbangan Wajib Istimewa yang dimaksud dalam ayat (1) pasal ini. Pasal 3. …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Sumbangan Wajib Istimewa atas kendaraan bermotor yang diimpor terhutang oleh orang atau badan yang mengimpor kendaraan bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dari pemungutan Sumbangan Wajib Istimewa itu dikecualikan :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-14-tahun-1962/pasal-4/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "kendaraan ambulance, - orang sakit, - jenazah dan - pemadam kebakaran, traktor-traktor dan forklift;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-14-tahun-1962/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "kendaraan bermotor yang diimpor untuk keperluan Pemerintah Pusat/Daerah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-14-tahun-1962/pasal-4/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "kendaraan bermotor yang atas dasar hubungan internasional menghendaki demikian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyecualian yang dimaksud pada ayat (1) huruf b dan c pasal ini tidak berlaku apabila kendaran bermotor bersangkutan dalam jangka waktu 5 tahun terhitung dari tanggal pengimporannya diserahkan dalam hak milik kepada pihak yang tidak termasuk b dan c tersebut pada ayat (1) diatas. Dalam hal demikian Sumbangan Wajib Istimewa dibayar segera oleh pihak penerima kendaraan bermotor bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan menetapkan peraturan-peraturan lebih lanjut tentang pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini guna menjamin dibayarnya Sumbangan Wajib Istimewa ini kepada Negara. Pasal 6. …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pelanggaran dari ketentuan-ketentuan Peraturan Pemerintah Pengganti Undang-undang ini atau peraturan pelaksanaan yang didasarkan atas Peraturan Pemerintah Pengganti Undang-undang ini dikenakan hukuman administratip berupa denda setinggi-tingginya seratus ribu rupiah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-14-tahun-1962/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Barang-barang yang terhadapnya dilakukan pelanggaran itu, termasuk bungkusannya disita dengan tidak mengindahkan apakah barang-barang ini kepunyaan terhukum atau tidak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-14-tahun-1962/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada tanggal 1 September 1962. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 3 Agustus 1962. Presiden Republik Indonesia, TTD SUKARNO. Diundangkan di Jakarta pada tanggal 3 Agustus 1962. Sekretaris Negara, TTD MOCH. ICHSAN LEMBARAN NEGARA TAHUN 1962 NOMOR 52",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

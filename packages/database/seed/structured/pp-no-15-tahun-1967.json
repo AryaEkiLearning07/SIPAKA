@@ -24,18 +24,92 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-15-tahun-1967/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1967/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jumlah \"Rp 6.000,- (enam ribu rupiah)\" dalam ayat 2,pasal 1, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah diubah dan ditambah kemudian, diubah menjadi \"Rp 15.000,- (lima belas ribu rupiah)\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1967/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan dalam ayat 3, pasal 1, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah diubah dan ditambah kemudian, diubah seluruhnya sehingga berbunyi sebagai berikut : \"3. Diatas gaji termaksud dalam ayat 2 pasal ini kepada Ketua D.P.R.-G.R. diberikan tunjangan-tunjangan menurut peraturan-peraturan yang berlaku umum untuk Pegawai Negeri Sipil yang digaji menurut golongan gaji II s/d IV P.G.P.S. 1968\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1967/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ayat 5, pasal 1, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah diubah dan ditambah kemudian, diubah sehingga berbunyi sebagai berikut : \"5. Kepada Ketua D.P.R.G.R. diberikan tunjangan jabatan sebesar 20% (dua puluh perseratus) dari gaji pokok sebulan. Jika Ketua D.P.R.-G.R. terpaksa mengeluarkan ongkos untuk keperluan representasi yang layaknya tidak dapat dicukupi dari jumlah tunjangan-tunjangan jabatan yang diberikan, dapatlah yang berkepentingan mengajukan pertelaan pengeluaran ongkos-ongkos itu kepada Menteri Keuangan agar mendapat penggantian.\"",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1967/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "a.jumlah \"Rp 4.500,- (empat ribu lima ratus rupiah)\" pada ayat 2, pasal 2, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah ditambah dan diubah kemudian, diubah menjadi \"Rp 11.250,- (sebelas ribu dua ratus lima puluh rupiah)\"; b.Ayat 5 pasal 2, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah ditambah dan diubah kemudian, diubah setelah ditambah dan diubah kemudian, diubah sehingga berbunyi sebagai berikut: \"5.Kepada Wakil Ketua D.P.R.-G.R. diberikan tunjangan jabatan sebesar 20% (dua puluh perseratus) dari gaji pokok sebulan\";",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1967/pasal-1/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Jumlah \"Rp 3.500,- (tiga ribu lima ratus rupiah)\" pada ayat 1, pasal 3, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah ditambah dan diubah kemudian, diubah menjadi \"Rp 8.750,- (delapan ribu tujuh ratus lima puluh rupiah)\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1967/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Jumlah tunjangan sebagai Ketua, Wakil Ketua, Komisi- komisi/Golongan/Panitya Tetap, uang duduk, biaya-biaya perjalanan, penginapan serta pengangkutan lokal Anggota D.P.R.-G.R. termaksud dalam ayat 2, 3, 6 dan 7, pasal 3, Peraturan Pemerintah Nomor 209 tahun 1961 (L.N. tahun 1961 Nomor 250) sebagaimana telah ditambah dan diubah kemudian, tiap-tiap kali ditetapkan oleh Menteri Keuangan setelah mendengar Pimpinan D.P.R.-G.R.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1967/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini berlaku mulai tanggal 1 Januari 1968, dengan ketentuan bahwa, menyimpang dari ketentuan- ketentuan yang berkenaan dengan Peraturan ini, besarnya penghasilan para Ketua, Wakil Ketua dan Anggota D.P.R.G.R. yang terdiri dari gaji- pokok dan tunjangan-tunjangan untuk bulan Januari, Pebruari dan Maret 1968, berjumlah 50% (lima puluh perseratus) dari penghasilan itu. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Desember 1967. Pd. Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 28 Desember 1967. Sekretaris Kabinet, SUDHARMONO S.H. Brig. Jen. T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

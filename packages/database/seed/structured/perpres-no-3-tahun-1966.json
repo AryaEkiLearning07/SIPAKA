@@ -25,18 +25,94 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 7,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Menteri Iuran Negara ditugaskan mengadakan koordinasi dan pengawasan atas segala iuran Negara dan dana yang-dipungut untuk kepentingan Pemerintahan yang tidak menimbulkan hubungan keperdataan dalam rangka kebijaksanaan umum Pemerintah. Segenap aparatur Negara diwajibkan:",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(1) untuk memberikan bantuan sepenuhnya kepada alat-alat dan instansi-instansi yang bertugas di bidang pengurusan penerimaan Negara, agar penerimaan Negara dalam bentuk apapun dapat masuk dalam Kas Negara sebagaimana mestinya, tanpa mengurangi wewenang dan otonomi tugasnya berdasarkan peraturan- peraturan yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-3-tahun-1966/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "memberi keterangan-keterangan yang diperlukan untuk memungkinkan Menteri Iuran Negara melaksanakan tugas dimaksud pada pasal 1. Para Menteri dalam bidang penerimaannya masing-masing diwajibkan mengambil tindakan-tindakan yang dapat meningkatkan penerimaan Negara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Para Menteri yang bertanggung jawab atas pengurusan Perusahaan-perusahaan Negara, diwajibkan segera meletakkan dasar dasar untuk mempertumbuhkan Perusahaan Negara agar secepat cepatnya, menjadi salah satu sumber utama bagi pembiayaan Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "(1) (2) (3) Bank-bank Pemerintah dan Perusahaan Negara Pos dan Giro yang diberi tugas untuk menerima pembayaran pajak dan pungutan-pungutan Negara lain diwajibkan untuk menyetor penerimaan-penerimaan tersebut ke dalam Kas Negara/ Rekening Thesauri Negara dengan segera; Pejabat-pejabat Departemen Iuran Negara berwenang untuk memeriksa apakah ketentuan dari ayat (1) pasal ini ditaati sepenuhnya; Presidium Kabinet Dwikora menetapkan sanksi atas kelalaian petugas bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Panca Tunggal dan Front Nasional memberikan pengertian kepada Rakyat akan sangat pentingnya pemenuhan kewajiban-kewajiban perpajakan umumnya dan Meterai Revolusi khususnya bagi stabilisasi moneter yang akan menuju kepada peningkatan ketahanan Revolusi dan Ekonomi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-3-tahun-1966/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkannya. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 9 Pebruari 1966. PRESIDEN REPUBLIK INDONESIA, SUKARNO Diundangkan di Jakarta pada tanggal 9 Pebruari 1966. MENTERI/SEKRETARIS NEGARA, MOHD. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1966 YANG TELAH DICETAK ULANG Sumber:LN 1966/8",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['perpres-no-3-tahun-1966/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

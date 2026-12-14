@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 2 JANUARI 2007 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2007 NOMOR 1 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 1 TENTANG 2007 FASILITAS PAJAK PENGHASILAN UNTUK PENANAMAN MODAL DI BIDANG-BIDANG USAHA TERTENTU DAN/ATAU DI DAERAH-DAERAH TERTENTU I. UMUM rangka mendorong pertumbuhan Dalam ekonomi, pemerataan pembangunan, dan percepatan pembangunan di daerah tertentu, pendalaman struktur industri, mendorong penanaman modal asing dan penanaman modal dalam negeri di bidang-bidang usaha tertentu dan atau daerah-daerah tertentu, kepada Wajib Pajak yang melakukan penanaman modal atau perluasan modal di bidang-bidang usaha tertentu dan/atau daerah-daerah tertentu tersebut dapat diberikan fasilitas Pajak Penghasilan. II. PASAL DEMI PASAL Pasal 1 Cukup jelas. Pasal 2 Ayat (1) Fasilitas Pajak Penghasilan sebagaimana diatur dalam Peraturan Pemerintah ini hanya dapat diberikan kepada wajib pajak berbentuk Perseroan Terbatas (PT) dan Koperasi yang melakukan penanaman modal pada bidang usaha sebagaimana ditetapkan dalam Lampir",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-1-tahun-2007",
@@ -28,10 +28,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 6,
-  "ayat_angka": 1,
-  "huruf": 0
+  "bab": 9,
+  "pasal": 10,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -110,13 +112,159 @@
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "bidang-bidang usaha tertentu sebagaimana ditetapkan dalam",
+       "content": "bidang-bidang usaha tertentu sebagaimana ditetapkan dalam Lampiran I Peraturan Pemerintah ini; atau",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "bidang-bidang usaha tertentu dan daerah-daerah tertentu sebagaimana ditetapkan dalam Lampiran II Peraturan Pemerintah ini, dapat diberikan fasilitas Pajak Penghasilan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Fasilitas Pajak Penghasilan sebagaimana dimaksud pada ayat (1) adalah :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "pengurangan penghasilan neto sebesar 30% (tiga puluh persen) dari jumlah Penanaman Modal, dibebankan selama 6 (enam) tahun masing-masing sebesar 5% (lima persen) per tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "penyusutan dan amortisasi yang dipercepat, sebagai berikut : Kelompok Aktiva Tetap Berwujud Masa Manfaat Menjadi Tarif Penyusutan dan Amortisasi Berdasarkan Metode Garis Lurus Saldo Menurun I. Bukan Bangunan: Kelompok I 2 tahun 50% Kelompok II Kelompok III Kelompok IV 4 tahun 8 tahun 10 tahun 25% 12,5% 10% 100% (dibeban- kan sekaligus) 50% 25% 20% II. Bangunan : Permanen Tidak Permanen 10 tahun 5 tahun 10% 20% - -",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pengenaan . . . pengenaan Pajak Penghasilan atas dividen yang dibayarkan kepada Subjek Pajak Luar Negeri sebesar 10% (sepuluh persen), atau tarif yang lebih rendah menurut Persetujuan Penghindaran Pajak Berganda yang berlaku; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "kompensasi kerugian yang lebih lama dari 5 (lima) tahun tetapi tidak lebih dari 10 (sepuluh) tahun dengan ketentuan sebagai berikut: 1) tambahan 1 tahun : apabila penanaman modal baru pada bidang usaha yang diatur dalam Pasal 2 ayat (1) huruf a dilakukan di kawasan industri dan kawasan berikat; 2) tambahan 1 tahun : apabila mempekerjakan sekurang-kurangnya 500 (lima tenaga kerja ratus) orang Indonesia selama 5 (lima) tahun berturut-turut; 3) tambahan 1 tahun : apabila penanaman modal baru memerlukan investasi/pengeluaran untuk infrastruktur ekonomi dan sosial di lokasi usaha paling sedikit sebesar Rp10.000.000.000,00 (sepuluh miliar rupiah); 4) tambahan 1 tahun : apabila mengeluarkan biaya penelitian dan pengembangan di dalam negeri dalam rangka pengembangan produk atau efisiensi paling produksi sedikit 5% (lima persen) dari investasi dalam jangka waktu 5 (lima) tahun; dan/atau 5) tambahan 1 tahun : apabila menggunakan bahan baku dan atau komponen hasil produksi dalam negeri paling sedikit 70% (tujuh puluh persen) sejak tahun ke 4 (empat).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2007/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Menteri . . . Menteri Keuangan menerbitkan keputusan pemberian fasilitas Pajak Penghasilan setelah mempertimbangkan usulan dari Kepala Badan Koordinasi Penanaman Modal.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Wajib Pajak yang mendapat fasilitas sebagaimana dimaksud dalam Pasal 2 ayat (2), sebelum lewat jangka waktu 6 (enam) tahun sejak tanggal pemberian fasilitas tidak boleh : a. menggunakan aktiva tetap yang mendapatkan untuk tujuan selain yang diberikan fasilitas; atau fasilitas b. mengalihkan sebagian atau seluruh aktiva tetap yang mendapatkan fasilitas kecuali aktiva tetap yang dialihkan tersebut diganti dengan aktiva tetap baru.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Apabila Wajib Pajak yang telah mendapatkan fasilitas tidak memenuhi ketentuan Pasal 3, maka : a. fasilitas yang telah diberikan berdasarkan Peraturan Pemerintah ini dicabut; b. terhadap Wajib Pajak yang bersangkutan dikenakan sanksi perundang-undangan peraturan sesuai ketentuan perpajakan yang berlaku; dan c. tidak dapat lagi diberikan fasilitas berdasarkan Peraturan Pemerintah ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-1-tahun-2007/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pelaksanaan Peraturan Pemerintah ini akan dievaluasi dalam jangka waktu paling lama 1 (satu) tahun sejak Peraturan Pemerintah ini ditetapkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-1-tahun-2007/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Evaluasi . . . Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Tim monitoring dan evaluasi yang dibentuk dengan Keputusan Menteri Koordinator Bidang Perekonomian.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Wajib Pajak yang telah memperoleh fasilitas perpajakan atas kegiatan usaha di Kawasan Pengembangan Ekonomi Terpadu (KAPET) berdasarkan Peraturan Pemerintah Nomor 20 Tahun 2000 tentang Perlakuan Perpajakan di Kawasan Pengembangan Ekonomi Terpadu sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 147 Tahun 2000, maka atas kegiatan usaha tersebut tidak lagi diberikan fasilitas perpajakan sebagaimana dimaksud dalam Peraturan Pemerintah ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "lebih Ketentuan rangka pelaksanaan Peraturan Pemerintah ini diatur dengan atau berdasarkan Peraturan Menteri Keuangan. lanjut yang diperlukan dalam",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 148 Tahun 2000 tentang Fasilitas Pajak Penghasilan untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan atau di Daerah-daerah Tertentu (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 265 Tambahan Lembaran Negara Republik Indonesia Nomor 4066), dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-2007/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan Pemerintah ini mulai berlaku sejak tanggal 1 Januari 2007. Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Peraturan Pemerintah ini Ditetapkan di Jakarta pada tanggal 2 JANUARI 2007 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 2 JANUARI 2007 MENTERI HUKUM DAN HAK ASASI MANUSIA AD INTERIM, ttd YUSRIL IHZA MAHENDRA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2007 NOMOR 1",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

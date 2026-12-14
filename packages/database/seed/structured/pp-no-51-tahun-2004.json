@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 19 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 154 PRESIDEN REPUBLIK INDONESIA LAMPIRAN PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 51 TAHUN 2004 TANGGAL 19 OKTOBER 2004 NILAI PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT EKSPLOITASI DAN INDUSTRI HUTAN IV (PT INHUTANI IV) No. SUMBER DANA TAHUN BUKU PENYALURAN 1. 2. 3. 4. 5. 6. 7. 8. Dana Reboisasi Dana Reboisasi Dana Reboisasi Dana Reboisasi Dana Reboisasi Dana Reboisasi Dana Reboisasi Dana Reboisasi J U M L A H 1992 1993 1994 1995 1996 1997 1998 1999 NILAI (Rp) 1.701.720.000,00 7.642.520.389,00 8.107.283.250,00 5.565.993.270,00 16.407.460.000,00 8.838.332.500,00 33.708.131.000,00 2.282.331.000,00 84.253.771.409,00 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-51-tahun-2004",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
+  "bab": 3,
+  "pasal": 5,
   "ayat_angka": 2,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -71,11 +73,60 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp84.253.771.409,00 (delapan puluh empat miliar dua ratus lima puluh tiga juta tujuh ratus tujuh puluh satu ribu empat ratus sembilan rupiah), dengan rincian sebagaimana tercantum dalam",
+       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp84.253.771.409,00 (delapan puluh empat miliar dua ratus lima puluh tiga juta tujuh ratus tujuh puluh satu ribu empat ratus sembilan rupiah), dengan rincian sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-51-tahun-2004/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "PELAKSANAAN PENAMBAHAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-51-tahun-2004/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan IV (PT Inhutani IV) sebagaimana dimaksud dalam Pasal 1 dilakukan berdasarkan ketentuan Undang-Undang Nomor 1 Tahun 1995 dengan memperhatikan ketentuan-ketentuan sebagaimana tercantum dalam Undang-Undang Nomor 17 Tahun 2003, Undang-Undang Nomor 19 Tahun 2003, Undang-Undang Nomor 1 Tahun 2004, Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001 dan Peraturan Pemerintah Nomor 41 Tahun 2003, serta ketentuan peraturan perundang-undangan lainnya yang berlaku. BAB III…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-51-tahun-2004/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-51-tahun-2004/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur oleh Menteri Keuangan dan Menteri Negara Badan Usaha Milik Negara, baik bersama-sama atau sendiri-sendiri bidang tugas dan kewenangannya masing- sesuai dengan lingkup masing. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-51-tahun-2004/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "setiap orang mengetahuinya, memerintahkan pengundangan Agar Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 19 Oktober 2004 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 19 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 154",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }

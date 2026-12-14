@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 2,
-  "pasal": 1,
-  "ayat_angka": 3,
-  "huruf": 0
+  "pasal": 6,
+  "ayat_angka": 9,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -54,7 +56,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Perusahaan Negara (P.N.) Perhubungan Udara \"Garuda Indonesian Airways\" selanjutnya dalam Peraturan Pemerintah ini disebut Perusahaan Negara \"Garuda Indonesian Airways\" yang didirikan dengan Peraturan Pemerintah Nomor 102 Tahun 1961 (Lembaran-Negara Republik Indonesia Tahun 1961 Nomor 126) dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana yang dimaksudkan dalam Pasal 2 ayat (3) Undang-undang Nomor 9 Tahun 1969 (Lembaran-Negara Republik Indonesia Tahun 1969 Nomor 40; Tambahan Lembaran-Negara Republik Indonesia Nomor 2904). Modal dari Perusahaan Perseroan (PERSERO) tersebut pada ayat (1)Pasal 1 Peraturan Pemerintah ini berasal dari kekayaan Negara yang tertanam sebagai modal dalam Perusahaan Negara \"Garuda Indonesian Airways\" sampai saat pembubarannya, yang jumlahnya akan ditetapkan oleh Menteri Keuangan.",
+       "content": "Perusahaan Negara (P.N.) Perhubungan Udara \"Garuda Indonesian Airways\" selanjutnya dalam Peraturan Pemerintah ini disebut Perusahaan Negara \"Garuda Indonesian Airways\" yang didirikan dengan Peraturan Pemerintah Nomor 102 Tahun 1961 (Lembaran-Negara Republik Indonesia Tahun 1961 Nomor 126) dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana yang dimaksudkan dalam Pasal 2 ayat (3) Undang-undang Nomor 9 Tahun 1969 (Lembaran-Negara Republik Indonesia Tahun 1969 Nomor 40; Tambahan Lembaran-Negara Republik Indonesia Nomor 2904).",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -63,7 +65,7 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Dengan dialihkannya bentuk Perusahaan Negara \"Garuda Indonesian Airways\" menjadi Perusahaan Perseroan (PERSERO) sebagaimana yang dimaksudkan dalam ayat (1) Pasal ini, Perusahaan Negara \"Garuda Indonesian Airways\" dinyatakanbubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut. Modal Perusahaan (PERSERO) sebagaimana yang dimaksudkan dalam ayat (1) Pasal ini terbagi atas saham prioritas dan saham biasa dengan ketentuan bahwa pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut seluruh sahamnya dimiliki oleh Negara Republik Indonesia.",
+       "content": "Dengan dialihkannya bentuk Perusahaan Negara \"Garuda Indonesian Airways\" menjadi Perusahaan Perseroan (PERSERO) sebagaimana yang dimaksudkan dalam ayat (1) Pasal ini, Perusahaan Negara \"Garuda Indonesian Airways\" dinyatakanbubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -72,7 +74,44 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Semua hal yang bertalian dengan pelaksanaan pembubaran Perusahaan Negara \"Garuda Indonesian Airways\" sebagaimana yang dimaksudkan dalam ayat (2) Pasal ini akan diatur lebih lanjut oleh Menteri Perhubungan berdasarkan peraturan perundang-undangan yang berlaku. BAB II. MODAL PERUSAHAAN. Pasal 2. Neraca pembukaan PERSERO ditetapkan oleh Menteri Keuangan.",
+       "content": "Semua hal yang bertalian dengan pelaksanaan pembubaran Perusahaan Negara \"Garuda Indonesian Airways\" sebagaimana yang dimaksudkan dalam ayat (2) Pasal ini akan diatur lebih lanjut oleh Menteri Perhubungan berdasarkan peraturan perundang-undangan yang berlaku. BAB II. MODAL PERUSAHAAN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1971/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Modal dari Perusahaan Perseroan (PERSERO) tersebut pada ayat (1)Pasal 1 Peraturan Pemerintah ini berasal dari kekayaan Negara yang tertanam sebagai modal dalam Perusahaan Negara \"Garuda Indonesian Airways\" sampai saat pembubarannya, yang jumlahnya akan ditetapkan oleh Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Modal Perusahaan (PERSERO) sebagaimana yang dimaksudkan dalam ayat (1) Pasal ini terbagi atas saham prioritas dan saham biasa dengan ketentuan bahwa pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut seluruh sahamnya dimiliki oleh Negara Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-2/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Neraca pembukaan PERSERO ditetapkan oleh Menteri Keuangan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -85,16 +124,84 @@
    "type": "BAB",
    "orderIndex": 3,
    "label": "BAB III",
-   "title": "SOEHARTO",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-67-tahun-1971/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Pelaksanaan Pendirian Perusahaan Perseroan (PERSERO) tersebut pada Pasal 1 Peraturan Pemerintah ini dilakukan menurut ketentuan- ketuan Kitab Undang-undang Hukum Dagang Stbl. 1847 : 23 sebagaimana yang telah beberapa kali diubah dan ditambah, terakhir dengan Undang-undang No. 4 tahun 1971 (Lembaran-Negara Republik Indonesia tahun 1971 No. 2959) dengan memperhatikan Peraturan Pemerintah No. 12 tahun 1969 (Lembaran-Negara Republik Indonesia tahun 1969 No. 21; Tambahan Lembaran-Negara Republik Indonesia No. 2894). ini dikuasakan kepada Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyelesaian pendirian Perusahaan Perseroan (PERSERO) sebagaimana yang dimaksudkan dalam Pasal 3 Peraturan Pemerintah",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Menteri Keuangan dapat menyerahkan kekuasaan tersebut pada ayat (1) Pasal ini, dengan disertai hak-substitusi, kepada Menteri Perhubungan, dengan ketentuan bahwa Rancangan Anggaran Dasar Perusahaan Perseroan (PERSERO) tersebut harus mendapat persetujuan terlebih dahulu dari Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-67-tahun-1971/pasal-4/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Kepada Menteri Perhubungan diberikan kekuasaan untuk menunjuk seseorang untuk ikut serta mendirikan Perusahaan Perseroan (PERSERO) tersebut, sesuai dengan ketentuan yang termaktub dalam Pasal 6 Peraturan Pemerintah Nomor 12 Tahun 1969 (Lembaran-Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran-Negara Republik Indonesia Nomor 2894). BAB IV. KETENTUAN PENUTUP.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1971/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Terhitung mulai saat berdirinya Perusahaan Perseroan (PERSERO) serta dibubarkannya Perusahaan Negara \"Garuda Indonesian Airways\" sebagaimana yang dimaksudkan dalam ayat (2) Pasal 1 Peraturan Pemerintah ini, Peraturan Pemerintah Nomor 102 Tahun 1961 (Lembaran-Negara Republik Indonesia Tahun 1961 Nomor 126) dan semua peraturan pelaksanaannya dinyatakan tidak berlaku lagi. Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini akan diatur tersendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1971/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1971/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari tanggal diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 30 Oktober 1971 Presiden Republik Indonesia, SOEHARTO Jenderal TNI Diundangkan di Jakarta. pada tanggal 30 Oktober 1971 Sekretaris Negara Republik Indonesia ALAMSJAH Letnan Jenderal TNI Kutipan : LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG Sumber : LN 1971/87",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 80,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..7): [3]",
+   "PASAL KOSONG: 1 (['pp-no-67-tahun-1971/pasal-6'])"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

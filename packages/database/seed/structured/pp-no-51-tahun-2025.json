@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 2,
+  "bab": 4,
+  "pasal": 3,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-51-tahun-2025/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-51-tahun-2025/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah Pusat memberikan penugasan kepada Perusahaan Perseroan (Persero) PT Kereta Api Indonesia untuk menyediakan sarana perkeretaapian berupa kereta rel listrik untuk meningkatkan pelayanan angkutan kereta api kepada masyarakat. l2l Penugasan penyediaan sarana perkeretaapian sebagaimana dimaksud pada ayat (1) dilaksanakan melalui pengadaan dan retrofit sarana perkeretaapian dengan mengutamakan produk dalam negeri dan mempertimbangkan kapasitas produksi industri dalam negeri sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-51-tahun-2025/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dalam rangka mendukung penugasan sebagaimana dimaksud dalam Pasal 1, Negara Republik Indonesia melakukan penambahan penyertaan modal negara ke dalam modal Badan Pengelola Investasi Daya Anagata Nusantara yang dibentuk berdasarkan Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 16 Tahun 2025 tentang Perubahan Keempat atas Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara. Pasal 3 ... Menetapkan SK No275678A REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "pp-no-51-tahun-2025/pasal-3",
    "type": "PASAL",
@@ -69,11 +99,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..4): [1, 2]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -26,18 +26,83 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-72-tahun-1971/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Undang-undang No. 8 tahun 19.71 tentang Perusahaan Pertambangan minyak dan Gas Bumi Negara dilaksanakan secara effektif terhitung mulai tanggal 1 Januari 1972.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-72-tahun-1971/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-72-tahun-1971/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Terhitung sejak tanggal 1 Januari 1972 Perusahaan Negara Pertambangan Minyak dan Gas Bumi Nasional (P.N. PERTAMINA) yang didirikan dengan Peraturan Pemerintah No. 27 tahun 1968 dinyatakan bubar, sesuai dengan ketentuan-ketentuan pasal 31 ayat dan ayat (2) Undang-undang No. 8 tahun 1971 termaksud.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-72-tahun-1971/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan dibubarkannya Perusahaan Negara Pertambangan Minyak dan Gas Bumi Nasional (P.N. PERTAMINA) sebagaimana yang dimaksudkan dalam ayat (1) pasal ini, Peraturan Pemerintah No. 27 tahun 1968 dinyatakan tidak berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-72-tahun-1971/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Direksi Perusahaan Pertambangan Minyak dan Gas Bumi Nasional (P.N. PERTAMINA) yang ada pada saat berlakunya Undang-undang No. 8 tahun 1971 secara effektif sebagaimana dimaksud dalam pasal 1 Peraturan Pemerintah ini, bertindak sebagai Direksi Perusahaan Pertambangan Minyak dan Gas Bumi Negara, sesuai dengan ketentuan pasal 32 ayat (1) Undang-undang No. 8 tahun 1971 termaksud.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-72-tahun-1971/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Hal-hal yang berkenaan dengan persiapan-persiapan bagi pelaksanaan secara effektif atas ketentuan-ketentuan dalam Undang- undang No. 8 tahun 1971, dilakukan sebaik-baiknya oleh Menteri Pertambangan dan Direksi P.N. PERTAMINA.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-72-tahun-1971/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar supaya setiap orang dapt mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 Desember 1971. Presiden Republik Indonesia, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 11 Desember 1971. Sekretaris Negara Republik Indonesia, ALAMSJAH. Letnan Jenderal T.N.I. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG Sumber: LN 1971/94",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

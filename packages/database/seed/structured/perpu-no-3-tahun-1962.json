@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 7,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "pasal": 17,
+  "ayat_angka": 13,
+  "huruf": 4,
+  "pasal_di_pdf": 17,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -38,7 +40,17 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Sukarelawan asing adalah seorang warga-negara dari sesuatu negara asing, berjenis kelamin laki-laki atau perempuan, yang karena keyakinannya terhadap tujuan perjuangan nasional Indonesia, secara sukarela, tulus dan ikhlas tanpa mengharapkan sesuatu apapun juga dari Pemerintah Republik Indonesia turut serta dalam perjuangan Pembebasan Irian Barat menurut ketentuan-ketentuan dari Peraturan Pemerintah Pengganti Undang-undang ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-ii",
@@ -48,7 +60,82 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Syarat-syarat bagi penerimaan sukarelawan asing adalah sebagai berikut",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "menjadi warga-negara sesuatu negara asing yang diakui oleh Pemerintah Republik Indonesia; 2. berumur dari 18 sampai dengan 30 tahun;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "memenuhi syarat-syarat kesehatan jasmaniah dan rohaniah yang berlaku bagi penerimaan sukarelawan asing Republik Indonesia;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "wajib menunjukkan: a. surat pernyataan kesukarelaan dan keikhlasan dengan bentuk formulir yang disediakan untuk itu;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "surat keterangan berkelakuan baik tidak mempunyai perkara pidanan yang akan atau sedang diperiksa atau diadili; c. surat … c. surat izin orang tua/wali yang disahkan oleh kepala pemerintah setempat bagi mereka yang berusia dibawah 21 tahun;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-4/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "surat izin dari suami/isteri yang disahkan oleh kepala pemerintahan setempat bagi mereka yang sudah kawin; e. surat izin dari kepala sekolah bagi mereka yang masih bersekolah; f. surat izin dari kepala kantor atau majikan bagi mereka yang sudah bekerja:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-4/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "surat izin dari Pemerintah negara yang bersangkutan:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-3-tahun-1962/pasal-2/angka-4/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "surat-surat lain yang membuktikan, bahwa syarat-syarat yang diperlukan untuk lalu-lintas perorangan antar negara pada umumnya, antara negara asing yang bersangkutan dengan Republik Indonesia khususnya, telah dipenuhi.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-iii",
@@ -58,7 +145,63 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Para anggota sukarelawan asing pada taraf pertama diteliti mengenai syarat-syaratnya menurut Peraturan Pemerintah Pengganti Undang- undang ini oleh Kepala Perwakilan Republik Indonesia dinegara tempat asal sukarelawan asing itu atas nama Menteri Luar Negeri untuk dapat diterima dan untuk penyelesaian urusan lalu-lintas warga-negara antar-negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Mereka tidak diberangkatkan kewilayah Republik Indonesia sebelum selesai diteliti dan dipenuhi syarat-syaratnya seperti disebut dalam Bab III pasal 2. Pasal 4. …",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Presiden/Panglima Tertinggi Angkatan Perang Republik Indonesia, setelah mendengar pendapat dan pertimbangan Dewan Pertahanan Nasional, menyatakan menerima warga-negara asing sebagai sukarelawan asing.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Persiapan dan penggunaan sukarelawan asing untuk perjuangan pembebasan Irian Barat akan diatur lebih lanjut didalam peraturan pelaksanaan oleh Wakil Menteri Pertama koordinator bidang Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Penyaluran kembali kenegara asal sukarelawan asing akan diatur lebih lanjut didalam peraturan pelaksanaan oleh Wakil Menteri Pertama koordinator bidang Pertahanan/Keamanan bersama Wakil Menteri Pertama bidang Luar Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-iv",
@@ -68,7 +211,17 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Pendidikan dan latihan untuk sukarelawan asing meliputi pendidikan/latihan kemiliteran dasar dan lan jutan, baik yang bersifat perorangan, kesatuan maupun gabungan, serta latihan- latihan khusus, yang akan diatur lebih lanjut oleh Wakil Menteri Pertama koordinator Pertahanan/Keamanan. BAB V …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-v",
@@ -78,7 +231,128 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "Sukarelawan asing dapat dipergunakan dalam perjuangan pembebasan Irian Barat dibidang Angkatan Bersenjata serta bagian-bagiannya atau dibidang lain yang ditetapkan oleh Pemerintah Republik Indonesia secara khusus, baik secara perorangan maupun secara kelompok-kelompok dan pasukan-pasukan khusus tersendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penggunaan sukarelawan asing berlangsung untuk jangka waktu yang tertentu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Sukarelawan asing dalam taraf pertama dipergunakan untuk waktu satu tahun, tidak termasuk masa pendidikan/latihan pertama.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Berdasarkan kepentingan keamanan Negara Republik Indonesia dan dengan persetujuan yang bersangkutan, maka jangka waktu satu tahun tersebut dapat diperpanjang setiap kali untuk selama satu tahun.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-9/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Penggunaan sukarelawan asing dapat dihentikan setiap waktu apabila sukarelawan itu berkelakuan kurang baik, BAB VI. … BAB VI. KEDUDUKAN HUKUM.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Kedudukan sukarelawan asing sebagai warga-negara asing tidak hilang karena melakukan tugas sebagai sukarelawan didalam perjuangan pembebasan Irian Barat.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Setelah selesai melakukan tugas itu para sukarelawan asing dikembalikan kenegaranya atas tanggungan Pemerintah Republik Indonesia.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Penyelarasan kedudukan sukarelawan asing dengan golongan- golongan perwira, bintara dan tamtama Angkatan Perang Republik Indonesia akan diatur lebih lanjut dengan peraturan pelaksanaan oleh Menteri Pertama koordinator Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-12/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Atas pelanggaran dan kejahatan yang dilakukan sukarelawan asing selama mereka berada diwilayah Republik Indonesia, berlaku Hukum Pidana Indonesia, Hukum Pidana/Tentara dan Hukum Disiplin Tentara, dan mereka berada dibawah jurisdiksi Peradilan Militer.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-3-tahun-1962/pasal-12/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Ketentuan diatas tidak mengurangi berlakunya peraturan-peraturan negara yang berlaku terhadap tiap penduduk Negara Republik Indonesia. BAB VII …",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-vii",
@@ -88,25 +362,70 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Perawatan, penghasilan, perlengkapan dan urusan kesejahteraan lainnya dari sukarelawan asing akan diatur lebih lanjut oleh Wakil Menteri Pertama koordinator bidang Pertahanan/ Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Jikalau seorang sukarelawan asing gugur didalam menjalankan tugasnya, maka segala biaya untuk pengiriman dan pemakaman jenazahnya ditanggung oleh Pemerintah Republik Indonesia, sedang kepada ahli warisnya diberikan tunjangan yang akan diatur lebih lanjut oleh Wakil Menteri Pertama koordinator bidang Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-15",
+     "type": "PASAL",
+     "orderIndex": 15,
+     "label": "Pasal 15",
+     "content": "Jikalau seorang sukarelawan asing mendapat luka atau menjadi penderita cacad karena tugasnya kepadanya diberikan perawatan dan tunjangan cacad yang akan diatur lebih lanjut oleh Wakil Menteri Pertama koordinator bidang Pertahanan/Keamanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "Kepada sukarelawan asing yang berjasa dapat diberikan surat penghargaan, pengangkatan dalam pangkat militer kehormatan, dan/atau lambang-lambang penghargaan lainnya oleh Pemerintah Republik Indonesia. BAB VIII …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "perpu-no-3-tahun-1962/bab-viii",
    "type": "BAB",
    "orderIndex": 8,
    "label": "BAB VIII",
-   "title": "MOHD. ICHSAN",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-3-tahun-1962/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta, pada tanggal 6 Juni 1962. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di Jakarta pada tanggal 6 Juni 1962. Sekretaris Negara, ttd MOHD. ICHSAN LEMBARAN NEGARA TAHUN 1962 NOMOR 21",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

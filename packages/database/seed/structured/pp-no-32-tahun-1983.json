@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 18 Oktober 1983 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1983 NOMOR 43 www.djpp.depkumham.go.id PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 32 TAHUN 1983 TENTANG PEMINDAHAN SISA ANGGARAN PEMBANGUNAN TAHUN ANGGARAN 1982/1983 KEPADA TAHUN ANGGARAN 1983/1984 UMUM Pelaksanaan tahun keempat Pelita III, ialah Tahun Anggaran 1982/1983 masih sebagaimana tahun- tahun terdahulu memerlukan pula penyesuaian karena rencana pekerjaan yang telah ditetapkan dalam DIP (Daftar Isian Proyek) dari masing-masing proyek belum dapat terselesaikan seluruhnya pada akhir Tahun Anggaran 1982/1983. Guna menjamin kontinuitas pelaksanaan pembangunan, maka dalam ketentuan ayat (1) Pasal 4 Undang-undang Nomor 5 Tahun 1982 ditetapkan, bahwa sisa kredit anggaran proyek-proyek pada Anggaran Pembangunan Tahun Anggaran 1982/1983 yang terdapat pada akhir tahun anggaran itu dapat dipindahkan dan ditambahkan pada Anggaran Pembangunan Tahun Anggaran 1983/1984 atau tahun kelima Pelita III,pengaturannya ditetapkan dengan suatu Peraturan Pemerintah. Dalam pada itu berdasarkan ketentuan ayat(3)Pasal 4 Undang-un",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-32-tahun-1983",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
+  "bab": 3,
+  "pasal": 3,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -52,11 +54,38 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Perincian sisa kredit anggaran tersebut dimuat dalam",
+     "content": "Perincian sisa kredit anggaran tersebut dimuat dalam Lampiran A (menurut Departemen/Lembaga), Lampiran B (menurut Sektor/Sub Sektor), dan Lampiran C (menurut Proyek) Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-32-tahun-1983/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemindahan sisa kredit anggaran sebagaimana dimaksud dalam ayat (1) pasal ini merupakan tambahan pada Anggaran Pembangunan dan Belanja Negara Tahun Anggaran 1983/1984.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-32-tahun-1983/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Sisa kredit anggaran proyek-proyek yang dipindahkan kepada Tahun Anggaran 1983/1984 sebagaimana dimaksud dalam ayat (1) Pasal 1 Peraturan Pemerintah ini, dikurangkan dari kredit anggaran masing-masing proyek sebagaimana telah ditetapkan dalam Undang-undang Nomor 5 Tahun 1982.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-32-tahun-1983/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 April 1983. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 18 Oktober 1983 PRESIDEN REPUBLIK INDONESIA, SOEHARTO Diundangkan di Jakarta pada tanggal 18 Oktober 1983 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA, SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1983 NOMOR 43",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

@@ -24,18 +24,138 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 8,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Yang dimaksudkan dengan pengalaman bekerja yalah semua pengalaman bekerja pada: a.Pemerintah; b.Swasta, yang lamanya tiap kali tidak kurang daripada 6 (enam) bulan berturut-turut.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-38-tahun-1964/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pengalaman bekerja dihargai penuh, jika yang berkepentingan dapat menunjukkan bukti-bukti yang sah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-1964/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengalaman bekerja yang belum dapat dibuktikan dengan keterangan-keterangan yang sah dihitung ½ (setengah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-1964/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika dalam bukti-bukti itu atau keterangan-keterangan dari yang bersangkutan hanya diterangkan tahunnya saja, tidak disebutkan tanggal dan bulannya, maka saat permulaan bekerja dianggap mulai tanggal 1 Januari tahun berikutnya dan saat akhirnya bekerja tanggal 31 Desember tahun yang lalu. Jika hanya diterangkan bulan dan tahunnya saja, maka saat permulaan bekerja dianggap mulai 1 bulan berikutnya dan saat akhirnya bekerja yalah saat akhir bulan yang lalu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-38-tahun-1964/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dalam menetapkan jumlah seluruh pengalaman bekerja, maka pecahan bulan pada jumlah tersebut dihapuskan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Jika seorang yang mendapat pengangkatan dalam suatu pangkat menurut P.G.P.N.-1961 memiliki pengalaman bekerja, maka kepadanya diberikan masa-kerja-golongan yang ditetapkan menurut perhitungan pasal 2 dengan memperhatikan pangkal perhitungan pada pasal 4 Peraturan ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(1)Pangkal perhitungan pengalaman bekerja didasarkan atas golongan-gaji yang sesuai dengan ijazah yang dimilikinya pada waktu mulai bekerja baik pada Pemerintahan maupun di bidang Swasta. (2)Pada pengangkatan dalam suatu pangkat menurut golongan-gaji yang sesuai dengan ijazah yang dimilikinya yang merupakan syarat pengangkatan pertama, masa-kerja-golongan ditetapkan menurut perhitungan pasal 2 tersebut di atas. (3)Pada pengangkatan dalam suatu pangkat menurut golongan-gaji yang lebih tinggi daripada golongan-gaji yang sesuai dengan ijazah yang dimiliki, masa-kerja-golongan adalah masa-kerja yang segaris dengan masa-kerja yang ditetapkan menurut ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-38-tahun-1964/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "dan ayat (2) pasal ini, dengan mengingat pasal 18 P.G.P.N.-1961.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "(1)Jumlah masa-kerja-golongan pada pengangkatan dalam suatu pangkat dengan memperhitungkan pengalaman bekerja ditetapkan sebanyak-banyaknya sejumlah masa-kerja-golongan yang sesuai dengan gaji tertinggi menurut ruang dikurangi 4 (empat) tahun). (2)Penetapan termaksud ayat (1) pasal ini dipakai sebagai dasar perhitungan untuk perubahan-perubahan pangkat selanjutnya. (3)Jika pengalaman bekerja termaksud dalam pasal 2 ayat (2) dibuktikan dalam waktu satu tahun setelah pengangkatannya, maka perubahan masa-kerja-golongan berlaku surut sampai pada saat pengangkatan. Jika bukti-bukti itu diterima sesudah satu tahun setelah pengangkatannya, maka perubahan masa-kerja-golongan berlaku mulai tanggal 1 bulan berikutnya bukti-bukti tersebut diterima oleh Kepala Kantor di mana yang bersangkutan dipekerjakan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dalam hal-hal luar biasa dapat diberikan penghargaan pengalaman bekerja yang menyimpang dari peraturan ini dengan persetujuan Menteri yang diserahi Urusan Pegawai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Pemberian keterangan tentang surat pengalaman bekerja yang tidak sesuai dengan kebenarannya (palsu) dan dipergunakan sebagai keterangan untuk perhitungan masa-kerja dapat dituntut menurut hukum, di samping tindakan administratif yang diambil oleh pembesar yang berhak mengangkat dan memberhentikan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-38-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkannya Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 24 Oktober 1964. Pd. PRESIDEN REPUBLIK INDONESIA Dr. SUBANDRIO. Diundangkan di Jakarta pada tanggal 24 Oktober 1964. SEKRETARIS NEGARA, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

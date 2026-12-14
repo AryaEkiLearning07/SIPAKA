@@ -22,10 +22,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
+  "bab": 6,
   "pasal": 24,
   "ayat_angka": 7,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 26,
+  "cakupan": 0.231
  },
  "nodes": [
   {
@@ -33,7 +35,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Undang-Undang ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Undang-Undang Nomor LZ Tahun 2013 tentang Organisasi Kemasyarakatan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 116, Tambahan kmbaran Negara Republik Indonesia Nomor 5430) diubah sebagai berilmt: Dalam Undang-Undang ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -41,7 +43,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Organisasi Kemasyarakatan yang selanjutnya disebut Ormas adalah organisasi yang didirikan dan dibentuk oleh masyarakat secara sukarela berdasarkan kesamaan aspirasi, kehendak, kebutuhan, kepentingan, kegiatan, dan tqjuan untuk berpartisipasi dalam pembangunan demi tercapainya tujuan Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasai Negara Republik Indonesia Tahun 1945.",
+     "content": "Ketentuan Pasal 1 angka 1 diubah sehingga berbunyi s66egai berikut: Organisasi Kemasyarakatan yang selanjutnya disebut Ormas adalah organisasi yang didirikan dan dibentuk oleh masyarakat secara sukarela berdasarkan kesamaan aspirasi, kehendak, kebutuhan, kepentingan, kegiatan, dan tqjuan untuk berpartisipasi dalam pembangunan demi tercapainya tujuan Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasai Negara Republik Indonesia Tahun 1945.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -186,15 +188,15 @@
    ]
   },
   {
-   "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l",
+   "canonicalPath": "perpu-no-2-tahun-2017/pasal-61",
    "type": "PASAL",
-   "orderIndex": 6.1,
-   "label": "Pasal 6l",
+   "orderIndex": 61,
+   "label": "Pasal 61",
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
     {
-     "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-1",
+     "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
@@ -202,7 +204,7 @@
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-1/huruf-a",
+       "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-1/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
@@ -211,7 +213,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-1/huruf-b",
+       "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-1/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
@@ -220,7 +222,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-1/huruf-c",
+       "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-1/huruf-c",
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
@@ -231,7 +233,7 @@
      ]
     },
     {
-     "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-2",
+     "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
@@ -240,7 +242,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-3",
+     "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-3",
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
@@ -248,7 +250,7 @@
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-3/huruf-a",
+       "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-3/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
@@ -257,7 +259,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/ayat-3/huruf-b",
+       "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/ayat-3/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
@@ -268,7 +270,7 @@
      ]
     },
     {
-     "canonicalPath": "perpu-no-2-tahun-2017/pasal-6l/angka-5",
+     "canonicalPath": "perpu-no-2-tahun-2017/pasal-61/angka-5",
      "type": "ANGKA",
      "orderIndex": 5,
      "label": "Angka 5",
@@ -354,18 +356,28 @@
      "type": "ANGKA",
      "orderIndex": 28,
      "label": "Angka 28",
-     "content": "Di antara Pasal 83 dan Pasal 84 disisipkan I (satu) pasal, yakni Pasal 83A yang berbunyi sebagai berikut: pasal 83A Pada saat Peraturan Pemerintah pengganti Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Undang-Undang Nomor 17 Tahun 2OL3 tentang Organisasi Kemasyarakatan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah pengganti Undang-Undang ini. Pasal II Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlalm pada tanggal diundangkan Agar. . . PRES IDEN REPUBLIK INDONESIA Agar sctiap orang mcngctahuinya, mcmcrintahkan pcngundangan Pcratura.n Pcmcrintah Pcngganti Undang- Undang ini dcngan pcncmpatannya dalanr Lcrnbar'an Ncgara Rcpublik Indoncsia. Ditctapkan di .Ja.kerrta pada tanggal 10 Juli 2017 PRESIDEN REI'UBI.,IK I N DONBSIA, trd. .,OKO WIDODO Diundangkan di Jakarta pada tanggal 10 .Juli 2017 MENTERI HUKUM DAN HAK ASASI MANUSIA . REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2017 NOMOR 138 Salinan scsuai dcngan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUB.LIK INDONESIA Plt. Asistcn Dcputi Bidang Pcmcrintahan Dalam It@Otonomi Dacrah, Dcputi Bidang ihastrrti Sukardi REPU BLIK INDONESIA",
+     "content": "Di antara Pasal 83 dan Pasal 84 disisipkan I (satu) pasal, yakni Pasal 83A yang berbunyi sebagai berikut: pasal 83A Pada saat Peraturan Pemerintah pengganti Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Undang-Undang Nomor 17 Tahun 2OL3 tentang Organisasi Kemasyarakatan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah pengganti Undang-Undang ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpu-no-2-tahun-2017/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlalm pada tanggal diundangkan Agar. . . PRES IDEN REPUBLIK INDONESIA Agar sctiap orang mcngctahuinya, mcmcrintahkan pcngundangan Pcratura.n Pcmcrintah Pcngganti Undang- Undang ini dcngan pcncmpatannya dalanr Lcrnbar'an Ncgara Rcpublik Indoncsia. Ditctapkan di .Ja.kerrta pada tanggal 10 Juli 2017 PRESIDEN REI'UBI.,IK I N DONBSIA, trd. .,OKO WIDODO Diundangkan di Jakarta pada tanggal 10 .Juli 2017 MENTERI HUKUM DAN HAK ASASI MANUSIA . REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2017 NOMOR 138 Salinan scsuai dcngan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUB.LIK INDONESIA Plt. Asistcn Dcputi Bidang Pcmcrintahan Dalam It@Otonomi Dacrah, Dcputi Bidang ihastrrti Sukardi REPU BLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..62): [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]…"
+   "CAKUPAN RENDAH: hanya 23% judul pasal di PDF yang terbaca (26 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..62): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

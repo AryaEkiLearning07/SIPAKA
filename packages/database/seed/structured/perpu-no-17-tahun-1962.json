@@ -24,17 +24,104 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 3,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-17-tahun-1962/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 4 Undang-undang No. 21 Prp. tahun 1960 diubah dan ditambah sehingga seluruhnya berbunyi sebagai berikut :",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-17-tahun-1962/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "a. Modal dasar Bank berjumlah sepuluh milyard rupiah dan terdiri dari kekayaan negara yang dipisahkan .",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Modal dasar Bank tidak terbagi atas saham-saham",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bank … Bank dapat memperkuat keuangannya dengan : huruf a Undang-undang No. 19 Prp tahun 1960 (Lembaran-Negara tahun 1960 No. 59, Tambahan Lembaran- Negara No. 1989) tentang perusahaan Negara",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "bahagian laba dari perusahaan-perusahaan Negara yang diperruntukan bagi bank sebagaimana ditetapkan pada pasal 18 ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "hasil-hasil usaha tersebut pada ayat 6 huruf b sampai/ dengan huruf c.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-17-tahun-1962/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Modal dasar tersebut pada ayat (1) pasal ini dapat diperbesar dengan ketentuan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-17-tahun-1962/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 23 Nopember 1962 Pejabat Presiden Republik Indonesia ttd DJUANDA. Diundangkan di Jakarta pada tanggal 23 Nopember 1962 Pejabat Sekretaris Negara, ttd A.W. SURJOADININGRAT. LEMBARAN NEGARA TAHUN 1962 NOMOR 91",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..4): [3]"
   ],
   "publishMode": "QUARANTINE"
  }

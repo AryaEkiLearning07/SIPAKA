@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 59,
-  "ayat_angka": 97,
-  "huruf": 52
+  "pasal": 63,
+  "ayat_angka": 102,
+  "huruf": 57,
+  "pasal_di_pdf": 64,
+  "cakupan": 0.984
  },
  "nodes": [
   {
@@ -383,19 +385,28 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "Pertimbangan aspek kelayakan sebagaimana dimaksud dalam Pasal 6 ayat (3) huruf c mencakup: a. rancang bangun dan/ atau rekayasa fasilitas Bandar Antariksa; b. kelayakan Fasilitas Pokok dan Fasilitas Penunjang; c. kelayakan peralatan Bandar Antariksa; dan d. kelayakanlingkungan. Bagian Ketiga Zonasi Bandar Antariksa Pasal 1O",
+     "content": "Pertimbangan aspek kelayakan sebagaimana dimaksud dalam Pasal 6 ayat (3) huruf c mencakup: a. rancang bangun dan/ atau rekayasa fasilitas Bandar Antariksa; b. kelayakan Fasilitas Pokok dan Fasilitas Penunjang; c. kelayakan peralatan Bandar Antariksa; dan d. kelayakanlingkungan. Bagian Ketiga Zonasi Bandar Antariksa",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-22-tahun-2026/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-1",
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Bandar Antariksa terdiri atas zona: 7-ona bahaya satu sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a merupalan znr:la terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran. (21 7-ona bahaya dua sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf b merupakan znna lerlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali oleh petugas Keselamatan Peluncuran.",
+       "content": "Bandar Antariksa terdiri atas zona:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -404,7 +415,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -413,7 +424,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-1/huruf-c",
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -424,15 +435,15 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-3",
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Zona bahaya dua dan zana bahaya tiga sebagaimana dimaksud pada ayat (1) huruf b dan huruf c terdiri atas: Zona bahaya tiga sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf c merupakan zona terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali mendapatkan izin dari Operator Bandar Antariksa.",
+       "content": "Zona bahaya dua dan zana bahaya tiga sebagaimana dimaksud pada ayat (1) huruf b dan huruf c terdiri atas:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -441,15 +452,43 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-22-tahun-2026/pasal-9/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-10/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
-         "content": "Fasilitas Penunjang yang ditujukan untuk mendukung kegiatan Peluncuran. Pasal l1",
+         "content": "Fasilitas Penunjang yang ditujukan untuk mendukung kegiatan Peluncuran.",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-22-tahun-2026/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "7-ona bahaya satu sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a merupalan znr:la terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran. (21 7-ona bahaya dua sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf b merupakan znna lerlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali oleh petugas Keselamatan Peluncuran.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-11/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Zona bahaya tiga sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf c merupakan zona terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali mendapatkan izin dari Operator Bandar Antariksa.",
+       "versionTag": "ORIGINAL",
+       "children": []
       }
      ]
     },
@@ -643,7 +682,16 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Penyiapan Wahana Antariksa sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf a meliputi kegiatan: a. masuknya Wahana Antariksa dan/ atau komponen ke dalam lokasi Bandar Antariksa; b. perakitan Wahana Peluncur; c. pengujian darat Wahana Antariksa; d. pengintegrasian muatan dengan Wahana Antariksa; e. penyimpanan dan pengisian bahan bakar dan/ atau propelan yang diperlukan; dan f. pemindahan Wahana Antariksa ke landasan Peluncuran. Bagian Ketiga Peluncuran Wahana Antariksa Pasal 2O Peluncuran Wahana Antariksa sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf b terdiri atas: a. uji coba; b. demonstrasi; atau c. operasional.",
+     "content": "Penyiapan Wahana Antariksa sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf a meliputi kegiatan: a. masuknya Wahana Antariksa dan/ atau komponen ke dalam lokasi Bandar Antariksa; b. perakitan Wahana Peluncur; c. pengujian darat Wahana Antariksa; d. pengintegrasian muatan dengan Wahana Antariksa; e. penyimpanan dan pengisian bahan bakar dan/ atau propelan yang diperlukan; dan f. pemindahan Wahana Antariksa ke landasan Peluncuran. Bagian Ketiga Peluncuran Wahana Antariksa",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-22-tahun-2026/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Peluncuran Wahana Antariksa sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf b terdiri atas: a. uji coba; b. demonstrasi; atau c. operasional.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -1898,7 +1946,92 @@
    "title": "INSENTIF",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-22-tahun-2026/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pemerintah dan Pemerintah Daerah terhadap kegiatan pembangunan dan pengoperasian Bandar Antariksa dapat memberikan insentif dalam bentuk:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Iiskal; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "nonfiskal. (21 Pemberian insentif Iiskal sebagaimana dimaksud pada ayat (1) huruf a dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Wahana Antariksa yang masuk ke dalam kawasan Bandar Antariksa sebagaimana dimaksud dalam Pasal 19 huruf a dapat diberikan insentif fiskal sesuai dengan ketentuan peraturan perundang-undangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Pemberian insentif nonfiskal sebagaimana dimaksud pada ayat (1) hurufb paling sedikit berbentuk:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "penggunaan sarana dan prasarana milik Badan oleh Penyelenggara Keantariksaan selain Badan untuk kepentingan kerja sama;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "pemberian dukungan kelayakan teknis yang ditentukan berdasarkan kemampuan teknis yang dimiliki untuk mencapai kondisi tertentu; dan/ atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-22-tahun-2026/pasal-60/ayat-4/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "penyediaan Fasilitas Penunjang yang dapat dibangun melalui kemitraan dengan pemberian kemudahan khusus lainnya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-22-tahun-2026/bab-vi",
@@ -2041,7 +2174,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..64): [10, 11, 20, 22, 60]"
+   "PASAL GAP (nomor hilang dari 1..64): [22]"
   ],
   "publishMode": "QUARANTINE"
  }

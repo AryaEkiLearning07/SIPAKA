@@ -24,12 +24,97 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 15,
-  "ayat_angka": 8,
-  "huruf": 0
+  "bab": 4,
+  "pasal": 20,
+  "ayat_angka": 11,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 0.667
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-28-tahun-2016/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 12 Tahun 2013 tentang Jaminan Kesehatan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 29) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 19 Tahun 2016 (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 42), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 16D ditambahkan 1 (satu) ayat, yakni ayat (2), sehingga Pasal 16D berbunyi sebagai berikut: Pasal 16D … Pasal 16D",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Batas paling tinggi Gaji atau Upah per bulan yang digunakan sebagai dasar perhitungan besaran Iuran Jaminan Kesehatan bagi Peserta Pekerja Penerima Upah sebagaimana dimaksud dalam Pasal 16C dan Pegawai Pemerintah Non Pegawai Negeri sebagaimana dimaksud dalam Pasal 16B ayat (1) sebesar Rp 8.000.000,00 (delapan juta rupiah). Iuran Jaminan Kesehatan bagi Peserta Pekerja Bukan Penerima Upah dan Peserta bukan Pekerja:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "sebesar Rp 25.500,00 (dua puluh lima ribu lima ratus rupiah) per orang per bulan dengan Manfaat pelayanan di ruang perawatan Kelas III.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "sebesar Rp 51.000,00 (lima puluh satu ribu rupiah) per orang per bulan dengan Manfaat pelayanan di ruang perawatan Kelas II.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "sebesar Rp 80.000,00 (delapan puluh ribu rupiah) per orang per bulan dengan Manfaat pelayanan di ruang perawatan Kelas I.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan batas paling tinggi Gaji atau Upah per bulan sebagaimana dimaksud pada ayat (1) mulai berlaku pada tanggal 1 April 2016. Ketentuan … Ketentuan besaran iuran Jaminan Kesehatan sebagaimana dimaksud pada ayat (1) mulai berlaku pada tanggal 1 April 2016.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan ayat (1) huruf a Pasal 16F diubah, sehingga Pasal 16F berbunyi sebagai berikut: Pasal 16F",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-28-tahun-2016/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "Ketentuan Pasal 23 ditambahkan 1 (satu) ayat, yakni ayat (2), sehingga Pasal 23 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-28-tahun-2016/pasal-23",
    "type": "PASAL",
@@ -256,18 +341,28 @@
      "type": "AYAT",
      "orderIndex": 4,
      "label": "Ayat (4)",
-     "content": "Pembayaran selisih oleh Pemberi Kerja sebagaimana dimaksud pada ayat (2) huruf b tidak termasuk untuk Peserta yang didaftarkan oleh Pemerintah Daerah. Pasal II Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Maret 2016 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Maret 2016 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2016 NOMOR 62 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Pembangunan Manusia dan Kebudayaan, ttd. Surat Indrijarso",
+     "content": "Pembayaran selisih oleh Pemberi Kerja sebagaimana dimaksud pada ayat (2) huruf b tidak termasuk untuk Peserta yang didaftarkan oleh Pemerintah Daerah.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-28-tahun-2016/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Maret 2016 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Maret 2016 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2016 NOMOR 62 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Pembangunan Manusia dan Kebudayaan, ttd. Surat Indrijarso",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..24): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 66% judul pasal di PDF yang terbaca (6 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..24): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

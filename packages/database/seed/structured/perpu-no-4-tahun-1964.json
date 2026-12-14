@@ -25,29 +25,559 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 5,
+  "pasal": 31,
+  "ayat_angka": 17,
+  "huruf": 6,
+  "pasal_di_pdf": 14,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "perpu-no-4-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Membentuk Daerah Tingkat II Dairi yang meliputi wilayah dimaksud dalam Surat Keputusan Menteri Dalam Negeri tanggal 13 September 1958 No. Pem. 20/5/7, yaitu wilayah yang meliputi Kecamatan Sidikalang, Silima Pungga-pungga, Siempatnempu, Tigalingga, Sumbul, Kerajaan, Salak dan Tanah Pinem, yang dipisahkan dari Daerah Tingkat II Tapanuli Utara dimaksud dalam Undang-undang No. 7 Drt tahun 1956, Lembaran-Negara No. 58 tahun 1956. Tarutung, 2. 3. 4. 5. 6. Sipoholon, Sipahutar, Pangaribuan, Pahae Djae, Pahae Djulu,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Daerah Tingkat II Tapanuli Utara dimaksud dalam Undang-undang No. 7 Drt tahun 1956 Lembaran-Negara No. 58 tahun 1956, diubah menjadi Daerah Tingkat II Tapanuli Utara baru, setelah wilayahnya dipisahkan sebagian dimaksud ayat (1), sehingga wilayahnya meliputi wilayah kecamatan:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "Adian Koting, 8. Siborong-borong,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "Litongnihuta,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Dolok Sanggul,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Onanganjang,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Parlilitan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Parmonangan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Pakkat,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Balige,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Laguboti,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Porsea,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-18",
+     "type": "ANGKA",
+     "orderIndex": 18,
+     "label": "Angka 18",
+     "content": "Silaen,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-19",
+     "type": "ANGKA",
+     "orderIndex": 19,
+     "label": "Angka 19",
+     "content": "Lumbajulu,… Lumbajulu,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-20",
+     "type": "ANGKA",
+     "orderIndex": 20,
+     "label": "Angka 20",
+     "content": "Mabinsaran,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-21",
+     "type": "ANGKA",
+     "orderIndex": 21,
+     "label": "Angka 21",
+     "content": "Muara,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-22",
+     "type": "ANGKA",
+     "orderIndex": 22,
+     "label": "Angka 22",
+     "content": "Pengururan,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-23",
+     "type": "ANGKA",
+     "orderIndex": 23,
+     "label": "Angka 23",
+     "content": "Palipi,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-24",
+     "type": "ANGKA",
+     "orderIndex": 24,
+     "label": "Angka 24",
+     "content": "Onanrunggu,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-25",
+     "type": "ANGKA",
+     "orderIndex": 25,
+     "label": "Angka 25",
+     "content": "Harian dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-1/angka-26",
+     "type": "ANGKA",
+     "orderIndex": 26,
+     "label": "Angka 26",
+     "content": "Simanindo.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-4-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "(1). Pemerintah Daerah Tingkat II Tapanuli Utara berkedudukan di Tarutung. (2). Pemerintah Daerah Tingkat II Dairi berkeddudukan di Sidikalang.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-4-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Dengan memperhatikan ketentuan pada Undang-undang No. 1 tahun 1957, pasal 7 ayat (1), jo Penetapan Presiden No. 5 tahun 1960 (disempurnakan) Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II. a. Tapanuli Utara terdiri atas 30 orang anggota, b. Dairi terdiri atas 15 orang anggota. Jumlah anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Tapanuli Utara dan Dairi ditetapkan berdasarkan ketentuan yang berlaku dengan memperhatikan hasil-hasil sensus penduduk yang baru lalu. Pasal 4, 5, 6, 7, 8 dan 9. Lihat penjelasan umum. Pasal 10, 11, 12 dan 13. Cukup jelas. TAMBAHAN LEMBARAN NEGARA NOMOR 2621",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-4-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Bagi masing-masing Daerah Tingkat II dimaksud pada pasal 1 Peraturan Pemerintah Pengganti Undang-undang ini berlaku ketentuan-ketentuan pada Undang-undang No. 7 Drt tahun 1956 sepanjang ketentuan-ketentuan itu tidak bertentangan dengan Peraturan Pemerintah Pengganti Undang-undang ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "perpu-no-4-tahun-1964/bab-ii",
    "type": "BAB",
    "orderIndex": 2,
    "label": "BAB II",
-   "title": "SEKRETARIS NEGARA,",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Ketentuan-ketentuan berdasarkan peraturan-perundangan Negara atau Daerah, yang berlaku bagi Daerah Tingkat II. Tapanuli Utara lama mutatis mutandis berlaku bagi Daerah Tingkat II Dairi yang dibentuk berdasarkan pasal 1, sampai saat ketentuan-ketentuan itu diubah, diganti atau dicabut. Pasal 6…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Kepala Daerah Tingkat II Tapanuli Utara lama pada saat Peraturan Pemerintah Pengganti Undang-undang ini berlaku tetap sebagai Kepala Daerah Tingakt II Tapanuli Utara.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dengan tidak mengurangi ketentuan pada ayat (2), pada saat Peraturan Pemerintah Pengganti Undang-undang ini berlaku, anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Tapanuli Utara lama tetap sebagai anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Tapanuli Utara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Tapanuli Utara lama, yang pada saat Peraturan Pemerintah Pengganti Undang-undang ini berlaku bertempat tinggal pokok di dalam wilayah Daerah Tingkat II Dairi, berhenti sebagai anggota. (3). Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat diisi menurut ketentuan yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada ayat (2), oleh Kepala Daerah Tingkat I Sumatera Utara diangkat menjadi anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Dairi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "Pada saat Peraturan Pemerintah Pengganti Undang-undang ini berlaku, bagi Daerah Tingkat II Dairi oleh Menteri Dalam Negeri ditunjuk penguasa yang dimaksud pada pasal 75 ayat (3) Undang-undang No. 1 tahun 1957.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "(1). Dengan tidak mengurangi ketentuan pada ayat (2), anggota Badan Pemerintah Harian Daerah Tingkat II Tapanuli Utara lama tetap sebagai anggota Badan Pemerintah Harian Daerah Tingkat II Tapanuli Utara. (2). Anggota Badan Pemerintah Harian Daerah Tingkat II Tapanuli Utara, yang diangkat pada kedudukan itu semata-mata karena mengingat kepentingan wilayah yang kini telah diliputi Daerah Tingkat II Dairi, atas usul Kepala Daerah Tingkat II Tapanuli Utara, diberhentikan sebagai anggota. (3). Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "diisi menurut ketentuan yang berlaku. (4). Anggota Badan Pemerintah Harian seperti dimaksud pada ayat (2) yang diberhentikan, diangkat menjadi anggota Badan Pemerintah Harian Daerah Tingkat II Dairi. Pasal 10…",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dengan memperhatikan kepentingan masing-masing Daerah secara timbal-balik, Kepala Daerah Tingkat II Tapanuli Utara menyerahkan kepada Kepala Daerah Tingkat II Dairi:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "pegawai-pegawai yang karena jabatannya diperlukan oleh Daerah Tingkat II Dairi sebagai tenaga pangkal pada saat pelaksanaan pembentukan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "tanah, bangunan, gedung dan barang-barang tidak bergerak lainnya yang menjadi hak milik atau dikuasai oleh Daerah Tingkat II Tapanuli Utara lama, apabila barang-barang itu terdapat, terletak atau berfungsi dalam Daerah Tingkat II Dairi.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "alat pengangkutan di laut atau disungai dan perlengkapannya.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "alat pengangkutan didarat,",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "surat-surat berharga, uang, biaya untuk pengeluaran modal dan rutene yang telah tersedia,",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpu-no-4-tahun-1964/pasal-10/ayat-1/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "perkakas, perlengkapan kantor, arsip, dokumentasi, perpustakaan dan barang bergerak lainnya. (2). Penyelesaian penyerahan dimaksud pada ayat (1) seperlu- nya dilakukan dengan perantaraan penjabat yang ditunjuk oleh Kepala Daerah Tingkat I Sumatera Utara.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-11/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk menyiapkan perlengkapan pertama organisasi Daerah Tingkat II Dairi, dalam jangka waktu tiga tahun dalam anggaran Belanja dan Pendapatan Negara disediakan biaya yang diperlukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-11/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyediaan biaya seperti dimaksud pada ayat (1) juga diadakan untuk menyiapkan perlengkapan pertama jawatan-jawatan atau dinas-dinas Pemerintah Pusat, yang harus dibentuk di Daerah Tingkat II Dairi. BAB III. KETENTUAN PENUTUP.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Kesulitan yang timbul pada pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini diselesaikan oleh Menteri Dalam Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada hari pengundangannya dan mempunyai daya surut sampai tanggal 1 Januari 1964. Pasal 14…",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-4-tahun-1964/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 13 Pebruari 1964. ttd SUKARNO. Diundangkan di Jakarta pada tanggal 13 Pebruari 1964 SEKRETARIS NEGARA, ttd MOHD. ICHSAN LEMBARAN NEGARA TAHUN 1964 NOMOR 9 UMUM.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "Peraturan Pemerintah Pengganti Undang-undang ini mengubah Daerah Tingkat II Tapanuli Utara lama dengan memisahkan sebagian wilayahnya, yang meliputi 8 (delapan) kecamatan. Wilayah yang dipisahkan itu dibentuk menjadi Daerah Tingkat II Dairi sebagai badan hukum yang berhak mengatur dan mengurus rumah tangganya sendiri dengan keuangan sendiri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "Untuk Daerah Tingkat II Tapanuli Utara yang sebagian wilayahnya telah dipisahkan itu terus dipakai nama Daerah Tingkat II Tapanuli Utara. Dimana perlu dalam Peraturan Pemerintah Pengganti Undang-undang ini dipergunakan sebutan Tapanuli Utara lama.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "Pada penetapan wilayah itu diikuti batas-batas wilayah administrasi Wedana- koordinator Dairi. Dengan pembentukan ini organisasi koordinasi yang ada di Daerah Tingkat II Tapanuli Utara itu dihapuskan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "Sebagai ibukota Daerah Tingkat II Dairi ditetapkan ibukota Kawedanaan Dairi dahulu. 5. Jalan pikiran yang diuraikan di atas menjadi dasar pula dalam menetapkan kedudukan para anggota Dewan Perwakilan Rakyat Daerah Gotong Royong, Kepala Daerah dan para anggota Badan Pemerintah Harian i.c. Tapanuli Utara setelah diadakan pemisahan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "Untuk Daerah. Tingkat II Dairi dengan sendirinya perlu dibentuk alat-perlengkapan Daerah yang baru. Sebelum pengangkatan Kepala Daerah menurut prosedur yang biasa, Menteri Dalam Negeri menunjuk seorang penguasa, seperti dimaksud pada pasal 8, yang menjalankan kekuasaan tugas, dan kewajiban Pemerintah Daerah hingga Pemerintah Daerah tersusun berdasarkan peraturan-perundangan yang berlaku.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "Penyusunan Peraturan ini dilakukan dengan berpegang pada Undang-undang No. 7 Drt tahun 1956, seraya mengubah itu seperlunya, agar perujudan dan Daerah Tingkat II dimaksud pada dasarnya tidak berbeda dalam bentuk dan isinya. Penyeragaman isi rumah tangga Daerah dengan Daerah-daerah lain memerlukan ketentuan tersendiri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "Hal yang memerlukan perhatian pula ialah penyediaan biaya untuk perlengkapan pertama organisasi Daerah yang baru dibentuk. Diharapkan bahwa dalam tempo tiga tahun keperluan itu dapat dicukupi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "Keperluan perlengkapan pertama itu tidak saja meliputi organisasi Daerah Tingkat II yang bersangkutan, melainkan juga tiap organisasi dinas/jawatan vertikal, yang sebagai akibat pembentukan ini, dipecah menjadi dua organisasi yang harus dibangun secara memadai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "Untuk membedakan Daerah Tingkat II Tapanuli Utara dimaksud dalam Undang- undang No. 7 Drt tahun 1956 dengan Daerah Tingkat II Tapanuli Utara berdasarkan Peraturan Pemerintah Pengganti Undang-undang ini, dimana perlu dipergunakan sebutan Tapanuli Utara lama.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-4-tahun-1964/pasal-14/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "Pada akhirnya perlu dikemukakan, bahwa untuk mempercepat pembentukan ini, ditempuh jalan menggunakan Peraturan Pemerintah Pengganti Undang-undang. PASAL… PASAL DEMI PASAL. Pasal 1 dan 2. Lihat pencejalasan umum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

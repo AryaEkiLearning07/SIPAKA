@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 11 Nopember 1993 MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA ttd MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1993 NOMOR 92",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-52-tahun-1993",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 1,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 5,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -62,11 +64,69 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa tanah, bangunan, kendaraan dan fasilitas pendukung lainnya sebagaimana tercantum dalam",
+       "content": "Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa tanah, bangunan, kendaraan dan fasilitas pendukung lainnya sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini yang pada saat ini telah digunakan oleh Perusahaan Perseroan (PERSERO) PT. Taman Wisata Candi Borobudur, Prambanan dan Ratu Boko.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-52-tahun-1993/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 69.501.886.039,53 (enam puluh sembilan milyar lima ratus satu juta delapan ratus delapan puluh enam ribu tiga puluh sembilan rupiah lima puluh tiga sen). BAB II… - -",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-52-tahun-1993/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "- -",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-52-tahun-1993/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Taman Wisata Candi Borobudur, Prambanan dan Ratu Boko sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan-ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 Nomor 23) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 4 Tahun 1971 dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-52-tahun-1993/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-52-tahun-1993/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur oleh Menteri Keuangan dan Menteri Pariwisata, Pos dan Telekomunikasi baik secara bersama maupun sendiri-sendiri sesuai dengan bidang tugasnya masing-masing.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-52-tahun-1993/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar… - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 Nopember 1993 ttd SOEHARTO Diundangkan di Jakarta pada tanggal 11 Nopember 1993 MENTERI NEGARA SEKRETARIS NEGARA ttd MOERDIONO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1993 NOMOR 92",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }

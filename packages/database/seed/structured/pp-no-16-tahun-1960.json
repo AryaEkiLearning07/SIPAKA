@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 4,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "pasal": 12,
+  "ayat_angka": 26,
+  "huruf": 9,
+  "pasal_di_pdf": 12,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -40,7 +42,82 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Yang dimaksudkan dalam peraturan ini dengan : a. Kepala Daerah ialah Gubernur Kepala Daerah tingkat I, Gubernur Propinsi administratif Bupati dan Walikota Kepala Daerah tingaat II; b. Pejabat Pamongpraja ialah pejabat Pamongpraja yang tertinggi disuatu daerah administrasi; c. Penguasa Darurat Sipil ialah penguasa dalam keadaan darurat sipil yang dimaksudkan dalam Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959 (Lembaran-Negara tahun 1959 No. 139); d. Komandan Militer ialah Komandan Kesatuan Angkatan Perang disuatu tempat; e. Komandan Militer Daerah ialah :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Panglima Daerah Militer Angkatan Darat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Komandan Resor militer Angkatan Darat,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Komandan Daerah Maritim/Pangkalan/Stasion Angkatan Laut,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Komandan Komando/Pangkalan Angkatan Udara;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-4/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "Kepala Polisi Negara ialah Kepala Polisi Negara setempat;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-4/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "Keadaan biasa ialah suatu keadaan tidak dalam keadaan bahaya yang dimaksudkan dalam Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959 (Lembaran-Negara tahun 1959 No. 139);",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-1/ayat-4/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "Keadaan darurat sipil ialah keadaan bahaya tingkatan keadaan darurat Sipil yang dimaksudkan dalam Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959 (Lembaran-Negara tahun 1959 No. 139).",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-16-tahun-1960/bab-ii",
@@ -50,7 +127,349 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-2/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Kepala Daerah sebagai alat Pemerintah memegang kekuasaan tertinggi dalam urusan ketertiban dan keamanan umum didaerahnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-2/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Untuk itu Kepala Daerah berhak menggunakan Polisi Negara dalam daerahnya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Bantun militer dapat diminta dengan cara yang ditentukan dalam peraturan ini, apabila ternyata atau dapat diperhitungkan, bahwa Polisi Negara tidak cukup kuat atau tidak dapat bertindak pada waktu dan ditempat yang dibutuhkan dengan alasan-alasan yang sah, untuk usaha: a. mencegah gangguan keamanan atau memulihkan ketertiban dan keamanan umum; b. menjaga keselamatan dan keamanan umum apabila terjadi bencana alam atau dapat diduga akan terjadi; c. menjaga bangunan-bangunan serta alat-alat yang sangat penting bagi negara atau bagi masyarakat, apabila ada kemungkinan pengrusakan bangunan-bangunan atau pencurian alat-alat bangunan-bangunan itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Untuk usaha tersebut dalam pasal 3, maka yang berhak meminta bantuan militer untuk daerahnya ialah Kepala Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dengan tidak mengurangi ketentuan tersebut dalam ayat (1) di atas dalam keadaan memaksa, yaitu apabila dapat diperhitungkan bahwa bantuan militer atas permintaan Kepala Daerah tidak akan sempat diberikan pada waktu dan di tempat yang dibutuhkan, maka pejabat Pamongpraja lain berhak untuk meminta bantuan militer atas atas nama Kepala Daerah setelah dipertimbangkan dengan Kepala Polisi Negara.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pejabat Pamongpraja tersebut dalam ayat (2) diatas wajib secepat mungkin meminta pengesahan dari Kepala Daerah yang bersangkutan mengenai permintaan bantuan militer itu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Kepala Daerah tersebut memberi keputusan atas permintaan pengesahan dalam waktu dua kali dua puluh empat jam sesudah menerima permintaan pengesahan itu.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Keputusan atas permintaan pengesahan dengan secepat- cepatnya disampaikan oleh Kepala Daerah kepada Komandan Militer Daerah. Komandan Militer Daerah selanjutnya memberitahukan dengan secepat-cepatnya keputusan itu kepada Komandan Militer bawahannya yang melaksanakan bantuan militer, yang selanjutnya bertindak atas perintah dan pimpinan Komandan Militer Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-4/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Apabila permintaan pengesahan itu ditolak oleh Kepala Daerah, maka bantuan militer itu dihentikan oleh Komandan Militer yang melaksanakannya, segera setelah diterima keterangan penolakan itu dari Komandan Militer Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-5/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Yang wajib memberi bantuan militer ialah Komandan Militer Daerah. Komandan Militer Daerah dapat mengajukan keberatan-",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-5/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam keadaan memaksa seperti yang dimaksudkan dalam ayat pasal 4, tiap-tiap Komandan Militer wajib memberi- bantuan militer.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "keberatan kepada Presiden, dalam hal ini Menteri Keamanan Nasional, melalui jalan hierarchies tentang perlunya bantuan militer yang telah diberikan itu, dengan memberitahukan hal itu kepada Kepala Daerah yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-6/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kepala Daerah mengajukan pendapatnya kepada Presiden dalam hal ini Menteri Keamanan Nasional, melalui jalan hierarchies dengan memberikan pendapat itu kepada Komandan Militer Daerah yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-6/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Presiden, dalam hal ini Menteri Keamanan Nasional, secepat- keputusan tentang cepatnya perselisihan paham yang dimaksud dalam ayat (1) dan (2) kepada Komandan Militer Daerah dan Kepala Daerah yang berkepentingan melalui jalan hierarchies yang dimaksud diatas. mengikat memberi yang",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Permintaan bantuan militer diajukan dengan tertulis.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Apabila waktunya mendesak, permintaan ini dapat diajukan dengan lisan. Dalam hal itu permintaan yang tertulis disusulkan selambat-lambatnya dalam waktu dua puluh empat jam sesudah permintaan dengan lisan diajukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam permintaan ini harus dijelaskan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "alasan-alasan mengapa bantuan militer diminta;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "daerah dimana bantuan militer dibutuhkan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "saat bantuan militer harus dimulai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "saat bantuan militer harus dihentikan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "tujuan yang harus dicapai dengan bantuan militer;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-3/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "keterangan-keterangan berguna lain yang untuk melancarkan jalannya bantuan militer.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Apabila menurut pendapat Kepala Daerah tujuan bantuan militer sudah dicapai sebelum saat tersebut dalam ayat (3) sub d, maka bantuan militer dihentikan oleh Komandan Militer Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-7/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Apabila tujuan bantuan militer belum tercapai pada saat tersebut dalam ayat (3) sub d, bantuan militer diperpanjang atas permintaan Kepala Daerah menurut cara yang dimuat dalam pasal 4. Komandan Militer Daerah dapat mengajukan keberatan- keberatan kepada Presiden, dalam hal ini Menteri Keamanan Nasional, tentang perpanjangan bantuan militer itu menurut cara yang dimuat dalam pasal 6.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Komandan Militer Daerah menetapkan macam serta kekuatan pasukan yang digunakan untuk bantuan militer dan menetapkan cara menjalankan bantuan militer itu, terutama tentang senjata dan alat-alat yang perlu dipakai dan cara serta waktu memakainya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kesatuan-kesatuan dan tenaga-tenaga Polisi Negara yang digunakan dalam usaha untuk mencapai tujuan militer ada dibawa perintah-perintah taktis dari Komandan Militer yang melaksanakan bantuan militer.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Didaerah dimana operasi militer dilaksanakan, Komandan atas tanggung-jawab memegang dan Militer pimpinan ketertiban dan keamanan umum.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Komandan Militer yang melaksanakan bantuan militer menentukan sendiri tindakan-tindakan yang diperlukan untuk mencapai tujuan bantuan militer menurut Peraturan Tugas Polisionil Tentara (P.T.P.T.) dan instruksi yang diberikan oleh Komandan Militer Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-16-tahun-1960/pasal-9/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Kepala Daerah wajib memberi bantuan kepada Komandan Militer Daerah dalam segala sesuatu yang berguna untuk mempercepat tercapainya tujuan bantuan militer. Jika disuatu daerah bantuan militer dilaksanakan, maka",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "pejabat Pamongpraja seperti memberi penerangan yang sebaik- baiknya dan seluas-luasnya kepada penduduk tentang akibat-akibat bantuan militer itu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-16-tahun-1960/bab-iii",
@@ -60,25 +479,43 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Ketentuan-ketentuan dalam pasal 2 dan berikutnya dari Bab II peraturan ini berlaku juga dalam keadaan darurat sipil, dengan ketentuan bahwa dalam pasal-pasal tersebut perkataan; a. Presiden dibaca \"Penguasa Darurat Sipil Pusat\"; b. Menteri Keamanan Nasional dibaca \"Deputy Penguasa Darurat Sipil Pusat\"; c. Kepala Daerah dibaca \"Penguasa Darurat Sipil Daerah\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-16-tahun-1960/bab-iv",
    "type": "BAB",
    "orderIndex": 4,
    "label": "BAB IV",
-   "title": "DJUANDA",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-16-tahun-1960/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 April 1960 Pejabat Presiden Republik Indonesia, DJUANDA Diundangkan di Jakarta, pada tanggal 11 April 1960. Menteri Kehakiman, SAHARDJO",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

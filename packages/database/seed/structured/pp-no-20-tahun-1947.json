@@ -24,12 +24,69 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 6,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "(1). Pada tiap-tiap saat yang dipandang perlu dapat dikeluarkan tanda-tanda hutang. (2). Sewa modal ditetapkan sebesar enam per seratus setahun dan telah diperhitungkan pada waktu pengeluaran. (3). Tanda-tanda hutang ini dinamakan Promes-Negara. Jumlah semua promes Negara yang dikeluarkan tidak boleh melebihi seratus juta rupiah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1). Promes Negara mempunyai harga R. 1000,- (seribu rupiah). (2). Promes Negara berlaku untuk waktu enam bulan, terhitung dari tanggal dikeluarkannya. (3). Promes Negara menurut peraturan bahwa jumlah tersebut di dalamnya harus dibayar kepada yang menunjukkannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "(1). Hak untuk menuntut pembayaran promes Negara lenyap setahun setelah dapat ditagih. (2). Peraturan ini dimuat dalam promes Negara. Setelah diadakan pengumuman, Promes Negara dikeluarkan oleh atau atas nama Menteri Keuangan. Soal-soal yang mengenai cara pengeluaran promes Negara ditetapkan oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-20-tahun-1947/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini dinamakan \"Peraturan Promes Negara\" dan mulai berlaku pada tanggal diumumkan. Ditetapkan di Yogyakarta pada tanggal 26 Juli 1947. SOEKARNO Menteri Keuangan, A. MARAMIS. Diumumkan pada tanggal 26 Juli 1947. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

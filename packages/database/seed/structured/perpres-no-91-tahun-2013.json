@@ -7,7 +7,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 11 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 210 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI PRESIDEN REPUBLIK INDONESIA LAMPIRAN PERATURANPRESIDENREPUBLIK INDONESIA NOMOR : 91 Tahun 2013 TANGGAL : 11 Desember 2013 TUNJANGANKINERJA PEGAWAIDI LINGKUNGAN KEMENTERIANSOSIAL ,\" , ,,' \" \" No KELAS JABATAN TUNJANGAN KINERJA PER KELAS JABATAN 1 1. 2. 3. 4. 5. 6. 7. 8. 9. 10. 11. 12. 13. 14. 15. 16. 17. 2 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1 3 Rp. 19.360.000,00 Rp. 14.131.000,00 Rp. 10.315.000,00 Rp. 7.529.000,00 Rp. 6.023.000,00 Rp. 4.819.000,00 Rp. 3.855.000,00 Rp. 3.352.000,00 Rp. 2.915.000,00 Rp. 2.535.000,00 Rp. 2.304.000,00 Rp. 2.095.000,00 Rp. 1.904.000,00 Rp. 1.814.000,00 Rp. 1.727.000,00 Rp. 1.645.000,00 Rp. 1.563.000,00 PRESIDENREPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya IAT KABINET RI S",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-91-tahun-2013",
@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 4,
+  "bab": 9,
+  "pasal": 13,
   "ayat_angka": 6,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -53,20 +55,30 @@
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
-     "content": "Pegawai di lingkungan Kementerian Sosial adalah Pegawai Negeri dan Pegawai lainnya yang berdasarkan Keputusan Pejabat yang berwenang diangkat dalam suatu jabatan dan bekerja secara penuh pada satuan organisasi di lingkungan Kementerian Sosial. , ; 1, . Pasal ... '. , \\'1....\\ \\:·1: .,' REPUBLIK INDONESIA Pasal2 Kepada pegawai yang mempunyai jabatan tertentu di lingkungan Kementerian Sosial, selain diberikan penghasilan sesuai ketentuan peraturan perundang undangan, diberikan Tunjangan Kinerja setiap bulan. Pasa13",
+     "content": "Pegawai di lingkungan Kementerian Sosial adalah Pegawai Negeri dan Pegawai lainnya yang berdasarkan Keputusan Pejabat yang berwenang diangkat dalam suatu jabatan dan bekerja secara penuh pada satuan organisasi di lingkungan Kementerian Sosial. , ; 1, . Pasal ... '. , \\'1....\\ \\:·1: .,' REPUBLIK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepada pegawai yang mempunyai jabatan tertentu di lingkungan Kementerian Sosial, selain diberikan penghasilan sesuai ketentuan peraturan perundang undangan, diberikan Tunjangan Kinerja setiap bulan. Pasa13",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1",
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, tidak diberikan kepada: diatur dengan Peraturan Menteri Sosial. Pasal4 Besarnya Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2 tercantum dalam",
+     "content": "Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, tidak diberikan kepada: diatur dengan Peraturan Menteri Sosial.",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-a",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-a",
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
@@ -75,7 +87,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-b",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-b",
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
@@ -84,7 +96,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-c",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-c",
        "type": "HURUF",
        "orderIndex": 3,
        "label": "Huruf c",
@@ -93,7 +105,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-d",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-d",
        "type": "HURUF",
        "orderIndex": 4,
        "label": "Huruf d",
@@ -102,7 +114,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-e",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-e",
        "type": "HURUF",
        "orderIndex": 5,
        "label": "Huruf e",
@@ -111,7 +123,7 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-1/huruf-f",
+       "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-1/huruf-f",
        "type": "HURUF",
        "orderIndex": 6,
        "label": "Huruf f",
@@ -122,7 +134,7 @@
      ]
     },
     {
-     "canonicalPath": "perpres-no-91-tahun-2013/pasal-1/ayat-2",
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-2/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
@@ -131,12 +143,162 @@
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Besarnya Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2 tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, dibayarkan terhitung mulai bulan Juli 2013. diberikan dengan memperhitungkan capaian kinerja pegawai setiap bulannya. Pasa16 Pajak Penghasilan atas Tunjangan Kinerja sebagaimana dimaksud dalam Pasal 2, dibebankan pada Anggaran Pendapatan dan Belanja Negara pada Tahun Anggaran . , .: ~:\\ bersangkutan . Pasal ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan Kinerja sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk pertama kali, penetapan kelas jabatan dari para pemangku jabatan di lingkungan Kementerian Sosial ditetapkan oleh Menteri Sosial sesuai dengan hasil validasi yang telah dilakukan Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal terjadi perubahan terhadap kelas jabatan dari para pemangku jabatan di lingkungan Kementerian Sosial sebagaimana dimaksud pada ayat (1), kelas jabatan ditetapkan oleh Menteri Sosial setelah mendapat persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi sebagaimana dimaksud pada ayat (2) akan berakibat terhadap perubahan anggaran, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi berkoordinasi dengan Menteri Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-8/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Bagi Pegawai di lingkungan Kementerian Sosial yang diangkat sebagai pejabat fungsional dan mendapatkan tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kinerja pada kelas jabatannya dengan tunjangan profesi pada jenjangnya. lebih besar dari pada tunjangan kinerja pada kelas jabatannya, maka yang dibayarkan adalah tunjangan profesi pada jenjangnya. , , Pasal ... :.\"': \\, I REPU8L1K INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-8/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Apabila tunjangan profesi yang diterima sebagaimana dimaksud pada ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada saat Peraturan Presiden ini mulai berlaku, seluruh pegawai di lingkungan Kementerian Sosial wajib melaksanakan agenda reformasi birokrasi sesuai ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-91-tahun-2013/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan agenda reformasi birokrasi sebagaimana dimaksud pada ayat (1), dimonitor dan dievaluasi secara berkala oleh Menteri Sosial dan Tim Reformasi Birokrasi Nasional, baik secara sendiri-sendiri maupun bersama-sama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Ketentuan teknis pelaksanaan Peraturan Presiden ini, diatur lebih lanjut oleh Menteri Sosial, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi, dan Menteri Keuangan, baik secara sendiri sendiri maupun bersama-sama menurut bidang tugasnya masing-masing.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-91-tahun-2013/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden mi mulai berlaku pada tanggal diundangkan. Agar ... REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Ill! dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 Desember PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 11 Desember MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 210 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..11): [3, 6]"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

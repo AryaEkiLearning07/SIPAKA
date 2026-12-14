@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 11 Agustus 1987 MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA ttd SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1987 NOMOR 36 PRESIDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 17 TAHUN 1987 TENTANG PEMINDAHAN SISA KREDIT ANGGARAN PEMBANGUNAN TAHUN ANGGARAN 1986/1987 KE TAHUN ANGGARAN 1987/1988 1. UMUM Pelaksanaan tahun ketiga Pelita IV, yaitu Tahun Anggaran 1986/ 1987 masih sebagaimana tahun-tahun terdahulu memerlukan pula penyesuaian karena rencana pekerjaan yang telah ditetapkan dalam DIP (Daftar Isian Proyek) dari masing-masing proyek belum dapat diselesaikan seluruhnya pada akhir Tahun Anggaran 1986/1987. Guna menjamin kontinuitas pelaksanaan pembangunan, maka dalam ketentuan Pasal 4 ayat (1) Undang-undang Nomor I Tahun 1986 dan Pasal 3 ayat (1) Undang-undang Nomor 4 Tahun 1987 ditetapkan, bahwa sisa kredit anggaran proyek-proyek pada Anggaran Pembangunan Tahun Anggaran 1986/ 1987 yang terdapat pada akhir Tahun Anggaran itu dan masih diperlukan untuk penyelesaian proyek dapat dipindahkan ke Tahun Anggaran 1987/ 1988 atau tahun ke empat Pelita IV, yang pengaturannya ditetapkan dengan Peraturan",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-17-tahun-1987",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
+  "bab": 3,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -52,11 +54,48 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Perincian sisa kredit anggaran tersebut dimuat dalam",
+     "content": "Perincian sisa kredit anggaran tersebut dimuat dalam Lampiran A (menurut Sektor/Sub Sektor) dan Lampiran B (menurut Departemen/Lembaga, dan Proyek) Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1987/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pemindahan sisa kredit anggaran sebagaimana dimaksud dalam ayat (1) ditampung dalam Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1987/1988 sebagaimana ditetapkan dalam UndangÄundang Nomor 3 Tahun 1987.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1987/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Sisa kredit anggaran proyekÄproyek yang dipindahkan ke Tahun Anggaran 1987/1988 sebagaimana dimaksud dalam Pasal 1 ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-17-tahun-1987/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "dikurangkan dari kredit anggaran masingÄmasing proyek sebagaimana telah ditetapkan dalam UndangÄundang Nomor 1 Tahun 1986.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1987/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan dan mempunyai daya laku surut sejak tanggal 1 April 1987. Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 11 Agustus 1987 ttd SOEHARTO Diundangkan di Jakarta pada tanggal 11 Agustus 1987 MENTERI/SEKRETARIS NEGARA ttd SUDHARMONO, S.H. LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1987 NOMOR 36",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

@@ -24,18 +24,56 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-1-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Perusahaan-perusahaan Pharmasi milik Belanda yang berada diwilayah Republik Indonesia, sebagaimana terperinci dalam pasal 2 dibawah ini, dikenakan nasionalisasi;",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-1960/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Perusahaan-perusahaan Pharmasi termaksud dalam pasal 1 diatas ini ialah : 1. N.V. Chemicalienhandel Rathkamp & Co, Jalan Mojopahit 18 di Jakarta termasuk seluruh cabang-cabangnya di Indonesia; P.T. Persatuan Dagang Pharmasi \"Nurani\" d/h J.v. Gorkom (N.V. Pharmaciutiche Handelsvereeniging J. van Gorkom & Co, Jl. 2. 3. 4. 5. 6. 7. 8. Budi Utomo I di Jakarta termasuk seluruh cabang-cabangnya di Indonesia; P.T. \"Nakula\" d/h Bavosta (N.V. Bataviasche Volks & Stads Apotheek). Jalan Segara 9 di Jakarta termasuk seluruh cabang- cabangnya di Indonesia; N.V. \"Indonesiche Combinatie Voor Chemische Industrie\" di Bandung; N.V. \"Bandungsche Kinine Fabriek\" di Bandung; N.V. Jodiumonderneming \"Watudakon\" di Mojokerto; N.V. \"Multipharma\", Jalan Menteng Raya 23 di Jakarta; N.V. \"Verbandstoffenfabriek Surabaya\" (V.F.S./TELA), Jalan Kalimas Barat 17 19 di Surabaya.\" Drogistery \"Bellem\" di Surabaya; 9.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-1-tahun-1960/pasal-2/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "C.V. Apotek \"Malang\" di Malang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-1-tahun-1960/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan dan mempunyai daya surut sampai tanggal 3 Desember 1957. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 16 Januari 1960. Presiden Republik Indonesia, ttd. SOEKARNO Diundangkan di Jakarta pada tanggal 16 Januari 1960. Menteri Kehakiman, ttd. SAHARDJO",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 8,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "pasal": 21,
+  "ayat_angka": 12,
+  "huruf": 0,
+  "pasal_di_pdf": 22,
+  "cakupan": 0.955
  },
  "nodes": [
   {
@@ -40,7 +42,81 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-1/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Perusahaan adalah Perusahaan Negara yang dibentuk atas dasar Undang-undang Nomor 19 Prp tahun 1960 tentang Perusahaan Negara atau Undang-undang yang menggantikannya.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-1/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pegawai Perusahaan ialah pegawai yang bekerja tetap pada Perusahaan dan dibayar secara bulanan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-1/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pekerja harian tetap ialah pekerja tetap pada Perusahaan yang dibayar secara harian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-1/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Menteri ialah Menteri yang membawahi Perusahaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-1/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Direksi ialah anggota Direksi/Pimpinan Perusahaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Dengan suatu Keputusan Presiden, Peraturan Pemerintah ini dapat dinyatakan berlaku bagi sesuatu badan lain yang didirikan dengan suatu Undang-undang. Gaji Pegawai Perusahaan diatur oleh Menteri menurut ketentuan-ketentuan Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-ii",
@@ -50,7 +126,35 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Kepada pegawai diberikan gaji pokok yang tidak kurang dari Rp 400,- dan tidak lebih dari Rp 10.000,- sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Jabatan-jabatan dan syarat-syarat pengangkatan untuk jabatan dalam suatu Perusahaan diatur sendiri oleh Direksi yang bersangkutan dengan persetujuan Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Dalam menetapkan gaji pokok terendah dan gaji pokok tertinggi, dan untuk selanjutnya dijadikan pembuatan skala gaji, Direksi yang bersangkutan diberi kebebasan dengan ketentuan tidak bertentangan dengan pasal 4 tersebut diatas dan dengan persetujuan Menteri yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-iii",
@@ -60,7 +164,36 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pegawai selain Direksi, diangkat dan diberhentikan oleh Direksi, dengan mengindahkan Peraturan-peraturan Pemerintah tentang pengangkatan dan pemberhentian.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Anggota Direksi diangkat dan diberhentikan oleh Presiden atas usul Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-iv",
@@ -70,7 +203,17 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "Susunan pegawai dalam suatu Perusahaan disesuaikan dengan anggaran Perusahaan dan disahkan oleh Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-v",
@@ -80,7 +223,108 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Disamping gaji pokok kepada pegawai diberikan tunjangan keluarga, tunjangan kemahalan, tunjangan Perusahaan dan tunjangan Jabatan menurut ketentuan-ketentuan pada pasal-pasal 11 s/d 14 Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Tunjangan Keluarga.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-10/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Kepada pegawai yang beristeri/bersuami diberikan tunjangan isteri/suami sebesar 5% (lima perseratus) dari gaji pokok sebulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-10/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Kepada pegawai yang mempunyai anak dan/atau anak angkat yang berumur kurang dari 18 tahun dan tidak kawin/ belum pernah kawin dan tidak mempunyai penghasilan sendiri, serta nyata- nyata menjadi tanggungan pegawai itu sendiri, diberikan tunjangan Anak sebesar 2% (dua perseratus) dari gaji pokok sebulan untuk tiap-tiap anak.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-10/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Jika suami/isteri kedua-duanya pegawai, tunjangan tersebut dalam ayat (1) dan (2) pasal ini diberikan kepada pegawai yang mempunyai gaji pokok yang tertinggi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-10/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Tunjangan Anak untuk anak angkat diberikan hanya untuk seorang anak.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-23-tahun-1967/pasal-10/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Tunjangan isteri hanya diberikan untuk satu isteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Tunjangan Kemahalan. Kepada pegawai diberikan Tunjangan Kemahalan yang besarnya tiap kali ditetapkan oleh Pemerintah dan setinggi-tingginya 10% (sepuluh perseratus) dari gaji pokok ditambah Tunjangan Keluarga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "Tunjangan Perusahaan. Kepada pegawai diberikan Tunjangan Perusahaan yang berjumlah setinggi-tingginya 30% (tiga puluh perseratus) dari gaji pokok sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "Tunjangan Jabatan. Kepada pegawai yang mempunyai kedudukan dan pekerjaan yang bertangung jawab dan yang ditetapkan oleh Direksi dengan persetujuan Menteri dapat diberikan Tunjangan Jabatan sebesar 20% (dua puluh perseratus) dari gaji pokok sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Penyediaan bahan natura dan pemberian emolumen. Perusahaan menyediakan bahan natura yang jenis dan jumlahnya ditetapkan oleh Direksi dengan pengesahan Menteri dan dibayar oleh pegawai menurut harga dan waktu yang ditetapkan oleh Direksi. Paal 15. Kepada pegawai dapat diberikan emolumen-emolumen yang diatur oleh Direksi dengan persetujuan Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-vi",
@@ -90,7 +334,53 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "Dalam menentukan gaji pokok beserta tunjangan-tunjangannya di Perusahaan-perusahaan Negara, seperti tersebut pada pasal 4, 7, 9, 10, 11, 12, 13, 14 dan 15 Peraturan Pemerintah ini Menteri mengadakan konsultasi dengan Menteri Tenaga Kerja.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "Direksi dengan persetujuan Menteri dan Menteri Tenaga Kerja menetapkan peraturan penggajian untuk pekerja harian tetap dan pekerja harian lainnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "Dalam menentukan penggajian dari pegawai dan pekerja harian menurut pasal 4 s/d pasal 16 Peraturan Pemerintah ini harus diindahkan prinsip-prinsip sebagai berikut: a.Keperluan ongkos hidup pegawai; b.Cost-accounting; c.Perbandingan antara gaji bersih seluruhnya (netto all in) golongan terendah dan golongan tertinggi dengan susunan masa kerja dan anggota keluarga yang sama, maksimal berjumlah 1 : 8. Kepada pegawai diberikan hak pensiun atau hak tunjangan yang bersifat pensiun, yang akan diatur dengan Undang-undang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Ketentuan-ketentuan penggajian untuk anggota Direksi, diatur oleh Menteri dengan ketentuan, bahwa perbandingan antara gaji bersih seluruhnya (netto al in) dari pegawai terendah dan anggota Direksi tertinggi dengan susunan masa kerja dan keluarga yang sama, maksimal berjumlah 1 : 10.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-vii",
@@ -100,24 +390,45 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "Kepada pegawai yang menurut ketentuan-ketentuan Peraturan Pemerintah ini, mendapat gaji kurang dari yang diterimanya sebelum Peraturan Pemerintah ini berlaku, diberikan gaji peralihan yang sama jumlahnya dengan gaji sebelum Peraturan Pemerintah ini berlaku. Waktu peralihan tidak boleh melebihi 1 (satu) tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-23-tahun-1967/bab-viii",
    "type": "BAB",
    "orderIndex": 8,
    "label": "BAB VIII",
-   "title": "SOEHARTO",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-23-tahun-1967/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Peraturan ini disebut Peraturan Pokok Penggajian Pegawai Perusahaan Negara dan mulai berlaku pada tanggal 1 Januari 1968. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 1967. Pd. Presiden Republik Indonesia, SOEHARTO Jenderal TNI. Diundangkan di Jakarta pada tanggal 30 Desember 1967. Sekretaris Kabinet, SUDHARMONO S.H. Brig. Jen. TNI.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
+  "skor": 80,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL GAP (nomor hilang dari 1..22): [15]",
+   "PASAL KOSONG: 2 (['pp-no-23-tahun-1967/pasal-3', 'pp-no-23-tahun-1967/pasal-19'])"
   ],
   "publishMode": "QUARANTINE"
  }

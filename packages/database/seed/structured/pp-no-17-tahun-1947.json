@@ -24,18 +24,164 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 12,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-17-tahun-1947/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk para Menteri Republik Indonesia seperti tersebut dalam daftar terlampir, ditempat kedudukannya masing-masing disediakan rumah, baik rumah milik Pemerintah maupun rumah partikelir, beserta perkakas rumah tangga secukupnya yang dibiayai oleh Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1947/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Menteri Pekerjaan Umum selekas mungkin menyelenggarakan rumah dengan perkakas rumah tangga secukupnya untuk keperluan seperti termaksud dalam pasa 1 diatas dengan keterangan bahwa selama rumah dan perkakas rumah tangga belum diselenggarakan oleh Negara, biaya air dan listrik dan sewa rumah dibiayai oleh Negara, dengan batas-batas untuk sewa rumah seperti tersebut dalam pasal 3.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1947/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Kepada para Menteri Negara, bukan kepala Departemen (Minister zonder portefeuille) dan Menteri Muda diberikan tunjangan sebagai penggantian biaya air dan listrik dan sewa rumah sebanyak kebutuhan, menurut surat bukti masing-masing, tetapi untuk sewa rumah paling banyak: di Jakarta R. 200,- (dua ratus rupiah) sebulan; diluar Jakarta R. 100,- (seratus rupiah) sebulan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-17-tahun-1947/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Menteri Pekerjaan Umum boleh mengadakan peraturan atau petunjuk yang dipandang perlu tentang pemakaian dan pemeliharaan rumah-rumah dan barang-barang rumah tangga termaksud dalam pasal 2 diatas. Peraturan ini mulai berlaku pada tanggal 1 Juni 1947. Ditetapkan di Yogyakarta pada tanggal 25 Juni 1947 SOEKARNO Menteri Keuangan, SAFROEDIN PRAWIRANEGARA. Diumumkan pada tanggal 14 Juli 1947. Sekretaris Negara, A.G. PRINGGODIGDO DAFTAR NAMA-NAMA MENTERI TERMAKSUD DALAM PASAL 1 PERATURAN PEMERINTAH NOMOR 17 TAHUN 1947 ==================================== Nomor urut | Nama jabatan Menteri ------------------------------------------------------------",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "| Perdana Menteri",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "| Menteri Luar Negeri",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "| \" Kemakmuran",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "| \" Dalam Negeri",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-5",
+     "type": "ANGKA",
+     "orderIndex": 5,
+     "label": "Angka 5",
+     "content": "| \" Pertahanan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-6",
+     "type": "ANGKA",
+     "orderIndex": 6,
+     "label": "Angka 6",
+     "content": "| \" Penerangan ==================================== Nomor urut | Nama jabatan Menteri ------------------------------------------------------------",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-7",
+     "type": "ANGKA",
+     "orderIndex": 7,
+     "label": "Angka 7",
+     "content": "| \" Keuangan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-8",
+     "type": "ANGKA",
+     "orderIndex": 8,
+     "label": "Angka 8",
+     "content": "| \" Pekerjaan Umum",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-9",
+     "type": "ANGKA",
+     "orderIndex": 9,
+     "label": "Angka 9",
+     "content": "| \" Sosial",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "| \" Kesehatan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "| \" Perhubungan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-17-tahun-1947/pasal-4/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "| \" Agama",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

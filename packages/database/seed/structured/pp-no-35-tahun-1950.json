@@ -24,18 +24,84 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 4,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-35-tahun-1950/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-35-tahun-1950/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kata-kata sumpah bagi anggauta Dewan Pemerintah Daerah sebelum mendjalankan djabatannja disusun sebagai berikut: Demi Allah ! Saya bersumpah (menurut agamanya) akan memenuhi kewajiban Saya sebagal anggauta Dewan Pemerintah Daerah dengan sebaik-baiknya dan sejujur-jujurnya. ……………………………………….. Saya bersumpah : - bahwa Saya untuk mendapat jabatan atau pekerjaan Saya ini, baik langsung maupun tidak langsung, dengan rupa atau kedok apapun juga, tidak memberi atau menyanggupi akan memberi sesuatu kepada siapapun juga; - bahwa Saya akan setia dan taat kepada Negara Republik Indonesia; - bahwa Saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus Saya rahasiakan; - bahwa Saya tidak akan menerima hadiah atau suatu pemberian berupa apa saya dari siapapun juga, yang Saya tahu atau patut dapat mengira, bahwa ia mempunyai hal yang bersangkutan atau mungkin bersangkutan dengan jabatan atau pekerjaan saya; - bahwa dalam menjalankan \"jabatan atau pekerjaan saya, saya senantiasa akan lebih mementingkan kepentingan Negara umumnya dan Daerah khususnya dari pada kepentingan saya sendiri, seseorang atau golongan; - bahwa saya senantiasa akan menjunjung tinggi kehormatan Negara dan Pemerintah Daerah; - bahwa saya akan bekerja dengan jujur, cermat dan semangat untuk kepentingan Daerah;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-35-tahun-1950/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Bagi anggauta Dewan Pemerintah Daerah yang menyatakan keberatannya untuk bersumpah, karena anggapannya tentang agama, dapat menyatakan kesanggupan atau janji. Kata-kata janji disusun sesuai dengan kata-kata \"sumpah, dengan perubahan sehingga perkataan-perkataan \"Demi Allah\", \"Saya bersumpah (menurut agamanya)\" dan \"Sumpah\" menjadi dibaca: \"Saya berjanji\" dan \"Janji\".",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1950/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-35-tahun-1950/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sumpah atau janji jabatan tersebut dalam pasal 1 diangkat atau diberikan dihadapan Ketua Dewan Perwakilan Rakyat Daerah yang bersangkutan dalam suatu rapat Dewan Perwakilan Rakyat Daerah, dengan mengucap atau membaca bunyi sumpah atau janji tadi.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-35-tahun-1950/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada pengucapan atau pembacaan sumpah atau janji semua orang yang hadir pada rapat Dewan Perwakilan Rakyat Daerah tadi harus berdiri; dalam hal ini Ketua Dewan Perwakilan Rakyat Daerah berusaha supaya segala sesuatu dilakukan dalam suasana hidmat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-35-tahun-1950/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan ini mulai berlaku pada hari diundangkan. Agar Peraturan ini diketahui oleh umum, maka diperintahkan supaya diundangkan dalam Berita Negara. Ditetapkan di Jogyakarta Pada tanggal 14 Agustus 1950. PRESIDEN REPUBLIK INDONESIA. (PEMANGKU JABATAN SEMENTARA) A S S A A T. MENTERI DALAM NEGERI, SOESANTO TIRTOPRODJO. Diumumkan pada tanggal 14 Agustus 1950 MENTERI KEHAKIMAN, A. G. PRINGGODIGDO. .",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

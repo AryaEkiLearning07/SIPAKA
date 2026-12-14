@@ -30,12 +30,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 2,
-  "ayat_angka": 4,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 22,
+  "ayat_angka": 28,
+  "huruf": 0,
+  "pasal_di_pdf": 19,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-18-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Yang dimaksudkan dengan Pekan Raya/Pameran Internasional ialah suatu Pekan Raya/Pameran yang mempertunjukkan usaha- usaha dan hasil-hasil serta kemajuan-kemajuan dalam bidang pembangunan yang dapat diikuti oleh semua negara yang mempunyai minat yang meliputi negara masing-masing.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang dimaksudkan dengan Pekan Raya/Pameran Nasional ialah suatu Pekan Raya/Pameran yang mempertunjukkan usaha-usaha dan hasil-hasil serta kemajuan-kemajuan dalam bidang pembangunan di Indonesia dengan kemungkinan ikut sertanya negara-negara asing secara terbatas, sekedar sebagai bahan percontohan dan perbandingan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Yang dimaksudkan dengan Pekan Raya/Pameran Lokal ialah Pekan Raya/Pameran yang mempertunjukkan usaha-usaha dan hasil- hasil serta kemajuan-kemajuan dalam bidang pembangunan daerah-daerah di Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-1/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Yang dimaksudkan dengan Pembangunan dalam peraturan ini ialah kegiatan-kegiatan yang termaksud dalam bidang-bidang pembangunan, produksi dan distribusi dari negara Republik Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-18-tahun-1961/bab-ii",
    "type": "BAB",
@@ -46,11 +94,65 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Sebagai salah satu usaha untuk mendorong dan memupuk kegiatan-kegiatan dalam bidang pembangunan diadakan Pekan Raya dan Pameran Pembangunan secara berkala.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Pekan Raya atau Pameran Internasional diselenggarakan oleh Lembaga Pameran dan Pekan Raya Indonesia (Leppri) yang pembentukannya diatur dalam pasal 9 peraturan ini. Pekan Raya atau Pameran Internasional tersebut dapat diadakan setiap dua tahun sekali bertempat di Jakarta dengan persetujuan Menteri Pembangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Pekan Raya atau Pameran Nasional diselenggarakan oleh Pemerintah Daerah Tingkat I dengan persetujuan Menteri Dalam Negeri dan Otonomi Daerah atau pejabat yang ditunjuk olehnya setelah mendengar pertimbangan Menteri Pembangunan atau pejabat yang ditunjuk olehnya, bertempat diibu kota Daerah tingkat I atau tempat lain yang ditetapkan oleh Kepala Daerah yang bersangkutan, dengan bantuan dan pengawasan Leppri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "perpres-no-18-tahun-1961/pasal-5",
      "type": "PASAL",
      "orderIndex": 5,
      "label": "Pasal 5",
-     "content": "Pekan Raya atau Pameran Lokal diselenggarakan oleh Pemerintah Daerah Tingkat II dengan persetujuan dan di bawah pengawasan Gubernur Kepala Daerah Tingkat I yang bersangkutan atau wakilnya diibu kota Daerah tingkat II atau tempat lain yang ditetapkan oleh Kepala Daerah Tingkat II yang bersangkutan. Pasal 6. Pameran Nasional dapat diselenggarakan diluar negeri oleh Perwakilan Republik Indonesia dinegara yang bersangkutan atau oleh sesuatu atau beberapa instansi di Indonesia dengan memperhatikan petunjuk-petunjuk dari Departemen Penerangan dan dengan persetujuan Menteri Pembangunan. Negara asing dapat menyelenggarakan Pameran Pembangunan di Indonesia dengan pengawasan Leppri setelah mendapat persetujuan dari Menteri Pembangunan. Pasal 7. Pasal 8. Pameran yang bersifat khusus dapat diselenggarakan oleh instansi atau badan/perusahaan yang berkepentingan dengan persetujuan dan pengawasan dari Leppri.",
+     "content": "Pekan Raya atau Pameran Lokal diselenggarakan oleh Pemerintah Daerah Tingkat II dengan persetujuan dan di bawah pengawasan Gubernur Kepala Daerah Tingkat I yang bersangkutan atau wakilnya diibu kota Daerah tingkat II atau tempat lain yang ditetapkan oleh Kepala Daerah Tingkat II yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Pameran Nasional dapat diselenggarakan diluar negeri oleh Perwakilan Republik Indonesia dinegara yang bersangkutan atau oleh sesuatu atau beberapa instansi di Indonesia dengan memperhatikan petunjuk-petunjuk dari Departemen Penerangan dan dengan persetujuan Menteri Pembangunan. Negara asing dapat menyelenggarakan Pameran Pembangunan di Indonesia dengan pengawasan Leppri setelah mendapat persetujuan dari Menteri Pembangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "Pameran yang bersifat khusus dapat diselenggarakan oleh instansi atau badan/perusahaan yang berkepentingan dengan persetujuan dan pengawasan dari Leppri.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -66,33 +168,306 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Untuk menentukan garis-garis kebijaksanaan dan pedoman dalam penyelenggaraan Pekan Raya dan Pameran Pembangunan dibentuk suatu badan yang bernama Lembaga Pameran Pekan Raya Indonesia (Leppri).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Leppri memberi pertimbangan kepada Pemerintah mengenai kebijaksanaan dalam lapangan Pameran dan Pekan Raya Pembangunan sesuai dengan ketentuan-ketentuan yang telah digariskan dalam Manifesto Politik dan Pola Pembangunan Semesta Berencana Ketetapan-ketetapan Majelis Permusyawaratan Rakyat Sementara Nomor I/MPRS/60 dan Nomor II/MPRS/60. Leppri merupakan aparatur Pemerintah yang mempunyai Dewan PASAL 11. Pengurus yang susunannya adalah sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "seorang yang ditunjuk oleh Menteri Pembangunan, sebagai Ketua, merangkap anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "seorang yang ditunjuk oleh Menteri Distribusi, sebagai Wakil Ketua I merangkap anggota.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "seorang yang ditunjuk oleh Menteri Produksi, sebagai Wakil Ketua II merangkap anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "seorang yang ditunjuk oleh Menteri Keuangan, sebagai Wakil Ketua III merangkap anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "Gubernur/Kepala Daerah Khusus Ibukota Jakarta Raya atau Wakilnya, sebagai Wakil Ketua IV merangkap anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "seorang yang ditunjuk oleh Menteri Pertanian, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "seorang yang ditunjuk oleh Menteri Perindustrian Dasar/ Pertambangan, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "seorang yang ditunjuk oleh Menteri Perindustrian Rakyat, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-9",
+       "type": "ANGKA",
+       "orderIndex": 9,
+       "label": "Angka 9",
+       "content": "seorang yang ditunjuk oleh Menteri Perdagangan, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-10",
+       "type": "ANGKA",
+       "orderIndex": 10,
+       "label": "Angka 10",
+       "content": "seorang yang ditunjuk oleh Menteri Dalam Negeri dan Otonomi Daerah, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-11",
+       "type": "ANGKA",
+       "orderIndex": 11,
+       "label": "Angka 11",
+       "content": "seorang yang ditunjuk oleh Menteri Luar Negeri, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-12",
+       "type": "ANGKA",
+       "orderIndex": 12,
+       "label": "Angka 12",
+       "content": "seorang yang ditunjuk oleh Menteri Pendidikan Pengetahuan dan Kebudayaan, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-13",
+       "type": "ANGKA",
+       "orderIndex": 13,
+       "label": "Angka 13",
+       "content": "seorang yang ditunjuk oleh Menteri Penerangan, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-14",
+       "type": "ANGKA",
+       "orderIndex": 14,
+       "label": "Angka 14",
+       "content": "seorang yang ditunjuk oleh Staf Penguasa Perang Tertinggi, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-15",
+       "type": "ANGKA",
+       "orderIndex": 15,
+       "label": "Angka 15",
+       "content": "seorang yang ditunjuk oleh Lembaga Alat-alat Pembayaran Luar Negeri, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-16",
+       "type": "ANGKA",
+       "orderIndex": 16,
+       "label": "Angka 16",
+       "content": "seorang yang ditunjuk oleh Jawatan Bea dan Cukai, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-17",
+       "type": "ANGKA",
+       "orderIndex": 17,
+       "label": "Angka 17",
+       "content": "seorang yang ditunjuk oleh Wakil dari golongan Karya Pertanian, Perikanan dan Peternakan, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-18",
+       "type": "ANGKA",
+       "orderIndex": 18,
+       "label": "Angka 18",
+       "content": "seorang yang ditunjuk oleh dunia perusahaan dan perdagangan dari organisasinya pengakuan mendapat swasta yang Pemerintah, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-19",
+       "type": "ANGKA",
+       "orderIndex": 19,
+       "label": "Angka 19",
+       "content": "seorang yang ditunjuk oleh Perusahaan Negara, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-10/angka-20",
+       "type": "ANGKA",
+       "orderIndex": 20,
+       "label": "Angka 20",
+       "content": "seorang yang ditunjuk oleh Dewan Pariwisata, sebagai anggota;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-12/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Anggota-anggota Leppri diangkat dan diberhentikan oleh Menteri Pembangunan atas usul Menteri-Menteri atau Instansi- instansi yang bersangkutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-12/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Apabila dianggap perlu Menteri Pembangunan dapat menambah jumlah anggota Dewan Pengurus tersebut menurut kebutuhan. Leppri mempunyai Sekretariat tetap yang dipimpin oleh seorang Sekretaris yang diangkat oleh Menteri Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-13",
+     "type": "PASAL",
+     "orderIndex": 13,
+     "label": "Pasal 13",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-14",
+     "type": "PASAL",
+     "orderIndex": 14,
+     "label": "Pasal 14",
+     "content": "Anggaran Dasar, Anggaran Rumah Tangga termasuk keuangan dari Leppri, disahkan oleh Menteri Pembangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "perpres-no-18-tahun-1961/pasal-15",
      "type": "PASAL",
      "orderIndex": 15,
      "label": "Pasal 15",
-     "content": "Leppri dalam tugasnya bertanggung jawab kepada Menteri Pembangunan. Pasal 16. Leppri mengadakan koordinasi dan pengawasan terhadap pelaksanaan Pekan Raya dan Pameran serta memberi petunjuk- petunjuk seperlunya. Pasal 17.",
+     "content": "Leppri dalam tugasnya bertanggung jawab kepada Menteri Pembangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "Leppri mengadakan koordinasi dan pengawasan terhadap pelaksanaan Pekan Raya dan Pameran serta memberi petunjuk- petunjuk seperlunya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "perpres-no-18-tahun-1961/pasal-15/ayat-1",
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-17/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Untuk menyelenggarakan Pekan Raya/Pameran Nasional dan/ atau Lokal Pemerintah Daerah Tingkat I atau Daerah Tingkat II dapat membentuk suatu badan penyelenggara yang bersifat tetap yang susunannya sedapat mungkin disesuaikan dengan Leppri dipimpin oleh Kepala Daerah atau wakilnya. Ketentuan-ketentuan lain yang dianggap perlu dan hal-hal yang berhubungan dengan tugas dan wewenang Leppri yang belum diatur dalam peraturan ini ditetapkan oleh Menteri Pembangunan.",
+       "content": "Untuk menyelenggarakan Pekan Raya/Pameran Nasional dan/ atau Lokal Pemerintah Daerah Tingkat I atau Daerah Tingkat II dapat membentuk suatu badan penyelenggara yang bersifat tetap yang susunannya sedapat mungkin disesuaikan dengan Leppri dipimpin oleh Kepala Daerah atau wakilnya.",
        "versionTag": "ORIGINAL",
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-18-tahun-1961/pasal-15/ayat-2",
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-17/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Badan tersebut pada ayat (1) pasal ini bertindak juga sebagai badan penasehat dan pembantu dari Kepala Daerah dalam urusan Pekan Raya dan Pameran Pembangunan. BAB IV. Keuangan Leppri. Pasal 18. Leppri memperoleh keuangan: Peraturan-peraturan mengenai persoalan yang sama telah ada sebelum berlakunya Peraturan Presiden ini disesuaikan dengan ketentuan-ketentuan dalam peraturan ini dan dianggap batal, apabila bertentangan. Pasal 20. Peraturan Presiden ini mulai berlaku pada hari diundangkan. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Nopember 1961. Presiden Republik Indonesia, ttd. SOEKARNO. Diundangkan di Jakarta pada tanggal 28 Nopember 1961. Sekretaris Negara, ttd. MOHD. ICHSAN.",
+       "content": "Badan tersebut pada ayat (1) pasal ini bertindak juga sebagai badan penasehat dan pembantu dari Kepala Daerah dalam urusan Pekan Raya dan Pameran Pembangunan. BAB IV. Keuangan Leppri.",
        "versionTag": "ORIGINAL",
        "children": []
-      },
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-18",
+     "type": "PASAL",
+     "orderIndex": 18,
+     "label": "Pasal 18",
+     "content": "Leppri memperoleh keuangan:",
+     "versionTag": "ORIGINAL",
+     "children": [
       {
-       "canonicalPath": "perpres-no-18-tahun-1961/pasal-15/angka-1",
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-18/angka-1",
        "type": "ANGKA",
        "orderIndex": 1,
        "label": "Angka 1",
@@ -101,24 +476,62 @@
        "children": []
       },
       {
-       "canonicalPath": "perpres-no-18-tahun-1961/pasal-15/angka-2",
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-18/angka-2",
        "type": "ANGKA",
        "orderIndex": 2,
        "label": "Angka 2",
-       "content": "menurut ketentuan dalam Anggaran Dasar yang disahkan oleh Menteri Pembangunan. BAB V. Lain-lain. Pasal 19.",
+       "content": "menurut ketentuan dalam Anggaran Dasar yang disahkan oleh Menteri Pembangunan. BAB V. Lain-lain.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-19/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Ketentuan-ketentuan lain yang dianggap perlu dan hal-hal yang berhubungan dengan tugas dan wewenang Leppri yang belum diatur dalam peraturan ini ditetapkan oleh Menteri Pembangunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-18-tahun-1961/pasal-19/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Peraturan-peraturan mengenai persoalan yang sama telah ada sebelum berlakunya Peraturan Presiden ini disesuaikan dengan ketentuan-ketentuan dalam peraturan ini dan dianggap batal, apabila bertentangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-18-tahun-1961/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Peraturan Presiden ini mulai berlaku pada hari diundangkan. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Nopember 1961. Presiden Republik Indonesia, ttd. SOEKARNO. Diundangkan di Jakarta pada tanggal 28 Nopember 1961. Sekretaris Negara, ttd. MOHD. ICHSAN.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 80,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..15): [1, 2, 3, 4, 6, 7, 8, 9, 10, 11]…"
+   "PASAL GAP (nomor hilang dari 1..20): [11]",
+   "PASAL KOSONG: 2 (['perpres-no-18-tahun-1961/pasal-7', 'perpres-no-18-tahun-1961/pasal-13'])"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -24,18 +24,149 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 9,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-67-tahun-1951/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Tiap-tiap pegawai negeri diberi kesempatan membeli beras dari Pemerintah dengan harga R. 1,- (satu rupiah) setiap Kg.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1951/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal tidak dapat dilakukan pembagian beras kepada tiap- tiap pegawai negeri diberikan tunjangan berupa uang sebanyak R. 1,- (satu rupiah) setiap kg. beras.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1951/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tunjangan termaksud pada ayat 2 pasal ini bebas dari pajak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-67-tahun-1951/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk tiap-tiap pegawai negeri dan tiap-tiap anggauta keluarganya yang menjadi tanggungannya, semua pegawai negeri diperbolehkan membeli beras dari Pemerintah : a. di pulau Jawa dan Madura sebanyak-banyaknya 250 gram setiap hari atau 7½ kg. Setiap bulan, dan b. di luar Jawa sebanyak-banyaknya 300 gram setiap hari atau 9 kg. setiap bulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-67-tahun-1951/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan pada ayat (1) pasal ini berlaku juga terhadap anggauta-anggauta dengan pengertian, bahwa bagian beras itu hanya diperhitungkan untuk keluarganya, yang anggauta bersangkutan telah menerima jaminan makan dari jawatannya masing-masing. Negara/Tentara polisi/tentara kepolisian apabila Allokasi beras akan diselenggarakan oleh Yayasan Bahan Makanan dari Kementerian Pertanian Kepala-kepala Daerah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pembagian beras untuk pegawai negeri akan diselenggarakan oleh Pamong Praja bersama-sama Yayasan Bahan Makanan (B.A.M.A.).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Yang dimaksudkan dengan pegawai negeri dalam peraturan ini, ialah mereka yang bekerja pada Pemerintah, diberi gaji menurut peraturan gaji yang berlaku bagi pegawai negeri dan memberatkan anggaran belanja untuk pegawai.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Keluarga yang menjadi tanggungan pegawai, ialah isteri (isteri- isteri) yang sah dan anak (anak-anak), bagi siapa dapat diberikan tunjangan anak menurut Peraturan Gaji Pegawai Negeri yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "\"ONGKOS KEPERLUAN Pengeluaran-pengeluaran berdasarkan peraturan ini memberatkan mata anggaran masing-masing Kementerian, dengan pengertian, bahwa untuk bagian yang mengenai tahun 1951, masing-masing Kementerian tidak perlu mengajukan permintaan tambahan anggaran, oleh karena pengeluaran dalam tahun 1951 yang disebabkan peraturan ini akan dipusatkan dan ditutup dengan kredit-kredit yang akan dibebankan pada mata anggaran 4.1.3.12 (Kementerian Keuangan). PEGAWAI\" dari",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Dalam hal-hal luar biasa Menteri Pertanian dengan persetujuan Menteri Keuangan dapat menentukan penyimpangan dari peraturan ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-67-tahun-1951/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal 1 Oktober 1951 dan berlaku untuk waktu enam bulan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 8 Nopember 1951. SOEKARNO. MENTERI KEUANGAN, JUSUF WIBISONO MENTERI PERTANIAN, SUWARTO MENTERI DALAM NEGERI, ISKAQ TJOKROHADISURJO MENTERI URUSAN PEGAWAI, SOEROSO. Diundangkan Pada tanggal 28 Nopember 1951. MENTERI KEHAKIMAN, MOEHAMMAD NASROEN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-67-tahun-1951/pasal-3'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -25,17 +25,297 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 12,
+  "pasal": 15,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 13,
+  "cakupan": 0.923
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Seorang atau orang-orang yang dalam penghidupannya merupakan satu keluarga bersama-sama hanya diperbolehkan menguasai tanah pertanian, baik milik sendiri atau kepunyaan orang lain atau- dikuasai seluruhnya tidak boleh lebih dari 20 hektar, baik sawah, tanah kering maupun sawah dan tanah kering.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan ... Dengan mengingat keadaan daerah yang sangat khusus Menteri Agraria dapat menambah luas maksimum 20 hektar tersebut pada ayat (1) pasal ini dengan paling banyak 5 hektar.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Orang-orang dan kepala-kepala keluarga yang anggota-anggota keluarganya menguasai tanah pertanian yang jumlah luasnya melebihi luas maksimum wajib melaporkan hal itu kepada Kepala Agraria Daerah Kabupaten/Kota yang bersangkutan didalam waktu 3 bulan sejak mulai berlakunya Peraturan ini. Kalau dipandang perlu maka jangka waktu tersebut dapat diperpanjang oleh Menteri Agraria.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Orang atau orang-orang sekeluarga yang memiliki tanah pertanian yang jumlah luasnya melebihi luas maksimum dilarang untuk memindahkan hak-miliknya atas seluruh atau sebagian tanah tersebut, kecuali dengan izin kepala Agraria Daerah Kabupaten/Kota yang bersangkutan. Izin tersebut hanya dapat diberikan jika tanah yang haknya dipindahkan itu tidak melebihi luas maksimum dan dengan memperhatikan pula ketentuan pasal 9 ayat (1) dan (2).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Penyelesaian mengenai tanah yang merupakan kelebihan dari luas maksimum diatur dengan Peraturan Pemerintah. Penyelesaian tersebut dilaksanakan dengan memperhatikan keinginan fihak yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "... Barangsiapa sesudah mulai berlakunya Peraturan ini memperoleh tanah pertanian, hingga tanah pertanian yang dikuasai olehnya dan anggota- anggota keluarganya berjumlah lebih dari luas maksimum, wajib berusaha supaya paling lambat 1 tahun sejak diperolehnya tanah tersebut jumlah tanah pertanian yang dikuasai itu luasnya tidak melebihi batas maksimum.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Barangsiapa menguasai tanah pertanian dengan hak-gadai yang pada mulai berlakunya Peraturan ini sudah berlangsung 7 tahun atau lebih wajib mengembalikan tanah itu kepada pemiliknya dalam waktu sebulan setelah tanaman yang ada selesai dipanen, dengan tidak ada hak untuk menuntut pembayaran uang tebusan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Mengenai hak-gadai yang pada mulai berlakunya. Peraturan ini belum berlangsung 7 tahun, maka pemilik tanahnya berhak untuk memintanya kembali setiap waktu setelah tanaman yang ada selesai dipanen, dengan membayar uang tebusan yang besarnya dihitung menurut rumus: (7 + 1/2) - waktu berlangsungnya hak-gadai 7 x uang gadai, 7 dengan ketentuan bahwa sewaktu-waktu hak-gadai itu telah berlangsung 7 tahun maka pemegang gadai wajib mengembalikan tanah tersebut tanpa pembayaran uang tebusan, dalam waktu sebulan setelah tanaman yang ada selesai dipanen.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan dalam ayat (2) pasal ini berlaku juga terhadap hak-gadai yang diadakan sesudah mulai berlakunya Peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "... Pemerintah mengadakan usaha-usaha agar supaya setiap petani sekeluarga memiliki tanah pertanian minimum 2 hektar.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-9/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemindahan hak atas tanah pertanian, kecuali pembagian warisan, dilarang apabila pemindahan hak itu mengakibatkan timbulnya atau berlangsungnya pemilikan tanah yang luasnya kurang dari 2 hektar. Larangan termaksud tidak berlaku, kalau sipenjual hanya memiliki bidang tanah yang luasnya kurang dari 2 hektar dan tanah itu dijual sekaligus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-9/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika dua orang atau lebih pada waktu mulai berlakunya Peraturan ini memiliki tanah pertanian yang luasnya kurang dari 2 hektar didalam waktu 1 tahun mereka itu wajib menunjuk salah seorang dari antaranya yang selanjutnya akan memiliki tanah itu, atau memindahkannya kepada fihak lain, dengan mengingat ketentuan ayat (1). pasal ini tidak melaksanakan kewajiban tersebut diatas, maka dengan memperhatikan keinginan mereka Menteri Agraria atau pejabat yang ditunjuknya, menunjuk salah seorang dari antara mereka itu, yang selanjutnya akan memiliki tanah yang bersangkutan, ataupun menjualnya kepada fihak lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-9/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika mereka yang dimaksud dalam ayat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-9/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Mengenai bagian warisan tanah pertanian yang luasnya kurang dari 2 hektar, akan diatur dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "...",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dipidana dengan hukuman kurungan selama-lama 3 bulan dan/atau denda sebanyak-banyaknya Rp. 10.000,-;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "barangsiapa melanggar larangan yang tercantum dalam pasal 4;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "barangsiapa tidak melaksanakan kewajiban tersebut pada pasal 3, 6 dan 7 (1):",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "barangsiapa melanggar larangan yang tercantum dalam pasal 9 ayat (1) atau tidak melaksanakan kewajiban tersebut pada pasal itu ayat (2).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tindak pidana tersebut pada ayat (1) pasal ini adalah pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jika terjadi tindak pidana sebagai yang dimaksud dalam ayat (1) huruf a pasal ini maka pemindahan hak itu batal karena hukum, sedang tanah yang bersangkutan jatuh pada Negara, tanpa hak untuk menuntut ganti-kerugian berupa apapun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-10/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Jika terjadi tindak pidana sebagai yang dimaksud dalam ayat (1) huruf b pasal ini, maka kecuali didalam hal termaksud dalam pasal 7 ayat (1) tanah yang selebihnya dari luas maksimum jatuh pada Negara yaitu jika tanah tersebut semuanya milik terhukum dan/atau anggota-anggota keluarganya, dengan ketentuan bahwa ia diberi kesempatan untuk mengemukakan keinginannya mengenai bagian tanah yang mana yang akan dikenakan ketentuan ayat ini. Mengenai tanah yang jatuh pada Negara itu tidak berhak atas ganti-kerugian berupa apapun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "...",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Peraturan Pemerintah yang disebut dalam pasal 5 dan dalam pasal 12 dapat memberikan ancaman pidana atas pelanggaran peraturannya dengan hukuman kurungan selama-lamanya 3 bulan dan/atau denda sebanyak-banyaknya Rp. 10.000,-",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-56-tahun-1960/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tindak pidana yang dimaksud dalam ayat (1) pasal ini adalah pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Maksimum luas dan jumlah tanah untuk perumahan dan pembangunan lainnya serta pelaksanaan selanjutnya dari Peraturan Pemerintah Pengganti Undang-undang ini diatur dengan Peraturan Pemerintah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-56-tahun-1960/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Peraturan ini mulai berlaku pada tanggal 1 Januari 1961. Agar ... Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 29 Desember 1960. Presiden Republik Indonesia, SOEKARNO Diundangkan di Jakarta pada tanggal 19 Desember 1960. Pejabat Sekretaris Negara, SANTOSO. LEMBARAN NEGARA TAHUN 1960 NOMOR 174.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 92% judul pasal di PDF yang terbaca (13 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..13): [2]"
   ],
   "publishMode": "QUARANTINE"
  }

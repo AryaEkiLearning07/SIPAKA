@@ -24,12 +24,69 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 6,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Kepada anggota Angkatan Perang yang dalam jangka waktu sejak tanggal 10 Pebruari 1958 sampai tanggal yang akan ditentukan lebih lanjut oleh Menteri Pertahanan, secara aktip selama sedikit-dikitnya 60 hari melakukan tugas dalam \"Pemerintah gerakan pemberantasan pemberontakan apa yang dinamakan Revolusioner Republik tanda penghargaan berupa suatu Indonesia\" diberi satyalancana peristiwa bernama \"SATYALANCANA SAPTAMARGA\". Menteri Pertahanan dapat merubah syarat waktu 60 hari yang ditentukan dalam pasal 1 diatas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "BAB II. BENTUK DAN BAHAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1). Satyalancana Saptamarga berbentuk seperti dilukiskan dalam daftar lampiran, ialah sebuah satyalancana bundar berliku-liku, dibuat dari logam berwarna perunggu, mempunyai garis tengah 25 milimeter, di sebelah muka dilukiskan tulisan \"SAPTAMARGA\" dengan dilingkari rangkaian padi dan kapas, di sebalah belakang satyalancana dilukiskan tulisan \"REPUBLIK INDONESIA\". (2). Pita Satyalancana Sapi marga berukuran lebar 25 milimeter dan panjang 35 milimeter, berwarna dasar merah dengan 7 (tujuh) strip-tegak-biru-tua masing- masing selebar 1 milimeter di tengahnya, seperti dilukiskan dalam daftar lampiran. BAB III. PEMBERIAN, URUTAN TINGKATAN, PEMAKAIAN DAN PENCABUTAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan-ketentuan tentang pemberian, urutan tingkatan, pemakaian dan pencabutan dari satyalancana-satyalancana seperti tersebut dalam pasal-pasal 22 s/d 33 Undang-undang Darurat No. 2 tahun 1958 (Lembaran Negara tahun 1958 No. 41) tentang Tanda-tanda Penghargaan khusus Militer berlaku pula bagi Satyalancana Saptamarga. BAB IV. PENUTUP.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Segala sesuatu yang sebelum ditentukan dalam peraturan ini diatur lebih lanjut oleh Menteri Pertahanan. Peraturan ini mulai berlaku pada hari diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-31-tahun-1958/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Agar setiap orang dapat mengetahuknya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 19 Mei 1958. PRESIDEN REPUBLIK INDONESIA, ttd. SUKARNO. MENTERI PERTAHANAN, ttd. DJUANDA. Diundangkan pada tanggal 24 Mei 1958. MENTERI KEHAKIMAN, ttd. G.A. MAENGKOM.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

@@ -27,12 +27,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-37-tahun-1968/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Terhitung mulai tanggal ditetapkannya Peraturan Pemerintah ini membubarkan Badan Pusat Penyelenggaraan Perusahaan- perusahaan Industri dan Tambang disingkat BAPPIT yang dibentuk berdasarkan Peraturan Pemerintah Nomor 10 tahun 1958 (Lembaran-Negara tahun 1958 Nomor 19, Tambahan Lembaran-Negara Nomor 1549). Yang dimaksud dengan BAPPIT dalam Pasal 1 Peraturan Pemerintah ini ialah BAPPIT Pusat beserta Cabang dan Perwakilannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1968/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pelaksanaan pembubaran termaksud dalam Pasal 1 Peraturan Pemerintah ini akan diatur lebih lanjut oleh Menteri Negara Ekonomi, Keuangan dan Industri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1968/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari dan tanggal",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-37-tahun-1968/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "ditetapkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta, pada tanggal 7 Desember 1968. Presiden Republik Indonesia, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta, pada tanggal 7 Desember 1968. Sekretaris Negara R.I., ALAMSJAH. Major Jenderal T.N.I. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA DAN TAMBAHAN LEMBARAN NEGARA TAHUN 1968 YANG TELAH DICETAK ULANG Sumber:LN 1968/65",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

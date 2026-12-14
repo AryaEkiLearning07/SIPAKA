@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-12-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 1 dari Peraturan Pemerintah Nomor 22 Tahun 1965 (Lembaran-Negara Tahun 1965 Nomor 37) tentang Perubahan Susunan Dewan Lalu Lintas Devisa diubah lagi sehingga Susunan Dewan Lalu Lintas Devisa adalah sebagai berikut: a. Wakil Perdana Menteri Bidang Ekonomi, Keuangan dan Pembangunan sebagai Ketua, Menteri Keuangan sebagai Wakil Ketua dan Anggota, Menteri Perdagangan sebagai Anggota, Menteri Perindustrian Dasar/Ringan sebagai Anggota, Deputy Menteri Urusan Bank Sentral/Gubernur Bank Negara Indonesia sebagai Anggota. b. c. d. e.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-12-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Deputy Menteri Urusan Bank Sentral/Gubernur Bank Negara Indonesia bertindak sebagai Pelaksana tugas sehari-hari dari Dewan dan juga selaku Pimpinan dari Biro sebagaimana dimaksud dalam pasal 5 dari Undang-undang Nomor 32 tahun 1964 (Lembaran Negara Tahun 1964 Nomor 131). Peraturan ditetapkannya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-12-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pemerintah ini mulai berlaku pada hari Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 20 Juli 1966. PRESIDEN REPUBLIK INDONESIA, ttd. SUKARNO Diundangkan di Jakarta pada tanggal 20 Juli 1966. SEKRETARIS NEGARA, MOHD. ICHSAN -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1966 YANG TELAH DICETAK ULANG Sumber:LN 1966/25",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

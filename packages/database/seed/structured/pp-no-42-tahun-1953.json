@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 32,
+  "pasal": 42,
   "ayat_angka": 31,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 42,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -129,7 +131,7 @@
      "type": "PASAL",
      "orderIndex": 5,
      "label": "Pasal 5",
-     "content": "dengan Manado mengingat peraturan-peraturan Daerah yang bersangkutan, menyelenggarakan segala sesuatu yang perlu untuk menjalankan kekuasaan, hak, tugas dan kewajiban Dewan Perwakilan Rakyat Daerah, Dewan Pemerintah Daerah dan alat-alat kekuasaan pemerintah daerah otonoom: a. menyusun dan menyelenggarakan sekretariat Daerah serta bagian-bagiannya, dinas-dinas dan urusan-urusan daerah; menyelenggarakan segala sesuatu berhubungan dengan urusan kepegawaian, perbendaharaan, pemeliharaan harta dan milik daerah serta lain-lain hal untuk lancarnya pekerjaan pemerintahan Daerah. b. Bagian II. Urusan Kesehatan. Tentang pemulihan kesehatan orang sakit.",
+     "content": "Manado dengan mengingat peraturan-peraturan Daerah yang bersangkutan, menyelenggarakan segala sesuatu yang perlu untuk menjalankan kekuasaan, hak, tugas dan kewajiban Dewan Perwakilan Rakyat Daerah, Dewan Pemerintah Daerah dan alat-alat kekuasaan pemerintah daerah otonoom: a. menyusun dan menyelenggarakan sekretariat Daerah serta bagian-bagiannya, dinas-dinas dan urusan-urusan daerah; menyelenggarakan segala sesuatu berhubungan dengan urusan kepegawaian, perbendaharaan, pemeliharaan harta dan milik daerah serta lain-lain hal untuk lancarnya pekerjaan pemerintahan Daerah. b. Bagian II. Urusan Kesehatan. Tentang pemulihan kesehatan orang sakit.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -274,7 +276,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Jika di sesuatu tempat atau daerah lain timbul bencana alam, penyakit menular atau penyakit rakyat yang membayakan, Menteri Kesehatan dapat minta kepada Pemimpin Dinas Kesehatan Daerah Manado agar pegawai-pegawai yang dibutuhkan, diperintahkan guna membantu pekerjaan di tempat atau daerah dimana peristiwa dimaksud itu terjadi. Daerah Manado: Pasal 16. a. b. c. d. membikin, memperbaiki, memelihara dan menguasai jalan- jalan umum beserta bangunan-bangunan turutannya, segala sesuatu yang perlu untuk keselamatan lalu lintas di atas jalan-jalan tersebut dan lain-lain sebagainya; membikin, membeli, menyewa, memperbaiki, memelihara dan menguasai gedung-gedung untuk keperluan urusan yang termasuk rumah tangganya; membikin, menguasai memperbaiki, bangunan-bangunan penyehatan, seperti pembuluh air minum, pembuluh pembilas dan lain-lain sebagainya; mengurus dan mengatur hal-hal lain sebagai berikut: 1. 2. 3. lapangan-lapangan dan taman-taman umum; tempat-tempat pemandian umum; pasar-pasar dan los-los pasar; memelihara dan 4. 5. 6. 7. 8. 9. rumah penginapan; pencegahan bahaya kebakaran; stasiun bis; penerangan kota; pembersihan kota; lain-lain pekerjaan untuk umum yang bersifat setempat. $ II Ketentuan-ketentuan lain. Pasal 17. Ketentuan yang dimaksud dalam pasal 16 tidak mengurangi hak Menteri Pekerjaan Umum dan Tenaga untuk mengadakan pengawasan serta merancangkan dan menyelenggarakan pekerjaan-pekerjaan dalam lingkungan daerah otonoom guna kemakmuran umum, tentang hal mana Menteri tersebut dapat mengadakan peraturan-peraturannya.",
+       "content": "Jika di sesuatu tempat atau daerah lain timbul bencana alam, penyakit menular atau penyakit rakyat yang membayakan, Menteri Kesehatan dapat minta kepada Pemimpin Dinas Kesehatan Daerah Manado agar pegawai-pegawai yang dibutuhkan, diperintahkan guna membantu pekerjaan di tempat atau daerah dimana peristiwa dimaksud itu terjadi. Daerah Manado:",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -288,6 +290,24 @@
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-16",
+     "type": "PASAL",
+     "orderIndex": 16,
+     "label": "Pasal 16",
+     "content": "a. b. c. d. membikin, memperbaiki, memelihara dan menguasai jalan- jalan umum beserta bangunan-bangunan turutannya, segala sesuatu yang perlu untuk keselamatan lalu lintas di atas jalan-jalan tersebut dan lain-lain sebagainya; membikin, membeli, menyewa, memperbaiki, memelihara dan menguasai gedung-gedung untuk keperluan urusan yang termasuk rumah tangganya; membikin, menguasai memperbaiki, bangunan-bangunan penyehatan, seperti pembuluh air minum, pembuluh pembilas dan lain-lain sebagainya; mengurus dan mengatur hal-hal lain sebagai berikut: 1. 2. 3. lapangan-lapangan dan taman-taman umum; tempat-tempat pemandian umum; pasar-pasar dan los-los pasar; memelihara dan 4. 5. 6. 7. 8. 9. rumah penginapan; pencegahan bahaya kebakaran; stasiun bis; penerangan kota; pembersihan kota; lain-lain pekerjaan untuk umum yang bersifat setempat. $ II Ketentuan-ketentuan lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-17",
+     "type": "PASAL",
+     "orderIndex": 17,
+     "label": "Pasal 17",
+     "content": "Ketentuan yang dimaksud dalam pasal 16 tidak mengurangi hak Menteri Pekerjaan Umum dan Tenaga untuk mengadakan pengawasan serta merancangkan dan menyelenggarakan pekerjaan-pekerjaan dalam lingkungan daerah otonoom guna kemakmuran umum, tentang hal mana Menteri tersebut dapat mengadakan peraturan-peraturannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-42-tahun-1953/pasal-18",
@@ -320,11 +340,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Keputusan Menteri Pekerjaan Umum dan Tenaga termaksud dalam ayat (2) memuat alasan-alasan tentang penahanan Keputusan Dewan Perwakilan Rakyat Daerah yang bersangkutan. Pasal 19. Dalam melaksanakan hal-hal yang termasuk urusan rumah tangga Daerah Manado Kementerian Pekerjaan Umum dan Tenaga tiap-tiap tahun dapat memberikan sokongan sebesar jumlah yang ditetapkan oleh Menteri (Kementerian) tersebut.",
+       "content": "Keputusan Menteri Pekerjaan Umum dan Tenaga termaksud dalam ayat (2) memuat alasan-alasan tentang penahanan Keputusan Dewan Perwakilan Rakyat Daerah yang bersangkutan.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-19",
+     "type": "PASAL",
+     "orderIndex": 19,
+     "label": "Pasal 19",
+     "content": "Dalam melaksanakan hal-hal yang termasuk urusan rumah tangga Daerah Manado Kementerian Pekerjaan Umum dan Tenaga tiap-tiap tahun dapat memberikan sokongan sebesar jumlah yang ditetapkan oleh Menteri (Kementerian) tersebut.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-42-tahun-1953/pasal-20",
@@ -470,7 +499,16 @@
      "type": "PASAL",
      "orderIndex": 28,
      "label": "Pasal 28",
-     "content": "ketentuan-ketentuan Pemerintah Daerah Manado diwajibkan menjalankan kekuasaan, hak, tugas dan kewajiban mengenai urusan lalu lintas jalan yang sesuai dengan dalam yang \"Wegverkeersordonnantie\" (Staatsblad 1933 No. 86 sejak telah diubah dan ditambah) dan \"Wegverkeersverordening\" (Staatsblad 1936 No. 451 sejak telah diubah dan ditambah), yang ditugaskan kepada Pemerintah daerah otonoom setingkat dengan Kota Besar. ditetapkan telah $ IV Tentang kewajiban yang bersangkutan dengan peraturan pembikinan dan penjualan es dan barang-barang cair yang mengandung koolzuur. Pasal 29. Pemerintah Daerah Manado menjalankan kekuasaan, hak, tugas dan kewajiban yang menurut peraturan \"Nieuw Reglement op het maken en verkrijgbaar stellen van ijs en koolzuur-houdende waternen\" (Staatsblad 1922 No. 678 sejak telah beberapa kali diubah dan ditambah), yang dijalankan oleh \"Stadsgemeente\" dahulu. Bagian VIII. Tentang hak Residen tersebut dalam \"Inlandse Gemeente ordonnantie Buitengewesten\" (Staatsblad 1938 No. 490).",
+     "content": "ketentuan-ketentuan Pemerintah Daerah Manado diwajibkan menjalankan kekuasaan, hak, tugas dan kewajiban mengenai urusan lalu lintas jalan yang sesuai dengan dalam yang \"Wegverkeersordonnantie\" (Staatsblad 1933 No. 86 sejak telah diubah dan ditambah) dan \"Wegverkeersverordening\" (Staatsblad 1936 No. 451 sejak telah diubah dan ditambah), yang ditugaskan kepada Pemerintah daerah otonoom setingkat dengan Kota Besar. ditetapkan telah $ IV Tentang kewajiban yang bersangkutan dengan peraturan pembikinan dan penjualan es dan barang-barang cair yang mengandung koolzuur.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-29",
+     "type": "PASAL",
+     "orderIndex": 29,
+     "label": "Pasal 29",
+     "content": "Pemerintah Daerah Manado menjalankan kekuasaan, hak, tugas dan kewajiban yang menurut peraturan \"Nieuw Reglement op het maken en verkrijgbaar stellen van ijs en koolzuur-houdende waternen\" (Staatsblad 1922 No. 678 sejak telah beberapa kali diubah dan ditambah), yang dijalankan oleh \"Stadsgemeente\" dahulu. Bagian VIII. Tentang hak Residen tersebut dalam \"Inlandse Gemeente ordonnantie Buitengewesten\" (Staatsblad 1938 No. 490).",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -505,18 +543,36 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Dalam menyelenggarakan hal-hal termaksud dalam ayat (1) pasal ini, Daerah Manado mengikuti petunjuk-petunjuk yang dapat diberikan oleh Pemerintah Pusat atau instansi yang ditunjuk olehnya. Pasal 32. Tiap-tiap waktu dengan mengingat keadaan, hak-hak dan kewajiban- kewajiban tersebut dalam Bagian I s/d VI Bab III ini, dapat dirubah dan ditambah oleh Pemerintah dengan Peraturan Pemerintah.",
+       "content": "Dalam menyelenggarakan hal-hal termaksud dalam ayat (1) pasal ini, Daerah Manado mengikuti petunjuk-petunjuk yang dapat diberikan oleh Pemerintah Pusat atau instansi yang ditunjuk olehnya.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     },
     {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-32",
+     "type": "PASAL",
+     "orderIndex": 32,
+     "label": "Pasal 32",
+     "content": "Tiap-tiap waktu dengan mengingat keadaan, hak-hak dan kewajiban- kewajiban tersebut dalam Bagian I s/d VI Bab III ini, dapat dirubah dan ditambah oleh Pemerintah dengan Peraturan Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "pp-no-42-tahun-1953/pasal-33",
      "type": "PASAL",
      "orderIndex": 33,
      "label": "Pasal 33",
-     "content": "Selain daripada hal-hal yang ditentukan dalam Bab III ini, maka Pemerintah Daerah Manado diwajibkan menjalankan kekuasaan, hak, tugas dan kewajiban yang menurut ketentuan-ketentuan dalam peraturan lain ditugaskan kepada \"Stadsgemente\". BAB IV. Tentang pajak (retribusi). Pasal 34. Daerah Manado berhak mengadakan pajak daerah dan restribusi, sesuai dengan ketentuan termaksud dalam Pasal 27 ayat (2) Undang- undang Negara Indonesia Timur No. 44 tahun 1950. BAB V. Peraturan Peralihan.",
+     "content": "Selain daripada hal-hal yang ditentukan dalam Bab III ini, maka Pemerintah Daerah Manado diwajibkan menjalankan kekuasaan, hak, tugas dan kewajiban yang menurut ketentuan-ketentuan dalam peraturan lain ditugaskan kepada \"Stadsgemente\". BAB IV. Tentang pajak (retribusi).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-34",
+     "type": "PASAL",
+     "orderIndex": 34,
+     "label": "Pasal 34",
+     "content": "Daerah Manado berhak mengadakan pajak daerah dan restribusi, sesuai dengan ketentuan termaksud dalam Pasal 27 ayat (2) Undang- undang Negara Indonesia Timur No. 44 tahun 1950. BAB V. Peraturan Peralihan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -581,11 +637,20 @@
      "type": "PASAL",
      "orderIndex": 37,
      "label": "Pasal 37",
-     "content": "Dengan mengingat ketentuan dalam pasal 34 ayat (1) Undang-undang Negara Indonesia Timur No. 44 tahun 1950, maka hal-hal yang bersangkut paut dengan keuangan daerah termaksud dalam Pasal 1 akan diatur lebih lanjut oleh Menteri Dalam Negeri. Pasal 38.",
+     "content": "Dengan mengingat ketentuan dalam pasal 34 ayat (1) Undang-undang Negara Indonesia Timur No. 44 tahun 1950, maka hal-hal yang bersangkut paut dengan keuangan daerah termaksud dalam Pasal 1 akan diatur lebih lanjut oleh Menteri Dalam Negeri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-38",
+     "type": "PASAL",
+     "orderIndex": 38,
+     "label": "Pasal 38",
+     "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-42-tahun-1953/pasal-37/ayat-1",
+       "canonicalPath": "pp-no-42-tahun-1953/pasal-38/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -594,15 +659,24 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-42-tahun-1953/pasal-37/ayat-2",
+       "canonicalPath": "pp-no-42-tahun-1953/pasal-38/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Peraturan-peraturan termaksud dalam ayat (1) tidak berlaku lagi sesudah 5 (lima) tahun terhitung dari mulai berlakunya Peraturan Pemerintah ini. Pasal 39. Tugas-tugas, lain daripada yang tersebut dalam Bab III ini, yang berdasarkan peraturan yang sah dikerjakan oleh Daerah bagian Kota Manado sebelum diadakan perubahan status daerah tersebut, dilanjutkan Peraturan Pemerintah. pencabutannya sehingga dengan ada",
+       "content": "Peraturan-peraturan termaksud dalam ayat (1) tidak berlaku lagi sesudah 5 (lima) tahun terhitung dari mulai berlakunya Peraturan Pemerintah ini.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-39",
+     "type": "PASAL",
+     "orderIndex": 39,
+     "label": "Pasal 39",
+     "content": "Tugas-tugas, lain daripada yang tersebut dalam Bab III ini, yang berdasarkan peraturan yang sah dikerjakan oleh Daerah bagian Kota Manado sebelum diadakan perubahan status daerah tersebut, dilanjutkan Peraturan Pemerintah. pencabutannya sehingga dengan ada",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-42-tahun-1953/pasal-40",
@@ -626,11 +700,20 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Berhubung dengan ketentuan dalam ayat (1) pasal ini anggota- anggota Dewan Perwakilan Rakyat Rakyat Kota Manado yang telah dipilih menurut Keputusan Acting Gubernur Sulawesi No. 164 tertanggal 7 April 1951 tetap menjadi anggota Dewan Perwakilan Rakyat Daerah Manado Dengan ketentuan, bahwa jika jangka waktu tersebut di atas telah habis dan Undang-undang pemilihan anggota Dewan Perwakilan Rakyat Daerah tersebut belum dibentuk, maka pemilihan baru akan diadakan menurut Keputusan Acting Gubernur Sulawesi tersebut di atas. Pasal 41. Menteri Dalam Negeri sendiri atau semufakat dengan Menteri yang bersangkutan berhak mengambil keputusan tetang soal-soal yang timbul dalam pelasanaan peraturan ini.",
+       "content": "Berhubung dengan ketentuan dalam ayat (1) pasal ini anggota- anggota Dewan Perwakilan Rakyat Rakyat Kota Manado yang telah dipilih menurut Keputusan Acting Gubernur Sulawesi No. 164 tertanggal 7 April 1951 tetap menjadi anggota Dewan Perwakilan Rakyat Daerah Manado Dengan ketentuan, bahwa jika jangka waktu tersebut di atas telah habis dan Undang-undang pemilihan anggota Dewan Perwakilan Rakyat Daerah tersebut belum dibentuk, maka pemilihan baru akan diadakan menurut Keputusan Acting Gubernur Sulawesi tersebut di atas.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "Menteri Dalam Negeri sendiri atau semufakat dengan Menteri yang bersangkutan berhak mengambil keputusan tetang soal-soal yang timbul dalam pelasanaan peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   },
@@ -642,15 +725,23 @@
    "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-42-tahun-1953/pasal-42",
+     "type": "PASAL",
+     "orderIndex": 42,
+     "label": "Pasal 42",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundang Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Rapublik Indonesia. Ditetapkan di Jakarta pada tanggal 26 Desember 1953. Presiden Republik Indonesia, Ttd. SOEKARNO. Menteri Dalam Negeri, Ttd. HAZAIRIN. Diundangkan pada tanggal 30 Desember 1953, Menteri Kehakiman, Ttd. DJODY GONDOKUSUMO.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..40): [16, 17, 19, 29, 32, 34, 38, 39]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

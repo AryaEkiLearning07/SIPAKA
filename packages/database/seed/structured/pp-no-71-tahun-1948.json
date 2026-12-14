@@ -24,18 +24,266 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 4,
+  "ayat_angka": 16,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Lapang pekerjaan Kementerian Kesehatan ialah: a. melakukan pengawasan atas keadaan kesehatan rakyat dan atas pelanggaran urusan kesehatan rakyat; b. melakukan penyelidikan tentang keadaan kesehatan rakyat; c. memberi petunjuk-petunjuk tentang cara-cara memperbaiki kesehatan rakyat dan menggiatkan penyelenggaraan cara-cara itu; d. menyelenggarakan dan membantu pemberantasan dan pencegahan penyakit menular dan penyakit rakyat; e. memberi bantuan dan dimana perlu menyelenggarakan: pemeliharaan orang sakit, assaineering, persediaan air minum, pembuangan sampah dan perbaikan perumahan rakyat, yang tidak menjadi urusan badan-badan Pemerintah lain; f. mengadakan kesehatan; lembaga-lembaga (instituut-instituut) pengetahuan dalam lapangan g. menyelenggarakan, membantu dan mengawas-awasi pendidikan tenaga kesehatan dan pendidikan rakyat dalam lapangan kesehatan; h. menyelenggarakan statistiek yang berkenaan dengan kewajiban-kewajiban tersebut diatas; dan i. menyusun peraturan-peraturan mengenai kepentingan kesehatan rakyat mengawas-awasi berlakunya peraturan-peraturan itu; j. menyelenggarakan soal-soal lain dilapangan kesehatan, yang belum diserahkan pada badan-badan Pemerintah lain; k. mengadakan hubungan dengan dunia internasional dalam lapangan kesehatan. Susunan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kementerian Kesehatan terdiri atas",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "KANTOR PUSAT KEMENTERIAN terbagi atas:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Bagian Umum (Sekretariat); 2. Jawatan Urusan Rumah-rumah Sakit dan Balai Pengobatan Umum;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Bagian Urusan Pegawai; Jawatan Urusan Penykit Jiwa;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Bagian Perbendaharaan; Jawatan Urusan Obat-obatan;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Bagian Undang-Undang; Jawatan Hygiene;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Bagian Statistiek, Perpustakaan dan Pengumuman (Publiciteit); Jawatan Pemberantasan Penyakit Menular dan Quarantaine;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Baian Perlengkapan; Jawatan Pemberantasan Penyakit Malaria;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-g",
+       "type": "HURUF",
+       "orderIndex": 7,
+       "label": "Huruf g",
+       "content": "Bagian Pendidikan. JAWATAN-JAWATAN ialah: Jawatan Pemberantasan Penyakit Paru-paru;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-h",
+       "type": "HURUF",
+       "orderIndex": 8,
+       "label": "Huruf h",
+       "content": "Jawatan Pemberantasan Penyakit Lepra;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-i",
+       "type": "HURUF",
+       "orderIndex": 9,
+       "label": "Huruf i",
+       "content": "Jawatan Pemberantasan Penyakit Rakyat lain;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-1/huruf-j",
+       "type": "HURUF",
+       "orderIndex": 10,
+       "label": "Huruf j",
+       "content": "Jawatan Inspeksi Kesahatan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "LEMBAGA-LEMBAGA ialah:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Instituut Pasteur;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Laboratorium Hygiene;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Laboratorium Umum Pusat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Instituut Hygiene Technis;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Instituut Makanan Rakyat;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-71-tahun-1948/pasal-2/angka-3/huruf-f",
+       "type": "HURUF",
+       "orderIndex": 6,
+       "label": "Huruf f",
+       "content": "Instituut Pharmaco Therapie. Pimpinan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pimpinan Kementerian Kesehatan diatur menurut penetapan dalam pasal 2 Peraturan Pemerintah Nomor 41 tahun 1948. Tugas kewajiban.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "KANTOR PUSAT Kementerian Kesehatan mempunyai tugas kewajiban: a. Bagian Umum (Sekretariat): mengerjakan surat-menyurat, mengurus rumah tangga Kantor Pusat, dan lain-lain hal yang khusus dan tidak termasuk dalam tugas kewajiban bagian-bagian lain. b. Bagian Urusan Pegawai: menyelenggarakan pengangkatan, pemberhentian, kenaikan pangkat dan gaji, pemindahan, pemberian istirahat, uang tunggu, uang kurnia, gratifikasi, formasi dan sebagaimana. c. Bagain Perbendaharaan: mengatur urusan keuangan seluruh Kementerian. d. Bagian Undang-Undang: Menyelenggarakan susunan peraturan-peraturan yang bersangkutan dengan kepentingan urusan kesehatan rakyat. e. Bagian Statistiek, Perpustakaan dan Pengumuman (Publiciteit): menyelenggarakan pengumpulan berbagai-bagai angka yang berhubungan dengan urusan kesehatan rakyat dan penyusunan angka-angka itu dalam statistiek; mengumpulkan buku-buku, majalah-majalah dan berhubungan dengan pembagian-pembagian dan pinjaman-pinjaman kepada para yang berkepentingan. ilmu dan urusan f. Bagian perlengkapan: menyelenggarakan pendaftaran, pemberian dan pembagian barang-barang keperluan rumah tangga untuk Kantor-kantor, Rumah-rumah Sakit, Laboratoria dan sebagainya dari sebagainya dalam dan yang kesehatan, dan menyelenggarakan kementerian Kesehatan, kecuali barang-barang yang menjadi bebannya Jawatan Urusan Obat-obatan. g. Bagian Pendidikan: menyelenggarakan, mengatur dan mengawas-awasi pendidikan tenaga kesehatan tinggi, menengah dan rendah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Jawatan Urusan Rumah-rumah Sakit dan Balai-balai Pengobatan: JAWATAN-JAWATAN mempunyai tugas kewajiban: a. menyusun peraturan-peraturan yang mengenai Rumah-rumah Sakit dan Balai-balai Pengobatan umum, baik dari Pemerintah maupun kepunyaan partikelir, dan mengawas-awasi berlakunya peraturan-peraturan itu. Jawatan Urusan Penyakit Jiwa: b. Menyusun peraturan-peraturan tentang urusan dan pemeliharaan orang-orang yang menderita penyakit jiwa, dan mengawas-awasi berlakunya peraturan-peraturan itu. Jawatan Urusan Obat-obatan: c. menyelenggarakan persediaan dan pembagian obat-obatan dan alat-alat kedokteran untuk keperluan Kementerian Kesehatan. Menyusun peraturan-peraturan yang bersangkutan dengan pembikinan dan penjualan obat-obatan, dan mengawas-awasi berlakunya peraturan-peraturan itu. Jawatan Urusan Hygiene: d. memberikan penerangan dan pendidikan kepada rakyat dalam menjalankan faham-faham hygiene; menyelenggarakan segala usaha yang bersangkutan dengan sosial hygiene. e. menyelenggarakan segala usaha yang berkenaan dengan pencegahan dan pemberantasan Jawatan Pemberantasan Penyakit Menular dan Quarantaine: penyakit menular; menyelenggarakan segala usaha untuk mencegah menjalarnya penyakit menular dalam hubungannya dengan Luar Negeri. Jawatan Pemberantasan Penykit Malaria: f. menyelenggarakan segala usaha yang berkaan dengan pencegahan dan pemberantasan penyakit malaria. Jawatan Pemberantasan Penyakit Paru-paru: g. menyelenggarakan segala usaha yang berkenaan dengan pencegahan dan pemberantasan penyakit paru-paru. Jawatan Pemberantasan Penykit Lepra: h. menyelenggarakan segala usaha yang berkenaan dengan pencegahan dan pemberantasan penyakit lepra. Jawatan Pemberantasan Penyakit Rakyat lain: i. menyelenggarakan segala usaha yang berkenaan dengan pencegahan dan pemberantasan penyakit rakyat lain-lainnya. Jawatan Inspeksi kesehatan: j. mewakili Kementerian Kesehatan dalam menyelenggarakan usaha-usahanya didaerahnya Jawatan-jawatan, masing-masing, dengan mengindahkan petunjuk-petunjuk dari Lembaga-lembaga dan Bagian-bagian dari Kementerian Kesehatan; menyelenggarakan koordinasi antara Jawatan-jawatan dalam lingkungan Kementerian Kesehatan dengan Jawatan-jawatan dalam lingkungan Kementerian lain; memberi petunjuk-petunjuk tentang penyelenggaraan pekerjaan Jawatan Kesehatan Rakyat dari daerah-daerah otonoom dan mengawas-awasi pekerjaan-pekerjaan itu. LEMBAGA-LEMBAGA mempunyai tugas kewajiban:",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "a. Instituut Pasteur: pembikinan vaccin-vaccin dan sera yang dibutuhkan oleh Jawatan Kesehatan Rakyat untuk pencegahan dan pemberantasan penyakit-penyakit menular dan penyakit-penyakit rakyat; pengobatan orang-orang yang digigit anjing gila. b. Laboratorium Hygiene: menyelenggarakan percobaan-percobaan dan penyelidikan-penyelidikan mengenai penyakit-penyakit menular dan penyakit-penyakit rakyat untuk memperbaiki cara-cara pemberantasannya. c. Laboratorium Umum Pusat:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-71-tahun-1948/pasal-6/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Bagian Kimia: menyelenggarakan segala pemeriksaan secara chemis terhadap material klinis, obat-obatan, bahan-bahan makanan dan minuman, juga yang mengenai pengadilan (medis-forensis). Laboratorium Hygiene Technis: memberi petunjuk-petunjuk tehnis mengenai persediaan air minum dan higiene d. bangunan-bangunan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-71-tahun-1948/pasal-6/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Bagian Microbiologie: menyelenggarakan segala pemeriksaan secara microbiologis terhadap material klinis, bahan-bahan makanan dan minuman juga yang mengenai pengadilan (medis forensis). Instituut Hygiene Technis: Usaha memperbaiki kesehatan (Gezondmakingswerken): memberi petunjuk-petunjuk tehnis mengenai assaineering dan rioleering. Instituut Penyelidikan Makanan Rakyat: e. menyelenggarakan penyelidikan-penyelidikan dan memberi petunjuk-petunjuk tentang segala sesuatu yang mengenai makanan, yang menuju kesempurnaan makanan rakyat. Instituut Pharmaco-Therapie: f. menyelenggarakan pemeriksaan-pemeriksaan dan percobaan-percobaan obat-obatan secara biologis (pharmacologis). mengusahakan memperoleh obat-obat baru dan memperkaya bahan-bahan yang dapat ditanam atau dibuat di Indonesia. Berlakunya Peraturan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-71-tahun-1948/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan ini mulai berlaku pada hari diumumkan. Ditetapkan di Yogyakarta pada tanggal 4 Desember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Menteri Kesehatan, J. LEIMENA. Diumumkan pada tanggal 4 Desember 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

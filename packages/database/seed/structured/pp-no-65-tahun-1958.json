@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 2,
+  "pasal": 12,
+  "ayat_angka": 15,
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-65-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemerintah membentuk suatu Dewan Tenaga Atom, selanjutnya dalam Peraturan ini disingkat Dewan, yang diberi tugas nasehat kepada Dewan Menteri dalam soal-soal politik yang berhubungan dengan perkembangan tenaga atom di Indonesia dan di dunia internasional.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemerintah membentuk suatu Lembaga Tenaga Atom, selanjutnya dalam Peraturan ini disingkat Lembaga, yang melaksanakan, mengatur dan mengawasi penyelidikan dan penggunaan tenaga atom di Indonesia demi keselamatan dan kepentingan umum.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-65-tahun-1958/bab-ii",
    "type": "BAB",
@@ -38,15 +68,243 @@
    "title": "DEWAN",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "Dewan terdiri dari Perdana Menteri sebagai Ketua, dan Menteri Kesehatan, Menteri Pertanian, Menteri Perindustrian, Menteri Luar Negeri, Menteri Pertahanan, Menteri Keuangan dan Menteri Pendidikan, Pengajaran & Kebudayaan sebagai anggota, yang jika perlu diperluas atas penunjukan Dewan Menteri. Lain - lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "(1)Dewan bersidang menurut kebijaksanaan. (2)Dewan menetapkan peraturan tata-tertib Dewan. (3)Sekretariat Dewan diselenggarakan oleh Lembaga.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Lembaga dikepalai oleh seorang Direktur Jenderal yang diangkat oleh Presiden atas usul Perdana Menteri,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam pekerjaannya Direktur Jenderal dibantu oleh Kepala- kepala Departemen yang diangkat oleh Perdana Menteri atas usul Direktur Jenderal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-4/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pembantu-pembantu lainnya diangkat oleh Direktur Jenderal. Organisasi",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Susunan Lembaga dan jenis serta tugas kewajiban bagian-bagiannya ditetapkan oleh Perdana Menteri atas usul Direktur Jenderal. Tempat Kedudukan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Lembaga bertempat kedudukan di Jakarta dan dapat mendirikan cabang-cabang dilain-lain tempat dalam wilayah negara Republik Indonesia. Tugas",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Lembaga berdasar keselamatan dan kepentingan umum mengatur dan mengawasi, serta melaksanakan hal-hal tersebut dalam pasal ini, dan bekerja-sama dengan semua instansi Pemerintah dan dengan perkembangan tenaga atom di Indonesia, sangkut-paut partikelir mempunyai yang",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Lembaga menyelidikan di mana dalam wilayah Negara Republik Indonesia terdapat bahan tenaga atom dan berapa jumlah kekayaan Indonesia akan bahan-bahan tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Lembaga memajukan penggunaan tenaga atom dalam lapangan- lapangan pengobatan, pertanian, perindustrian dan lapangan- lapangan lain.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Untuk maksud-maksud tersebut, Lembaga membangun peralatan serta perlengkapan yang perlu untuk menyelenggarakan penyelidikan-penyelidikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Lembaga mendidik tenaga-tenaga ahli untuk mencapai maksud- maksud tersebut.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Lembaga mempelajari dan menyelesaikan soal-soal hukum yang bertalian dengan pelaksanaan tugas Lembaga.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "content": "Lembaga memberikan penerangan-penerangan yang bersifat tehnik maupun umum untuk semua lapisan masyarakat agar rakyat sadar dan menaruh minat akan arti perkembangan dan penggunaan tenaga atom, terutama untuk maksud-maksud damai.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-7/ayat-8",
+       "type": "AYAT",
+       "orderIndex": 8,
+       "label": "Ayat (8)",
+       "content": "Lembaga menyelenggarakan tugas-tugas lain di dalam lapangan tenaga atom. Pertanggungan jawab",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Direktur Jenderal menerima dan melaksanakan petunjuk dari Perdana Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Direktur Jenderal bertanggung jawab kepada Perdana Menteri. Keuangan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-9/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Semua pengeluaran untuk Dewan dan Lembaga dibebankan atas Anggaran Belanja Bagian I Pemerintah Agung dan Badan-badan Pemerintah Tertinggi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-65-tahun-1958/pasal-9/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Cabang-cabang atau Bagian-bagian dari Cabang-cabang dapat ditunjuk menjadi perusahaan Negara dalam arti pasal 2 \"Indische Bedrijvenwet\" (Stbl. 1927 No.419). Penutup",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Hal-hal yang belum diatur dalam Peraturan Pemerintah ini ditentukan dengan surat Keputusan Perdana Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-65-tahun-1958/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Peraturan Pemerintah mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 Desember 1958 Presiden Republik Indonesia, ttd. SOEKARNO Perdana Menteri, ttd. DJUANDA Diundangkan pada tanggal 16 Desember 1958 Menteri Kehakiman, ttd. G.A. MAENGKOM",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

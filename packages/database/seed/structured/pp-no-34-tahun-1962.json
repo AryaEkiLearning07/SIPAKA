@@ -26,9 +26,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 19,
+  "pasal": 24,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 24,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -36,26 +38,54 @@
    "type": "BAB",
    "orderIndex": 1,
    "label": "BAB I",
-   "title": "(1)",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-34-tahun-1962/pasal-1",
+     "type": "PASAL",
+     "orderIndex": 1,
+     "label": "Pasal 1",
+     "content": "(1) (2) Dengan nama Perusahaan Negara (P.N.) Tambang Batubara Sebuku/Loakulu didirikan suatu perusahaan negara sebagai termaksud dalam Undang-undang No. 19 Prp tahun 1960 (Lembaran-Negara tahun 1960 No. 59). Segala hak dan kewajiban, perlengkapan dan kekayaan serta usaha dari perusahaan yang masuk pada Perusahaan Negara Tambang Batubara Sebuku dahulu, beralih kepada P.N. Tambang Batubara Sebuku/Loakulu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-34-tahun-1962/bab-ii",
    "type": "BAB",
    "orderIndex": 2,
    "label": "BAB II",
-   "title": "(1)",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-34-tahun-1962/pasal-2",
+     "type": "PASAL",
+     "orderIndex": 2,
+     "label": "Pasal 2",
+     "content": "(1) P.N. Tambang Batubara Sebuku/Loakulu adalah badan hukum yang berhak melakukan (2) usaha-usaha berdasarkan Peraturan Pemerintah ini. Dalam Peraturan Pemerintah ini yang dimaksudkan dengan: a. b. c. d. c. \"Pemerintah\" ialah Presiden Republik Indonesia; \"Menteri\" ialah Menteri Perindustrian Dasar/Pertambangan; \"Perusahaan\" ialah Perusahaan Negara Tambang Batubara Sebuku/Loakulu; \"Direksi\" ialah Direksi Perusahaan Negara Tambang Batubara Sebuku/Loakulu; \"B.P.U.\" ialah Badan Pimpinan Umum Perusahaan Perusahaan Tambang Batubara Negara termaksud dalam Peraturan Pemerintah No. 86 tahun 1961 (Lembaran- Negara tahun 1961 No. 110); Dengan tidak mengurangi ketentuan-ketentuan dalam Peraturan Pemerintah ini, maka terhadap Perusahaan berlaku segala macam hukum Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-34-tahun-1962/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Tempat kedudukan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "pp-no-34-tahun-1962/pasal-4",
      "type": "PASAL",
      "orderIndex": 4,
      "label": "Pasal 4",
-     "content": "Perusahaan berkedudukan dan berkantor di Sebuku/Samarinda dan dapat mempunyai kantor-kantor cabang, kantor-kantor perwakilan atau koresponden-koresponden didalam negeri dengan persetujuan Menteri dan diluar Negeri dengan persetujuan Pemerintah. Tujuan dan lapangan usaha",
+     "content": "Perusahaan berkedudukan dan berkantor di Sebuku/Samarinda dan dapat mempunyai kantor-kantor cabang, kantor-kantor perwakilan atau koresponden-koresponden didalam negeri dengan persetujuan Menteri dan diluar Negeri dengan persetujuan Pemerintah. Tujuan dan lapangan usaha (1) (2) Sifat hubungan pembagian tugas dan pekerjaan antara Perusahaan dan B.P.U. ditetapkan oleh B.P.U. segala sesuatunya menurut petunjuk Menteri. Keputusan B.P.U. termaksud pada ayat (1) mengikat Perusahaan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -128,7 +158,25 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "(1) (2) (3) (1) (2) (3) (4) Antara anggota-anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis kesamping termasuk menantu dan ipar, kecuali jika diijinkan oleh Pemeirntah. Anggota Direksi tidak boleh merangkap jabatan lain, kecuali dengan izin Menteri. Tidak termasuk dalam hal ini ialah jabatan yang dipikulkan oleh Pemerintah kepadanya. Anggota Direksi tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung pada perkumpulan/perusahaan yang berusaha dilapangan lain yang bertujuan mencari laba. Pasal 11. atas permintaan sendiri; karena tindakan yang merugikan Perusahaan; karena tindakan atau sikap yang bertentangan dengan kepentingan Negara. karena meninggal dunia. Anggota Direksi diangkat oleh Pemerintah atas usul Menteri untuk selama-lamanya 5 tahun. Setelah waktu itu berakhir anggota yang bersangkutan dapat diangkat kembali. Dalam hal-hal dibawah ini, Pemerintah dapat memberhentikan anggota Direksi, meskipun waktu tersebut pada ayat (1) belum berakhir: a. b. c. d. Pemberhentian karena alasan tersebut pada ayat (2) huruf b dan huruf c, jika merupakan suatu pelanggaran dari peraturan hukum pidana, merupakan pemberhentian tidak dengan hormat. Sebelum pemberhentian karena alasan tersebut pada ayat (2) huruf b dan huruf c dilakukan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, hal mana harus dilaksanakan dalam waktu satu bulan setelah anggota Direksi yang bersangkutan (5) diberitahukan tentang niat akan pemberhentian itu oleh Menteri. tersebut pada ayat (4) belum diputus, maka Menteri dapat Selama persoalan memberhentikan untuk sementara waktu anggota Direksi yang bersangkutan. Jika dalam waktu dua bulan setelah pemberhentian sementara dijatuhkan belum ada keputusan mengenai pemberhentian anggota Direksi berdasarkan ayat (3), maka pemberhentian sementara itu menjadi batal dan anggota Direksi yang bersangkutan dapat segera menjalankan jabatannya lagi, kecuali bilamana untuk keputusan pemberhentian tersebut diperlukan keputusan pengadilan dan hal itu harus diberitahukan kepada yang bersangkutan. Pasal 12. (1) (2) Direksi mewakili Perusahaan didalam dan diluar pengadilan. Direksi dapat menyerahkan kekuasaan mewakili tersebut pada ayat (1) kepada seorang anggota Direksi yang khusus ditunjuk untuk itu atau kepada seorang/beberapa orang pegawai Perusahaan tersebut baik sendiri maupun bersama-sama, atau kepada orang/badan lain.",
+     "content": "(1) (2) (3) (1) (2) (3) (4) Antara anggota-anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis kesamping termasuk menantu dan ipar, kecuali jika diijinkan oleh Pemeirntah. Anggota Direksi tidak boleh merangkap jabatan lain, kecuali dengan izin Menteri. Tidak termasuk dalam hal ini ialah jabatan yang dipikulkan oleh Pemerintah kepadanya. Anggota Direksi tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung pada perkumpulan/perusahaan yang berusaha dilapangan lain yang bertujuan mencari laba.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-34-tahun-1962/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "atas permintaan sendiri; karena tindakan yang merugikan Perusahaan; karena tindakan atau sikap yang bertentangan dengan kepentingan Negara. karena meninggal dunia. Anggota Direksi diangkat oleh Pemerintah atas usul Menteri untuk selama-lamanya 5 tahun. Setelah waktu itu berakhir anggota yang bersangkutan dapat diangkat kembali. Dalam hal-hal dibawah ini, Pemerintah dapat memberhentikan anggota Direksi, meskipun waktu tersebut pada ayat (1) belum berakhir: a. b. c. d. Pemberhentian karena alasan tersebut pada ayat (2) huruf b dan huruf c, jika merupakan suatu pelanggaran dari peraturan hukum pidana, merupakan pemberhentian tidak dengan hormat. Sebelum pemberhentian karena alasan tersebut pada ayat (2) huruf b dan huruf c dilakukan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, hal mana harus dilaksanakan dalam waktu satu bulan setelah anggota Direksi yang bersangkutan (5) diberitahukan tentang niat akan pemberhentian itu oleh Menteri. tersebut pada ayat (4) belum diputus, maka Menteri dapat Selama persoalan memberhentikan untuk sementara waktu anggota Direksi yang bersangkutan. Jika dalam waktu dua bulan setelah pemberhentian sementara dijatuhkan belum ada keputusan mengenai pemberhentian anggota Direksi berdasarkan ayat (3), maka pemberhentian sementara itu menjadi batal dan anggota Direksi yang bersangkutan dapat segera menjalankan jabatannya lagi, kecuali bilamana untuk keputusan pemberhentian tersebut diperlukan keputusan pengadilan dan hal itu harus diberitahukan kepada yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-34-tahun-1962/pasal-12",
+     "type": "PASAL",
+     "orderIndex": 12,
+     "label": "Pasal 12",
+     "content": "(1) (2) Direksi mewakili Perusahaan didalam dan diluar pengadilan. Direksi dapat menyerahkan kekuasaan mewakili tersebut pada ayat (1) kepada seorang anggota Direksi yang khusus ditunjuk untuk itu atau kepada seorang/beberapa orang pegawai Perusahaan tersebut baik sendiri maupun bersama-sama, atau kepada orang/badan lain.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -137,7 +185,7 @@
      "type": "PASAL",
      "orderIndex": 13,
      "label": "Pasal 13",
-     "content": "(1) (2) (3) Direksi menentukan kebijaksnaaan Perusahaan. Direksi mengurus dan menguasai kekayaan Perusahaan. Tata-tertib dan cara menjalankan pekerjaan Direksi diatur dalam suatu peraturan yang ditetapkan oleh Direksi. Hubungan Perusahaan dengan B.P.U. Pasal 4. (1) (2) Sifat hubungan pembagian tugas dan pekerjaan antara Perusahaan dan B.P.U. ditetapkan oleh B.P.U. segala sesuatunya menurut petunjuk Menteri. Keputusan B.P.U. termaksud pada ayat (1) mengikat Perusahaan.",
+     "content": "(1) (2) (3) Direksi menentukan kebijaksnaaan Perusahaan. Direksi mengurus dan menguasai kekayaan Perusahaan. Tata-tertib dan cara menjalankan pekerjaan Direksi diatur dalam suatu peraturan yang ditetapkan oleh Direksi. Hubungan Perusahaan dengan B.P.U.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -268,7 +316,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..25): [1, 2, 3, 11, 12, 14]"
+   "PASAL GAP (nomor hilang dari 1..25): [14]"
   ],
   "publishMode": "QUARANTINE"
  }

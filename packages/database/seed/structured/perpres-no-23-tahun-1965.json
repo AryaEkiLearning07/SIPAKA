@@ -24,18 +24,65 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-23-tahun-1965/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-23-tahun-1965/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Oleh Perusahaan Swasta dilakukan penilaian kembali terhadap aktiva tetap yang (2) (3) terdapat pada 1 Januari 1966. Penilaian kembali tersebut dilakukan dengan jalan memperkalikan nilai-buku aktiva tetap pada tanggal tersebut yang dinilai berdasarkan nilai rupiah lama dengan 20 (duapuluh). Jika karena perkembangan harga sesudah tanggal tersebut pada ayat (1), dianggap perlu oleh Menteri Iuran Negara dengan persetujuan Presidium Kabinet Dwikora Republik Indonesia, ditetapkan ketentuan-ketentuan tentang penilaian kembali aktiva tetap Perusahaan Swasta yang dapat menyesuaikan dengan perkembangan harga termaksud.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-23-tahun-1965/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dalam menghitung besarnya laba yang dikenakan pajak, biaya jumlah penghapusan harga aktiva tetap, dihitung dari nilai buku yang telah dinilai kembali seperti termaksud dalam pasal 1.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-23-tahun-1965/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "(1) (2) Jumlah penghapusan harga disetorkan kepada suatu \"Rekening Khusus\" di Bank Pembangunan Swasta atau Bank yang ditunjuk oleh Menteri Penasehat Presiden/Perdana Menteri Urusan Funds and Forces atas nama Perusahaan Swasta yang bersangkutan selambat-lambatnya pada akhir bulan Maret dari tahun buku berikut tahun buku yang bersangkutan dengan penghapusan harga itu. Atas jumlah saldo \"Rekening Khusus\" itu diperhitungkan bunga 6% setahunnya. Hal-hal yang belum diatur atau belum cukup diatur dalam Peraturan Presiden ini diatur lebih lanjut oleh Presidium Kabinet Dwikora Republik Indonesia. Peraturan Presiden ini mulai berlaku pada tanggal diundangkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-23-tahun-1965/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Desember 1965. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta pada tanggal 31 Desember 1965. Menteri/Sekretaris Negara, MOCH. ICHSAN. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/120",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

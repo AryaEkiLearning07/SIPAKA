@@ -27,12 +27,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-4-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pajak Pendapatan yang terhutang atas gaji pegawai Negeri dan atas pembayaran honorarium yang dibayarkan kepada setiap orang yang melakukan kerja pada badan-badan dan panitia-panitia Pemerintah dan sebagainya, dalam mata uang rupiah dan yang dibebankan kepada keuangan umum Indonesia ditanggung oleh Pemerintah. Yang dimaksudkan dengan \"Pegawai Negeri\" dalam Peraturan Pemerintah ini yalah:",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-4-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "1. 2. 3. 4. 5. 6. 7. Pegawai Negeri Sipil yang digaji menurut P.G.P.N.-1961; Anggota Angkatan Kepolisian yang digaji menurut P.G.Pol. 1961 Anggota Angkatan Perang yang digaji menurut P.G.M.-1961; Pejabat-pejabat Negara lain yang menerima penghasilan dari Kas Negeri; Pegawai organik Daerah Otonom; Pegawai harian organik yang digaji berdasarkan P.G.P.N. 1961; Pensiunan pegawai-pegawai tersebut pada No. 1 sampai/dengan No. 5 di atas, termasuk jandanya dan anak yatim-piatunya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-4-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan selanjutnya diatur oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan. Dengan ditetapkannya Peraturan Pemerintah ini, maka Peraturan Pemerintah No. 29 tahun 1954 (Lembaran-Negara tahun 1954 No. 48) tidak berlaku lagi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-4-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-4-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan ini mulai berlaku pada hari diundangkannya dan mempunyai daya surut sampai tanggal 1 Januari 1964. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 9 Maret 1964. SUKARNO. Ditetapkan di Jakarta pada tanggal 9 Maret 1964. SEKRETARIS NEGARA, MOHD.ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

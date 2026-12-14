@@ -24,17 +24,150 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 10,
+  "pasal": 1,
+  "ayat_angka": 3,
+  "huruf": 0,
+  "pasal_di_pdf": 11,
+  "cakupan": 0.909
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "a. seluruh daerah kabupaten Serang. b. seluruh daerah kabupaten Lebak. c. seluruh daerah kabupaten Pandeglang. d. dari daerah Karesidenan Jakarta. 1e. daerah kabupaten Tanggerang. 2e. daerah kawedanan Kemayoran. e. dari daerah Karesidenan Bogor, kabupaten Bogor: 1e. daerah kawedanan Bogor. 2e. daerah kawedanan Jasingo. 3e. daerah kawedanan Leuwiang. f. dari daerah Karesidenan Bogor, Kabupaten Sukabumi: 1e. daerah kawedanan Cicurug. 2e. daerah kawedanan Cibadak. 3e. daerah kawedanan Pelabuhanratu.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-1946/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Daerah hukum Mahkamah Tentara Luar Biasa di Pamekasan meliputi:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-5-tahun-1946/pasal-2/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "seluruh daerah kabupaten Bangkalan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-5-tahun-1946/pasal-2/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "seluruh daerah kabupaten Pamekasan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-5-tahun-1946/pasal-2/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "seluruh daerah kabupaten Sumenep.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "ditjen Peraturan Perundang-undangan",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dengan menyimpang dari yang ditetapkan oleh Menteri Pertahanan dalam ketetapan tanggal 16 Juli tahun 1946 No. A/46/1946 dibawah A No. 1 dan 6 untuk sementara waktu daerah-daerah tersebut dalam pasal 2 ayat 1 dikeluarkan dari daerah hukum Mahkamah Tentara di Garut dan daerah-daerah tersebut pada pasal 2 ayat 2 dikeluarkan dari daerah hukum Mahkamah Tentara di Mojokerto. Mahkamah Tentara Luar Biasa terdiri atas seorang ahli hukum sebagai Ketua, dua orang opsir tentara sebagai anggota, seorang jaksa sebagai Jaksa Tentara dan seorang Panitera. Ketua dan Panitera Pengadilan Negeri serta kejaksaan Pengadilan Negeri di Serang masing-masing menjadi Ketua, Panitera dan Jaksa Tentara pada Mahkamah Tentara Luar Biasa di Serang.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketua dan Panitera Pengadilan Negeri serta Kepala Kejaksaan Pengadilan Negeri di Pamekasan masing-masing menjadi Ketua, Panitera dan Jaksa Tentara pada Mahkamah Luar Biasa di Pamekasan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Dua orang opsir tersebut dalam pasal 4 ditunjuk oleh opsir tertinggi yang tersebut pada pasal 1 ayat 2.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "(I) Dalam hal Ketua Jaksa Tentara berhalangan, maka ia diwakili oleh opsir tertinggi yang termaksud dalam pasal 1 ayat 2. (II) Dalam hal Panitera berhalangan, maka ia diwakili oleh seorang pegawai yang biasa mewakilinya pada pengadilan Negeri atau oleh orang lain atau petunjuk Ketua.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Dalam daerah hukumnya, Mahkamah Tentara Luar Biasa menjalankan segala kekuasaan dan kewajiban Mahkamah Tentara. Atas keputusan Mahkamah Tentara Luar Biasa ada kemungkinan pemeriksaan kedua oleh Mahkamah Tentara Agung.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan ini mulai berlaku pada tanggal 19 juli 1946.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-1946/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "ditjen Peraturan Perundang-undangan Ditetapkan di Jogyakarta pada tanggal 18 Juli 1946. PRESIDEN REPUBLIK INDONESIA, ttd. SOEKARNO. ttd. Menteri Pertahanan. AMIR SJARIFOEDDIN. Diumumkan pada tanggal 19 Juli 1946. Sekretaris Negara, ttd. A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 40,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 90% judul pasal di PDF yang terbaca (11 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [1]",
+   "PASAL KOSONG: 1 (['pp-no-5-tahun-1946/pasal-7'])"
   ],
   "publishMode": "QUARANTINE"
  }

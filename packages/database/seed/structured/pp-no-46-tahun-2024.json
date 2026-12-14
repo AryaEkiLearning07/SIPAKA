@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 11,
-  "pasal": 120,
-  "ayat_angka": 311,
-  "huruf": 377
+  "pasal": 125,
+  "ayat_angka": 313,
+  "huruf": 374,
+  "pasal_di_pdf": 127,
+  "cakupan": 0.984
  },
  "nodes": [
   {
@@ -856,40 +858,31 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Dalam melaksanakan wewenang sebagaimana dimaksud pada ayat (1), Menteri dapat melibatkan kementerian/lembaga, komite Olahraga nasional, komite olimpiade Indonesia, komite paralimpiade Indonesia, komite Olahraga Masyarakat tingkat nasional, Induk Organisasi Cabang O1ahraga, induk Organisasi Olahraga Masyarakat, Induk Organisasi Olahraga Fungsional, Masyarakat, dan/ atau Pelaku Usaha. Pasal 1O (U Desain Besar Olahraga Nasional sebagaimana dimaksud dalam Pasal 9 ayal (1) huruf a merupakan dokumen perencanaan pembangunan jangka panjang nasional bidang Keolahragaan. (21 Desain Besar Olahraga Nasional sebagaimana dimaksud pada ayat (1) dijabarkan lebih lanjut ke dalam: Peta jalan Desain Besar Olahraga Nasional sebagaimana dimaksud pada ayat (21huruf a merupakan dokumen yang memberi arah dan langkah pelaksanaan Desain Besar Olahraga Nasional.",
+       "content": "Dalam melaksanakan wewenang sebagaimana dimaksud pada ayat (1), Menteri dapat melibatkan kementerian/lembaga, komite Olahraga nasional, komite olimpiade Indonesia, komite paralimpiade Indonesia, komite Olahraga Masyarakat tingkat nasional, Induk Organisasi Cabang O1ahraga, induk Organisasi Olahraga Masyarakat, Induk Organisasi Olahraga Fungsional, Masyarakat, dan/ atau Pelaku Usaha.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-3/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "peta jalan Desain Besar Olahraga Nasional;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-3/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "rencana . . . SK No223846A K INDONESIA rencana strategis kementerian/lembaga; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-3/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "rencana kerja Pemerintah Pusat.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "(U Desain Besar Olahraga Nasional sebagaimana dimaksud dalam Pasal 9 ayal (1) huruf a merupakan dokumen perencanaan pembangunan jangka panjang nasional bidang Keolahragaan. (21 Desain Besar Olahraga Nasional sebagaimana dimaksud pada ayat (1) dijabarkan lebih lanjut ke dalam: a. peta jalan Desain Besar Olahraga Nasional; b. rencana . . . SK No223846A K INDONESIA b. rencana strategis kementerian/lembaga; dan c. rencana kerja Pemerintah Pusat.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-10/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Peta jalan Desain Besar Olahraga Nasional sebagaimana dimaksud pada ayat (21huruf a merupakan dokumen yang memberi arah dan langkah pelaksanaan Desain Besar Olahraga Nasional.",
+       "versionTag": "ORIGINAL",
+       "children": []
       },
       {
-       "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-4",
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-10/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -898,7 +891,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-5",
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-10/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -907,7 +900,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-46-tahun-2024/pasal-9/ayat-6",
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-10/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
@@ -918,15 +911,15 @@
      ]
     },
     {
-     "canonicalPath": "pp-no-46-tahun-2024/pasal-1l",
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-11",
      "type": "PASAL",
-     "orderIndex": 1.1,
-     "label": "Pasal 1l",
+     "orderIndex": 11,
+     "label": "Pasal 11",
      "content": "",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-46-tahun-2024/pasal-1l/ayat-1",
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-11/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -934,7 +927,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-1l/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-46-tahun-2024/pasal-11/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -943,7 +936,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-1l/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-46-tahun-2024/pasal-11/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -3844,7 +3837,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Induk Organisasi Olahraga Masyarakat tingkat nasional sebagaimana dimaksud dalam Pasal 57 mempunyai tugas: Dalam melaksanakan pembinaan dan pengembangan serta penyelenggaraan Festival Olahraga Masyarakat, induk Organisasi Olahraga Masyarakat tingkat nasional harus bekerja sama dengan:",
+       "content": "Induk Organisasi Olahraga Masyarakat tingkat nasional sebagaimana dimaksud dalam Pasal 57 mempunyai tugas:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -3852,7 +3845,7 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "membina dan mengembangkan induk Organisasi Olahraga Masyarakat tingkat provinsi, induk Organisasi Olahraga Masyarakat tingkat kabupaten/kota, dan Olahraga Masyarakat; melaksanakan, dan program pembinaan dan pengembangan Olahraga Masyarakat; Festival Olahraga Masyarakat di tingkat nasional dan tingkat internasional untuk 1 (satu) cabang Olahraga Masyarakat; berkoordinasi dengan Pemerintah Pusat, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten/kota; b. penyelenggaraan Festival Olahraga Masyarakat secara berjenjang dan berkelanjutan; komite Olahraga Masyarakat tingkat nasional; pemantauan, pembinaan, dan pengembangan minat Masyarakat untuk aktif dalam kegiatan Olahraga Masyarakat;",
+         "content": "membina dan mengembangkan induk Organisasi Olahraga Masyarakat tingkat provinsi, induk Organisasi Olahraga Masyarakat tingkat kabupaten/kota, dan Olahraga Masyarakat; melaksanakan, dan program pembinaan dan pengembangan Olahraga Masyarakat; Festival Olahraga Masyarakat di tingkat nasional dan tingkat internasional untuk 1 (satu) cabang Olahraga Masyarakat; berkoordinasi dengan Pemerintah Pusat, Pemerintah Daerah provinsi, dan Pemerintah Daerah kabupaten/kota; b. penyelenggaraan Festival Olahraga Masyarakat secara berjenjang dan berkelanjutan;",
          "versionTag": "ORIGINAL",
          "children": []
         },
@@ -3897,16 +3890,7 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "mempersiapkan delegasi/kontingen untuk mengikuti Festival Olahraga Masyarakat internasional; induk Organisasi Olahraga Masyarakat tingkat kabupaten/kota. (21 Kerja sama sebagaimana dimaksud pada ayat (1) dilakukan melalui: peningkatan partisipasi Masyarakat dalam kegiatan Olahraga Masyarakat.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-59/ayat-1/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "induk Organisasi Olahraga Masyarakat tingkat provinsi; dan/ atau peningkatan kualitas dan kuantitas Pelaku Olahraga dalam lingkup Olahraga Masyarakat; dan",
+         "content": "mempersiapkan delegasi/kontingen untuk mengikuti Festival Olahraga Masyarakat internasional;",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -3925,7 +3909,54 @@
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
-         "content": "memberikan . . . SK No223882A K INDONESIA a. b memberikan masukan kepada Pemerintah Pusat dalam merumuskan kebijakan nasional di bidang pengelolaan, pembinaan, dan pengembangan Olahraga Masyarakat; dan mempersiapkan dan menentukan pelaksanaan keikutsertaan Peolahraga dalam kegiatan Olahraga Masyarakat yang bersifat nasional dan internasional. Pasal 6O",
+         "content": "memberikan . . . SK No223882A K INDONESIA a. b memberikan masukan kepada Pemerintah Pusat dalam merumuskan kebijakan nasional di bidang pengelolaan, pembinaan, dan pengembangan Olahraga Masyarakat; dan mempersiapkan dan menentukan pelaksanaan keikutsertaan Peolahraga dalam kegiatan Olahraga Masyarakat yang bersifat nasional dan internasional.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-46-tahun-2024/pasal-60/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam melaksanakan pembinaan dan pengembangan serta penyelenggaraan Festival Olahraga Masyarakat, induk Organisasi Olahraga Masyarakat tingkat nasional harus bekerja sama dengan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-46-tahun-2024/pasal-60/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "komite Olahraga Masyarakat tingkat nasional; pemantauan, pembinaan, dan pengembangan minat Masyarakat untuk aktif dalam kegiatan Olahraga Masyarakat;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-46-tahun-2024/pasal-60/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "induk Organisasi Olahraga Masyarakat tingkat provinsi; dan/ atau peningkatan kualitas dan kuantitas Pelaku Olahraga dalam lingkup Olahraga Masyarakat; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-46-tahun-2024/pasal-60/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "induk Organisasi Olahraga Masyarakat tingkat kabupaten/kota. (21 Kerja sama sebagaimana dimaksud pada ayat (1) dilakukan melalui: peningkatan partisipasi Masyarakat dalam kegiatan Olahraga Masyarakat.",
          "versionTag": "ORIGINAL",
          "children": []
         }
@@ -6016,11 +6047,20 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Olahragawan Amatir memperoleh pembinaan dan pengembangan dari Induk Organisasi Cabang Olahraga amatir. (21 Olahragawan Profesional memperoleh pembinaan dan pengembangan dari Induk Organisasi Cabang Olahraga profesional dan/ atau Induk Organisasi Cabang Olahraga amatir. Bagran Kedua Perpindahan Olahragawan Pasal 9O Pembinaan dan pengembangan Olahragawan dapat dilaksanakan melalui perpindahan Olahragawan antarperkumpulan, antardaerah, dan antamegara.",
+       "content": "Olahragawan Amatir memperoleh pembinaan dan pengembangan dari Induk Organisasi Cabang Olahraga amatir. (21 Olahragawan Profesional memperoleh pembinaan dan pengembangan dari Induk Organisasi Cabang Olahraga profesional dan/ atau Induk Organisasi Cabang Olahraga amatir. Bagran Kedua Perpindahan Olahragawan",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-90",
+     "type": "PASAL",
+     "orderIndex": 90,
+     "label": "Pasal 90",
+     "content": "Pembinaan dan pengembangan Olahragawan dapat dilaksanakan melalui perpindahan Olahragawan antarperkumpulan, antardaerah, dan antamegara.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-46-tahun-2024/pasal-91",
@@ -6593,30 +6633,20 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Pembinaan . . . SK No223912A REPUBLIK INOONESIA (21 Pembinaan dan pengembangan sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan sesuai dengan prinsip penyelenggaraan Keolahragaan Nasional. Pasal 10O Pembina Olahraga Warga Negara Asing yang tidak melaksanalan kewajiban sebagaimana dimalsud dalam Pasal 99 ayat (1) dikenai sanksi administratif berupa:",
+       "content": "Pembinaan . . . SK No223912A REPUBLIK INOONESIA (21 Pembinaan dan pengembangan sebagaimana dimaksud pada ayat (1) huruf b dilaksanakan sesuai dengan prinsip penyelenggaraan Keolahragaan Nasional.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-99/ayat-2/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "peringatan tertulis; dan/atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-46-tahun-2024/pasal-99/ayat-2/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "penghentian sementara kegiatan Olahraga yang dilakukan oleh yang bersangkutan. Bagtan Kelima Tenaga Keolahragaan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-100",
+     "type": "PASAL",
+     "orderIndex": 100,
+     "label": "Pasal 100",
+     "content": "Pembina Olahraga Warga Negara Asing yang tidak melaksanalan kewajiban sebagaimana dimalsud dalam Pasal 99 ayat (1) dikenai sanksi administratif berupa: a. peringatan tertulis; dan/atau b. penghentian sementara kegiatan Olahraga yang dilakukan oleh yang bersangkutan. Bagtan Kelima Tenaga Keolahragaan",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-46-tahun-2024/pasal-101",
@@ -6965,11 +6995,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Pembinaan dan pengembangan sebagaimana dimaksud pada ayat (2) dapat dilakukan melalui kerja sama dengan instansi dan lembaga terkait. SK No223916A Pasal 109. . . REPUBLIK INDONESIA Pasal 1O9 Penyediaan Sarana Olahraga sebagaimana dimaksud dalam Pasal 106 memprioritaskan produk industri dalam negeri sesuai dengan ketentuan peraturan perundang-undangan.",
+       "content": "Pembinaan dan pengembangan sebagaimana dimaksud pada ayat (2) dapat dilakukan melalui kerja sama dengan instansi dan lembaga terkait. SK No223916A Pasal 109. . . REPUBLIK INDONESIA",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-46-tahun-2024/pasal-109",
+     "type": "PASAL",
+     "orderIndex": 109,
+     "label": "Pasal 109",
+     "content": "Penyediaan Sarana Olahraga sebagaimana dimaksud dalam Pasal 106 memprioritaskan produk industri dalam negeri sesuai dengan ketentuan peraturan perundang-undangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   },
@@ -7613,7 +7652,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..130): [10, 11, 22, 47, 60, 72, 90, 100, 109, 111]…"
+   "PASAL GAP (nomor hilang dari 1..130): [22, 47, 72, 111, 122]"
   ],
   "publishMode": "QUARANTINE"
  }

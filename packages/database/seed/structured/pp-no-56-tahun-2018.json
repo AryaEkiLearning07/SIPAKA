@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 13,
-  "pasal": 53,
-  "ayat_angka": 134,
-  "huruf": 127
+  "pasal": 56,
+  "ayat_angka": 138,
+  "huruf": 124,
+  "pasal_di_pdf": 60,
+  "cakupan": 0.933
  },
  "nodes": [
   {
@@ -479,39 +481,20 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Penerusan Pinjaman atau penyertaan modal sebagaimana dimaksud pada ayat (2) ditujukan untuk penyediaan infrastruktur pelayanan publik yang ditugaskan oleh Pemerintah Daerah. Pasal 1 1 Jenis Pinjaman Daerah terdiri atas:",
+       "content": "Penerusan Pinjaman atau penyertaan modal sebagaimana dimaksud pada ayat (2) ditujukan untuk penyediaan infrastruktur pelayanan publik yang ditugaskan oleh Pemerintah Daerah.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-10/ayat-3/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "pinjaman jangka pendek;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-10/ayat-3/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "pinjaman jangka menengah; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-10/ayat-3/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "pinjaman jangka panjang.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-56-tahun-2018/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Jenis Pinjaman Daerah terdiri atas: a. pinjaman jangka pendek; b. pinjaman jangka menengah; dan c. pinjaman jangka panjang.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-56-tahun-2018/pasal-12",
@@ -1131,7 +1114,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Menteri Keuangan menyetujui atau menolak usulan Pinjaman Daerah berdasarkan penilaian sebagaimana dimaksud dalam Pasal 19 ayat (3) paling lama 15 (lima belas) hari kerja setelah diterimanya dokumen usulan Pinjaman Daerah secara lengkap dan benar. Persetujuan atas usulan Pinjaman Daerah ditindaklanjuti dengan melakukan Perjanjian Pinjaman. Mata uang yang dicantumkan dalam Perjanjian Penerusan Pinjaman Luar Negeri dapat berupa mata uang rupiah atau mata uang asing.",
+       "content": "Menteri Keuangan menyetujui atau menolak usulan Pinjaman Daerah berdasarkan penilaian sebagaimana dimaksud dalam Pasal 19 ayat (3) paling lama 15 (lima belas) hari kerja setelah diterimanya dokumen usulan Pinjaman Daerah secara lengkap dan benar.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1140,11 +1123,39 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Persetujuan atau penolakan terhadap usulan Pinjaman Daerah oleh Menteri Keuangan disampaikan kepada Kepala Daerah yang bersangkutan dengan tembusan kepada Menteri Dalam Negeri. BagianKetiga... PRES I DEN REPUBLIK INDONESIA Bagian Ketiga Perjanjian Pinjaman Pasal 2 1 Perjanjian Pinjaman sebagaimana dimaksud pada ayat (1) paling sedikit memuat: Dalam hal mata uang yang digunakan adalah mata uang rupiah, selisih kurs yang terjadi menjadi beban daerah.",
+       "content": "Persetujuan atau penolakan terhadap usulan Pinjaman Daerah oleh Menteri Keuangan disampaikan kepada Kepala Daerah yang bersangkutan dengan tembusan kepada Menteri Dalam Negeri. BagianKetiga... PRES I DEN REPUBLIK INDONESIA Bagian Ketiga Perjanjian Pinjaman",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-56-tahun-2018/pasal-21",
+     "type": "PASAL",
+     "orderIndex": 21,
+     "label": "Pasal 21",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Persetujuan atas usulan Pinjaman Daerah ditindaklanjuti dengan melakukan Perjanjian Pinjaman.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Perjanjian Pinjaman sebagaimana dimaksud pada ayat (1) paling sedikit memuat:",
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-a",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1153,7 +1164,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-b",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1162,7 +1173,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-c",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -1171,7 +1182,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-d",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-d",
          "type": "HURUF",
          "orderIndex": 4,
          "label": "Huruf d",
@@ -1180,7 +1191,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-e",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-e",
          "type": "HURUF",
          "orderIndex": 5,
          "label": "Huruf e",
@@ -1189,7 +1200,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-2/huruf-f",
+         "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-2/huruf-f",
          "type": "HURUF",
          "orderIndex": 6,
          "label": "Huruf f",
@@ -1200,7 +1211,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-3",
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -1209,7 +1220,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-4",
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-4",
        "type": "AYAT",
        "orderIndex": 4,
        "label": "Ayat (4)",
@@ -1218,7 +1229,7 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-5",
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -1227,11 +1238,39 @@
        "children": []
       },
       {
-       "canonicalPath": "pp-no-56-tahun-2018/pasal-20/ayat-6",
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-21/ayat-6",
        "type": "AYAT",
        "orderIndex": 6,
        "label": "Ayat (6)",
-       "content": "Perjanjian pinjaman yang dananya berasal dari sumber lainnya dituangkan da-lam Perjanjian Pinjaman Daerah. Pasal22 . PRES I DEN REPUBLIK INDONESIA Pasal22",
+       "content": "Perjanjian pinjaman yang dananya berasal dari sumber lainnya dituangkan da-lam Perjanjian Pinjaman Daerah.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-56-tahun-2018/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "PRES I DEN REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-22/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Mata uang yang dicantumkan dalam Perjanjian Penerusan Pinjaman Luar Negeri dapat berupa mata uang rupiah atau mata uang asing.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-56-tahun-2018/pasal-22/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal mata uang yang digunakan adalah mata uang rupiah, selisih kurs yang terjadi menjadi beban daerah.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -1388,7 +1427,7 @@
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
-       "content": "Menteri Keuangan melakukan penarikan dan penyaluran pinjaman Pemerintah Pusat kepada Pemerintah Daerah yang dananya berasal dari Pinjaman Luar Negeri setelah penandatanganan Perjanjian Penerusan Pinjaman Luar Negeri dan penetapan alokasi anggaran dalam Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan. Pasal2T",
+       "content": "Menteri Keuangan melakukan penarikan dan penyaluran pinjaman Pemerintah Pusat kepada Pemerintah Daerah yang dananya berasal dari Pinjaman Luar Negeri setelah penandatanganan Perjanjian Penerusan Pinjaman Luar Negeri dan penetapan alokasi anggaran dalam Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2T",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -3072,10 +3111,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..60): [11, 19, 21, 22, 25, 27, 39]"
+   "CAKUPAN RENDAH: hanya 93% judul pasal di PDF yang terbaca (60 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..60): [19, 25, 27, 39]"
   ],
   "publishMode": "QUARANTINE"
  }

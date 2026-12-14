@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 15,
-  "pasal": 99,
+  "bab": 17,
+  "pasal": 101,
   "ayat_angka": 72,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 32,
+  "cakupan": 0.531
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-111-tahun-2013/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 12 Tahun 2013 tentang Jaminan Kesehatan (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 29), diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-111-tahun-2013/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Diantara Pasal 1 dan Pasal 2 disisipkan 1 (satu) pasal, yakni Pasal 1A sehingga berbunyi sebagai berikut: Pasal 1A BPJS Kesehatan merupakan badan hukum publik yang bertanggung jawab kepada Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-111-tahun-2013/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan … Ketentuan Pasal 4 ayat (4) dan ayat (5) diubah sehingga Pasal 4 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-111-tahun-2013/pasal-4",
    "type": "PASAL",
@@ -530,7 +560,7 @@
    "type": "PASAL",
    "orderIndex": 11,
    "label": "Pasal 11",
-   "content": "",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal 1 Januari 2014. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 27 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 27 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 255 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Kesejahteraan Rakyat, ttd. Siswanto Roesyidi",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -676,7 +706,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Iuran Jaminan Kesehatan bagi Peserta Pekerja Bukan Penerima Upah dan Peserta bukan Pekerja dibayar oleh Peserta yang bersangkutan. Kewajiban Pemberi Kerja dalam membayar iuran sebagaimana dimaksud pada ayat (2) huruf a, dilaksanakan oleh: Iuran … Iuran sebagaimana dimaksud pada ayat (1) dan ayat (2) dibayarkan secara langsung oleh Pemberi Kerja kepada BPJS Kesehatan. Pasal 16D Batas paling tinggi Gaji atau Upah per bulan yang digunakan sebagai dasar perhitungan besaran Iuran Jaminan Kesehatan bagi Peserta Pekerja Penerima Upah sebagaimana dimaksud dalam Pasal 16C dan pegawai pemerintah non pegawai negeri sebagaimana dimaksud dalam Pasal 16B ayat (1) sebesar 2 (dua) kali Penghasilan Tidak Kena Pajak (PTKP) dengan status kawin dengan 1 (satu) orang anak. Pasal 16E Gaji … Gaji atau Upah yang digunakan sebagai dasar perhitungan Iuran Jaminan Kesehatan sebagaimana dimaksud dalam Pasal 16C terdiri atas Gaji atau Upah pokok dan tunjangan tetap. Iuran Jaminan Kesehatan bagi penerima pensiun sebagaimana dimaksud dalam Pasal 4 ayat (5) huruf e dan huruf f, mengikuti ketentuan sebagaimana dimaksud dalam Pasal 16F. Besaran Iuran Jaminan Kesehatan bagi anggota keluarga yang lain sebagaimana dimaksud pada ayat (1) bagi Peserta Pekerja Bukan Penerima Upah dan Peserta bukan Pekerja ditetapkan sesuai Manfaat yang dipilih mengacu pada ketentuan sebagaimana dimaksud dalam Pasal 16F. Pasal 16I Besaran Iuran Jaminan Kesehatan sebagaimana dimaksud dalam Pasal 16A, Pasal 16B, Pasal 16C, Pasal 16F, Pasal 16G, dan Pasal 16H ditinjau paling lama 2 (dua) tahun sekali yang ditetapkan dengan Peraturan Presiden.",
+     "content": "Iuran Jaminan Kesehatan bagi Peserta Pekerja Bukan Penerima Upah dan Peserta bukan Pekerja dibayar oleh Peserta yang bersangkutan. Kewajiban Pemberi Kerja dalam membayar iuran sebagaimana dimaksud pada ayat (2) huruf a, dilaksanakan oleh: Iuran … Iuran sebagaimana dimaksud pada ayat (1) dan ayat (2) dibayarkan secara langsung oleh Pemberi Kerja kepada BPJS Kesehatan. Pasal 16D Batas paling tinggi Gaji atau Upah per bulan yang digunakan sebagai dasar perhitungan besaran Iuran Jaminan Kesehatan bagi Peserta Pekerja Penerima Upah sebagaimana dimaksud dalam Pasal 16C dan pegawai pemerintah non pegawai negeri sebagaimana dimaksud dalam Pasal 16B ayat (1) sebesar 2 (dua) kali Penghasilan Tidak Kena Pajak (PTKP) dengan status kawin dengan 1 (satu) orang anak. Pasal 16E Gaji … Gaji atau Upah yang digunakan sebagai dasar perhitungan Iuran Jaminan Kesehatan sebagaimana dimaksud dalam Pasal 16C terdiri atas Gaji atau Upah pokok dan tunjangan tetap. Iuran Jaminan Kesehatan bagi penerima pensiun sebagaimana dimaksud dalam Pasal 4 ayat (5) huruf e dan huruf f, mengikuti ketentuan sebagaimana dimaksud dalam Pasal 16F. Besaran Iuran Jaminan Kesehatan bagi anggota keluarga yang lain sebagaimana dimaksud pada ayat (1) bagi Peserta Pekerja Bukan Penerima Upah dan Peserta bukan Pekerja ditetapkan sesuai Manfaat yang dipilih mengacu pada ketentuan sebagaimana dimaksud dalam Pasal 16F.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -772,9 +802,19 @@
      "content": "Diantara Pasal 16 dan Pasal 17 disisipkan 9 (sembilan) pasal, yakni Pasal 16A, Pasal 16B, Pasal 16C, Pasal 16D, Pasal 16E, Pasal 16F, Pasal 16G, Pasal 16H, dan Pasal 16I sehingga berbunyi sebagai berikut: Pasal 16A … Pasal 16A Iuran Jaminan Kesehatan bagi Peserta PBI Jaminan Kesehatan serta penduduk yang didaftarkan oleh Pemerintah Daerah sebesar Rp 19.225,00 (sembilan belas ribu dua ratus dua puluh lima rupiah) per orang per bulan. Pasal 16B",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-111-tahun-2013/pasal-161",
+   "type": "PASAL",
+   "orderIndex": 161,
+   "label": "Pasal 161",
+   "content": "Besaran Iuran Jaminan Kesehatan sebagaimana dimaksud dalam Pasal 16A, Pasal 16B, Pasal 16C, Pasal 16F, Pasal 16G, dan Pasal 16H ditinjau paling lama 2 (dua) tahun sekali yang ditetapkan dengan Peraturan Presiden.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-111-tahun-2013/pasal-16/angka-9",
+     "canonicalPath": "perpres-no-111-tahun-2013/pasal-161/angka-9",
      "type": "ANGKA",
      "orderIndex": 9,
      "label": "Angka 9",
@@ -783,7 +823,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-111-tahun-2013/pasal-16/angka-10",
+     "canonicalPath": "perpres-no-111-tahun-2013/pasal-161/angka-10",
      "type": "ANGKA",
      "orderIndex": 10,
      "label": "Angka 10",
@@ -1733,7 +1773,7 @@
      "type": "ANGKA",
      "orderIndex": 25,
      "label": "Angka 25",
-     "content": "Ketentuan Pasal 44 dihapus. Pasal II Peraturan Presiden ini mulai berlaku pada tanggal 1 Januari 2014. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 27 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 27 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 255 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Kesejahteraan Rakyat, ttd. Siswanto Roesyidi",
+     "content": "Ketentuan Pasal 44 dihapus.",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -1741,10 +1781,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..43): [1, 2, 3, 7, 8, 9, 10, 12, 13, 14]…"
+   "CAKUPAN RENDAH: hanya 53% judul pasal di PDF yang terbaca (32 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..161): [2, 3, 7, 8, 9, 10, 12, 13, 14, 15]…"
   ],
   "publishMode": "QUARANTINE"
  }

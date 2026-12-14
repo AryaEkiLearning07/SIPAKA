@@ -25,29 +25,113 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 5,
+  "ayat_angka": 2,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-30-tahun-1969/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-30-tahun-1969/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Memisahkan sebagian dari kekayaan P.N. Industri Sandang sebagaimana yang didirikan dengan Peraturan Pemerintah Nomor6 tahun 1967 jo Peraturan Pemerintah Nomor 15 tahun 1969, senilai dengan US $. 1.500.000 (satu juta lima ratus ribu dollar Amerika Serikat), untuk dipergunakan oleh Negara sebagai penyertaan Negara dalam modal saham suatu Perusahaan Perseroan Terbatas dalam bidang industri Sandang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-30-tahun-1969/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Perusahaan Perseroan Terbatas tersebut pada ayat (1) pasal ini adalah perusahaan perseroan terbatas yang akan didirikan bersama-sama dengan Toyo Menka Kaisha Ltd. dan Kanegafudi Spinning Co Ltd., masing-masing berkedudukan di Osaka, Jepang.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-30-tahun-1969/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pemisahan kekayaan P.N. Industri Sandang sebagaimana dimaksudkan dalam Pasal 1 ayat (1) Peraturan Pemerintah ini dilaksanakan oleh Menteri Perindustrian, dengan ketentuan. bahwa perincian dari kekayaan.tersebut ditetapkan secara bersama-sama oleh Menteri Perindustrian dengan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "pp-no-30-tahun-1969/bab-ii",
    "type": "BAB",
    "orderIndex": 2,
    "label": "BAB II",
-   "title": "--------------------------------",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-30-tahun-1969/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "Pelaksanaan dari penyertaan Negara dalam modal saham Perusahaan Perseroan Terbatas sebagaimana dimaksudkan dalam Pasal 1 ayat (1) Peraturan Pemerintah ini dilakukan menurut ketentuan- ketentuan Kitab Undang-undang Hukum Dagang Stbl. 1847: 23 sebagaimana yang telah beberapa kali diubah dan ditambah, dengan memperhatikan ketentuan-ketentuan yang termaktub dalam Peraturan Pemerintah Nomor 12 tahun 1969 tentang Perusahaan Perseroan (Persero).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-30-tahun-1969/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-30-tahun-1969/pasal-4/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pelaksanaan pendirian Perusahaan Perseroan Terbatas sebagaimana yang dimaksudkan dalam pasal 3 Peraturan Pemerintah ini dikuasakan kepada Menteri Keuangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-30-tahun-1969/pasal-4/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Menteri Keuangan dapat menyerahkan kekuasaan tersebut pada ayat (1) pasal ini dengan hak substitusi kepada Menteri Perindustrian, dengan ketentuan bahwa Rancangan Anggaran Dasar Perusahaan Perseroan Terbatas tersebut harus mendapat persetujuan terlebih dahulu dari Menteri Keuangan. BAB III. KETENTUAN PENUTUP.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-30-tahun-1969/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari tanggal diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 25 Nopember 1969. Presiden Republik Indonesia, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta. pada tanggal 25 Nopember 1969. Sekretaris Negara Republik Indonesia, ALAMSYAH. Mayor Jenderal T.N.I. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1969 YANG TELAH DICETAK ULANG Sumber:LN 1969/56",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

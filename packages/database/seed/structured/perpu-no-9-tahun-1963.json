@@ -25,12 +25,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-9-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pelaksanaan pemungutan bea-bea dan cukai-cukai seperti yang ditetapkan dalam pasal-pasal 2, 3 dan 4 ayat (1) dari Peraturan Pemerintah Pengganti Undang-undang No. 8 tahun 1963 (Lembaran-Negara tahun 1963 No. 102, Tambahan Lembaran-Negara No. 2594) tentang Pemasukan Daerah Tingkat II Kepulauan Riau kedalam Daerah Pabean Indonesia, ditangguhkan sampai waktu yang akan ditetapkan berdasarkan ketentuan dalam pasal 2 dari Peraturan Pemerintah Pengganti Undang-undang ini,",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-9-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan diberi wewenang untuk mengatur lebih lanjut tentang bilamana dan sampai seberapa jauh penangguhan pemungutan bea-bea dan cukai-cukai seperti ditetapkan dalam pasal 1 dari Peraturan Pemerintah Pengganti Undang- undang ini dapat dihapuskan dan menetapkan besarnya bea-bea dan cukai-cukai tersebut sesuai dengan perkembangan keadaan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-9-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini diatur oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan. Pasal 4. …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-9-tahun-1963/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada 1 Nopember 1963. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 4 Nopember 1963. Presiden Republik Indonesia, ttd SUKARNO. Diundangkan di jakarta pada tanggal 4 Nopember 1963. Sekretaris Negara, ttd MOHD. ICHSAN LEMBARAN NEGARA TAHUN 1963 NOMOR 106",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

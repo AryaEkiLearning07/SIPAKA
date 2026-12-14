@@ -28,18 +28,56 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 3,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-13-tahun-1967/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "peraturan yang berikut : a. b. c. d. Peraturan Pemerintah Nomor 32 tahun 1964 (Lembaran- Negara tahun 1964 Nomor 85) tentang pemberian tunjangan pengabdian kepada Pegawai Negeri; Peraturan Pemerintah Nomor 33 tahun 1964 (Lembaran- Negara tahun 1964 Nomor 86) tentang pemberian tunjangan lauk-pauk kepada Pegawai Negeri; Peraturan Pemerintah Nomor 11 tahun 1965 (Lembaran- Negara tahun 1965 Nomor 68) tentang pemberian tunjangan kemahalan umum kepada Pegawai Negeri; Peraturan Pemerintah Nomor 38 tahun 1964 (Lembaran- Negara tahun 1964 Nomor 104) tentang penghargaan pengalaman bekerja dari Pegawai Negeri Sipil.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1967/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Peraturan Presiden Nomor 10 tahun 1963 jo. Nomor 26 tahun 1964 dan ketentuan-ketentuan pada ayat (2) dan (3) dari Peraturan Pemerintah Nomor 13 tahun 1966 (Lembaran-Negara tahun 1966 Nomor 26) serta semua peraturan pelaksanaannya, tentang pemberian tunjangan bahan pangan berupa beras dan gula pasir kepada Pegawai Negeri serta keluarganya, mulai 1 Januari 1968 tidak berlaku terhadap pegawai Negeri Sipil yang digaji menurut golongan gaji II, III dan IV, PGPS-1968.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1967/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Peraturan Pemerintah Nomor 9 tahun 1963 (Lembaran Negara tahun 1963 Nomor 4) tentang potongan wajib sebesar 10% dari gaji pokok atas gaji pegawai Negeri tiap bulan, diubah sedemikian sehingga potongan wajib termaksud menjadi iuran-iuran yang dipungut dari pegawai untuk membiayai usaha-usaha dalam bidang pemeliharaan kesejahteraan pegawai Negeri, yang akan ditentukan- lebih lanjut dengan Surat Keputusan Presiden.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1967/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan ini berlaku mulai tanggal 1 Januari 1968. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan menempatkan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Desember 1967. Pejabat Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 28 Desember 1967. Sekretaris Kabinet, SUDHARMONO S.H. Brig. Jen. T.N.I. -------------------------------- CATATAN Kutipan:LEMBARAN NEGARA TAHUN 1967 YANG TELAH DICETAK ULANG Sumber:LN 1967/25",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 6,
-  "pasal": 18,
-  "ayat_angka": 31,
-  "huruf": 42
+  "pasal": 21,
+  "ayat_angka": 33,
+  "huruf": 44,
+  "pasal_di_pdf": 21,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -831,6 +833,15 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "perpres-no-82-tahun-2023/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Kementerian/lembaga penanggung jawab Aplikasi SPBE Prioritas: a. menyediakan data dan informasi yang dibutuhkan dalam pelaksanaan penugas€rn sebagaimana yang tertuang dalam perjanjian sesuai dengan ketentuan peraturan perundang-undangan; b. melaksanakan manajemen perubahan dalam c. d. e. penyelenggaraan Aplikasi SPBE Prioritas; menunjuk pejabat untuk koordinasi; menetapkan standar kinerja penyelenggaraan Aplikasi SPBE Prioritas; melakukan pembinaan dan pengawasan terhadap penyusunan dan pelaksanaan perjanjian yang sedang Aplikasi SPBE berlangsung dalam Prioritas; dan fungsi anggaran yang diperlukan, f. dalam penugasan Perum Peruri sebagaimana diatur dalam Peraturan Presiden ini. Pasal 12.. . SK No 132289 A REPUBLIK INDONESIA _10_",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
      "canonicalPath": "perpres-no-82-tahun-2023/pasal-12",
      "type": "PASAL",
      "orderIndex": 12,
@@ -914,6 +925,53 @@
    "versionTag": "ORIGINAL",
    "children": [
     {
+     "canonicalPath": "perpres-no-82-tahun-2023/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-82-tahun-2023/pasal-20/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Direksi Perum Peruri menyampaikan laporan pelaksanaan penugasan kepada menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara selaku ketua Tim Koordinasi SPBE Nasional, secara berkaLa setiap 3 (tiga) bulan dan/atau sewaltu-waktu apabila diperlukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-82-tahun-2023/pasal-20/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Laporan pelaksanaan penugasan sebagaimana dimaksud pada ayat (1)juga disampaikan kepada:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-82-tahun-2023/pasal-20/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "menteri yang menyelenggarakan urusan pemerintahan di bidang badan usaha milik negara; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-82-tahun-2023/pasal-20/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "kepala lembaga yang urusan pemerintahan di bidang pengawasan keuangan negara dan pembangunan nasional.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
      "canonicalPath": "perpres-no-82-tahun-2023/pasal-21",
      "type": "PASAL",
      "orderIndex": 21,
@@ -932,14 +990,24 @@
    "title": "KETENTUAN PENUTUP",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "perpres-no-82-tahun-2023/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Peraturan Presiden ini mulai berlaku pada tanegal diundangkan. Agar SK No 132292A REPUBL]K INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 18 Desember 2O23 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 18 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 159 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA g Perundang-undangan dan asi Hukum, /r tlio anna Djaman SK No 132293 A",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..21): [7, 11, 20]"
+   "PASAL GAP (nomor hilang dari 1..22): [7]"
   ],
   "publishMode": "QUARANTINE"
  }

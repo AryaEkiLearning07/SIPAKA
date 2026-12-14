@@ -24,12 +24,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-29-tahun-1969/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Kepada P.N. Pertamina yang didirikan berdasarkan Peraturan Pemerintah Republik Indonesia Nomor 27 tahun 1968 (Lembaran-Negara tahun 1968 Nomor 44) disediakan seluruh wilayah kuasa pertambangan Indonesia sepanjang mengenai pertambangan minyak dan gas bumi.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-29-tahun-1969/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Wilayah kuasa pertambangan termaksud pada Pasal 1 Peraturan Pemerintah ini meliputi wilayah daratan dan wilayah dasar laut serta tanah dibawahnya, baik yang terletak dibawah perairan Indonesia berdasarkan Undang-undang Nomor 4 Prp tahun 1960 (Lembaran-Negara tahun 1960 Nomor 22, Tambahan Lembaran Negara Nomor 1942) maupun yang terletak dilandas kontinen diluar daerah perairan Indonesia berdasarkan Pengumuman Pemerintah Republik Indonesia pada tanggal 17 Pebruari 1969 tentang Landas Kontinen Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-29-tahun-1969/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Batas-batas wilayah kuasa pertambangan termaksud diatas dan pembagiannya,dalam wilayah-wilayah yang dilaksanakan sendiri oleh P.N. Pertamina dan wilayah-wilayah yang dikerjakan oleh masing- masing perusahaan swasta sebagai kontraktor P.N. Pertamina akan ditetapkan pengaturannya oleh Pemerintah atas usul Menteri Pertambangan, setelah mendengar pertimbangan para Menteri yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-29-tahun-1969/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pelaksanaan eksplorasi dan eksploitasi dalam batas-batas wilayah kuasa pertambangan termaksud pada Pasal 3 Peraturan Pemerintah ini dilakukan dengan memperhatikan kepentingan Nasional baik dalam segi kesejahteraan maupun segi keamanan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-29-tahun-1969/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari tanggal ditetapkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 21 Oktober 1969. Presiden Republik Indonesia, SOEHARTO. Jenderal T.N.I. Diundangkan di Jakarta. Pada tanggal 21 Oktober 1969 Sekretaris Negara Republik Indonesia, ALAMSYAH. Mayor Jenderal T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

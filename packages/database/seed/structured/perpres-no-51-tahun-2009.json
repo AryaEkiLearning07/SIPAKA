@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
+  "bab": 5,
   "pasal": 2,
-  "ayat_angka": 0,
-  "huruf": 0
+  "ayat_angka": 5,
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -53,17 +55,101 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Rincian Anggaran Belanja Pernerintah Pusat sebagaimana dimaksud pada ayat (1) ditetapkan dalam",
+     "content": "Rincian Anggaran Belanja Pernerintah Pusat sebagaimana dimaksud pada ayat (1) ditetapkan dalam Lampiran Peraturan Presiden ini, yang terdiri atas:",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "perpres-no-51-tahun-2009/pasal-1/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Lampiran I yang rnernuat Rincian Anggaran Belanja Pemerintah Pusat menurut bagian anggaran/unit organisasi dan jenis belanja;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-51-tahun-2009/pasal-1/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "Larnpiran II yang mernuat Rincian Anggaran Belanja Pemerintah Pusat menurut fungsi/sub fungsi/program dan jenis belanja;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-51-tahun-2009/pasal-1/ayat-2/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "Lampiran m yang \\ rnemuat Rincian Anggaran Belanja Pemerintah Pusat rnenurut program, kegiatan, dan jenis belanja;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-51-tahun-2009/pasal-1/ayat-2/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "Lampiran IV yang rnemuat Rincian Anggaran Belanja Pemerintah Pusat menurut lokasi, dan jenis belanja; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-51-tahun-2009/pasal-1/ayat-2/huruf-e",
+       "type": "HURUF",
+       "orderIndex": 5,
+       "label": "Huruf e",
+       "content": "Lampiran V yang rnemuat Rincian Anggaran Belanja Pernerintah Pusat menurut alokasi anggaran masing-masing satuan kerja (Satuan Anggaran Per Satuan Kerja/SAPSK) dan jenis belanja. · Pasal 2 ... REPUBLIK INDONESIA",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-51-tahun-2009/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Perubahan rincian lebih lanjut dari Anggaran Belanja Pemerintah Pusat berupa: a. pergeseran anggaran belanja: 1) antar unit organisasi dalam satu bagian anggaran; 2) antar kegiatan dalam satu program sepanjang pergeseran tersebut merupakan basil optimalisasi; dan/atau 3) antar jenis belanja dalam satu kegiatan; b. perubahan anggaran belanja yang bersumber dari kelebihan realisasi di atas target Penerimaan Negara Bukan Pajak (PNBP); dan c. perubahan Pinjaman dan Hibah Luar Negeri \"(PHLN) sebagai akibat dari luncuran dan percepatan penarikan PHLN, termasuk hibah luar negeri setelah Undang-Undang mengenai Anggaran Pendapatan dan Belanja Negara ditetapkan; ditetapk.an oleh Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-51-tahun-2009/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Rincian Anggaran Belanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 1 menjadi dasar penyusunan dan pengesahan Daftar Isian Pelaksanaan Anggaran (DIPA) Tahun Anggaran 2010.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-51-tahun-2009/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ketentuan yang diperlukan dalam rangka pelaksanaan Peraturan Presiden ini diatur lebih lanjut oleh Menteri Keuangan, Pasal 5 ... REPUBLIK INDONESIA",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-51-tahun-2009/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Peraturan Presiden ini mulai berlaku sejak tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 27 November 2009 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..8): [5, 6, 7]"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

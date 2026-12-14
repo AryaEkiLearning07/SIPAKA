@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 29 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 173 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA INDONESIA Hukum, - dan Djaman SK No 190252 A",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-84-tahun-2023",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 2,
-  "ayat_angka": 3,
-  "huruf": 0
+  "bab": 4,
+  "pasal": 5,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -89,11 +91,85 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Ketentuan mengenai pemutakhiran Narasi Rencana Kerja Pemerintah Tahun 2024 sebagaimana dimaksud pada ayat (1) huruf a tercantum dalam",
+     "content": "Ketentuan mengenai pemutakhiran Narasi Rencana Kerja Pemerintah Tahun 2024 sebagaimana dimaksud pada ayat (1) huruf a tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-84-tahun-2023/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Ketentuan mengenai pemutakhiran Matriks Pembangunan sebagaimana dimaksud pada ayat (1) huruf b tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-84-tahun-2023/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Ketentuan mengenai pemutakhiran Matriks Proyek Prioritas Strategis /Major hoject sebagaimana dimaksud pada ayat (1) huruf c tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-84-tahun-2023/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-84-tahun-2023/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dokumen pemutakhiran Rencana Kerja Pemerintah Tahun 2024 sebagaimana dimaksud dalam Pasal 1 digunakan oleh:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-84-tahun-2023/pasal-3/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "Menteri Perencanaan Pembangunan Nasional/ Kepala Badan Perencanaan Pemba.ngunan Nasional, sebagai instrumen pengendalian pelaksanaan rencana pembangun€rn nasional;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-84-tahun-2023/pasal-3/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "menteri/kepala lembaga, untuk melakukan perubahan Rencana Kerja Kementerian/Lembaga Tahun 2024; dalrr",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-84-tahun-2023/pasal-3/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "pemerintah daerah, sebagai pedoman pelaks€rnaan dan perubahan dokumen rencana pembangunan daerah Tahun 2024. l2l Pembahan Rencana Kerja Kementerian/Lembaga Tahun 2024 sebagaimana dimaksud pada ayat (U huruf b dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-84-tahun-2023/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar. . . SK No 190258 A REPUBLIK INDONESTA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 29 Desember 2023 PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 29 Desember 2023 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRATIKNO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2023 NOMOR 173 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA INDONESIA Hukum, - dan Djaman SK No 190252 A",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

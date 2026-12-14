@@ -25,12 +25,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 0,
+  "bab": 4,
+  "pasal": 1,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "perpu-no-1-tahun-1963/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Terhadap hasil-hasil tembakau yang dihasilkan oleh perusa haan- perusahaan hasil tembakau dalam daerah pabean, Menteri Urusan Pendapatan Pembiayaan dan Pengawasan berwenang untuk tidak memperlakukan ketentuan-ketentuan yang tercantum dalam pasal 12 ayat",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-1-tahun-1963/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "dan ayat (3) dan pasal 29 ayat (1) dan ayat (2) dari Ordonansi Cukai Tembakau (Stbl. 1932 No. 517 yang telah diubah dan ditambah beberapa kali, terakhir dengan Undang-undang No. 14 Prp tahun 1959).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1963/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pelunasan cukai tembakau yang terhutang oleh perusahaan- perusahaan hasil tembakau dilakukan dengan cara yang akan ditetapkan oleh Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dengan tidak mengurangi ketentuan-ketentuan lainnya dalam bidang pengawasan yang tercantum dalam Ordonansi Cukai Tembakau (Stbl. 1932 No. 517 yang telah diubah dan ditambah beberapa kali, terakhir dengan Undang-undang No. 14 Prp tahun 1959) dan \"Tabaksaccijn Verordening\" (Stbl. 1932 No. 560 yang telah diubah dan ditambah beberapa kali, terakhir dengan Peraturan Pemerintah No. 54 tahun 1959).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-1-tahun-1963/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan mengatur lebih lanjut pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini. Pasal 4 …",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
   {
    "canonicalPath": "perpu-no-1-tahun-1963/pasal-4",
    "type": "PASAL",
@@ -42,11 +81,9 @@
   }
  ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

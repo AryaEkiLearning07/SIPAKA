@@ -24,18 +24,139 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 7,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada: a. b. c. d. e. f. g. Ketua/Wakil Ketua/Anggota M.P.R.S. dan Wakil Ketua/Anggota D.P.A.S., Menteri, Ketua/Wakil Ketua/Anggota D.P.R.-G.R., Pegawai Negeri Sipil dan Anggota A.B.R.I., Kepala Daerah/Wakil Kepala Daerah/Anggota B.P.H. Daerah Swatantra tingkat I dan II, pegawai Daerah Swatantra tingkat I dan II. penerima pensiun atau tunjangan yang bersifat pensiun sebagai: 1. bekas pejabat Negeri termaksud huruf a s/d f pasal ini, janda atau anak yatim/piatu dari mereka termaksud huruf a s/d f angka 1 huruf ini. 2. diberikan kenaikan penghasilan sedemikian sehingga jumlah gaji gaji kehormatan atau uang kehormatan ditambah, jika ada, dengan tunjangan-tunjangan menurut peraturan gaji atau peraturan tentang kedudukan keuangan yang berlaku bagi mereka masing-masing, menjadi 3 (tiga) kali jumlah yang mereka berhak menerima untuk bulan Juni 1966.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Disamping kenaikan penghasilan menurut ayat (1) pasal ini, kepada yang bersangkutan beserta keluarga mereka tiap-tiap bulan tetap diberikan dengan cuma-cuma tunjangan bahan pangan yang berupa beras dan gula menurut jatah yang ditetapkan dalam masing-masing peraturan yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Apabila tunjangan bahan pangan termaksud ayat (2) pasal ini tidak dapat diberikan dalam bentuk bahan beras dan/atau gula maka tunjangan bahan pangan itu diganti dengan pemberian sejumlah uang yang besarnya sama dengan hasil perkalian antara jumlah jiwa kali jatah untuk seorang kali harga kesatuan dari bahan pangan yang bersangkutan. Harga kesatuan termaksud tiap-tiap bulan ditentukan oleh Gubernur, Kepala Daerah berdasarkan harga- harga di pasaran bebas setempat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "bagi",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Ketentuan-ketentuan dalam pasal 1, peraturan ini berlaku Direksi juga Perusahaan/Bank/Proyek Negara, yang menerima gaji dan lain-lain penghasilan menurut Peraturan Pemerintah Nomor14 Tahun 1962 tentang Ketentuan-ketentuan pokok gaji pegawai Perusahaan Negara (Lembaran Negara Tahun 1962 Nomor 55). anggota pegawai dan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pemberian kenaikan penghasilan seperti dimaksudkan dalam pasal 1, ayat (1) peraturan ini, kepada pegawai dan anggota Direksi Perusahaan/Bank/Proyek Negara, yang menerima gaji dan lain-lain penghasilan menurut suatu peraturan gaji yang khusus berlaku bagi masing-masing Perusahaan/Bank/Proyek Negara itu, apabila penghasilan maksimumnya melebihi penghasilan maksimum yang dapat diterima menurut Peraturan Pemerintah Nomor 14 tahun 1962, ditetapkan oleh Menteri yang bersangkutan setelah diperoleh persetujuan dari Menteri Utama Bidang Ekonomi dan Keuangan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Potongan wajib sebesar 3% dari gaji menurut ketentuan dalam Peraturan Pemerintah Nomor 9 dan Peraturan Pemerintah Nomor 11 Tahun 1963 (Lembaran Negara Tahun 1963 Nomor 14 dan Nomor 16), bagi mereka termaksud huruf a s/d f pasal 1 peraturan ini, ditanggung oleh Pemerintah. Ketentuan-ketentuan dalam pasal 1 sampai dengan 3",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "peraturan ini: a. b. berlaku pula bagi Daerah Irian Barat, berlaku pula bagi pegawai negeri Bangsa Asing termaksud dalam Peraturan Pemerintah Nomor 10 Tahun 1951, tidak berlaku bagi mereka yang ditempatkan di luar negeri c. c.q. menerima pembayaran penghasilan dalam mata-uang asing.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Hal-hal mengenai perbaikan penghasilan menurut peraturan ini yang belum ditentukan, akan ditetapkan lebih lanjut oleh Presidum Kabinet Ampera.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-13-tahun-1966/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelaksanaan ketentuan-ketentuan peraturan ini diatur oleh Menteri Keuangan setelah mendengar Kepala Kantor Urusan Pegawai.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-13-tahun-1966/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada pada hari diundangkan dan berlaku surut hingga 1 Juli 1966. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 25 Agustus 1966. PRESIDEN REPUBLIK INDONESIA, ttd. SUKARNO Diundangkan di Jakarta pada tanggal 25 Agustus 1966. SEKRETARIS NEGARA, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 6,
-  "pasal": 45,
-  "ayat_angka": 21,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 48,
+  "ayat_angka": 23,
+  "huruf": 0,
+  "pasal_di_pdf": 20,
+  "cakupan": 0.35
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 73 Tahun 1992 tentang Penyelenggaraan Usaha Perasuransian (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 120, Tambahan Lembaran Negara Republik Indonesia Nomor 3506) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 63 Tahun 1999 tentang Perubahan atas Peraturan Pemerintah Nomor 73 Tahun 1992 tentang Penyelenggaraan Usaha Perasuransian (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 118, Tambahan Lembaran Negara Republik Indonesia Nomor 3861), diubah sebagai berikut: Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
    "versionTag": "ORIGINAL",
    "children": [
     {
@@ -43,7 +45,7 @@
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
-     "content": "Perusahaan Perasuransian adalah Perusahaan Asuransi, Perusahaan Reasuransi, dan Perusahaan Penunjang Usaha Asuransi.",
+     "content": "Ketentuan Pasal 1 diubah sehingga berbunyi sebagai berikut: Perusahaan Perasuransian adalah Perusahaan Asuransi, Perusahaan Reasuransi, dan Perusahaan Penunjang Usaha Asuransi.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -620,7 +622,7 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Selain dikenakan sanksi sebagaimana dimaksud dalam Pasal 37, terhadap: diatur dalam penagihan, dan pembayaran denda sebagaimana dimaksud pada ayat Peraturan Menteri. Pada saat Peraturan Pemerintah ini mulai berlaku, izin pembukaan kantor cabang dengan prinsip syariah yang dimiliki Perusahaan Reasuransi yang telah ada dinyatakan berlaku sebagai izin untuk Unit Syariah. Perusahaan Asuransi atau",
+     "content": "Selain dikenakan sanksi sebagaimana dimaksud dalam Pasal 37, terhadap: diatur dalam penagihan, dan pembayaran denda sebagaimana dimaksud pada ayat Peraturan Menteri.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -648,7 +650,7 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Denda administratif sebagaimana dimaksud pada ayat (1) paling banyak: Pada saat Peraturan Pemerintah ini mulai berlaku, untuk Perusahaan Asuransi dan Perusahaan Reasuransi yang telah memiliki izin usaha:",
+     "content": "Denda administratif sebagaimana dimaksud pada ayat (1) paling banyak:",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -656,7 +658,7 @@
        "type": "HURUF",
        "orderIndex": 1,
        "label": "Huruf a",
-       "content": "Rp360.000.000,00 (tiga ratus enam puluh juta rupiah) untuk setiap laporan yang terlambat disampaikan oleh Perusahaan Asuransi atau Perusahaan Reasuransi; modal dalam perhitungan dana jaminan sebagaimana dimaksud dalam Pasal 7 ayat (1), sampai dengan tanggal 31 Desember 2008, adalah modal disetor minimum yang dipersyaratkan dalam Peraturan Pemerintah Usaha Perasuransian yang mendasari pendirian Perusahaan Asuransi dan Perusahaan Reasuransi tersebut. Penyelenggaraan tentang",
+       "content": "Rp360.000.000,00 (tiga ratus enam puluh juta rupiah) untuk setiap laporan yang terlambat disampaikan oleh Perusahaan Asuransi atau Perusahaan Reasuransi;",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -665,7 +667,7 @@
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "Rp180.000.000,00 ... DISTRIBUSI II Rp180.000.000,00 (seratus delapan puluh juta rupiah) untuk setiap laporan yang terlambat disampaikan oleh Perusahaan Penunjang Usaha Asuransi. modal dalam perhitungan dana jaminan sebagaimana dimaksud dalam Pasal 7 ayat (1), setelah batas waktu sebagaimana dimaksud dalam huruf a lewat, adalah modal sendiri minimum sesuai dengan pentahapan pemenuhan permodalan sebagaimana dimaksud dalam Pasal 6B dan Pasal 6E.",
+       "content": "Rp180.000.000,00 ... DISTRIBUSI II Rp180.000.000,00 (seratus delapan puluh juta rupiah) untuk setiap laporan yang terlambat disampaikan oleh Perusahaan Penunjang Usaha Asuransi.",
        "versionTag": "ORIGINAL",
        "children": []
       }
@@ -676,7 +678,7 @@
      "type": "AYAT",
      "orderIndex": 3,
      "label": "Ayat (3)",
-     "content": "Ketentuan lebih lanjut mengenai tata cara pengenaan, administratif Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar ... DISTRIBUSI II orang mengetahuinya, memerintahkan Agar setiap pengundangan dengan penempatannya dalam Lembaran Negara Republik Indonesia. Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 19 Mei 2008 PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 19 Mei 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 79 DISTRIBUSI II",
+     "content": "Ketentuan lebih lanjut mengenai tata cara pengenaan, administratif",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -685,7 +687,63 @@
      "type": "ANGKA",
      "orderIndex": 13,
      "label": "Angka 13",
-     "content": "Ketentuan Pasal 40 dihapus. Pasal II",
+     "content": "Ketentuan Pasal 40 dihapus.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-39-tahun-2008/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-39-tahun-2008/pasal-11/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, izin pembukaan kantor cabang dengan prinsip syariah yang dimiliki Perusahaan Reasuransi yang telah ada dinyatakan berlaku sebagai izin untuk Unit Syariah. Perusahaan Asuransi atau",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-39-tahun-2008/pasal-11/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pada saat Peraturan Pemerintah ini mulai berlaku, untuk Perusahaan Asuransi dan Perusahaan Reasuransi yang telah memiliki izin usaha:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-39-tahun-2008/pasal-11/ayat-2/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "modal dalam perhitungan dana jaminan sebagaimana dimaksud dalam Pasal 7 ayat (1), sampai dengan tanggal 31 Desember 2008, adalah modal disetor minimum yang dipersyaratkan dalam Peraturan Pemerintah Usaha Perasuransian yang mendasari pendirian Perusahaan Asuransi dan Perusahaan Reasuransi tersebut. Penyelenggaraan tentang",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-39-tahun-2008/pasal-11/ayat-2/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "modal dalam perhitungan dana jaminan sebagaimana dimaksud dalam Pasal 7 ayat (1), setelah batas waktu sebagaimana dimaksud dalam huruf a lewat, adalah modal sendiri minimum sesuai dengan pentahapan pemenuhan permodalan sebagaimana dimaksud dalam Pasal 6B dan Pasal 6E.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-39-tahun-2008/pasal-11/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar ... DISTRIBUSI II orang mengetahuinya, memerintahkan Agar setiap pengundangan dengan penempatannya dalam Lembaran Negara Republik Indonesia. Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 19 Mei 2008 PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 19 Mei 2008 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ANDI MATTALATTA LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2008 NOMOR 79 DISTRIBUSI II",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -693,10 +751,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..38): [2, 4, 5, 8, 9, 11, 12, 13, 14, 15]…"
+   "CAKUPAN RENDAH: hanya 35% judul pasal di PDF yang terbaca (20 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..38): [2, 4, 5, 8, 9, 12, 13, 14, 15, 16]…"
   ],
   "publishMode": "QUARANTINE"
  }

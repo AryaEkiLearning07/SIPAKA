@@ -24,12 +24,78 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 7,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Semua Pesawat Udara dan Materiil Penerbangan Lainnya untuk keperluan Pemerintah, semi Pemerintah maupun Swasta wajib memenuhi syarat-syarat Standardisasi Pesawat Udara dan Materiil Penerbangan Lainnya yang ditetapkan oleh DEPANRI. (Dewan Penerbangan dan Angkasa luar Nasional Republik Indonesia).",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Dilarang untuk mengimport dan atau memasukkan ke Indonesia: a. b. Pesawat Udara dan Materiil Penerbangan Lainnya yang tidak memenuhi syarat-syarat Standardisasi Pesawat Udara dan Materiil Penerbangan Lainnya. Pesawat Udara dan Materiil Penerbangan Lainnya yang sama, sejenis, sekelas dengan apa yang dihasilkan di dalam Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "1. 2. 3. Barangsiapa melanggar ketentuan tersebut dalam pasal 2 diatas, dipidana dengan kurungan selama-lamanya tiga bulan, atau denda sebanyak-banyaknya lima ribu rupiah; Tindak pidana yang dimaksudkan dalam ayat (1) adalah pelanggaran; Barang-barang yang diimport dan atau dimasukkan ke Indonesia tanpa memenuhi ketentuan-ketentuan yang dimaksudkan dalam pasal 2, disita dan dirampas untuk Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Dalam keadaan khusus, DEPANRI (Dewan Penerbangan dan Angkasa luar Nasional Republik Indonesia) dapat memberikan dispensasi terhadap ketentuan-ketentuan tersebut di atas.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pelaksanaan Peraturan Pemerintah ini diserahkan kepada Menteri-menteri yang bersangkutan dengan mengindahkan petunjuk-petunjuk dari DEPANRI. ketentuan-ketentuan dalam dari",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Hal-hal yang belum diatur dalam Peraturan Pemerintah ini akan diatur oleh DEPANRI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1966/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkannya. Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan menempatkannya di dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 Desember 1966. PRESIDEN REPUBLIK INDONESIA, SUKARNO Diundangkan di Jakarta pada tanggal 12 Desember 1966. SEKRETARIS NEGARA, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

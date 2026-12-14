@@ -2,7 +2,7 @@
  "slug": "pp-no-26-tahun-1949",
  "preamble": {
   "menimbang": [
-   "- bahwa perlu diadakan penjualan bahan-bahan keperluan rakyat dengan kupon di seluruh Sumatera Utara; - bahwa untuk menjaga lancarnya pekerjaan tersebut perlu diadakan Peraturan yang tertentu. Mendengar : Badan Eksekutif Dewan Perwakilan Rakyat Sumatera Utara;"
+   "bahwa untuk menjamin berjalannya penjualan barang dengan kupon dan pembagian yang rata pada pedagang-pedagang eceran dari pada barang-barang yang berada di bawah pengawasan Pemerintah, perlu diadakan Peraturan yang tertentu; Mendengar : Badan Executif Dewan Perwakilan Rakyat Sumatera Utara;"
   ],
   "mengingat": []
  },
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 7,
-  "pasal": 3,
+  "bab": 8,
+  "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -35,7 +37,7 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "Dengan perantaraan Pamong Praja pada tiap-tiap kelamin diberikan kupon untuk membeli barang-barang yang jenis dan banyaknya serta harganya ditentukan oleh Komisi Pemberian Izin Membeli Barang-Barang yang tersebut dalam pasal 2 dari Peraturan Wakil Perdana Menteri Pengganti Peraturan Pemerintah tanggal 22 Oktober 1949 No. 1/Ek/WPM.",
+   "content": "Semua importir tiap kali mereka menerima barang dari luar Negeri diwajibkan mendaftarkan barangnya yang termasuk dalam bagian 70 pCt, yang dimaksudkan dalam pasal 2b dari ketetapan Komisaris Pemerintah Pusat untuk Sumatera Utara tanggal 13 Oktober 1949 No. 269/KPPSU, pada sebuah Komisi yang tersebut dalam pasal 2.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -44,7 +46,7 @@
    "type": "PASAL",
    "orderIndex": 2,
    "label": "Pasal 2",
-   "content": "Peraturan-peraturan dan mempergunakannya ditetapkan oleh Komisaris Pemerintah Pusat untuk Sumatera Utara. yang mengenai selanjutnya pembagian kupon cara",
+   "content": "1e. Barang-barang yang telah didaftarkan itu tidak boleh dijual kecuali dengan izin Komisi Pemberian Izin Membeli Barang-barang. 2e. Ketua dan anggota-anggota Komisi Pemberian Izin Membeli Barang-barang diangkat dan diberhentikan oleh Komisaris Pemerintah Pusat untuk Sumatera Utara. Diantara anggota-anggota harus diangkat wakil-wakil dari para pedagang besar dan eceran. 3e. Peraturan-peraturan selanjutnya yang mengenai Komisi Pemberian Izin Membeli Barang-barang ditetapkan oleh Komisaris Pemerintah Pusat untuk Sumatera Utara.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -53,54 +55,25 @@
    "type": "PASAL",
    "orderIndex": 3,
    "label": "Pasal 3",
-   "content": "1. tiap-tiap pedagang yang oleh Komisi Pemberian Izin Membeli barang-barang ditunjuk untuk menjual barang-barangnya dengan kupon diwajibkan: a. memasang pemberi tahunan dimuka tempat penjualannya; b. memisahkan barang-barang yang harus dijual dengan kupon dari lain-lain barang dagangannya; c. menjual barang-barang yang harus dijual dengan kupon dengan harga yang telah ditentukan; d. menyimpan kupon-kupon yang diterimanya sebagai bukti penjualannya.",
+   "content": "Komisi Pemberian Izin Membeli Barang-barang menentukan macam dan banyaknya barang dari tiap importir yang harus dijual dengan kupon dan/atau kepada pedagang eceran yang telah memenuhi kewajibannya sebagai tersebut dalam pasal 4.",
    "versionTag": "ORIGINAL",
-   "children": [
-    {
-     "canonicalPath": "pp-no-26-tahun-1949/pasal-3/angka-2",
-     "type": "ANGKA",
-     "orderIndex": 2,
-     "label": "Angka 2",
-     "content": "Setiap waktu diwajibkan memberikan dalam keterangan-keterangan yang diperlukan beserta bukti-bukti yang dimintanya kepada Komisaris Pemerintah Pusat untuk Sumatera Utara atau pegawai yang ditunjuknya. pedagang ayat 1 tersebut",
-     "versionTag": "ORIGINAL",
-     "children": []
-    }
-   ]
+   "children": []
   },
   {
    "canonicalPath": "pp-no-26-tahun-1949/pasal-4",
    "type": "PASAL",
    "orderIndex": 4,
    "label": "Pasal 4",
-   "content": "",
+   "content": "1e. Untuk dapat membeli barang dari importir, tiap-tiap pedagang eceran yang ingin menjual barang-barang, yang dimaksudkan dalam pasal 1, diharuskan terlebih dahulu membayar uang tanggungan sebesar: a. Rp. 50.000 bagi pedagang eceran yang berjualan dengan bangku; b. Rp. 150.000 bagi pedagang eceran yang berkedai/bertoko; 2e. Sesudah memenuhi pembayaran tersebut dalam ayat 1 pedagang eceran dapat meminta surat izin membeli barang kepada Komisi Pemberian Izin Membeli Barang-barang.",
    "versionTag": "ORIGINAL",
-   "children": [
-    {
-     "canonicalPath": "pp-no-26-tahun-1949/pasal-4/angka-1",
-     "type": "ANGKA",
-     "orderIndex": 1,
-     "label": "Angka 1",
-     "content": "Barang siapa meniru atau memalsu kupon dan atau mempergunakan kupon tiruan atau palsu dapat dihukum menurut kitab Undang-undang Hukum Pidana.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "pp-no-26-tahun-1949/pasal-4/angka-2",
-     "type": "ANGKA",
-     "orderIndex": 2,
-     "label": "Angka 2",
-     "content": "Barang siapa mempergunakan kupon yang bukan menjadi haknya dapat dihukum dengan hukuman kurungan selama-lamanya 1 bulan atau denda setinggi-tingginya Rp. 100.000,-.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    }
-   ]
+   "children": []
   },
   {
    "canonicalPath": "pp-no-26-tahun-1949/pasal-5",
    "type": "PASAL",
    "orderIndex": 5,
    "label": "Pasal 5",
-   "content": "Pelanggran atas pasal 3 ayat 1 huruf c dapat dihukum dengan banyaknya Rp. 5.000.000,- sedang barang-barangnya yang bersangkutan dapat disita dan/atau dirampas.",
+   "content": "Surat izin membeli barang tersebut dalam pasal 4 ayat 2 diberikan dengan syarat-syarat dan dasar-dasar yang ditentukan oleh Komisi itu.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -109,7 +82,7 @@
    "type": "PASAL",
    "orderIndex": 6,
    "label": "Pasal 6",
-   "content": "Pedagang yang tidak memenuhi permintaan tersebut dalam pasal 3 ayat 2 dapat dihukum seperti yang ditetapkan dalam pasal 5 ayat 2. Peraturan ini mulai berlaku bagi daerah Aceh dan Langkat pada tanggal 26 Oktober 1949 sedang bagi lain-lain daerah di Sumatera Utara akan diumumkan lebih lanjut.",
+   "content": "Barang siapa melanggar Peraturan yang ditetapkan dalam pasal 1 dan 2 dapat dihukum dengan hukuman kurungan selama-lamanya 3 bulan atau denda sebanyak-banyaknya Rp. 500.000,- sedang barang-barang yang bersangkutan dapat disita dan/atau dirampas.",
    "versionTag": "ORIGINAL",
    "children": []
   },
@@ -118,15 +91,26 @@
    "type": "PASAL",
    "orderIndex": 7,
    "label": "Pasal 7",
-   "content": "Ditetapkan di Kotapraja pada tanggal 22 Oktober 1949 A.n. PRESIDEN REPUBLIK INDONESIA, Wakil Perdana Menteri, ttd. Mr. R. SJARIFUDDIN PRAWIRANEGARA Diumumkan Pada tanggal 24 Oktober 1949 Sekretaris Wakil Perdana Menteri ttd. Mr. IMAM SUDJAHRI",
+   "content": "1e. Pada pedagang eceran yang telah memenuhi kewajibannya yang dimaksudkan dalam pasal 4, tidak diperkenankan memindahkan haknya kepada lain pedagang, menjual barang-barangnya ataupun menyuruh orang lain menjualkannya dengan harga yang lebih tinggi dari pada harga barang yang ditetapkan oleh Komisi Pemberian Izin Membeli Barang-barang. 2e. Barang siapa melanggar aturan yang tersebut dalam ayat 1e, oleh Komisi dapat dicabut sedang uang tanggungan yang telah dibayar tidak haknya sebagai pedagang eceran, boleh diambil kembali.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-26-tahun-1949/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Peraturan ini mulai berlaku: a. bagi daerah Aceh pada tanggal 23 Oktober 1949. b. bagi daerah lainnya di Sumatera Utara akan ditetapkan oleh Komisaris Pemerintah Pusat untuk Sumatera Utara. Ditetapkan di Kotapraja pada tanggal 22 Oktober 1949 A.n. PRESIDEN REPUBLIK INDONESIA, Wakil Perdana Menteri, ttd. Mr. R. SJARIFUDDIN PRAWIRANEGARA Diumumkan Pada tanggal 24 Oktober 1949 Sekretaris Wakil Perdana Menteri ttd. Mr. IMAM SUDJAHRI",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 0,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

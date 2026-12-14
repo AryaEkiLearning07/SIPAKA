@@ -25,18 +25,238 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 16,
+  "pasal": 8,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 16,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Untuk pangkat-pangkat, termasuk dalam lampiran A dari peraturan ini, diberikan gaji pokok bulanan, yang diatur menurut susunan gaji pada daftar-daftar lampiran tersebut, serta penghasilan-penghasilan resmi lainnya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan dalam ayat (1) di atas tidak berlaku terhadap anggauta Misi Militer, yang karena Persetujuan Konperensi Meja Bundar, diperlakukan menurut aturan-aturan khusus lain yang berhubungan dengan kedudukannya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kepada Mereka yang diangkat dalam sesuatu pangkat, diberikan gaji permulaan yang ditentukan untuk pangkat itu menurut peraturan ini, dalam hal- hal yang ditetapkan dalam pasal 3 ayat (3) dan pasal 5. Penetapan gaji pada waktu naik pangkat.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Jikalau anggauta Tentara Angkatan Darat dinaikkan pangkatnya, maka kepadanya dalam pangkat baru diberikan gaji dalam ruang/golongan gaji baru menurut daftar lampiran B, dari peraturan ini, yang segaris dengan gaji lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Masa kerja, yang kelebihan untuk penetapan gaji pokok baru, dihitung serta untuk kenaikan gaji berikut.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Apabila dalam ruang/golongan gaji baru tidak terdapat angka gaji yang segaris dengan gaji lama, maka kepadanya diberikan gaji yang paling rendah yang ditentukan untuk pangkat itu. Penetapan gaji pada waktu turun pangkat.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pada waktu penurunan pangkat kepada yang bersangkutan diberikan gaji yang akan diperolehnya dalam pangkat yang lebih rendah, dengan ketetapan bahwa ia dianggap selalu memangku pangkat dalam ruang itu. Penetapan gaji yang menyimpang dari peraturan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Dalam salah satu hal di bawah ini penetapan gaji boleh menyimpang dari apa yang ditetapkan dalam pasal 3 di atas : a. Jikalau ada alasan, yang cukup untuk mengangkat seseorang yang mempunyai pengalaman, yang penghargaannya diatur dalam peraturan khusus. Jikalau pada waktu diangkatnya itu pensiunnya tidak dibayar lagi. Jikalau pada waktu diangkatnya dia berpensiun tetapi menerima pensiun terus, dalam hal mana jumlah gaji dan pensiun tidak boleh melebihi gaji yang akan diperolehnya dalam pangkat baru. b. c. Hadiah dan kenaikan gaji luar biasa.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Apabila anggauta Tentara Angkatan Darat menunjukkan kecakapan- kecakapannya luar biasa atau bekerja rajin sekali, sehingga ia patut dijadikan teladan, kepadanya dapat diberikan salah satu penghargaan di bawah ini a. Hadiah uang sekaligus paling banyak sebanyak gaji pokok sebulan. Kenaikan gaji istimewa, dengan mengajukan saat kenaikan gaji, yang akan datang, tetapi dengan tidak mengubah saat kenaikan gaji seterusnya. Kenaikan gaji teristimewa, dengan mengajukan saat kenaikan gaji yang akan datang dan saat-saat kenaikan gaji seterusnya. b. c. Peraturan tentang menghitung masa kerja untuk penyesuaian/penetatapan kenaikan gaji.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "1. 2. b. c. d. e. f. b. c. d. e. Dihitung penuh : a. Masa kerja tentara sebenarnya di Indonesia, di mana termasuk masa kerja sipil. Waktu selama di luar Indonesia untuk menjalankan perintah Pemerintah. Waktu selama tentara mendapat istirahat dan mendapat penghasilan dari Negara. Waktu selama dalam tahanan atau dalam penjara, jika oleh Mahkamah Tentara atau pengadilan sipil dibebaskan dari tuntutan, atau dibebaskan dari gijzeling, jika terbukti, bahwa penahanan gijzeling tidak benar. Masa kerja selama mereka menerima uang tunggu. Waktu selama dalam tahanan, sebagai tawanan Perang. Tidak dihitung : a. Waktu selama mendapat istirahat di luar tanggungan Negara. Waktu selama hilang (vermist) lebih dari 30 x 24 jam. Waktu menjalani hukuman penjara, waktu penahanan, jika waktu penahanan pengurungan hukuman yang dijatuhkan. Waktu selama di dalam gijzeling. Masa kerja yang telah dihitung untuk memperoleh pensiun. 3. Masa kerja yang terputus tidak lebih dari 3 tahun dihitung untuk kenaikan gaji, kecuali masa kerja yang telah dihitung untuk memperoleh pensiun. Peraturan tentang kenaikan gaji, penundaan kenaikan gaji dan pemberian gaji yang lebih dari pada gaji yang telah ditentukan di ruang-ruang gaji.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "1. Kenaikan gaji menurut ruang dan golongan yang telah ditentukan dapat diberikan jika yang berkepentingan memenuhi syarat-syarat tersebut di bawah ini: a. b. c. d. Kelakuan baik. Membuktikan kecakapannya bekerja. Insyaf akan kewajibannya. Telah mencapai masa kerja yang telah ditentukan dalam ruang-ruang buat pangkat yang dipangkunya. 2. a. b. Jika syarat-syarat tersebut di ayat (1) huruf a, b dan atau c untuk kenaikan gaji tidak dipenuhi maka kenaikan gaji ditunda paling lama satu tahun. Kemudian kenaikan gaji diperulangkan lagi. Jika sesudah itu kenaikan gaji diberikan maka di surat penetapan harus ditentukan apakah masa penundaan kenaikan gaji dihitung penuh atau hanya sebagian. 3. a. b. Jika terbukti, bahwa yang bersangkutan tidak mempunyai kecakapan yang ditentukan di ayat (1) huruf b dan dapat dipastikan, bahwa ia di masa yang akan datang juga tidak akan dapat memenuhi syarat itu, maka Kepala Staf Angkatan Darat, dapat menetapkan bahwa ia selanjutnya tidak akan diberi kenaikan gaji lagi. Penetapan gaji di atas dapat ditinjau kembali, jika ada keadaan luar biasa yang menjadi sebab. 4. Kenaikan gaji yang telah diberikan tidak boleh dicabut kembali. Tunjangan keluarga/kemahalan daerah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Kepada anggauta tentara diberi tunjangan anak dan tunjangan kemahalan daerah menurut Peraturan Pemerintah tentang tunjangan anak dan tunjangan kemahalan daerah yang berlaku buat pegawai Negeri. Tunjangan lain-lain.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-10/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pada lazimnya semua anggauta tentara bawahan, ialah Perajurit II, Perajurit I dan Kopral, diasramakan, maka kepadanya diberi jaminan untuk keperluan hidup dalam asrama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-10/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepada anggauta tentara termaksud pada ayat (1) di atas, yang berkeluarga diberikan uang penggantian perumahan dan rumah tangga sebesar R. 30,- sebulan, apabila keluarganya harus tinggal berdiam di luar asrama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-50-tahun-1951/pasal-10/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Yang dimaksud \"keluarga\" dalam hal ini, ialah isteri yang pertama yang syah dan/atau anak-anak termaksud pada ayat (1) pasal 9 di atas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Tunjangan lain-lain diatur dalam peraturan yang tersendiri. Hal penghargaan pengalaman bekerja.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-12",
+   "type": "PASAL",
+   "orderIndex": 12,
+   "label": "Pasal 12",
+   "content": "Penghargaan pengalaman bekerja untuk penetapan gaji para anggauta tentara, \"Peraturan Penghargaan Pengalaman Bekerja\" yang berlaku. Peraturan peralihan dan lain-lain.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-13",
+   "type": "PASAL",
+   "orderIndex": 13,
+   "label": "Pasal 13",
+   "content": "Hal-hal yang tidak ditetapkan dalam peraturan ini atau kurang adil penetapannya, akan diputus oleh Menteri Pertahanan atau atas namanya setelah mendapat persetujuan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-14",
+   "type": "PASAL",
+   "orderIndex": 14,
+   "label": "Pasal 14",
+   "content": "Peraturan ini menjadi pedoman bagi penetapan gaji tentara, dengan ketentuan, bahwa tidak dapat diberikan gaji dan penghasilan- penghasilan lain yang lebih tinggi dari pada yang berhak diterimanya menurut peraturan ini.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-15",
+   "type": "PASAL",
+   "orderIndex": 15,
+   "label": "Pasal 15",
+   "content": "Peraturan ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal I Januari 1951.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-50-tahun-1951/pasal-16",
+   "type": "PASAL",
+   "orderIndex": 16,
+   "label": "Pasal 16",
+   "content": "Peraturan ini dengan penyesuaian seperlunya, berlaku buat anggauta tentara Angkatan Laut dan anggauta tentara Angkatan Udara, selama belum ada peraturan-peraturan tersendiri buat masing-masing angkatan tersebut. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Pada tanggal 23 Juli 1951 WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA PERDANA MENTERI, SUKIMAN WIRJOSANDJOJO, MENTERI PERTAHANAN, ttd JUSUF WIBISONO Diundangkan Pada tanggal 24 Juli 1951 MENTERI KEHAKIMAN a.i., M.A. PELLAUPESSY",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

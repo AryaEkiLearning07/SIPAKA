@@ -26,12 +26,70 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 22,
-  "pasal": 42,
-  "ayat_angka": 5,
-  "huruf": 0
+  "bab": 24,
+  "pasal": 44,
+  "ayat_angka": 8,
+  "huruf": 0,
+  "pasal_di_pdf": 24,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "pp-no-15-tahun-1953/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-15-tahun-1953/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Kepada seorang pegawai Negeri yang telah bekerja sekurang-kurangnya selama 6 bulan terus-menerus dalam jabatan Negeri, dapat diberikan istirahat dalam Negeri:",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-15-tahun-1953/pasal-1/angka-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "karena sakit",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-15-tahun-1953/pasal-1/angka-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "karena alasan penting,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-15-tahun-1953/pasal-1/angka-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "sebagai liburan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-15-tahun-1953/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Peraturan ini tidak berlaku bagi pegawai yang ditempatkan pada Perwakilan-perwakilan Republik Indonesia di Luar Negeri. ISTIRAHAT SAKIT",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "pp-no-15-tahun-1953/pasal-2",
    "type": "PASAL",
@@ -666,17 +724,24 @@
    "type": "PASAL",
    "orderIndex": 23,
    "label": "Pasal 23",
-   "content": "Dalam menentukan hak istirahat besar, maka tiap-tiap masa-kerja 4 tahun dinilai menjadi 1 tahun. sehingga masa kerja selama: 24 tahun, menjadi 6 tahun 20 tahun, menjadi 5 tahun 16 tahun, menjadi 4 tahun 12 tahun, menjadi 3 tahun 8 tahun, menjadi 2 tahun 4 tahun, menjadi 1 tahun. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Pasal 24. Ditetapkan di Jakarta, pada tanggal 11 Maret 1953. PRESIDEN REPUBLIK INDONESIA, ttd SOEKARNO. Menteri Urusan Pegawai, ttd SOEROSO Diundangkan pada tanggal 20 Maret 1953. MENTERI KEHAKIMAN, ttd LOEKMAN WIRIADINATA LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 26 TAHUN 1953",
+   "content": "Dalam menentukan hak istirahat besar, maka tiap-tiap masa-kerja 4 tahun dinilai menjadi 1 tahun. sehingga masa kerja selama: 24 tahun, menjadi 6 tahun 20 tahun, menjadi 5 tahun 16 tahun, menjadi 4 tahun 12 tahun, menjadi 3 tahun 8 tahun, menjadi 2 tahun 4 tahun, menjadi 1 tahun. Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-15-tahun-1953/pasal-24",
+   "type": "PASAL",
+   "orderIndex": 24,
+   "label": "Pasal 24",
+   "content": "Ditetapkan di Jakarta, pada tanggal 11 Maret 1953. PRESIDEN REPUBLIK INDONESIA, ttd SOEKARNO. Menteri Urusan Pegawai, ttd SOEROSO Diundangkan pada tanggal 20 Maret 1953. MENTERI KEHAKIMAN, ttd LOEKMAN WIRIADINATA LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 26 TAHUN 1953",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..23): [1]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

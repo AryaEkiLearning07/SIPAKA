@@ -22,12 +22,51 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 4,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 4,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-69-tahun-1948/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pasal 1 ayat (1) dari Peraturan Pemerintah Nomor 20 tahun 1948 diubah hingga ayat-ayat ini berbunyi. \"(1) Untuk mempunyai atau menyimpan beras, gabah, padi, menir, tepung, beras jagung, gaplek, tepung gaplek, tapioka, kopi biji, teh, gula, dan minyak tanah lebih dari pada jumlah termuat dalam pasal 3 ayat (1) dari Undang-Undang tentang Penimbunan Barang Penting (Undang-Undang Nomor 29 tahun 1948) pedagang harus mempunyai surat ijin dari Kepala Jawatan Persediaan dan Pembagian Bahan Makanan (P.P.B.M.) Pusat atau pegawai yang ditunjuknya\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1948/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Pasal 2 sub a dari Peraturan Pemerintah Nomor 20 tahun 1948 diubah hingga sub a ini berbunyi: \"a. Pedagang yang membeli, menerima atau menyimpan beras, gabah, padi, menir, tepung beras, jagung, gaplek, tepung gaplek, atau tapioka semata-mata guna keperluan Pemerintah\".",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1948/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pasal 2 dari Peraturan Pemerintah Nomor 20 tahun 1948 ditambah dengan sub d baru, yang berbunyi: \"d. Pedagang yang membeli, menerima atau menyimpan kopi biji, teh dan gula sebagai bahan mentah yang dibutuhkan dalam perusahaannya, tetapi tidak melebihi jumlah yang ditetapkan dalam surat ijin berdasarkan kebutuhan selama satu bulan\". Peraturan Pemerintah ini mulai berlaku pada hari diumumkan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-69-tahun-1948/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Ditetapkan di Yogyakarta pada tanggal 18 Nopember 1948. PRESIDEN REPUBLIK INDONESIA, SOEKARNO. Diumumkan pada tanggal 18 Nopember 1948. Sekretaris Negara, A.G. PRINGGODIGDO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

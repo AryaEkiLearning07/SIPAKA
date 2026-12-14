@@ -25,12 +25,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 13,
+  "bab": 5,
+  "pasal": 15,
   "ayat_angka": 25,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 0.714
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-124-tahun-2016/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 75 Tahun 2006 tentang Komisi Penanggulangan AIDS Nasional diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-124-tahun-2016/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 4 ayat (1) diubah, ayat (2) dan a;,rat",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-124-tahun-2016/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "dihapus, sehingga Pasal 4 berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-124-tahun-2016/pasal-4",
    "type": "PASAL",
@@ -400,16 +430,26 @@
    "type": "PASAL",
    "orderIndex": 178,
    "label": "Pasal 178",
-   "content": "Pada saat Peraturan Presiden ini rnulai berlaku, peraturan pelaksanaan dari Peraturan Presiden Nomor 75 Tahun 2006 tentang Komisi Penanggulangan AIDS Nasional dicabut dan dinyatakan tidak berlaku. Pasal II Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar i]RESIDEN R!r-FU[}1. lK INnONESI.A Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Desember 2016 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2016 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OL6 NOMOR 367 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Bidang Politik, Hukum, dan Bidang Hukum dan undangan, Rokib",
+   "content": "Pada saat Peraturan Presiden ini rnulai berlaku, peraturan pelaksanaan dari Peraturan Presiden Nomor 75 Tahun 2006 tentang Komisi Penanggulangan AIDS Nasional dicabut dan dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-124-tahun-2016/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar i]RESIDEN R!r-FU[}1. lK INnONESI.A Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 31 Desember 2016 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 31 Desember 2016 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OL6 NOMOR 367 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA Asisten Bidang Politik, Hukum, dan Bidang Hukum dan undangan, Rokib",
    "versionTag": "ORIGINAL",
    "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..178): [1, 2, 3, 5, 6, 8, 9, 10, 11, 12]…"
+   "CAKUPAN RENDAH: hanya 71% judul pasal di PDF yang terbaca (7 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..178): [2, 3, 5, 6, 8, 9, 10, 12, 13, 14]…"
   ],
   "publishMode": "QUARANTINE"
  }

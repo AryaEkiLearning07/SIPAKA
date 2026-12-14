@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 7,
+  "bab": 6,
+  "pasal": 9,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -117,11 +119,56 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Besarnya Tunjangan Inspektur Ketenagalistrikan sebagaimana dimaksud dalam Pasal 2 ayat (1) adalah sebagaimana tercantum dalam",
+     "content": "Besarnya Tunjangan Inspektur Ketenagalistrikan sebagaimana dimaksud dalam Pasal 2 ayat (1) adalah sebagaimana tercantum dalam Lampiran I Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-82-tahun-2005/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Besarnya Tunjangan Inspektur Tambang sebagaimana dimaksud dalam Pasal 2 ayat (2) adalah sebagaimana tercantum dalam Lampiran II Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-82-tahun-2005/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Besarnya . . . Besarnya Tunjangan Inspektur Minyak dan Gas Bumi sebagaimana dimaksud dalam Pasal 2 ayat (3) adalah sebagaimana tercantum dalam Lampiran III Peraturan Presiden ini.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-82-tahun-2005/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pemberian Tunjangan Inspektur Ketenagalistrikan, Tunjangan Inspektur Tambang, dan Tunjangan Inspektur Minyak dan Gas Bumi dihentikan apabila Pegawai Negeri Sipil sebagaimana dimaksud dalam Pasal 2, diangkat dalam jabatan struktural atau dalam jabatan fungsional lain atau karena hal lain yang mengakibatkan pemberian tunjangan dihentikan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-82-tahun-2005/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini diatur oleh Menteri Keuangan dan/atau Kepala Badan Kepegawaian Negara, baik secara bersama-sama maupun sendiri- sendiri menurut bidang tugasnya masing-masing. Pasal 6 . . .",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-82-tahun-2005/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal ditetapkan. Ditetapkan di Jakarta pada tanggal 29 Desember 2005 PRESIDEN REPUBLIK INDONESIA, DR. H. SUSILO BAMBANG YUDHOYONO ttd. Salinan sesuai dengan aslinya Deputi Sekretaris Kabinet Bidang Hukum, ttd Lambock V. Nahattands",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

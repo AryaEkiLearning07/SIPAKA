@@ -30,18 +30,269 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
-  "ayat_angka": 0,
-  "huruf": 0
+  "bab": 7,
+  "pasal": 14,
+  "ayat_angka": 6,
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Dalam Peraturan Pemerintah Pengganti Undang-undang ini yang dimaksudkan dengan 1. tanah ialah : a. tanah yang langsung dikuasai oleh Negara; b. tanah yang tidak termasuk huruf a yang dipunyai dengan sesuatu hak oleh perseorangan atau badan hukum.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-1/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "yang berhak : ialah jika mengenai tanah yang termaksud dalam: 1/a. Negara dalam hal ini Menteri Agraria atau pejabat yang ditunjuknya; 1/b. orang atau badan hukum yang berhak atas tanah itu,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-1/angka-3",
+     "type": "ANGKA",
+     "orderIndex": 3,
+     "label": "Angka 3",
+     "content": "memakai tanah : ialah menduduki, mengerjakan dan/atau mengenai sebidang tanah atau mempunyai tanaman atau bangunan diatasnya, dengan tidak dipersoalkan apakah bangunan itu dipergunakan sendiri atau tidak.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-1/angka-4",
+     "type": "ANGKA",
+     "orderIndex": 4,
+     "label": "Angka 4",
+     "content": "Penguasa Daerah ialah :",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-1/angka-4/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "untuk daerah-daerah yang tidak berada dalam keadaan bahaya seperti yang dimaksudkan dalam Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959 (Lembaran-Negara tahun 1959 No. 139): \"Bupati atau Walikota/Kepala Daerah yang bersangkutan, sedang untuk Daerah Tingkat I Jakarta Raya : Gubernur/Kepala Daerah Jakarta Raya\";",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-1/angka-4/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "untuk daerah-daerah yang berada dalam keadaan bahaya dengan tingkatan keadaan darurat sipil, darurat militer atau keadaan perang, masing-masing Penguasa Darurat Sipil Daerah, Penguasa Darurat Militer Daerah atau Penguasa Perang Daerah yang bersangkutan, seperti yang dimaksudkan dalam Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959 (Lembaran-Negara tahun 1959 No. 139)",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "... Dilarang memakai tanah tanpa izin yang berhak atau kuasanya yang sah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Penguasa Daerah dapat mengambil tindakan-tindakan untuk menyelesaikan pemakaian tanah yang bukan perkebunan dan bukan hutan tanpa izin yang berhak atau kuasanya yang sah, yang ada didaerahnya masing-masing pada suatu waktu.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Penyelesaian tersebut pada ayat (1) pasal ini diadakan dengan memperhatikan rencana peruntukan dan penggunaan tanah yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam rangka menyelesaikan pemakaian tanah sebagai yang dimaksudkan dalam pasal 3, maka Penguasa Daerah dapat memerintahkan kepada yang memakainya untuk mengosongkan tanah yang bersangkutan dengan segala barang dan orang yang menerima hak dari padanya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Jika setelah berlakunya tenggang waktu yang ditentukan didalam perintah pengosongan tersebut pada ayat (1) pasal ini perintah itu belum dipenuhi oleh yang bersangkutan, maka Penguasa Daerah atau pejabat yang diberi perintah olehnya melaksanakan pengosongan itu atas biaya pemakai tanah itu sendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "...",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pemakaian tanah-tanah perkebunan dan hutan yang menurut Undang-undang Darurat No. 8 tahun 1954 (Lembaran-Negara 1954 No. 65) jo. Undang-undang Darurat No. 1 tahun 1956 (Lembaran- Negara tahun 195 6 No. 45) harus diselesaikan, dan yang pada tanggal mulai berlakunya Peraturan Pemerintah Pengganti Undang- undang ini belum diselesaikan menurut ketentuan-ketentuan dalam Undang-undang Darurat tersebut, selanjutnya akan diselesaikan menurut ketentuan-ketentuan yang ditetapkan oleh Menteri Agraria, setelah mendengar Menteri Pertanian.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dengan tidak mengurangi berlakunya ketentuan dalam ayat (1) pasal ini, maka Menteri Agraria dengan mendengar Menteri Pertanian, dapat pula mengambil tindakan-tindakan untuk menyelesaikan pemakaian tanah-tanah perkebunan dan hutan tanpa izin yang berhak atau kuasanya yang sah, yang dimulai sejak tanggal 12 Juni 1954.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Didalam rangka menyelesaikan pemakaian tanah-tanah perkebunan dan hutan itu Menteri Agraria dan instansi yang ditunjuknya mempunyai wewenang pula sebagai yang dimaksud dalam pasal 4.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-5/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Didalam menggunakan wewenangnya sebagai yang dimaksud dalam pasal ini, maka mengenai penyelesaian pemakaian tanah-tanah perkebunan Menteri Agraria harus memperhatikan kepentingan rakyat-pemakai tanah yang bersangkutan, kepentingan penduduk lainnya didaerah tempat letaknya perusahaan kebun dan luas tanah yang diperlukan perusahaan itu untuk menyelenggarakan usahanya, dengan ketentuan, bahwa terlebih dahulu harus diusahakan tercapainya penyelesaian dengan jalan musyawarah dengan fihak- fihak yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "...",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dengan tidak mengurangi berlakunya ketentuan dalam pasal-pasal 3, 4 dan 5, maka dapat dipidana dengan hukuman kurungan selama- lamanya 3 (tiga) bulan dan/atau denda sebanyak- banyaknya Rp. 5.000,- (lima ribu rupiah ); pasal ini.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-1/huruf-a",
+       "type": "HURUF",
+       "orderIndex": 1,
+       "label": "Huruf a",
+       "content": "barangsiapa memakai tanah tanpa izin yang berhak atau kuasanya yang sah, dengan ketentuan,bahwa jika mengenai tanah-tanah perkebunan dan hutan dikecualikan mereka yang akan diselesaikan menurut pasal 5 ayat (1);",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-1/huruf-b",
+       "type": "HURUF",
+       "orderIndex": 2,
+       "label": "Huruf b",
+       "content": "barangsiapa mengganggu yang berhak atau kuasanya yang sah didalam menggunakan haknya atas suatu bidang tanah;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-1/huruf-c",
+       "type": "HURUF",
+       "orderIndex": 3,
+       "label": "Huruf c",
+       "content": "barangsiapa menyuruh,mengajak,membujuk atau menganjurkan dengan lisan atau tulisan untuk melakukan perbuatan yang dimaksud dalam pasal 2 atau huruf b dari ayat (1) pasal ini;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-1/huruf-d",
+       "type": "HURUF",
+       "orderIndex": 4,
+       "label": "Huruf d",
+       "content": "barangsiapa memberi bantuan dengan cara apapun juga untuk melakukan perbuatan tersebut pada pasal 2 atau huruf b dari ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Ketentuan-ketentuan mengenai penyelesaian yang diadakan oleh Menteri Agraria dan Pengusaha Daerah sebagai yang dimaksud dalam pasal-pasal 3 dan 5 dapat memuat ancaman pidana dengan hukuman kurungan selama-lamanya 3 (tiga) bulan dan/atau denda sebanyak-banyaknya Rp. 5.000,- (lima ribu rupiah) terhadap siapa yang melanggar atau tidak memenuhinya.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpu-no-51-tahun-1960/pasal-6/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Tindak pidana tersebut dalam pasal ini adalah pelanggaran.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpu-no-51-tahun-1960/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada tanggal 16 Desember 1960. Agar ... Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 14 Desember 1960. Presiden Republik Indonesia, SOEKARNO Diundangkan di Jakarta pada tanggal 14 Desember 1960. Pejabat Sekretaris Negara, SANTOSO. LEMBARAN NEGARA TAHUN 1960 NOMOR 158.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

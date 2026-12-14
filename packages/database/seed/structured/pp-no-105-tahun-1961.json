@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 3,
-  "pasal": 23,
+  "pasal": 25,
   "ayat_angka": 3,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 25,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -73,7 +75,16 @@
      "type": "PASAL",
      "orderIndex": 3,
      "label": "Pasal 3",
-     "content": "Tempat dan Kedudukan. Pasal 4. Perusahaan berkedudukan dan berkantor pusat di Jakarta, dan dapat mempunyai cabang, perwakilan atau koresponden di dalam negeri dengan persetujuan Menteri, dan di luar negeri dengan persetujuan Pemerintah. Tujuan dan lapangan usaha",
+     "content": "Tempat dan Kedudukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-105-tahun-1961/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Perusahaan berkedudukan dan berkantor pusat di Jakarta, dan dapat mempunyai cabang, perwakilan atau koresponden di dalam negeri dengan persetujuan Menteri, dan di luar negeri dengan persetujuan Pemerintah. Tujuan dan lapangan usaha",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -146,7 +157,16 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "(1) (2) (3) Antara anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis ke samping termasuk menantu dan ipar, kecuali jika diijinkan oleh Pemerintah. Jika sesudah pengangkatan mereka masuk periparan yang terlarang itu, maka untuk dapat melanjutkan jabatannya diperlukan ijin Pemerintah. Anggota Direksi tidak boleh merangkap jabatan lain, kecuali dengan ijin Menteri. Tidak termasuk dalam hal ini ialah jabatan yang dipikulkan oleh Pemerintah kepadanya. Anggota Direksi tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung pada perkumpulan/perusahaan lain yang berusaha dalam lapangan yang bertujuan mencari laba. (1) (2) (3) (4) (5) (1) (2) (3) (1) (3) Pasal 11. c. Anggota Direksi diangkat oleh Pemerintah atas usul Menteri untuk selama- lamanya 5 tahun. Setelah waktu itu berakhir anggota yang bersangkutan dapat diangkat kembali. Dalam hal-hal di bawah ini Pemerintah dapat memberhentikan anggota Direksi, meskipun waktu tersebut dalam ayat (1) belum berakhir: a. b. atas permintaan sendiri; karena tindakan yang merugikan Perusahaan atau Perusahaan Negara yang berada di dalam lingkungannya; karena tindakan atau sikap yang bertentangan dengan kepentingan Negara; karena meninggal dunia. d. Pemberhentian karena alasan tersebut ayat (2) sub b dan sub c, jika merupakan suatu pelanggaran dari peraturan hukum pidana, merupakan pemberhentian tidak dengan hormat. Sebelum pemberhentian karena alasan tersebut dalam ayat (2) sub b dan sub c dilakukan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, hal mana harus dilaksanakan dalam waktu satu bulan setelah anggota Direksi yang bersangkutan diberitahukan tentang niat pemberhentian itu oleh Menteri. Sebelum persoalan tersebut dalam ayat (4) diputus, maka Menteri dapat memberhentikan untuk sementara waktu anggota Direksi yang bersangkutan. Jika dalam waktu dua bulan setelah pemberhentian sementara dijatuhkan belum ada keputusan mengenai pemberhentian anggota Direksi berdasarkan ayat (3), maka pemberhentian sementara itu menjadi batal dan anggota Direksi yang bersangkutan dapat segera menjalankan jabatannya lagi, kecuali bilamana untuk keputusan pemberhentian tersebut diperlukan keputusan pengadilan dan hal itu harus diberitahukan kepada yang bersangkutan.",
+     "content": "(1) (2) (3) Antara anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis ke samping termasuk menantu dan ipar, kecuali jika diijinkan oleh Pemerintah. Jika sesudah pengangkatan mereka masuk periparan yang terlarang itu, maka untuk dapat melanjutkan jabatannya diperlukan ijin Pemerintah. Anggota Direksi tidak boleh merangkap jabatan lain, kecuali dengan ijin Menteri. Tidak termasuk dalam hal ini ialah jabatan yang dipikulkan oleh Pemerintah kepadanya. Anggota Direksi tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung pada perkumpulan/perusahaan lain yang berusaha dalam lapangan yang bertujuan mencari laba. (1) (2) (3) (4) (5) (1) (2) (3) (1) (3)",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-105-tahun-1961/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "c. Anggota Direksi diangkat oleh Pemerintah atas usul Menteri untuk selama- lamanya 5 tahun. Setelah waktu itu berakhir anggota yang bersangkutan dapat diangkat kembali. Dalam hal-hal di bawah ini Pemerintah dapat memberhentikan anggota Direksi, meskipun waktu tersebut dalam ayat (1) belum berakhir: a. b. atas permintaan sendiri; karena tindakan yang merugikan Perusahaan atau Perusahaan Negara yang berada di dalam lingkungannya; karena tindakan atau sikap yang bertentangan dengan kepentingan Negara; karena meninggal dunia. d. Pemberhentian karena alasan tersebut ayat (2) sub b dan sub c, jika merupakan suatu pelanggaran dari peraturan hukum pidana, merupakan pemberhentian tidak dengan hormat. Sebelum pemberhentian karena alasan tersebut dalam ayat (2) sub b dan sub c dilakukan, anggota Direksi yang bersangkutan diberi kesempatan untuk membela diri, hal mana harus dilaksanakan dalam waktu satu bulan setelah anggota Direksi yang bersangkutan diberitahukan tentang niat pemberhentian itu oleh Menteri. Sebelum persoalan tersebut dalam ayat (4) diputus, maka Menteri dapat memberhentikan untuk sementara waktu anggota Direksi yang bersangkutan. Jika dalam waktu dua bulan setelah pemberhentian sementara dijatuhkan belum ada keputusan mengenai pemberhentian anggota Direksi berdasarkan ayat (3), maka pemberhentian sementara itu menjadi batal dan anggota Direksi yang bersangkutan dapat segera menjalankan jabatannya lagi, kecuali bilamana untuk keputusan pemberhentian tersebut diperlukan keputusan pengadilan dan hal itu harus diberitahukan kepada yang bersangkutan.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -301,11 +321,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..25): [4, 11]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

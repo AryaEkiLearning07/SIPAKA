@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 27 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 252 Salinan sesuai dengan aslinya Deputi Bidang Kesejahteraan Rakyat Sekretariat Kabinet, ttd. Siswanto Roesyidi LAMPIRAN PERATURAN PRESIDEN REPUBLIK INDONESIA NOMOR 108 TAHUN 2013 TENTANG BENTUK DAN PENGELOLAAN PROGRAM JAMINAN SOSIAL ISI LAPORAN BENTUK LAPORAN PENGELOLAAN PROGRAM BPJS KATA PENGANTAR RINGKASAN PIMPINAN DAFTAR ISI DAFTAR GRAFIK DAN TABEL DAFTAR LAMPIRAN BAB I PENDAHULUAN A. Kondisi Umum B. Kondisi Perekonomian C. Visi dan Misi D. Susunan Direksi dan Dewan Pengawas E. Gambaran Singkat Kinerja BPJS BAB II ASPEK KELEMBAGAAN A. Organisasi dan Sumber Daya Manusia B. Sumber Daya Sarana C. Teknologi Informasi D. Manajemen Risiko E. Pengawasan Internal BAB III ASPEK PENGELOLAAN PROGRAM A. Realisasi Rencana Kerja Program B. Kinerja Operasional 1. Perkembangan Kepesertaan 2. Penerimaan Iuran 3. Pembayaran Manfaat Program 4. Manajemen Keluhan BAB IV … - 2 - BAB IV ASPEK KEUANGAN A. Dana Jaminan Sosial 1. Pendapatan Iuran 2. Biaya Manfaat dan Biaya Layanan Jaminan Sosial 3. Kinerja Investasi a. Dana ",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-108-tahun-2013",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 6,
-  "ayat_angka": 10,
-  "huruf": 5
+  "bab": 6,
+  "pasal": 9,
+  "ayat_angka": 30,
+  "huruf": 28,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -251,7 +253,463 @@
      "type": "PASAL",
      "orderIndex": 6,
      "label": "Pasal 6",
-     "content": "Bentuk laporan pengelolaan Program Jaminan Sosial oleh BPJS sebagaimana tercantum dalam",
+     "content": "Bentuk laporan pengelolaan Program Jaminan Sosial oleh BPJS sebagaimana tercantum dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini. BAB IV …",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-108-tahun-2013/bab-iv",
+   "type": "BAB",
+   "orderIndex": 4,
+   "label": "BAB IV",
+   "title": "ISI LAPORAN PENGELOLAAN PROGRAM",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-108-tahun-2013/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Laporan pengelolaan program terdiri atas Laporan Pengelolaan Program oleh BPJS Kesehatan dan Laporan Pengelolaan Program oleh BPJS Ketenagakerjaan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Isi laporan pengelolaan program sebagaimana dimaksud pada ayat (1) paling sedikit memuat: huruf d paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "pendahuluan; dana jaminan sosial yang mencakup:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "aspek kelembagaan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "aspek penyelenggaraan program;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "aspek keuangan; e.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-2/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "penutup. laporan tindak lanjut hasil pengawasan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pendahuluan sebagaimana dimaksud pada ayat (2) huruf a paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "kondisi umum;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "kondisi perekonomian;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "visi dan misi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "susunan Direksi dan Dewan Pengawas; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-3/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "gambaran singkat kinerja BPJS;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Aspek kelembagaan sebagaimana dimaksud pada ayat (2) huruf b paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "organisasi … organisasi dan sumber daya manusia;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "sumber daya sarana;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "sistem teknologi informasi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "sistem manajemen risiko; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-4/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "sistem pengawasan internal.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Aspek penyelenggaraan program sebagaimana dimaksud pada ayat (2) huruf c paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-5/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "realisasi rencana kerja program;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-5/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "kinerja operasional:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-1",
+       "type": "ANGKA",
+       "orderIndex": 1,
+       "label": "Angka 1",
+       "content": "perkembangan kepesertaan program; pendapatan iuran; pendapatan operasional;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-2",
+       "type": "ANGKA",
+       "orderIndex": 2,
+       "label": "Angka 2",
+       "content": "penerimaan iuran program; beban jaminan dan beban layanan jaminan sosial; pendapatan investasi;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-3",
+       "type": "ANGKA",
+       "orderIndex": 3,
+       "label": "Angka 3",
+       "content": "pembayaran manfaat program; beban penyisihan piutang iuran; biaya operasional;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-4",
+       "type": "ANGKA",
+       "orderIndex": 4,
+       "label": "Angka 4",
+       "content": "kualitas pelayanan; dan kinerja investasi: a) dana investasi; b) pendapatan investasi; dan c) beban investasi program. pendapatan dan biaya lainnya;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-5",
+       "type": "ANGKA",
+       "orderIndex": 5,
+       "label": "Angka 5",
+       "content": "manajemen keluhan. biaya operasional; surplus BPJS; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Aspek keuangan sebagaimana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-6",
+       "type": "ANGKA",
+       "orderIndex": 6,
+       "label": "Angka 6",
+       "content": "pendapatan dan beban lainnya; belanja barang modal.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-7",
+       "type": "ANGKA",
+       "orderIndex": 7,
+       "label": "Angka 7",
+       "content": "surplus dana jaminan sosial per program; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-8",
+       "type": "ANGKA",
+       "orderIndex": 8,
+       "label": "Angka 8",
+       "content": "laporan … laporan posisi pendanaan program yang terdiri atas: a) laporan posisi pendanaan program untuk BPJS Kesehatan memuat informasi mengenai likuiditas aset dan kecukupan aset netto dana jaminan sosial; b) laporan posisi pendanaan program untuk BPJS Ketenagakerjaan memuat informasi mengenai: 1) jumlah aset masing-masing dana jaminan sosial pada setiap periode jatuh tempo (maturitas); 2) jumlah liabilitas masing-masing dana jaminan sosial pada setiap periode jatuh tempo (maturitas); 3) tingkat likuiditas; dan 4) tingkat solvabilitas.",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/angka-8/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "dana BPJS mencakup:",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-7",
+       "type": "AYAT",
+       "orderIndex": 7,
+       "label": "Ayat (7)",
+       "content": "Laporan tindak lanjut hasil pengawasan sebagaimana dimaksud pada ayat (2) huruf e terdiri atas laporan:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-7/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Dewan Pengawas;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-7/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pengawasan Internal; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-7/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Pengawasan Eksternal.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-8",
+       "type": "AYAT",
+       "orderIndex": 8,
+       "label": "Ayat (8)",
+       "content": "Penutup … Penutup sebagaimana dimaksud pada ayat (2) huruf f paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-8/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "kesimpulan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "perpres-no-108-tahun-2013/pasal-7/ayat-8/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "hal yang perlu mendapat perhatian Pemerintah.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-108-tahun-2013/bab-v",
+   "type": "BAB",
+   "orderIndex": 5,
+   "label": "BAB V",
+   "title": "KETENTUAN LAIN-LAIN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-108-tahun-2013/pasal-8",
+     "type": "PASAL",
+     "orderIndex": 8,
+     "label": "Pasal 8",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-8/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Laporan pengelolaan program BPJS merupakan bagian dari pertanggungjawaban atas pelaksanaan tugas BPJS.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-8/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pertanggungjawaban sebagaimana dimaksud pada ayat (1) selain memuat laporan pengelolaan program BPJS juga memuat laporan keuangan BPJS yang telah diaudit oleh akuntan publik.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-8/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Pertanggungjawaban BPJS sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dituangkan dalam bentuk laporan tahunan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-108-tahun-2013/pasal-8/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Laporan sebagaimana dimaksud pada ayat (3) disampaikan kepada Presiden dengan tembusan DJSN.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-108-tahun-2013/bab-vi",
+   "type": "BAB",
+   "orderIndex": 6,
+   "label": "BAB VI",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-108-tahun-2013/pasal-9",
+     "type": "PASAL",
+     "orderIndex": 9,
+     "label": "Pasal 9",
+     "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 27 Desember 2013 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 27 Desember 2013 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2013 NOMOR 252 Salinan sesuai dengan aslinya Deputi Bidang Kesejahteraan Rakyat Sekretariat Kabinet, ttd. Siswanto Roesyidi",
      "versionTag": "ORIGINAL",
      "children": []
     }

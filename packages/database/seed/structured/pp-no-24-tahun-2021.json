@@ -1,12 +1,10 @@
 {
  "slug": "pp-no-24-tahun-2021",
  "preamble": {
-  "menimbang": [
-   "Menimbang"
-  ],
+  "menimbang": [],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 2 Februari 2O2L MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK TNDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 34 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA De Perundang-undangan dan istrasi Hukum, na Djaman SK No 085127 A PRES IDEN REPUBLIK INDONESIA PENJELASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 24 TAHUN 2021 TENTANG TATA CARA PENGENAAN SANKSI ADMINISTRATIF DAN TATA CARA PENERIMAAN NEGARA BUKAN PAJAK YANG BERASAL DARI DENDA ADMINISTRATIF DI BIDANG KEHUTANAN I. UMUM Kebijakan pembangunan di bidang kehutanan mengamanatkan bahwa dalam rangka mengoptimalkan peran dan fungsi Hutan dalam mendukung keberlanjutan pembangunan dan menjaga fungsi ekologis Hutan sebagai penyangga kehidupan, seluruh kegiatan usaha di dalam Kawasan Hutan wajib memiliki perrzinan berusaha di bidang kehutanan, persetujuan Menteri, kerja sama, atau kemitraan di bidang kehutanan dengan ancaman sanksi pidana bagi siapapun yang melakukan pelanggaran. Dalam kenyataannya, tidak jarang ditemukan adanya kegiatan usaha di dalam Kawasan Hutan yang tidak memiiiki perrzinan dimaksud. Berdasarkan hasil id",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-24-tahun-2021",
@@ -24,10 +22,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 5,
-  "pasal": 39,
-  "ayat_angka": 124,
-  "huruf": 83
+  "bab": 8,
+  "pasal": 60,
+  "ayat_angka": 148,
+  "huruf": 117,
+  "pasal_di_pdf": 62,
+  "cakupan": 0.968
  },
  "nodes": [
   {
@@ -603,7 +603,16 @@
      "type": "PASAL",
      "orderIndex": 10,
      "label": "Pasal 10",
-     "content": "Inventarisasi data dan informasi kegiatan usaha perkebunan kelapa sawit yang telah terbangun di dalam Kawasan Hutan yang tidak sesuai Rencana Tata Ruang sebagaimana dimaksud dalam Pasal 7 huruf b tercliri atas: a. trdak tumpang-tindih dengan keberaclaan Perizinan di bidang kehutanan; dan b. tumpang-tindih dengan keberadaan Perizinan di bidang kehutanan. Pasal 1 1 Inventarisasi data dan informasi kegiatan usaha perkebunan kelapa sawit yang telah terbangun di dalam Kawasan Hutan sebagaimana dimaksud dalam Pasal 10 huruf a dan huruf b berada di dalam: a. Kawasan Hutan Produksi; b. Kawasan Hutan Lindung; dan/atau c. Kawasan Hutan Konservasi. Paragraf 4 SK No 089097 A REPUBLIK INDONESIA -t2- Paragraf 4 Tata Cara Inventarisasi Data dan Informasi",
+     "content": "Inventarisasi data dan informasi kegiatan usaha perkebunan kelapa sawit yang telah terbangun di dalam Kawasan Hutan yang tidak sesuai Rencana Tata Ruang sebagaimana dimaksud dalam Pasal 7 huruf b tercliri atas: a. trdak tumpang-tindih dengan keberaclaan Perizinan di bidang kehutanan; dan b. tumpang-tindih dengan keberadaan Perizinan di bidang kehutanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-11",
+     "type": "PASAL",
+     "orderIndex": 11,
+     "label": "Pasal 11",
+     "content": "Inventarisasi data dan informasi kegiatan usaha perkebunan kelapa sawit yang telah terbangun di dalam Kawasan Hutan sebagaimana dimaksud dalam Pasal 10 huruf a dan huruf b berada di dalam: a. Kawasan Hutan Produksi; b. Kawasan Hutan Lindung; dan/atau c. Kawasan Hutan Konservasi. Paragraf 4 SK No 089097 A REPUBLIK INDONESIA -t2- Paragraf 4 Tata Cara Inventarisasi Data dan Informasi",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -815,7 +824,63 @@
      "label": "Pasal 17",
      "content": "Data dan informasi kegiatan usaha di dalam Kawasan Hutan yang tidak memiliki Perizitan Ci bidang kehutanan yang ielah disusun berdasarkan klasifikasi sebagaimana dimaksud dalam Pasal 16 ditetapkan oleh Menteri.",
      "versionTag": "ORIGINAL",
-     "children": []
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Verifikasi dan validasi data dan informasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam melakukan verifikasi dan validasi data dan informasi sebagaimana dimaksud pada ayat (2) , Menteri membentuk tim yang terdiri atas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-3/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Polisi Kehutanan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-3/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Pejabat Pengawas Lingkungan Hidup;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-3/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Pejabat Penyidik Pegawai Negeri Sipil Lingkungan Hidup dan Kehutanan; dan/atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-17/ayat-3/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "Pejabat lain yang ditunjuk.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -1111,7 +1176,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Verifikasi fakta lapangan sebagaimana dimaksud dalam Pasal 2l ayat (2), dilakukan oleh Menteri terhadap kesesuaian antara persyaratan administratif dan teknis dengan fakta lapangan. Berdasarkan hasil verifikasi administratif dan teknis sebagaimana dimaksud dalam Pasal 22 ayat (4), Menteri menerbitkan surat perintah peiunasan tagihan PSDH dan DR.",
+       "content": "Verifikasi fakta lapangan sebagaimana dimaksud dalam Pasal 2l ayat (2), dilakukan oleh Menteri terhadap kesesuaian antara persyaratan administratif dan teknis dengan fakta lapangan.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -1120,37 +1185,9 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Menteri dalam melakukan verifikasi fakta lapangan sebagaimana dimaksud pada ayat (1), membentuk tim terpadu. Surat perintah pelunasan tagihan PSDH dan DR sebagaimana dimaksud pada ayat (1) memuat:",
+       "content": "Menteri dalam melakukan verifikasi fakta lapangan sebagaimana dimaksud pada ayat (1), membentuk tim terpadu.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-23/ayat-2/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "identitas Setiap Orang;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-23/ayat-2/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "besaran tagihan PSDH dan DR yang harus dilunasi; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-23/ayat-2/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "jangka waktu pelunasan. Bagian SK No 085115 A REPUBLIK INDONESIA Bagian Keenam Pelunasan Provisi Sumber Daya Hutan dan Dana Reboisasi",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       },
       {
        "canonicalPath": "pp-no-24-tahun-2021/pasal-23/ayat-3",
@@ -1312,9 +1349,65 @@
        "type": "AYAT",
        "orderIndex": 8,
        "label": "Ayat (8)",
-       "content": "Dalam hal lzin Lokasi dan/atau izin usaha di bidang perkebunan terbit terlebih dahulu daripada Perizinan di bidang kehutanan sebagaimana dimaksud pada ayat (6) huruf b berupa izin pinjam pakai Kawasan Hutan yang dimiliki oleh Pemerintah, Pemerintah Daerah, atau merupakan proyek strategis nasional, luasan areal permohonan Persetujuan Pelepasan Kawasan Hutan produksi atau permohonan Persetujuan Melanjutkan Kegiatan Usaha di dalam kawasan Hutan Lindung dan/atau kawasan Hutan Konservasi dikurangi dengan luasan areal izin pinjam pakai Kawasan Hutan. Bagian Kelima Penerbitan Surat Perintah Tagihan Pelunasan Provisi Sumber Daya Hutan dan Dana Reboisasi Pasal24",
+       "content": "Dalam hal lzin Lokasi dan/atau izin usaha di bidang perkebunan terbit terlebih dahulu daripada Perizinan di bidang kehutanan sebagaimana dimaksud pada ayat (6) huruf b berupa izin pinjam pakai Kawasan Hutan yang dimiliki oleh Pemerintah, Pemerintah Daerah, atau merupakan proyek strategis nasional, luasan areal permohonan Persetujuan Pelepasan Kawasan Hutan produksi atau permohonan Persetujuan Melanjutkan Kegiatan Usaha di dalam kawasan Hutan Lindung dan/atau kawasan Hutan Konservasi dikurangi dengan luasan areal izin pinjam pakai Kawasan Hutan. Bagian Kelima Penerbitan Surat Perintah Tagihan Pelunasan Provisi Sumber Daya Hutan dan Dana Reboisasi",
        "versionTag": "ORIGINAL",
        "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-24/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Berdasarkan hasil verifikasi administratif dan teknis sebagaimana dimaksud dalam Pasal 22 ayat (4), Menteri menerbitkan surat perintah peiunasan tagihan PSDH dan DR.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-24/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Surat perintah pelunasan tagihan PSDH dan DR sebagaimana dimaksud pada ayat (1) memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-24/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "identitas Setiap Orang;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-24/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "besaran tagihan PSDH dan DR yang harus dilunasi; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-24/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "jangka waktu pelunasan. Bagian SK No 085115 A REPUBLIK INDONESIA Bagian Keenam Pelunasan Provisi Sumber Daya Hutan dan Dana Reboisasi",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
       }
      ]
     },
@@ -1360,11 +1453,20 @@
      "type": "PASAL",
      "orderIndex": 26,
      "label": "Pasal 26",
-     "content": "Setelah menerima pelaporan pelunasan tagihan PSDH dan DR sebagaimana dimaksud dalam Pasal 25 ayat (4), Menteri menerbitkan: a. Persetujuan SK No 089109 A REPUBLIK INDONESlA a. Persetujuan Pelepasan Kawasan Hutan di dalam kawasan Hutan Produksi; atau b.PersetujuanMelanjutkanKegiatanUsahadidalam kawasan Hutan Lindung dan/atau kawasan Hutan Konservasi. Paragraf 2 Penerbitan Persetujuan Kegiatan Usaha yang Tumpang-TindihdenganPerizinandiBidangKehutanan Pasal27 (21",
+     "content": "Setelah menerima pelaporan pelunasan tagihan PSDH dan DR sebagaimana dimaksud dalam Pasal 25 ayat (4), Menteri menerbitkan: a. Persetujuan SK No 089109 A REPUBLIK INDONESlA a. Persetujuan Pelepasan Kawasan Hutan di dalam kawasan Hutan Produksi; atau b.PersetujuanMelanjutkanKegiatanUsahadidalam kawasan Hutan Lindung dan/atau kawasan Hutan Konservasi. Paragraf 2 Penerbitan Persetujuan Kegiatan Usaha yang Tumpang-TindihdenganPerizinandiBidangKehutanan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-27",
+     "type": "PASAL",
+     "orderIndex": 27,
+     "label": "Pasal 27",
+     "content": "(21",
      "versionTag": "ORIGINAL",
      "children": [
       {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-26/ayat-1",
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-27/ayat-1",
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
@@ -1372,7 +1474,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-26/ayat-1/huruf-a",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-27/ayat-1/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -1381,7 +1483,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-26/ayat-1/huruf-b",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-27/ayat-1/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -1390,7 +1492,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-26/ayat-1/huruf-c",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-27/ayat-1/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -1751,64 +1853,9 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Verifikasi dan validasi data dan informasi sebagaimana dimaksud dalam Pasal 33 ayat (3) huruf a, dilakukan terhadap data dan informasi yang tertuang dalam penetapan Menteri sebagaimana dimaksud dalam Pasal 17.",
+       "content": "Verifikasi dan validasi data dan informasi sebagaimana dimaksud dalam Pasal 33 ayat (3) huruf a, dilakukan terhadap data dan informasi yang tertuang dalam penetapan Menteri sebagaimana dimaksud dalam",
        "versionTag": "ORIGINAL",
        "children": []
-      },
-      {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-2",
-       "type": "AYAT",
-       "orderIndex": 2,
-       "label": "Ayat (2)",
-       "content": "Verifikasi dan validasi data dan informasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-3",
-       "type": "AYAT",
-       "orderIndex": 3,
-       "label": "Ayat (3)",
-       "content": "Dalam melakukan verifikasi dan validasi data dan informasi sebagaimana dimaksud pada ayat (2) , Menteri membentuk tim yang terdiri atas:",
-       "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-3/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "Polisi Kehutanan;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-3/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "Pejabat Pengawas Lingkungan Hidup;",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-3/huruf-c",
-         "type": "HURUF",
-         "orderIndex": 3,
-         "label": "Huruf c",
-         "content": "Pejabat Penyidik Pegawai Negeri Sipil Lingkungan Hidup dan Kehutanan; dan/atau",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-34/ayat-3/huruf-d",
-         "type": "HURUF",
-         "orderIndex": 4,
-         "label": "Huruf d",
-         "content": "Pejabat lain yang ditunjuk.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
       }
      ]
     },
@@ -2167,7 +2214,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah yang berada di: Dalam hal kegiatan usaha di dalam Kawasan Hutan yang tidak memiliki Perizinan di bidang kehutanan sebagaimana dimaksud dalam Pasal 3 ayat (3) dilakukan oleh orang perseorangan yang bertempat tinggal di dalam dan/atari di sekitar Kawasan Hutan paling singkat 5 (lima) tahun secara terus menerus dengan luasan paling banyak 5 (lima) hektar, dikecualikan dari Sanksi Administratif dan diselesaikan melalui penataan Kawasan Hutan.",
+       "content": "Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah yang berada di:",
        "versionTag": "ORIGINAL",
        "children": [
         {
@@ -2193,14 +2240,33 @@
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
-         "content": "Hutan Konservasi diselesaikan dengan mekanisme kerja sama. (21 Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah sebagaimana dimaksud pada ayat (1) tidak dikenai kewajiban pembayaran Denda Administratif dan Menteri rrrenerbitkan Surat Pemberitahuan untuk mengurus perizinan. Paragraf 3 Tata Cara Penyelesaian Kegiatan Usaha Masyarakat yang Bertempat Tinggal di dalam dan/atau di Sekitar Kawasan Hutan Pasal 4 l",
+         "content": "Hutan Konservasi diselesaikan dengan mekanisme kerja sama. (21 Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah sebagaimana dimaksud pada ayat (1) tidak dikenai kewajiban pembayaran Denda Administratif dan Menteri rrrenerbitkan Surat Pemberitahuan untuk mengurus perizinan. Paragraf 3 Tata Cara Penyelesaian Kegiatan Usaha Masyarakat yang Bertempat Tinggal di dalam dan/atau di Sekitar Kawasan Hutan",
          "versionTag": "ORIGINAL",
          "children": []
         }
        ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-41",
+     "type": "PASAL",
+     "orderIndex": 41,
+     "label": "Pasal 41",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal kegiatan usaha di dalam Kawasan Hutan yang tidak memiliki Perizinan di bidang kehutanan sebagaimana dimaksud dalam Pasal 3 ayat (3) dilakukan oleh orang perseorangan yang bertempat tinggal di dalam dan/atari di sekitar Kawasan Hutan paling singkat 5 (lima) tahun secara terus menerus dengan luasan paling banyak 5 (lima) hektar, dikecualikan dari Sanksi Administratif dan diselesaikan melalui penataan Kawasan Hutan.",
+       "versionTag": "ORIGINAL",
+       "children": []
       },
       {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-2",
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-2",
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
@@ -2208,7 +2274,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-2/huruf-a",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-2/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -2217,7 +2283,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-2/huruf-b",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-2/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -2228,7 +2294,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-3",
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-3",
        "type": "AYAT",
        "orderIndex": 3,
        "label": "Ayat (3)",
@@ -2236,7 +2302,7 @@
        "versionTag": "ORIGINAL",
        "children": [
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-3/huruf-a",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-3/huruf-a",
          "type": "HURUF",
          "orderIndex": 1,
          "label": "Huruf a",
@@ -2245,7 +2311,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-3/huruf-b",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-3/huruf-b",
          "type": "HURUF",
          "orderIndex": 2,
          "label": "Huruf b",
@@ -2254,7 +2320,7 @@
          "children": []
         },
         {
-         "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-3/huruf-c",
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-3/huruf-c",
          "type": "HURUF",
          "orderIndex": 3,
          "label": "Huruf c",
@@ -2265,7 +2331,7 @@
        ]
       },
       {
-       "canonicalPath": "pp-no-24-tahun-2021/pasal-40/ayat-5",
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-41/ayat-5",
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
@@ -2347,7 +2413,705 @@
      "type": "PASAL",
      "orderIndex": 43,
      "label": "Pasal 43",
-     "content": "(1) Dend.a Administratif sebagaimana dimaksud dalam Pasal 33 ayat (1) huruf b ditetapkan berdasarkan formula perhitungan sebagaimana tercantum dalam",
+     "content": "(1) Dend.a Administratif sebagaimana dimaksud dalam Pasal 33 ayat (1) huruf b ditetapkan berdasarkan formula perhitungan sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini. (s) menggunakan jasa Penaksir menentukan besaran Denda (21 Pemerintah daPat (appraisal) dalam Administratif. Dalam hal kegiatan usaha belum beroperasi dan tidak dapat ditentukan besaran keuntungan, perhitungan keuntungan per tahun per hektar disetarakan dengan sepuluh kali besaran Tarif PNBP Penggunaan Kawasan Hutan sebagaimana diatur dalam peraturan perundang-undangan di bidang jenis dan tarif atas jenis PNBP yang berasal dari Penggunaan Kawasan Hutarr. Setiap Orang yang melakukan kegiatan usaha di Kawasan Hutan tanpa memiliki Perizinan di bidang kehutanan yang atas inisiatif sendiri melaporkan kegiatan usahanya kepada Menteri dan melunasi nenda Administratif dalam jangka waktu 6 (enam) bulan sejak berlakunya Peraturan Pemerintah ini diberikan insentif berupa keringanan pengenaan denda dengan penetapan tarif Denda Administratif sebesar 2OVo (dua puluh persen) sebagaimana dimaksud dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini. (4) BABVI... SK No 085271 A REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-2021/bab-vi",
+   "type": "BAB",
+   "orderIndex": 6,
+   "label": "BAB VI",
+   "title": "REPUBLIK INDONESIA",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-44",
+     "type": "PASAL",
+     "orderIndex": 44,
+     "label": "Pasal 44",
+     "content": "PSDH dan DR sebagaimana dimaksud dalam Pasal 25 ayat (3) dan Denda Administratif sebagaimana dimaksud dalam Pasal 30 ayat (3) dan Pasal 35 ayat (4) merupakan PNBP Kementerian yang menyelenggarakan urusan pemerintahan di bidang lingkungan hidup dan kehutanan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-45",
+     "type": "PASAL",
+     "orderIndex": 45,
+     "label": "Pasal 45",
+     "content": "Penggunaan PNBP sebagaimana dimaksud dalam Pasal 44 dilakukan sesuai dengan peraturan pcrundang-undangan di bidang PNBP.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-2021/bab-vii",
+   "type": "BAB",
+   "orderIndex": 7,
+   "label": "BAB VII",
+   "title": "PAKSAAN PEMERINTAH",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-46",
+     "type": "PASAL",
+     "orderIndex": 46,
+     "label": "Pasal 46",
+     "content": "Paksaan pemerintah sebagaimana dimaksud dalam Pasal 35 ayat (3) hurr.rf c angka 2, dilakukan terhadap Setiap Orang yang melakukan pelanggaran atau kegiatan usaha di dalam Kawasan Hutan yang tidak memiliki Perizinan di bidang kehutanan, berupa: a. pemblokiran; b. pencegahan ke luar negeri; c. penyitaan aset; dan/atau d. paksa badan (gijzeling). Bagian SK No 089122 A REPUBLIK lNDONESlA Bagian Kedua Pemblokiran Pasal 4T (1) (2) Pemblokiran sebagaimana dimaksud dalam Pasal 46 huruf a, dilakukan terhadap rekening bank, akta pendirian, dan/atau akta perubahan terakhir perusahaan. Pemblokiran sebagaimana dimaksud pada ayat (1), dilakukan oleh instansi yang berwenang atas permintaan Menteri. Bagian Ketiga Pencegahan ke Luar Negeri",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-48",
+     "type": "PASAL",
+     "orderIndex": 48,
+     "label": "Pasal 48",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-48/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Pencegahan ke luar negeri sebagaimana dimaksud dalam Pasal 46 huruf b dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang keimigrasian atas permintaan Menteri'",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-48/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Permintaan Menteri sebagaimana dimaksud pada ayat (1), paling sedikit memuat: a nama; umur; b",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-48/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "pekerjaan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-48/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "alamat;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-48/ayat-2/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "jenis kelamin; dan f. kewarganegaraan, dari orang atau pengurus perusahaan. (3) Dalam hal keputusan pencegahan telah habis masa berlakunya, Menteri dapat mengajukan permohonan perpanjangan pencegahan ke luar negeri. Bagian SK No 085270 A REPUBLIK INDONESIA Bagian Keempat Penyitaan Aset",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-49",
+     "type": "PASAL",
+     "orderIndex": 49,
+     "label": "Pasal 49",
+     "content": "(1) (2) (3) Penyitaan aset sebagaimana dimaksud dalam Pasal 46 huruf c, dilakukan oleh Menteri dengan menerbitkan surat perintah pelaksanaan penyitaan aset. Dalam melakukan penyitaan aset, Menteri membentuk tim yang terdiri atas: a. Pejabat Penyidik Pegawai Negeri Sipil Lingkungan Hidup dan Kehutanan; b. Polisi Kehutanan; dan/atau c. Pejabat Pengawas Lingkungan Hidup. Pelaksanaan penyitaan aset dilengkapi dengan berita acara pelaksanaan sita.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-50",
+     "type": "PASAL",
+     "orderIndex": 50,
+     "label": "Pasal 50",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-50/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penyitaan aset dapat dilaksanakan terhadap barang milik Setiap Orang yang berada di tempat tinggal, tempat usaha, tempat kedudukan, atau di tempat lain termasuk di areal pelabuhan, baik yang penguasaannya berada di tangan pihak lain atau yang dibebani dengan hak tanggungan sebagai jaminan pelunasan utang tertentu, beruPa:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-50/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "barang bergerak termasuk mobil, perhiasan, uang tunai, deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu, obligasi, saham, atau surat berharga lainnya, piutang, akta perusahaan dan penyertaan modal pada perusahaan lain; dan/atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-50/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "barang tidak bergerak termasuk tanah, bangunan, dan kapal dengan isi kotor tertentu'",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-50/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Penyitaan . SK No 085269 A REPUBLIK INDONESlA (21 Penyitaan aset sebagaimana dimaksud pada ayat (1) dilaksanakan sampai dengan nilai barang yang disita diperkirakan cukup untuk melunasi Denda Administratif.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-51",
+     "type": "PASAL",
+     "orderIndex": 51,
+     "label": "Pasal 51",
+     "content": "Menteri dapat menitipkan barang yang telah disita kepada Setiap Orang atau disimpan di kantor kementerian yang menyelenggarakan urusan pemerintahan di bidang lingkungan hidup dan kehutanan danf atau di tempat lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-52",
+     "type": "PASAL",
+     "orderIndex": 52,
+     "label": "Pasal 52",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-52/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Setiap Orang sebagaimana dimaksud dalam Pasal 51 dilarang:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-52/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "memindahkan hak, memindahtangankan, menyewakan, meminjamkan, atau merusak barang yang telah disita;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-52/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "membebani barang yang telah disita dengan hak jaminan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-52/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "merusak, mencabut, atau menghilangkan salinan berita acara pelaksanaan sita atau segel sita yang telah ditempel pada barang sitaan. (21 Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-53",
+     "type": "PASAL",
+     "orderIndex": 53,
+     "label": "Pasal 53",
+     "content": "Pelaksanaan penyitaan aset dilakukan sesuai dengan ketentuan peraturan perundang-undangan di bidang sita jaminan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-54",
+     "type": "PASAL",
+     "orderIndex": 54,
+     "label": "Pasal 54",
+     "content": "SK No 085295 A PRES I DEN REPUBLIK INDONESIA",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal Denda Administratif tidak dilunasi setelah dilakukan penyitaan aset, Menteri melakukan penjualan secara lelang terhadap barang yang disita melalui Kantor Lelang Negara. dan ayat (2) cligunakan untuk membayar Denda Administratif. (41 Barang yang drsita sebagaimana dimaksud pada avat (21 dipergunakan untuk membayar Denda Administratrf dengan cara:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "uang t.unai di.sctor kc kas negara;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "deposito berjangka, tabungan, saldo rekening koran, giro, atatr bentuk lainnya yang dipersamakan dengarr itu, dipiirdahbukukan ke rekening kas umum negara atas permintaan Menteri kepada bank yang bcrsangkutan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "obligasi .,. . SK No 089126 A REPUBLIK INDONESIA -4t- C def obiigasi, saham, atau surat berharga lainnya yang diperdagangkan di bursa efek dijual di bursa efek atas permintaan Menteri; obligasi, saham, atau surat berharga lainnya yang tidak diperdagangkan di bursa efek segera drjual oleh Menteri; piutang dibuatkan berita acara persetujuan tentang pengalihan hak menagih dari Setiap Orang kepada Menteri; dan penyertaan modal pada perusahaan lain dibuatkan akta persetujurin pengalihan hak menjual dari Setiap Orang kepada Menteri.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Dalam hal barang yang disita, berupa: tabungan;",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "uang tunai;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "deposito berjangka; c.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "saldo rekening koran;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "giro;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-f",
+         "type": "HURUF",
+         "orderIndex": 6,
+         "label": "Huruf f",
+         "content": "akta perusahaan atau bentuk lainnya yang dipersamakan dengan itu;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-g",
+         "type": "HURUF",
+         "orderIndex": 7,
+         "label": "Huruf g",
+         "content": "obligasi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-h",
+         "type": "HURUF",
+         "orderIndex": 8,
+         "label": "Huruf h",
+         "content": "saham; i. j.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-2/huruf-k",
+         "type": "HURUF",
+         "orderIndex": 11,
+         "label": "Huruf k",
+         "content": "penyertaan modal pacra perusahaan, dikecualikan surat berharga lainnya; piutang; atau dari penjualan secara ielang.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-54/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Barang yang disita sebagairrrana dimaksud pada ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-55",
+     "type": "PASAL",
+     "orderIndex": 55,
+     "label": "Pasal 55",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-55/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penjualan secara lelang terhadap barang yang disita sebagaimana dimaksud dalam Pasal 54 ayat (1) dilaksanakan paling lama 30 (tiga puluh) hari sejak penyitaan aset dilakukan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-55/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Menteri yang bertindak sebagai penjual atas barang yang disita mengajukan permintaan lelang kepada Kantor Lelang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-56",
+     "type": "PASAL",
+     "orderIndex": 56,
+     "label": "Pasal 56",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-56/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Hasil penjualan secara lelang digrnakan untuk membayar Denda Administratif. (21 Dalam hal hasil penjualan secara lelang sudah mencapai jumlah yang cukup untuk melunasi Denda Administratif, pelaksanaan lelang dihentikan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-56/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Menteri segera mengembalikan sisa barang hasil penyitaan aset beserta kelebihan uang hasil penjualan secara lelang kepada Setrerp Orang setelah pelaksanaan lelang.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-57",
+     "type": "PASAL",
+     "orderIndex": 57,
+     "label": "Pasal 57",
+     "content": "SK No 089127 A REPUBLIK INDONESIA Ketentuan lebitr lanjut mengenai tata cara pelaksanaan lelang dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Bagian Kelima Paksa Badan",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-58",
+     "type": "PASAL",
+     "orderIndex": 58,
+     "label": "Pasal 58",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal Setiap Orang",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "tidak memenuhi kewajiban pembayaran Sanksi Administratif dengan nilai parling sedikit Rp1.000.000.000,00 (satu miliar rupiah); dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "tidak mempunyai itikad baik untuk membayar Denda Administratif, Menteri menerbitkan Surar. Peringatan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Peringatan sebagaimana dimaksud pada ayat (1), diberikan untuk jangka u.aktu 14 (empat belas) hari.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Dalam hal jangka waktu sebagaimana dimaksud pada ayat (21 berakhir, Setiap Orang tidak melunasi Denda Administratif, Menteri menerbitkan surat perintah paksa badan untuk pengenaan paksa badan (gijzeling) sebagaimana dimaksud dalam Pasal 46 huruf d.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-4",
+       "type": "AYAT",
+       "orderIndex": 4,
+       "label": "Ayat (4)",
+       "content": "Surat perintah patksa badan sebagaimana dimaksud pada ayat (3), paling sedikit memuat:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-4/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "identitas orang atau pengurus perusahaan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-4/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "alasan paksa badan;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-4/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "jangka waktu paksa badan; dan",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-4/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "tempat paksa badan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-5",
+       "type": "AYAT",
+       "orderIndex": 5,
+       "label": "Ayat (5)",
+       "content": "Pelaksanaan SK No 089128 A REPUBLIK INDONESIA Pelaksanaan paksa badan sebagaimana dimaksud pada ayat (3) dilakukan oleh Pejabat Penyidik Pegawai Negeri Sipil Lingkungan Hidup dan Kehutanan, Polisi Kehutanan dan/atau Pejabat Pengawas Lingkungan Hidup.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-58/ayat-6",
+       "type": "AYAT",
+       "orderIndex": 6,
+       "label": "Ayat (6)",
+       "content": "Pelaksanaan paksa badan sebagaimana dimaksud pada ayat (5) dapat dilakukan dengan meminta bantuan kepada Kepolisian Negara Republik Indonesia dan/atau Tentara Nasional Indonesia. (71 Jangka waktu pelaksanaan paksa badan paling lama 6 (enam) bulan dan dapat diperpanjang paling lama 6 (enam) bulan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-59",
+     "type": "PASAL",
+     "orderIndex": 59,
+     "label": "Pasal 59",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Setiap Orang yang dikenai sanksi paksa badan sebagaimana dimaksud dalam Pasal 58 ayat (3) dilepas:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "apabila Setiap Orang telah melunasi pembayaran Denda Administratif;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "apabila jangka waktu yang ditetapkan dalam surat perintah paksa badan berakhir;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-1/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-1/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "berdasarkan pertimbangan tertentu dari Menteri.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Pertimbangan tertentu dari Menteri sebagaimana dimaksud pada ayat (1) huruf d diberikan apabila:",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "Setiap Orang sudah membayar 5O%o (lima puluh persen) atau lebih dari jumlah Denda Administratif dan sisanya dilunasi dengan cara mengangsur;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "Setiap SK No 085293 A REPUBLIK INDONESIA Setiap Oran^g sanggup melunasi Denda Adminrstratif dengan menyerahkan bank garansi;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2/huruf-c",
+         "type": "HURUF",
+         "orderIndex": 3,
+         "label": "Huruf c",
+         "content": "Setiap Orang sanggup melunasi Denda Administratif dengan menyerahkan harta kekayaannya yang sama nilainya dengan Denda Administratif;",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2/huruf-d",
+         "type": "HURUF",
+         "orderIndex": 4,
+         "label": "Huruf d",
+         "content": "orang atau pengurus perusahaan yang berumur 70 (tujuh puluh) tahun atau lebih; dan/atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-2/huruf-e",
+         "type": "HURUF",
+         "orderIndex": 5,
+         "label": "Huruf e",
+         "content": "orang atau pengurus perusahaan dengan alasan kesehatan yang dibuktikan dengan surat keterangan doktcr.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-24-tahun-2021/pasal-59/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Menteri memberitahukan pelepasan serta alasan sebagaimana dimaksud pada ayat (1) atau pertimbangan sebagaimana climaksud pada ayat (21 secara tertulis kepada pimpinan tempat paksa badan.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-60",
+     "type": "PASAL",
+     "orderIndex": 60,
+     "label": "Pasal 60",
+     "content": "Paksa badan terhadap orang atau pengurLls perusahaan tidak mengakibatkan hapusnya sanksi Denda Administratif.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-24-tahun-2021/bab-viii",
+   "type": "BAB",
+   "orderIndex": 8,
+   "label": "BAB VIII",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-24-tahun-2021/pasal-61",
+     "type": "PASAL",
+     "orderIndex": 61,
+     "label": "Pasal 61",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No 089130 A PRES IOEN REPUBLIK INDONESIA Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam kmbaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 2 Februari 2O2l PRESIDEN REPUBLIK INDONESIA, ttd JOKO WIDODO Diundangkan di Jakarta pada tanggal 2 Februari 2O2L MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK TNDONESIA, ttd YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2O2I NOMOR 34 Salinan sesuai dengan aslinya KEMENTERIAN SEKRETARIAT NEGARA REPUBLIK INDONESIA De Perundang-undangan dan istrasi Hukum, na Djaman SK No 085127 A REPUBLIK INDONESIA",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -2358,7 +3122,7 @@
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..43): [11, 24, 27, 41]"
+   "PASAL GAP (nomor hilang dari 1..61): [47]"
   ],
   "publishMode": "QUARANTINE"
  }

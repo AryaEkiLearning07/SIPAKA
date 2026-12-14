@@ -27,18 +27,212 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 11,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk mengusahakan penyelesaian soal─soal di bidang ekonomi dan keuangan oleh Kabinet Republik Indonesia secara terkoordinasi dibentuk sebuah Badan Ekonomi dan Keuangan, yang dapat disebut dengan singkat B.E.K. B.E.K. terdiri dari: a. b. suatu Sidang Inti dan suatu Sidang Paripurna",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Sidang Inti B.E.K. terdiri dari: 1. 2. 3. 4. 5. 6. 7. 8. 9. Wakil Perdana Menteri III atas nama Presidium Kabinet selaku Ketua merangkap Anggota, Menteri Koordinator Keuangan selaku Wakil Ketua merangkap Anggota, Menteri koordinator Luar Negeri/Hubungan Ekonomi Luar Negeri selaku Anggota. Menteri Koordinator Distribusi selaku Anggota, Menteri Koordinator Pembangunan selaku Anggota, Menteri Koordinator Pertanian/Agraria selaku Anggota, Menteri Koordinator/Ketua Pimpinan Badan Pemeriksa Keuangan selaku Anggota, Menteri Koordinator Urusan Perencanaan Pembangunan Nasional selaku Anggota, Menteri/Penasehat Pengerahan Funds and Forces selaku Anggota, Presiden/Perdana Menteri Urusan Sidang Paripurna B.E.k. terdiri dari:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-10",
+     "type": "ANGKA",
+     "orderIndex": 10,
+     "label": "Angka 10",
+     "content": "Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-11",
+     "type": "ANGKA",
+     "orderIndex": 11,
+     "label": "Angka 11",
+     "content": "Menteri Urusan Anggaran Negara selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-12",
+     "type": "ANGKA",
+     "orderIndex": 12,
+     "label": "Angka 12",
+     "content": "Menteri Urusan Bank Sentral/Gubernur Bank Indonesia selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-13",
+     "type": "ANGKA",
+     "orderIndex": 13,
+     "label": "Angka 13",
+     "content": "Menteri Perdagangan selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-14",
+     "type": "ANGKA",
+     "orderIndex": 14,
+     "label": "Angka 14",
+     "content": "Menteri Negara/Menteri─menteri Negara diperbantukan Presidium Kabinet selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-15",
+     "type": "ANGKA",
+     "orderIndex": 15,
+     "label": "Angka 15",
+     "content": "Presiden Direktur, Bank Pembangunan Indonesia selaku Anggota,",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-16",
+     "type": "ANGKA",
+     "orderIndex": 16,
+     "label": "Angka 16",
+     "content": "Sekretaris Umum Staf Komando Tertinggi Operasi Ekonomi selaku Anggota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/angka-17",
+     "type": "ANGKA",
+     "orderIndex": 17,
+     "label": "Angka 17",
+     "content": "Menteri/Sekretaris Presidium Kabinet selaku Sekretaris merangkap Anggota.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Para Menteri Koordinator dan Menteri lainnya dapat menghadiri sidang─sidang Inti B.E.K. atas undangan Ketua.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "a. b. c. lain Menteri sidang Inti B.E.K. tersebut pada pasal 3 ayat (1); Kompartimen─kompartimen dalam para Distribusi, Pembangunan dan Pertanian dan Agraria, yang tidak tersebut pada pasal 3 ayat (1); para Anggota lain dari Direksi─direksi Bank Indonesia dan Bank Pembangunan Indonesia, yang tidak tersebut pada pasal 3 ayat (1).",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-31-tahun-1964/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Para Menteri Koordinator dan Menteri lainnya dapat menghadiri sidang─sidang Paripurna B.E.K. atas undangan Ketua.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "B.E.K. bertugas: 1. merumuskan kebijaksanaan Pemerintah dalam bidang─bidang ekonomi dan keuangan dengan mengindahkan petunjuk─petunjuk Presiden; 2. 3. 4. 5. menyiapkan Rancangan Anggaran Pendapatan dan Belanja Negara untuk disampaikan oleh Presiden Republik Indonesia kepada D.P.R.; menyiapkan Amanat─amanat Presiden Republik Indonesia kepada Majelis Permusyawaratan Rakyat Sementara mengenai pembangunan; melakukan koordinasi dan pengawasan tertinggi dari segala usaha/kegiatan Pemerintah dalam bidang─bidang ekonomi dan keuangan atas nama Presiden Republik Indonesia; melaksanakan tugas Dewan Moneter termaksud dalam pasal 22 Undang─undang No. 11 tahun 1953 tentang Bank Indonesia.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Untuk mempersiapkan sesuatu pekerjaan dan/atau untuk memecahkan sesuatu soal yang khusus dalam bidang─bidang ekonomi dan keuangan yang meliputi berbagai Kompartimen/Departemen, oleh B.E.K. dapat dibentuk panitia─panitia/team─team khusus.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Sekretariat B.E.K. diselenggarakan oleh Sekretariat Presidium Kabinet.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Segala sesuatu yang berkenaan dengan pelaksanaan Peraturan Presiden ini ditetapkan oleh Presidium Kabinet setelah mendengar B.E.K.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Segala biaya untuk keperluan B.E.K. dibebankan atas anggaran belanja Presidium Kabinet.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-31-tahun-1964/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari ditetapkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran─Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 12 September 1964. PRESIDEN REPUBLIK INDONESIA, Ttd. SUKARNO. Diundangkan di Jakarta pada tanggal 12 September 1964 WAKIL SEKRETARIS NEGARA, Ttd. SANTOSO S.H. Brig. Jend. T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['perpres-no-31-tahun-1964/pasal-2'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

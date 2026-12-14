@@ -25,9 +25,11 @@
  },
  "stats": {
   "bab": 7,
-  "pasal": 29,
-  "ayat_angka": 33,
-  "huruf": 18
+  "pasal": 32,
+  "ayat_angka": 35,
+  "huruf": 17,
+  "pasal_di_pdf": 32,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -44,7 +46,7 @@
      "type": "PASAL",
      "orderIndex": 1,
      "label": "Pasal 1",
-     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan:",
+     "content": "Dalam Peraturan Pemerintah ini yang dimaksud dengan: Cukup jelas.",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -362,7 +364,7 @@
      "type": "PASAL",
      "orderIndex": 9,
      "label": "Pasal 9",
-     "content": "Cukup jelas. SK No277647A Pasal 10. . . REFUBL|K INDONESIA Pasal 1O Hurufa Tarif pelayanan kesehatan memperhitungkan biaya satuan pembiayaan (unit cr,sfl, jasa pelayanan, dan biaya pengembangan fasilitas pelayanan kesehatan. Huruf b Cukup jelas.",
+     "content": "Cukup jelas. SK No277647A Pasal 10. . . REFUBL|K INDONESIA",
      "versionTag": "ORIGINAL",
      "children": [
       {
@@ -406,21 +408,20 @@
        "type": "AYAT",
        "orderIndex": 5,
        "label": "Ayat (5)",
-       "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor transportasi darat sebagaimana dimaksud dalam Pasal 8 ayat (21 huruf e diatur dengan peraturan Kepolisian Negara Republik Indonesia. Pasal 1O Konsesi pada sektor kesehatan sebagaimana dimaksud dalam Pasal 4 huruf c meliputi: a, harga atas tarif pelayanan kesehatan yang tidak dijamin dalam program jaminan kesehatan nasional, pr,ogram jaminan sosial lainnya, dan skema pendanaan lain yang dilaksanakan oleh kementerian/lembaga sesuai dengan ketentuan peraturan perundang-undangan; dan/atau",
+       "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor transportasi darat sebagaimana dimaksud dalam Pasal 8 ayat (21 huruf e diatur dengan peraturan Kepolisian Negara Republik Indonesia.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-31-tahun-2026/pasal-9/ayat-5/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "premi iuran asuransi kesehatan yang oleh perusahaan asuransi swasta.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-31-tahun-2026/pasal-10",
+     "type": "PASAL",
+     "orderIndex": 10,
+     "label": "Pasal 10",
+     "content": "Konsesi pada sektor kesehatan sebagaimana dimaksud dalam Pasal 4 huruf c meliputi: a, harga atas tarif pelayanan kesehatan yang tidak dijamin dalam program jaminan kesehatan nasional, pr,ogram jaminan sosial lainnya, dan skema pendanaan lain yang dilaksanakan oleh kementerian/lembaga sesuai dengan ketentuan peraturan perundang-undangan; dan/atau b. premi iuran asuransi kesehatan yang oleh perusahaan asuransi swasta. Hurufa Tarif pelayanan kesehatan memperhitungkan biaya satuan pembiayaan (unit cr,sfl, jasa pelayanan, dan biaya pengembangan fasilitas pelayanan kesehatan. Huruf b Cukup jelas.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-31-tahun-2026/pasal-11",
@@ -556,7 +557,16 @@
      "type": "PASAL",
      "orderIndex": 19,
      "label": "Pasal 19",
-     "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor kewirausahaan sebagaimana dimaksud dalam Pasal 18 diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang usaha kecil dan menengah dan suburusan pemerintahan usaha mikro yang merupakan lingkup urusan pemerintahan di bidang usaha kecil dan menengah dan/ atau peraturan kepala daerah sesuai dengan kewenangan masing-masing. Pasal 2O Konsesi pada sektor kebudayaan dan pariwisata sebagaimana dimaksud dalam Pasal 4 huruf h meliputi: a. tarif tiket masuk destinasi pariwisata; dan b. tarif tiket masuk galeri, museum, atau cagar budaya' Cukup jelas. SK No294138A Pasal 20... REFUBLIK INOONESIA -7 Pasal 2O Cukup jelas.",
+     "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor kewirausahaan sebagaimana dimaksud dalam Pasal 18 diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang usaha kecil dan menengah dan suburusan pemerintahan usaha mikro yang merupakan lingkup urusan pemerintahan di bidang usaha kecil dan menengah dan/ atau peraturan kepala daerah sesuai dengan kewenangan masing-masing. Cukup jelas. SK No294138A Pasal 20... REFUBLIK INOONESIA -7",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-31-tahun-2026/pasal-20",
+     "type": "PASAL",
+     "orderIndex": 20,
+     "label": "Pasal 20",
+     "content": "Konsesi pada sektor kebudayaan dan pariwisata sebagaimana dimaksud dalam Pasal 4 huruf h meliputi: a. tarif tiket masuk destinasi pariwisata; dan b. tarif tiket masuk galeri, museum, atau cagar budaya' Cukup jelas.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -573,37 +583,36 @@
        "type": "AYAT",
        "orderIndex": 2,
        "label": "Ayat (2)",
-       "content": "Ketentuan . . . SK No 277588 A PNESIDEN REPUEUK INDONESIA (21 Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor kebudayaan dan pariwisata sebagaimana dimaksud dalam Pasal 2O huruf b diatur dengan peratur:rn menteri yang urusan pemerintahan di bidang kebudayaan dan/atau peraturan kepala daerah sesuai dengan masing- masing. Pasal22 Konsesi pada sektor olahraga sebagaimana dimaksud dalam Pasal 4 huruf i meliputi:",
+       "content": "Ketentuan . . . SK No 277588 A PNESIDEN REPUEUK INDONESIA (21 Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor kebudayaan dan pariwisata sebagaimana dimaksud dalam Pasal 2O huruf b diatur dengan peratur:rn menteri yang urusan pemerintahan di bidang kebudayaan dan/atau peraturan kepala daerah sesuai dengan masing- masing.",
        "versionTag": "ORIGINAL",
-       "children": [
-        {
-         "canonicalPath": "pp-no-31-tahun-2026/pasal-21/ayat-2/huruf-a",
-         "type": "HURUF",
-         "orderIndex": 1,
-         "label": "Huruf a",
-         "content": "tarif penggunaan prasarana dan sarana olahraga; dan",
-         "versionTag": "ORIGINAL",
-         "children": []
-        },
-        {
-         "canonicalPath": "pp-no-31-tahun-2026/pasal-21/ayat-2/huruf-b",
-         "type": "HURUF",
-         "orderIndex": 2,
-         "label": "Huruf b",
-         "content": "tarif tiket masuk penyelenggaraan acara atau nonacara olahraga.",
-         "versionTag": "ORIGINAL",
-         "children": []
-        }
-       ]
+       "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-31-tahun-2026/pasal-22",
+     "type": "PASAL",
+     "orderIndex": 22,
+     "label": "Pasal 22",
+     "content": "Konsesi pada sektor olahraga sebagaimana dimaksud dalam Pasal 4 huruf i meliputi: a. tarif penggunaan prasarana dan sarana olahraga; dan b. tarif tiket masuk penyelenggaraan acara atau nonacara olahraga.",
+     "versionTag": "ORIGINAL",
+     "children": []
     },
     {
      "canonicalPath": "pp-no-31-tahun-2026/pasal-23",
      "type": "PASAL",
      "orderIndex": 23,
      "label": "Pasal 23",
-     "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor olahraga sebagaimana dimaksud dalam Pasal 22 diafur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang pemuda dan olahraga dan/ atau peraturan kepala daerah sesuai dengan masing-masing. Pasal24 Pemberian jenis Konsesi dan besaran Konsesi sebagaimana dimaksud dalam Pasal 4 dan Pasal 5 dapat dilaksanakan secara bertahap dengan mem kemampuan keuangan negara dan keuangan daerah. BAB TV PEMBERIAN INSENTIF Cukup jelas.",
+     "content": "Ketentuan lebih lanjut mengenai pemberian Konsesi pada sektor olahraga sebagaimana dimaksud dalam Pasal 22 diafur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang pemuda dan olahraga dan/ atau peraturan kepala daerah sesuai dengan masing-masing. Cukup jelas.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-31-tahun-2026/pasal-24",
+     "type": "PASAL",
+     "orderIndex": 24,
+     "label": "Pasal 24",
+     "content": "Pemberian jenis Konsesi dan besaran Konsesi sebagaimana dimaksud dalam Pasal 4 dan Pasal 5 dapat dilaksanakan secara bertahap dengan mem kemampuan keuangan negara dan keuangan daerah. BAB TV PEMBERIAN INSENTIF Cukup jelas.",
      "versionTag": "ORIGINAL",
      "children": []
     },
@@ -798,7 +807,55 @@
    "title": "BUK INOONESIA",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-31-tahun-2026/pasal-30",
+     "type": "PASAL",
+     "orderIndex": 30,
+     "label": "Pasal 30",
+     "content": "Cukup jelas.",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-31-tahun-2026/pasal-30/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Dalam hal Penyandang Disabilitas belum memiliki KPD sebagaimana dimaksud dalam Pasal 3, Penyandang Disabilitas memperoleh Konsesi dengan",
+       "versionTag": "ORIGINAL",
+       "children": [
+        {
+         "canonicalPath": "pp-no-31-tahun-2026/pasal-30/ayat-1/huruf-a",
+         "type": "HURUF",
+         "orderIndex": 1,
+         "label": "Huruf a",
+         "content": "surat keterangan disabilitas; atau",
+         "versionTag": "ORIGINAL",
+         "children": []
+        },
+        {
+         "canonicalPath": "pp-no-31-tahun-2026/pasal-30/ayat-1/huruf-b",
+         "type": "HURUF",
+         "orderIndex": 2,
+         "label": "Huruf b",
+         "content": "dokumen lain yang sudah digunakan untuk mendapatkan Konsesi sebelum Peraturan Pemerintah ini berlaku. (21 Surat keterangan disabilitas sebagaimana dimaksud pada ayat (1) huruf a dibuat berdasarkan hasil pemeriksaan oleh fasilitas pelayanan kesehatan sesuai dengan ketentuan peraturan perundang-undangan.",
+         "versionTag": "ORIGINAL",
+         "children": []
+        }
+       ]
+      },
+      {
+       "canonicalPath": "pp-no-31-tahun-2026/pasal-30/ayat-3",
+       "type": "AYAT",
+       "orderIndex": 3,
+       "label": "Ayat (3)",
+       "content": "Surat keterangan disabilitas atau dokumen lain sebagaimana dimaksud pada ayat (1) digunakan sampai Penyandang Disabilitas mendapatkan KPD,",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
   },
   {
    "canonicalPath": "pp-no-31-tahun-2026/bab-viii",
@@ -823,25 +880,7 @@
      "type": "PASAL",
      "orderIndex": 32,
      "label": "Pasal 32",
-     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal Agar SK No277576A I:IIEFITII=N T -t4- Agar setiap orEmg , memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 2 Jttli2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO penempatannya Indonesia. Diundangkan di Jakarta padatanggal 2Juli2O26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 73 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA INDONES[A dan Djaman SK No294367A REPUBUK INDONESTA PENJEI,ASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 31 TAHUN 2026 TENTANG KONSESI BAGI PENYANDANG DISABILITAS DAN INSENTIF BAGI PERUSAHAAN I. UMUM Peraturan Pemerintah ini disusun guna menindaklanjuti disahkannya Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas yang mengamanatkan beberapa substansi untuk diatur dalam Peraturan Pemerintah. Beberapa substansi dimaksud yaitu: a. bentuk dan tata cara pemberian Insentif yang menjadi kewajiban Pemerintah dan Pemerintah Daerah kepada pemsahaan swasta yang mempekerjakan Penyandang Disabilitas; b. bentuk dan tata cara pemberian Insentif yang menjadi kewajiban Pemerintah dan Pemerintah Daerah kepada perusahaan pariwisata yang menyelenggarakan jasa pedalanan wisata yang mudah diakses oleh Penyandang Disabilitas; c. besar dan jenis Konsesi yang menjadi kewajiban Pemerintah dan Pemerintah Daerah untuk Penyandang Disabilitas; dan d. bentuk dan tata cara pemberian Insentif oleh Pemerintah dan Pemerintah Daerah bagi perusahaan swasta yang memberikan Konsesi untuk Penyandang Disabilitas. Peraturan Pemerintah ini digunakan sebagai pedoman bagi Pemerintah, Pemerintah Daerah, dan pihak terkait untuk mengimplementasikan amanat Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas pada level yang lebih teknis. Semangat penjaminan pemenuhan hak Penyandang Disabilitas dalam segala aspek kehidupan yang digagas dalam Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas menjadi dasar p[jakan dalam penyusunan Peraturan Pemerintah ini. Penyediaan . . . SK No294368A REPUBUK INDONESIA Penyediaan Konsesi untuk Penyandang Disabilitas diharapkan mampu meningkatkan kesejahteraan dan mampu mendorong partisipasi Penyandang Disabilitas dalam masyarakat. Konsesi paling rendah sebesar 2Oo/o (dua puluh persen) diberikan oleh Pemerintah dan Pemerintah Daerah serta mendorong pihak swasta untuk memberikan Konsesi, Pihak swasta yang memberikan Konsesi bagi Penyandang Disabilitas dapat diberikan Insentif oleh Pemerintah dan Pemerintah Daerah. Pemberian Konsesi untuk Penyandang Disabilitas diberikan untuk sembilan jenis barang/jasa yang dibutuhkan untuk menunjang kehidupannya. Secara sistematis, Peraturan Pemerintah ini mengatur mengenai pemberi dan penerima Konsesi, jenis dan besar Konsesi, pemberian Insentif, dan pemantauan, evaluasi, dan pelaporan, serta ketentuan peralihan. u PASAL DEMI PASAL Pasal I Cukup jelas. Cukup jelas. TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7188 SK No294359A",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "pp-no-31-tahun-2026/pasal-24",
-     "type": "PASAL",
-     "orderIndex": 24,
-     "label": "Pasal 24",
-     "content": "Cukup jelas.",
-     "versionTag": "ORIGINAL",
-     "children": []
-    },
-    {
-     "canonicalPath": "pp-no-31-tahun-2026/pasal-30",
-     "type": "PASAL",
-     "orderIndex": 30,
-     "label": "Pasal 30",
-     "content": "Cukup jelas.",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal Agar SK No277576A I:IIEFITII=N T -t4- Agar setiap orEmg , memerintahkan Peraturan Pemerintah ini dengan dalam Lembaran Negara Republik Ditetapkan di Jakarta pada tanggal 2 Jttli2026 PRESIDEN REPUBLIK INDONESIA, ttd PRABOWO SUBIANTO penempatannya Indonesia. Diundangkan di Jakarta padatanggal 2Juli2O26 MENTERI SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd. PRASETYO HADI LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2026 NOMOR 73 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA INDONES[A dan Djaman SK No294367A REPUBUK INDONESTA PENJEI,ASAN ATAS PERATURAN PEMERINTAH REPUBLIK INDONESIA NOMOR 31 TAHUN 2026 TENTANG KONSESI BAGI PENYANDANG DISABILITAS DAN INSENTIF BAGI PERUSAHAAN I. UMUM Peraturan Pemerintah ini disusun guna menindaklanjuti disahkannya Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas yang mengamanatkan beberapa substansi untuk diatur dalam Peraturan Pemerintah. Beberapa substansi dimaksud yaitu: a. bentuk dan tata cara pemberian Insentif yang menjadi kewajiban Pemerintah dan Pemerintah Daerah kepada pemsahaan swasta yang mempekerjakan Penyandang Disabilitas; b. bentuk dan tata cara pemberian Insentif yang menjadi kewajiban Pemerintah dan Pemerintah Daerah kepada perusahaan pariwisata yang menyelenggarakan jasa pedalanan wisata yang mudah diakses oleh Penyandang Disabilitas; c. besar dan jenis Konsesi yang menjadi kewajiban Pemerintah dan Pemerintah Daerah untuk Penyandang Disabilitas; dan d. bentuk dan tata cara pemberian Insentif oleh Pemerintah dan Pemerintah Daerah bagi perusahaan swasta yang memberikan Konsesi untuk Penyandang Disabilitas. Peraturan Pemerintah ini digunakan sebagai pedoman bagi Pemerintah, Pemerintah Daerah, dan pihak terkait untuk mengimplementasikan amanat Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas pada level yang lebih teknis. Semangat penjaminan pemenuhan hak Penyandang Disabilitas dalam segala aspek kehidupan yang digagas dalam Undang-Undang Nomor 8 Tahun 2016 tentang Penyandang Disabilitas menjadi dasar p[jakan dalam penyusunan Peraturan Pemerintah ini. Penyediaan . . . SK No294368A REPUBUK INDONESIA Penyediaan Konsesi untuk Penyandang Disabilitas diharapkan mampu meningkatkan kesejahteraan dan mampu mendorong partisipasi Penyandang Disabilitas dalam masyarakat. Konsesi paling rendah sebesar 2Oo/o (dua puluh persen) diberikan oleh Pemerintah dan Pemerintah Daerah serta mendorong pihak swasta untuk memberikan Konsesi, Pihak swasta yang memberikan Konsesi bagi Penyandang Disabilitas dapat diberikan Insentif oleh Pemerintah dan Pemerintah Daerah. Pemberian Konsesi untuk Penyandang Disabilitas diberikan untuk sembilan jenis barang/jasa yang dibutuhkan untuk menunjang kehidupannya. Secara sistematis, Peraturan Pemerintah ini mengatur mengenai pemberi dan penerima Konsesi, jenis dan besar Konsesi, pemberian Insentif, dan pemantauan, evaluasi, dan pelaporan, serta ketentuan peralihan. u PASAL DEMI PASAL Cukup jelas. TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR 7188 SK No294359A",
      "versionTag": "ORIGINAL",
      "children": []
     }
@@ -849,11 +888,9 @@
   }
  ],
  "validation": {
-  "skor": 85,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL GAP (nomor hilang dari 1..32): [10, 20, 22]"
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

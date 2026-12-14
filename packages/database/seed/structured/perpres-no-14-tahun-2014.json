@@ -29,12 +29,98 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 3,
-  "pasal": 19,
-  "ayat_angka": 27,
-  "huruf": 0
+  "bab": 15,
+  "pasal": 22,
+  "ayat_angka": 9,
+  "huruf": 0,
+  "pasal_di_pdf": 15,
+  "cakupan": 1.0
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Peraturan Presiden Nomor 24 Tahun tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara yang telah beberapa kali diubah dengan Peraturan Presiden: {__ a. Nomor ... a. Nomor 67 Tahun 2010; b. Nomor 92 Tahun 2011 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 142); c. Nomor 38 Tahun 2013 (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 90); d. Nomor 56 Tahun 2013 (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 126); diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 172 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-172",
+   "type": "PASAL",
+   "orderIndex": 172,
+   "label": "Pasal 172",
+   "content": "Susunan organisasi eselon I Kementerian Keuangan terdiri atas: a. SekreUuiatJenderal; b. Direktorat Jenderal Anggaran; c. Direktorat Jenderal Pajak; d. Direktorat Jenderal Bea dan Cukai; e. Direktorat Jenderal Perbendaharaan; f. Direktorat Jenderal Kekayaan Negara; .. g. Direktorat Jenderal Perimbangan Keuangan; h. Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko; l. Inspektorat Jenderal; j. Badan Kebijakan Fiska1; k. Badan Pendidikan dan Pelatihan Keuangan;",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Staf Ahli Bidang Penerimaan Negara;",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-1/huruf-m",
+       "type": "HURUF",
+       "orderIndex": 13,
+       "label": "Huruf m",
+       "content": "Staf Ahli Bidang Pengeluaran Negara; { n. Staf ...",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-1/huruf-n",
+       "type": "HURUF",
+       "orderIndex": 14,
+       "label": "Huruf n",
+       "content": "Staf Ahli Bidang Makro Ekonorni dan Keuangan Intemasional;",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-1/huruf-o",
+       "type": "HURUF",
+       "orderIndex": 15,
+       "label": "Huruf o",
+       "content": "Star Ahli Bidang Kebijakan dan Regulasi Jasa Keuangan dan Pasar Modal; dan",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-1/huruf-p",
+       "type": "HURUF",
+       "orderIndex": 16,
+       "label": "Huruf p",
+       "content": "Staf Ahli Bidang Organisasi, Birokrasi, dan Teknologi Inforrnasi.",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    },
+    {
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-172/angka-2",
+     "type": "ANGKA",
+     "orderIndex": 2,
+     "label": "Angka 2",
+     "content": "Ketentuan Pasal 187 diubah sehingga berbunyi sebagai berikut:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-14-tahun-2014/pasal-187",
    "type": "PASAL",
@@ -159,287 +245,174 @@
      "type": "ANGKA",
      "orderIndex": 8,
      "label": "Angka 8",
-     "content": "Ketentuan Pasal 658 diubah sehingga berbunyi sebagai berikut: Pasal658 Susunan organisasi eselon I Kementerian Badan Usaha Milik Negara terdiri atas:",
+     "content": "Ketentuan Pasal 658 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "Sekretariat Kementerian;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "Deputi Bidang Usaha lndustri Agro dan lndustri Strategis;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "Deputi Bidang Usaha Energi, Logistik, dan Perhubungan;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-e",
-       "type": "HURUF",
-       "orderIndex": 5,
-       "label": "Huruf e",
-       "content": "Deputi Bidang Infrastruktur Bisnis;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-f",
-       "type": "HURUF",
-       "orderIndex": 6,
-       "label": "Huruf f",
-       "content": "Staf Ahli Bidang Tata Kelola dan Sinergi Antar Badan Usaha MilikNegara; dan",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-8/huruf-g",
-       "type": "HURUF",
-       "orderIndex": 7,
-       "label": "Huruf g",
-       "content": "Staf Ahli Bidang Kebijakan Publik dan Hubungan Antar Lembaga.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
-    },
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-658",
+   "type": "PASAL",
+   "orderIndex": 658,
+   "label": "Pasal 658",
+   "content": "Susunan organisasi eselon I Kementerian Badan Usaha Milik Negara terdiri atas: a. Sekretariat Kementerian; b. Deputi Bidang Usaha lndustri Agro dan lndustri Strategis; c. Deputi Bidang Usaha Energi, Logistik, dan Perhubungan; d. Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain; e. Deputi Bidang Infrastruktur Bisnis; f. Staf Ahli Bidang Tata Kelola dan Sinergi Antar Badan Usaha MilikNegara; dan g. Staf Ahli Bidang Kebijakan Publik dan Hubungan Antar Lembaga.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-9",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-658/angka-9",
      "type": "ANGKA",
      "orderIndex": 9,
      "label": "Angka 9",
-     "content": "Ketentuan Pasal 661 diubah sehingga berbunyi sebagai berikut: L Pasal 661 ... Pasal661 Deputi Bidang Usaha Industri Agro dan Industri Strategis mempunyai tugas menyiapkan perumusan kebijakan dan koorelinasi pelaksanaan kebijakan pembinaan badan usaha milik negara eli bidang usaha industri agro dan industri strategis.",
+     "content": "Ketentuan Pasal 661 diubah sehingga berbunyi sebagai berikut: L Pasal 661 ...",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-661",
+   "type": "PASAL",
+   "orderIndex": 661,
+   "label": "Pasal 661",
+   "content": "Deputi Bidang Usaha Industri Agro dan Industri Strategis mempunyai tugas menyiapkan perumusan kebijakan dan koorelinasi pelaksanaan kebijakan pembinaan badan usaha milik negara eli bidang usaha industri agro dan industri strategis.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-10",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-661/angka-10",
      "type": "ANGKA",
      "orderIndex": 10,
      "label": "Angka 10",
-     "content": "Ketentuan Pasal 662 diubah sehingga berbunyi sebagai berikut: Pasal662 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal661, Deputi Bidang Usaha Industri Agro dan Industri Strategis menyelenggarakan fungsi:",
+     "content": "Ketentuan Pasal 662 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-10/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang us aha industri agro dan industri strategis;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-10/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "koordinasi pelaksanaan kebijakan pembinaan \\ badan usaha milik negara di bidang usaha industri agro dan industri strategis;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-10/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "pemantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan pembinaan badan us aha milik negara di bidang usaha industri agro dan industri strategis; dan",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-10/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
-    },
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-662",
+   "type": "PASAL",
+   "orderIndex": 662,
+   "label": "Pasal 662",
+   "content": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal661, Deputi Bidang Usaha Industri Agro dan Industri Strategis menyelenggarakan fungsi: a. penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang us aha industri agro dan industri strategis; b. koordinasi pelaksanaan kebijakan pembinaan \\ badan usaha milik negara di bidang usaha industri agro dan industri strategis; c. pemantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan pembinaan badan us aha milik negara di bidang usaha industri agro dan industri strategis; dan d. pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-11",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-662/angka-11",
      "type": "ANGKA",
      "orderIndex": 11,
      "label": "Angka 11",
-     "content": "Ketentuan Pasal 663 diubah sehingga berbunyi sebagai berikut: I. '\\ i Pasal663 ... Pasal663 Deputi Bidang Usaha Energi, Logistik, dan Perhubungan mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan.",
+     "content": "Ketentuan Pasal 663 diubah sehingga berbunyi sebagai berikut: I. '\\ i Pasal663 ...",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-663",
+   "type": "PASAL",
+   "orderIndex": 663,
+   "label": "Pasal 663",
+   "content": "Deputi Bidang Usaha Energi, Logistik, dan Perhubungan mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-12",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-663/angka-12",
      "type": "ANGKA",
      "orderIndex": 12,
      "label": "Angka 12",
-     "content": "Ketentuan Pasal 664 diubah sehingga berbunyi sebagai berikut: Pasal664 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 663, Deputi Bidang Usaha Energi, Logistik, dan Perhubungan menyelenggarakan fungsi:",
+     "content": "Ketentuan Pasal 664 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-12/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang us aha energi, logistik, dan perhubungan;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-12/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-12/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "pernantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan; dan",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-12/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
-    },
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-664",
+   "type": "PASAL",
+   "orderIndex": 664,
+   "label": "Pasal 664",
+   "content": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 663, Deputi Bidang Usaha Energi, Logistik, dan Perhubungan menyelenggarakan fungsi: a. penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang us aha energi, logistik, dan perhubungan; b. koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan; c. pernantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan pembinaan badan usaha milik negara di bidang usaha energi, logistik, dan perhubungan; dan d. pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-13",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-664/angka-13",
      "type": "ANGKA",
      "orderIndex": 13,
      "label": "Angka 13",
-     "content": "Ketentuan Pasal 665 diubah sehingga berbunyi '.\\ sebagai berikut: Pasa1665 ... Pasal665 Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain.",
+     "content": "Ketentuan Pasal 665 diubah sehingga berbunyi '.\\ sebagai berikut: Pasa1665 ...",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-665",
+   "type": "PASAL",
+   "orderIndex": 665,
+   "label": "Pasal 665",
+   "content": "Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-14",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-665/angka-14",
      "type": "ANGKA",
      "orderIndex": 14,
      "label": "Angka 14",
-     "content": "Ketentuan Pasal 666 diubah sehingga berbunyi sebagai berikut: Pasal666 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 665, Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain menyelenggarakan fungsi:",
+     "content": "Ketentuan Pasal 666 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-14/huruf-a",
-       "type": "HURUF",
-       "orderIndex": 1,
-       "label": "Huruf a",
-       "content": "penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain; J:>. koordinasi pelaksanaan kebijakan pembinaan badan usaha rnilik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-14/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "pemantauan, analisis, evaluasi, dan pelaporan tentang rnasalah atau kegiatan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain; dan",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-14/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha MilikNegara.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
-    },
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-666",
+   "type": "PASAL",
+   "orderIndex": 666,
+   "label": "Pasal 666",
+   "content": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 665, Deputi Bidang Usaha Jasa Keuangan, Jasa Konstruksi, dan Jasa Lain menyelenggarakan fungsi: a. penyiapan perumusan kebijakan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain; J:>. koordinasi pelaksanaan kebijakan pembinaan badan usaha rnilik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain; c. pemantauan, analisis, evaluasi, dan pelaporan tentang rnasalah atau kegiatan pembinaan badan usaha milik negara di bidang usaha jasa keuangan, jasa konstruksi, dan jasa lain; dan d. pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha MilikNegara.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-15",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-666/angka-15",
      "type": "ANGKA",
      "orderIndex": 15,
      "label": "Angka 15",
-     "content": "Ketentuan Pasal 667 diubah sehingga berbunyi sebagai berikut: Pasal667 ... Pasal667 Deputi Bidang Infrastruktur Bisnis mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis badan usaha milik negara.",
+     "content": "Ketentuan Pasal 667 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-667",
+   "type": "PASAL",
+   "orderIndex": 667,
+   "label": "Pasal 667",
+   "content": "... Deputi Bidang Infrastruktur Bisnis mempunyai tugas menyiapkan perumusan kebijakan dan koordinasi pelaksanaan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis badan usaha milik negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-16",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-667/angka-16",
      "type": "ANGKA",
      "orderIndex": 16,
      "label": "Angka 16",
-     "content": "Ketentuan Pasal 668 diubah sehingga berbunyi sebagai berikut: Pasal668 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 667, Deputi Bidang Infrastruktur Bisnis menyelenggarakan fungsi: a penyiapan perumusan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi yang ditetapkan oleh Menteri Badan Usaha Milik Negara;",
+     "content": "Ketentuan Pasal 668 diubah sehingga berbunyi sebagai berikut:",
      "versionTag": "ORIGINAL",
-     "children": [
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-16/huruf-b",
-       "type": "HURUF",
-       "orderIndex": 2,
-       "label": "Huruf b",
-       "content": "penyiapan perumusan kebijakan di bidang pembinaan badan usaha rnilik negara dalam infrastruktur bisnis badan usaba milik negara;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-16/huruf-c",
-       "type": "HURUF",
-       "orderIndex": 3,
-       "label": "Huruf c",
-       "content": "koordinasi pelaksanaan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis badan usaha milik negara;",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-16/huruf-d",
-       "type": "HURUF",
-       "orderIndex": 4,
-       "label": "Huruf d",
-       "content": "pemantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis bad an usaha milik negara; danL",
-       "versionTag": "ORIGINAL",
-       "children": []
-      },
-      {
-       "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-16/huruf-e",
-       "type": "HURUF",
-       "orderIndex": 5,
-       "label": "Huruf e",
-       "content": "pelaksanaan ... REPU8L1K INDONESIA pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
-       "versionTag": "ORIGINAL",
-       "children": []
-      }
-     ]
-    },
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-668",
+   "type": "PASAL",
+   "orderIndex": 668,
+   "label": "Pasal 668",
+   "content": "Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 667, Deputi Bidang Infrastruktur Bisnis menyelenggarakan fungsi: a penyiapan perumusan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi yang ditetapkan oleh Menteri Badan Usaha Milik Negara; b. penyiapan perumusan kebijakan di bidang pembinaan badan usaha rnilik negara dalam infrastruktur bisnis badan usaba milik negara; c. koordinasi pelaksanaan kebijakan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis badan usaha milik negara; d. pemantauan, analisis, evaluasi, dan pelaporan tentang masalah atau kegiatan di bidang pembinaan badan usaha milik negara dalam restrukturisasi dan infrastruktur bisnis bad an usaha milik negara; danL e. pelaksanaan ... REPU8L1K INDONESIA e. pelaksanaan tugas lain yang diberikan oleh Menteri Badan Usaha Milik Negara.",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-17",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-668/angka-17",
      "type": "ANGKA",
      "orderIndex": 17,
      "label": "Angka 17",
@@ -448,7 +421,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-18",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-668/angka-18",
      "type": "ANGKA",
      "orderIndex": 18,
      "label": "Angka 18",
@@ -457,7 +430,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/angka-19",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-668/angka-19",
      "type": "ANGKA",
      "orderIndex": 19,
      "label": "Angka 19",
@@ -466,7 +439,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/ayat-1",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-668/ayat-1",
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
@@ -475,22 +448,31 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-14-tahun-2014/pasal-193/ayat-2",
+     "canonicalPath": "perpres-no-14-tahun-2014/pasal-668/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "star Ahli Bidang Kebijakan Publik dan Hubungan Antar Lembaga mempunyai tugas memberikan telaahan kepada Menteri Badan Usaha Milik Negara mengenai masalah kebijakan publik dan hubungan antar lembaga. Pasal II Peraturan Presiden irn mulai berlaku pada tanggal diundangkan. , .'~ :\" I Agar .. ' Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 10 Februari 2014 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan ill Jakarta pada tanggal 10 Februari MENTERl HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 25 Salinan sesuai dengan aslinya SEKRETARlAT KABINET RI",
+     "content": "star Ahli Bidang Kebijakan Publik dan Hubungan Antar Lembaga mempunyai tugas memberikan telaahan kepada Menteri Badan Usaha Milik Negara mengenai masalah kebijakan publik dan hubungan antar lembaga.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-14-tahun-2014/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden irn mulai berlaku pada tanggal diundangkan. , .'~ :\" I Agar .. ' Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 10 Februari 2014 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan ill Jakarta pada tanggal 10 Februari MENTERl HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2014 NOMOR 25 Salinan sesuai dengan aslinya SEKRETARlAT KABINET RI",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
   "skor": 85,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..193): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "PASAL GAP (nomor hilang dari 1..668): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

@@ -24,17 +24,58 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 2,
+  "pasal": 2,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 8,
+  "cakupan": 0.25
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-20-tahun-2017/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Di antara Pasal 17 dan Pasal 18 dalam Peraturan Presiden Nomor 48 Tahun 2016 tentang Penugasan kepada Perusahaan Umum (Perum) BULOG dalam Rangka Ketahanan Pangan Nasional (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 105) disisipkan 6 (enam) pasal, yakni Pasal 17A, Pasal 17B, Pasal 17C, Pasal 17D, Pasal 17E, dan Pasal 17F, sehingga berbunyi sebagai berikut: Pasal ... Pasal 17A",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-20-tahun-2017/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam rangka pelaksanaan penugasan kepada Perum BULOG khusus untuk komoditas gabah dan beras, kewenangan sebagaimana dimaksud dalam Pasal 4 ayat (2) dan ayat (3), Pasal 5 ayat (4) dan ayat (5), Pasal 7 ayat (2), ayat (3) dan ayat (4), Pasal 8 ayat (1) huruf b dan ayat (2), dan Pasal 11 ayat (2), ayat (3) dan ayat (4) dilimpahkan kepada menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian. Dalam melaksanakan kebijakan pengadaan pangan melalui pembelian gabah dan beras dalam negeri sebagaimana dimaksud dalam Pasal 7 ayat (1) mengacu pada Harga Pembelian Pemerintah sebagaimana diatur dalam Instruksi Presiden Nomor 5 Tahun 2015 tentang Kebijakan Pengadaan Gabah/Beras dan Penyaluran Beras oleh Pemerintah.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-20-tahun-2017/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pelimpahan kewenangan sebagaimana dimaksud pada ayat (1) dilakukan untuk jangka waktu 6 (enam) bulan. Pasal 17B Ketentuan lebih lanjut mengenai pembelian gabah dan beras dalam negeri dengan kualitas di luar ketentuan sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian. Pasal ... Pasal 17C Penyelesaian administrasi dan pembayaran yang ditimbulkan dari penugasan selama jangka waktu sebagaimana dimaksud dalam Pasal 17A ayat (2), menjadi tanggung jawab menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian. Pasal 17D Dalam pelaksanaan pelimpahan kewenangan sebagaimana dimaksud dalam Pasal 17A, menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian berkoordinasi dengan menteri yang mengoordinasikan urusan pemerintahan di bidang perekonomian. Pasal 17E Peraturan pelaksanaan dari Peraturan Presiden ini harus ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian paling lama 7 (tujuh) hari terhitung sejak Peraturan Presiden ini diundangkan. Pasal 17F Menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian melaporkan hasil pelaksanaan Peraturan Presiden ini kepada Presiden atau sewaktu- waktu bila diperlukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-20-tahun-2017/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar ... Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Bali pada tanggal 24 Februari 2017 PRESIDEN REPUBLIK INDONESIA, ttd. JOKO WIDODO Diundangkan di Jakarta pada tanggal 28 Februari 2017 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. YASONNA H. LAOLY LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2017 NOMOR 35 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Perekonomian,",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "CAKUPAN RENDAH: hanya 25% judul pasal di PDF yang terbaca (8 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 3, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

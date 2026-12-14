@@ -24,18 +24,113 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 5,
+  "pasal": 5,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-10-tahun-1970/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1970/pasal-1/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Kepada Pegawai Negeri Sipil diberikan setiap bulan tunjangan kerja sebesar 50% (lima puluh perseratus) diatas penghasilan yang berhak diterima menurut \"PGPS-1968\" (Peraturan Pemerintah Nomor 12 tahun 1967) dengan ketentuan, bahwa tunjangan kerja tersebut berjumlah sekurang-kurangnya Rp. 700,- (tujuh ratus rupiah) sebulan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1970/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Yang dimaksud dengan penghasilan dalam ayat (1) pasal ini ialah jumlah dari gaji pokok ditambah tunjangan keluarga, tunjangan khusus, tunjangan pelaksanaan, dan tunjangan jabatan pimpinan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1970/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Jumlah penghasilan baru setelah ditambah menurut ketentuan ayat (1) pasal ini dibulatkan keatas menjadi rupiahan penuh.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1970/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-10-tahun-1970/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Besarnya iuran-iuran yang dipungut dari gaji pegawai Negeri untuk membiayai usaha-usaha dalam bidang Pemeliharaan Kesejahteraan Pegawai Negeri sebagaimana dimaksud dalam pasal 2 Peraturan Pegawai Negeri sebagai mana dimaksud dalam pasal 2 Peraturan Pemerintah Nomor 13 tahun 1967 (Lembaran Negara tahun 1967 Nomor 25), ditetapkan menurut persentasi-persentasi dari penghasilan termaksud ayat (3) pasal 1 Peraturan Pemerintah ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-10-tahun-1970/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Besarnya persentasi-persentasi termaksud ayat (1) pasal ini dan perincian penggunaannya ditentukan lebih lanjut dengan Surat Keputusan Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1970/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Pelaksanaan Peraturan Pemerintah ini lebih lanjut diatur oleh Menteri Keuangan setelah mendengar Kepala Kantor Urusan Pegawai. Semua ketentuan yang bertentangan dengan Peraturan Pemerintah ini dinyatakan tidak berlaku.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1970/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-10-tahun-1970/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini berlaku mulai tanggal 1 April 1970. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini, dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta. pada tanggal 16 Maret 1970. PRESIDEN REPUBLIK INDONESIA, SOEHARTO. Jenderal TNI. Diundangkan di Jakarta. pada tanggal 16 Maret 1970. SEKRETARIS NEGARA REPUBLIK INDONESIA, ALAMSJAH. Mayor Jenderal TNI.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
+  "skor": 95,
+  "keputusan": "PASS",
   "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
+   "PASAL KOSONG: 1 (['pp-no-10-tahun-1970/pasal-4'])"
   ],
-  "publishMode": "QUARANTINE"
+  "publishMode": "AUTO_PUBLISH"
  }
 }

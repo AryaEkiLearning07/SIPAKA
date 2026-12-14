@@ -26,12 +26,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 0.6
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-2-tahun-1967/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Untuk pemeriksaan setempat, di luar Kantor Inspeksi Metrologi selain biaya yang dimaksud dalam pasal 1 dan pasal 2 berlaku penggantian ongkos tambahan sebagai berikut: a. Rp 100,- untuk tiap pesawat dengan ketentuan bahwa jumlah biaya setempat tidak boleh kurang dari Rp 200,-; b. c. d. yang juga termasuk Biaya perjalanan, penginapan, makan dan lain-lain dari pegawai-pegawai biaya bertugas, pengangkutan perkakas-perkakas dihitung atas dasar peraturan yang berlaku dari badan yang bersangkutan atau menurut keadaan setempat yang layak dengan pengertian bahwa perjalanan di kota yang jaraknya kurang dan 9 km dari tempat dimana kantor Metrologi berada juga dipungut biaya tersebut; Jika karena penggabungan pekerjaan-pekerjaan biaya-biaya termaksud dalam ayat ini dipikul oleh beberapa badan bersama- sama, maka Kepala Direktorat Metrologi atau seorang pejabat yang ditunjuk olehnya yang menentukan bagian masing-masing dalam membayar biaya-biaya itu; Pada umumnya permintaan pemeriksaan setempat hanya dilayani apabila terdapat pesawat yang tidak dapat dipindahkan (ditanam). Tetapi apabila terdapat sedikitnya 5 pesawat yang dapat dipindah dapat juga dilakukan pemeriksaan setempat dengan ketentuan bahwa untuk pemeriksaan itu dipungut pembayaran pemeriksaan setempat sebesar Rp 500,-",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1967/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Biaya sebagai yang dimaksudkan di dalam pasal-pasal 1, 2 dan 3 harus dipenuhi sebelum benda atau pesawat yang diperiksa dikembalikan kepada si penyerah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1967/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada tanggal ditetapkannya dan berlaku surut 1 Januari 1967. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 6 Pebruari 1967. Presiden Republik Indonesia, SUKARNO Diundangkan di Jakarta pada tanggal 6 Pebruari 1967 Sekretaris Negara, MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

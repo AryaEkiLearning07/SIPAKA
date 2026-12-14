@@ -24,18 +24,183 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 9,
+  "pasal": 9,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Arti pensiun-pokok. Yang dimaksud dengan \"pensiun\" ialah tunjangan yang bersifat pensiun yang diberikan menurut: a. b. Peraturan Pemerintah Nomor 21 tahun 1951, juncto Peraturan Pemerintah Nomor 17 tahun 1959, tentang pemberian tunjangan kepada bekas Menteri Negara R.I. yang telah meletakkan jabatan; Undang-undang Nomor 9 tahun 1953, juncto Undang-undang Nomor 5 tahun 1955, tentang pemberian tunjangan yang bersifat pensiun kepada bekas Ketua/Wakil-Ketua dan bekas anggota Dewan Perwakilan Rakyat Republik Indonesia. Kepada bekas pejabat Negara yang bersangkutan atau kepada janda/anak yatim piatunya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Kenaikan pensiun-pokok.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Pensiun-pokok yang ditetapkan atas dasar gaji/gaji kehormatan menurut peraturan tentang kedudukan keuangan Menteri Negara atau Ketua/Wakil Ketua dan Anggota D.P.R.-G.R. yang berlaku mulai tanggal 1 Januari 1961, dinaikkan sedemikian sehingga jumlah pensiun-pokok baru menjadi 150% (seratus lima puluh perseratus) dari pensiun pokok lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pensiun-pokok yang ditetapkan atas dasar gaji/gaji kehormatan menurut peraturan tentang kedudukan keuangan Menteri Negara atau Ketua/Wakil-Ketua dan Anggota D.P.R.-G.R. yang berlaku antara 1 Mei 1957 dan 1 Januari 1961, dinaikkan sedemikian sehingga jumlah pensiun-pokok baru menjadi 250% (dua ratus lima puluh perseratus) dari pensiun-pokok lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Pensiun-pokok yang ditetapkan atas dasar gaji/gaji kehormatan menurut peraturan tentang kedudukan keuangan Menteri Negara atau Ketua/Wakil Ketua dan Anggota D.P.R.G.R. yang berlaku antara 1 Mei 1952 dan 1 Mei 1957, dinaikkan sedemikian sehingga jumlah pensiun-pokok baru menjadi 425% (empat ratus dua puluh lima perseratus) dari pensiun pokok lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Pensiun-pokok yang ditetapkan atas dasar gaji/gaji kehormatan menurut peraturan tentang kedudukan keuangan bagi Menteri Negara atau Ketua/Wakil Ketua dan Anggota D.P.R.-G.R. yang berlaku antara 1 Januari 1950 dan 1 Mei 1952, dinaikkan sedemikian sehingga pensiun-pokok baru menjadi 550% (lima ratus lima puluh perseratus) dari pensiun-pokok lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "Pensiun-pokok yang ditetapkan atas dasar gaji/gaji kehormatan menurut peraturan tentang kedudukan keuangan bagi Menteri atau Ketua/Wakil Ketua dan Anggota D.P.R.-G.R. yang berlaku sebelum 1 Januari 1950 dinaikkan sedemikian sehingga pensiun- pokok baru menjadi 850% (delapan ratus lima puluh perseratus) dari pensiun-pokok lama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-2/ayat-6",
+     "type": "AYAT",
+     "orderIndex": 6,
+     "label": "Ayat (6)",
+     "content": "Dalam penetapan pensiun-pensiun pokok berdasarkan ayat (1) s/d ayat (4) pasal ini, maka angka pensiun-pokok lama dan pensiun-pokok baru dibulatkan ke atas sehingga pecahan rupiah menjadi satu rupiah penuh. Jumlah pensiun-pokok setelah dinaikkan menurut pasal 2 peraturan ini tidak boleh kurang dari:",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "a. b. Rp 300,- (tiga ratus rupiah), untuk pensiun bekas pejabat Negara yang bersangkutan; Rp 150,- (seratus lima puluh rupiah), untuk pensiun janda atau anak yatim-piatunya.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pelaksanaan kenaikan penghasilan pensiun. Pelaksanaan kenaikan penghasilan pensiun menurut Peraturan ini dilakukan oleh Direktorat Perbendaharaan dan Kas Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Tunjangan keluarga dan tunjangan kemahalan Daerah. Diatas pensiun-pokok berdasarkan peraturan ini diberikan tunjangan. keluarga dan tunjangan kemahalan daerah menurut ketentuan-ketentuan yang berlaku bagi pegawai Negeri Sipil.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Tunjangan pangan. Kepada penerima pensiun menurut peraturan ini beserta keluarganya diberikan tunjangan pangan menurut keputusan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Tunjangan khusus.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-7/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Apabila jumlah pensiun-pokok setelah dinaikkan menurut pasal 2 dan 3 peraturan ini masih kurang dari Rp 500,- (lima ratus rupiah), maka kepada penerima-pensiun yang bersangkutan diberikan tunjangan khusus sedemikian besarnya sehingga jumlah pensiun-pokok baru ditambah tunjangan khusus menjadi Rp 500,- (lima ratus rupiah).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-7/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Tunjangan khusus termaksud ayat (1) pasal ini, diberikan disamping tunjangan menurut pasal 5 dan 6 peraturan ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-19-tahun-1967/pasal-7/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Perubahan batas Rp 500,- (lima ratus rupiah) termaksud pada ayat (1) pasal ini ditentukan oleh Menteri Keuangan setelah mendengar Kepala Kantor Urusan Pegawai dan Kepala Biro Pusat Statistik bersamaan waktunya dengan perubahan batas tunjangan khusus yang berlaku bagi pegawai Negeri Sipil.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Tunjangan-tunjangan lain. Apabila dianggap perlu, maka selain tunjangan-tunjangan tersebut pasal 6 sampai dengan pasal 8 dapat diberikan tunjangan- tunjangan lain, yang pemberiannya ditetapkan menurut Peraturan Pemerintah.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-19-tahun-1967/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Peraturan Pemerintah ini berlaku terhitung mulai tanggal 1 Januari 1968, dengan ketentuan bahwa menyimpang dari ketentuan- ketentuan yang, berkenaan dalam Peraturan ini, besarnya penghasilan penerima pensiun, yang terdiri dari pensiun-pokok, tunjangan keluarga dan tunjangan khusus untuk bulan-bulan Januari, Pebruari dan Maret 1968, berjumlah 75% (tujuh puluh lima perseratus) dari penghasilan itu. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 28 Desember 1967. pd. Presiden Republik Indonesia, SOEHARTO Jenderal. T.N.I. Diundangkan di Jakarta pada tanggal 28 Desember 1967. Sekretaris Kabinet, SUDHARMONO S.H. Brig. Jen. T.N.I.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

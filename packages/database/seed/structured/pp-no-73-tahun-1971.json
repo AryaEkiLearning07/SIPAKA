@@ -27,9 +27,11 @@
  },
  "stats": {
   "bab": 4,
-  "pasal": 4,
+  "pasal": 7,
   "ayat_angka": 9,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -190,10 +192,38 @@
    "type": "BAB",
    "orderIndex": 4,
    "label": "BAB IV",
-   "title": "SOEHARTO",
+   "title": "",
    "content": "",
    "versionTag": "ORIGINAL",
-   "children": []
+   "children": [
+    {
+     "canonicalPath": "pp-no-73-tahun-1971/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Terhitung mulai saat berdirinya Perusahaan Perseroan (PERSERO) serta dibubarkannya Perusahaan Negara (P.N.) Aneka Niaga sebagaimana yang dimaksudkan dalam ayat (2) pasal 1 Peraturan Pemerintah ini, Peraturan Pemerintah No. 31 tahun 1964 (Lembaran- Negara Republik Indonesia tahun 1964 No. 81) dan semua peraturan pelaksanaannya dinyatakan tidak berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1971/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Hal hal yang belum cukup diatur dalam peraturan Pemerintah ini akan diatur tersendiri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-73-tahun-1971/pasal-7",
+     "type": "PASAL",
+     "orderIndex": 7,
+     "label": "Pasal 7",
+     "content": "Peraturan Pemerintah ini mulai berlaku pada hari dan tanggal diundangkannya. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 18 Deseember 1971. Presiden Republik Indonesia, SOEHARTO Jenderal T.N.I. Diundangkan di Jakarta pada tanggal 18 Desember 1971. Sekretaris Negara Republik Indonesia, ALAMSJAH. Letnan Jenderal T.N.I. Kutipan : LEMBARAN NEGARA TAHUN 1971 YANG TELAH DICETAK ULANG Sumber : LN 1971/95",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
   }
  ],
  "validation": {

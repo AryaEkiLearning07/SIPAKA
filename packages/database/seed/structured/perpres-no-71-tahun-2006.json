@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 1,
+  "bab": 5,
+  "pasal": 8,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -44,11 +46,111 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Pemerintah menugaskan kepada PT Perusahaan Listrik Negara (Persero), yang selanjutnya disebut PT PLN (Persero), untuk menyelenggarakan pengadaan pembangunan pembangkit tenaga listrik yang menggunakan batubara di lokasi dan dengan jadwal operasi proyek sebagaimana tercantum dalam",
+     "content": "Pemerintah menugaskan kepada PT Perusahaan Listrik Negara (Persero), yang selanjutnya disebut PT PLN (Persero), untuk menyelenggarakan pengadaan pembangunan pembangkit tenaga listrik yang menggunakan batubara di lokasi dan dengan jadwal operasi proyek sebagaimana tercantum dalam Lampiran Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-1/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Pengadaan pembangunan pembangkit tenaga listrik sebagaimana dimaksud pada ayat (1) termasuk pembangunan transmisi terkait.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-1/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam hal terjadi penyesuaian jadwal operasi proyek sebagaimana dimaksud pada ayat (1) ditetapkan oleh Tim Koordinasi Percepatan Pembangunan Pembangkit Tenaga Listrik.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-71-tahun-2006/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-2/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Dalam hal PT PLN (Persero) melakukan pembangunan pembangkit tenaga listrik sebagaimana dimaksud dalam Pasal 1 dengan biaya dari dana yang tidak mengikat, dilakukan melalui metode lelang terbuka.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-2/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal PT PLN (Persero) melakukan pembangunan pembangkit tenaga listrik sebagaimana dimaksud dalam Pasal 1 dengan biaya dari dana yang mengikat, dapat dilakukan melalui metode pemilihan langsung.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-2/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dalam pelaksanaan pembangunan pembangkit tenaga listrik secara cepat sebagaimana dimaksud dalam Pasal 1, maka semua perizinan menyangkut Analisa Mengenai Dampak Lingkungan (AMDAL), pembebasan dan kompensasi jalur transmisi, dan proses pengadaan tanah akan diselesaikan dalam jangka waktu paling lama 120 (seratus dua puluh) hari oleh instansi/pejabat terkait yang berwenang sejak pertama kali diajukan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-2/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Penyelenggaraan ... - - Penyelenggaraan pengadaan pembangunan sebagaimana dimaksud dalam Pasal 1, dilaksanakan berdasarkan prinsip efisien, efektif, transparan, adil, dan akuntabel.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-71-tahun-2006/pasal-2/ayat-5",
+     "type": "AYAT",
+     "orderIndex": 5,
+     "label": "Ayat (5)",
+     "content": "PT PLN (Persero) menyampaikan laporan sekali dalam 1 (satu) bulan mengenai pelaksanaan pengadaan pembangunan pembangkit tenaga listrik sebagaimana dimaksud dalam Pasal 1 kepada Menteri Negara Badan Usaha Milik Negara, Menteri Keuangan, dan Menteri Energi dan Sumber Daya Mineral.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-71-tahun-2006/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Menteri Negara Badan Usaha Milik Negara melakukan pembinaan dan pengawasan pengadaan pembangunan pembangkit tenaga listrik sebagaimana dimaksud dalam Pasal 1.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-71-tahun-2006/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Pembangunan pembangkit tenaga listrik dilakukan dengan mengutamakan penggunaan produk dalam negeri sepanjang kualitasnya memenuhi syarat dan harganya bersaing. Pasal 5 ... - -",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-71-tahun-2006/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Presiden ini mulai berlaku sejak tanggal ditetapkan sampai dengan tanggal 31 Desember 2009. Ditetapkan di Jakarta pada tanggal 5 Juli 2006 IN PRESIDEN REPUBLIK DONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Salinan sesuai dengan aslinya Deputi Sekretaris Kabinet Bidang Hukum, ttd Lambock V. Nahattands - -",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {

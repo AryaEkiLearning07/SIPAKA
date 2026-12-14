@@ -25,10 +25,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 2,
-  "pasal": 13,
+  "bab": 3,
+  "pasal": 14,
   "ayat_angka": 2,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 0.333
  },
  "nodes": [
   {
@@ -36,9 +38,18 @@
    "type": "PASAL",
    "orderIndex": 1,
    "label": "Pasal 1",
-   "content": "",
+   "content": "Beberapa ketentuan dalam Peraturan Pemerintah Nomor 46 Tahun 2007 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 107, Tambahan Lembaran Negara Republik Indonesia Nomor 4757), diubah sebagai berikut:",
    "versionTag": "ORIGINAL",
    "children": [
+    {
+     "canonicalPath": "pp-no-5-tahun-2011/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 1 ayat (2) diubah sehingga Pasal 1 berbunyi sebagai berikut: Pasal 1 ...",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
     {
      "canonicalPath": "pp-no-5-tahun-2011/pasal-1/ayat-1",
      "type": "AYAT",
@@ -179,20 +190,30 @@
        "type": "HURUF",
        "orderIndex": 2,
        "label": "Huruf b",
-       "content": "semua peraturan dan/atau keputusan yang ditetapkan oleh Dewan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini. Pasal II Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 4 Februari 2011 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Februari 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 16 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, Setio Sapto Nugroho",
+       "content": "semua peraturan dan/atau keputusan yang ditetapkan oleh Dewan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam tetap berlaku sepanjang tidak bertentangan dan/atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini.",
        "versionTag": "ORIGINAL",
        "children": []
       }
      ]
     }
    ]
+  },
+  {
+   "canonicalPath": "pp-no-5-tahun-2011/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "Peraturan Pemerintah diundangkan. ini mulai berlaku pada tanggal Agar . . . Agar setiap pengundangan penempatannya dalam Lembaran Negara Republik Indonesia. orang mengetahuinya, memerintahkan dengan Pemerintah Peraturan ini Ditetapkan di Jakarta pada tanggal 4 Februari 2011 PRESIDEN REPUBLIK INDONESIA, ttd DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Februari 2011 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd PATRIALIS AKBAR LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2011 NOMOR 16 Salinan sesuai dengan aslinya SEKRETARIAT NEGARA REPUBLIK INDONESIA Kepala Biro Peraturan Perundang-undangan Bidang Perekonomian dan Industri, Setio Sapto Nugroho",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..3): [2]"
+   "CAKUPAN RENDAH: hanya 33% judul pasal di PDF yang terbaca (9 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..11): [2, 4, 5, 6, 7, 8, 9, 10]"
   ],
   "publishMode": "QUARANTINE"
  }

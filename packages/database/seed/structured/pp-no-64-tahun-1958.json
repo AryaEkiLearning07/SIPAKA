@@ -24,18 +24,167 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 10,
+  "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 10,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk melancarkan usaha penyelenggaraan keselamatan, kesejahteraan dan keamanan Negara dibentuk suatu badan yang disebut Badan Koordinasi Intelligence.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Badan Koordinasi Intelligence tersebut dalam pasal 1 bertugas: 1. Menyelenggarakan koordinasi antara Badan-badan Sipil dan Militer yang mempunyai tugas intelligence. Mengumpulkan, mempelajari, membahas dan menilai keterangan- keterangan dan laporan-laporan dalam lapangan intelligence. Menyampaikan kepada Dewan Menteri melalui Perdana Menteri hasil-hasil intelligence yang perlu guna keselamatan, kesejahteraan dan keamanan negara. 2. 3.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Badan Korodinasi Intelligence terdiri atas : 1. Badan Perwakilan Intelligence yang merupakan pimpinan tertinggi dari Badan Koordinasi Intelligence. Badan Kerja Intelligence yang mengerjakan tugas Badan Koordinasi Intelligence sehari-hari. 2.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Badan Perwakilan Intelligence tersusun atas : a. Seorang Ketua merangkap Anggota;",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "b. Anggota-anggota yang mewakili Badan-badan Intelligence Sipil dan Militer.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Badan Kerja Intelligence terdiri atas : a. b. Seorang Kepala Badan Kerja Intelligence. Pegawai-pegawai yang ditempatkan dalam Badan Kerja Intelligence.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Anggota-anggota Badan Perwakilan Intelligence termaksud dalam",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "pasal 4 ayat (1) b ialah : 1. 2. Kepala Jawatan Resersi Pusat pada Kejaksaan Agung. Kepala Dinas Pengawasan Keselamatan Negara pada Jawatan Kepolisian Negara; Asisten-I Kepala Staf Angkatan Darat. Kepala Dinas I Staf Operasi Angkatan Laut. Direktur Intelligence Angkatan Udara. Wakil lain-lain instansi yang dianggap perlu oleh Pemerintah. 3. 4. 5. 6.",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Susunan Badan Kerja Intelligence ditetapkan oleh Perdana Menteri.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-6/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Ketua Badan Perwakilan Intelligence tersebut pada pasal 4 ayat (1) a diangkat oleh Presiden diantara Anggota-anggota Badan Perwakilan Intelligence untuk masa jabatan yang tidak melebihi 3 (tiga) tahun.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-64-tahun-1958/pasal-6/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Kepala Badan Kerja Intelligence tersebut pada pasal 4 ayat a diangkat dan diberhentikan oleh Presiden.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Badan Kerja Intelligence bertugas : a. b. c. Mengolah, menyaring dan mengadakan pencocokan atas semua keterangan-keterangan yang akan disampaikan oleh Badan Koordinasi Intelligence kepada Pemerintah. Merancangkan rencana-kerja Badan Koordinasi Intelligence jangka panjang dan jangka pendek. Mempelajari dan memberikan saran-saran tentang usaha untuk memajukan dan menyederhanakan organisasi, methode, procedure, perhubungan dan laporan-laporan dalam Badan Koordinasi Intelligence.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-8",
+   "type": "PASAL",
+   "orderIndex": 8,
+   "label": "Pasal 8",
+   "content": "Badan Koordinasi Intelligence dalam melaksanakan tugasnya bertanggung-jawab kepada Dewan Menteri melalui Perdana Menteri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-9",
+   "type": "PASAL",
+   "orderIndex": 9,
+   "label": "Pasal 9",
+   "content": "Segala perongkosan untuk Badan Koordinasi Intelligence dibebankan pada Anggaran Belanja Negara Bagian I dan merupakan anggaran tersendiri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-64-tahun-1958/pasal-10",
+   "type": "PASAL",
+   "orderIndex": 10,
+   "label": "Pasal 10",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan. Agar setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 5 Desember 1958 Presiden Republik Indonesia, ttd. SOEKARNO. Perdana Menteri, ttd. DJUANDA Diundangkan pada tanggal 16 Desember 1958 Menteri Kehakiman, ttd. G.A. MAENGKOM LEMBARAN NEGARA TAHUN 1958 NOMOR 150",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -24,12 +24,42 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 3,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 3,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "pp-no-68-tahun-1951/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Untuk melaksanakan peraturan-peraturan yang dikeluarkan karena atau berdasarkan Ordonansi Devisen 1940, perwakilan-perwakilan diplomatik dan konsulair Republik Indonesia di luar Negeri dipandang sebagai berkedudukan di luar Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-68-tahun-1951/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Untuk melaksanakan peraturan-peraturan yang dikeluarkan karena atau berdasarkan Ordonansi Devisen 1940, pegawai-pegawai diplomatik pada perwakilan-perwakilan diplomatik dan konsulair Republik Indonesia di luar Negeri, pegawai-pegawai konsulair tetap dan Administratip yang berkebangsaan Indonesia, isteri-isteri serta anak-anaknya yang berdiam pada mereka dipandang sebagai berkedudukan di dalam Negeri.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "pp-no-68-tahun-1951/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Peraturan Pemerintah ini mulai berlaku pada hari diundangkan dan berlaku surut sampai tanggal 27 Desember 1949. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta Ppada tanggal 17 Nopember 1951. WAKIL PRESIDEN REPUBLIK INDONESIA, MOHAMMAD HATTA PERDANA MENTERI, SUKIMAN WIRJOSANDJOJO. Diundangkan Pada tanggal 28 Nopember 1951. MENTERI KEHAKIMAN, MOEHAMMAD NASROEN. -------------------------------- CATATAN Kutipan: LEMBARAN NEGARA TAHUN 1951 YANG TELAH DICETAK ULANG Sumber : LN 1951/113",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

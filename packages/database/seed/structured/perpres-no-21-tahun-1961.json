@@ -24,18 +24,148 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
-  "pasal": 0,
+  "bab": 6,
+  "pasal": 8,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Tiap-tiap tahun Presiden menetapkan prioritas proyek-proyek pembangunan yang akan dilaksanakan oleh masing-masing Departemen yang bersangkutan untuk tahun berikutnya untuk ditetapkan kemudian dalam Anggaran Pendapatan dan Belanja Negara.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Sepanjang pelaksanaan sesuatu proyek memerlukan pembiayaan dengan kredit dari luar negeri, maka dalam penetapan prioritas termaksud pada pasal 1 dicantumkan pula syarat-syarat pokok minimum mengenai pembayaran kembali, yang akan dimuat dalam perjanjian kredit luar negeri yang bersangkutan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-3/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Usaha mencari sumber-sumber kredit di luar negeri, yang akan digunakan untuk membiayai sesuatu proyek pembangunan, dilakukan oleh Bank Indonesia dibantu oleh Bank Pembangunan Indonesia dan Perwakilan-perwakilan Republik Indonesia di luar negeri dengan mengingat garis-garis kebijaksanaan umum dan syarat-syarat yang ditetapkan oleh Dewan Moneter.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-3/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Dalam hal-hal yang khusus Dewan Moneter dapat mengikut sertakan instansi lain dalam usaha tersebut pada ayat (1).",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-3/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Penetapan alokasi kredit luar negeri, yang belum ditentukan penggunaannya, bagi proyek-proyek pembangunan dilakukan oleh Dewan Ekonomi dan Pembangunan setelah mendengar usul-usul Bank Indonesia dan Bank Pembangunan Indonesia.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-4/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Usaha mencari calon supplier, baik di dalam maupun di luar negeri, dilakukan oleh Departemen yang bersangkutan melalui suatu tender, kecuali jika Pemerintah menetapkan lain.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-4/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Cara menyelenggarakan tender termaksud pada ayat (1) ditetapkan dengan keputusan Menteri Pertama.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-5/ayat-1",
+     "type": "AYAT",
+     "orderIndex": 1,
+     "label": "Ayat (1)",
+     "content": "Perjanjian-perjanjian kredit luar negeri, yang akan digunakan untuk membiayai proyek-proyek pembangunan yang pada saat mulai berlakunya peraturan ini telah disetujui oleh Pemerintah dan pihak luar negeri, tetap dilaksanakan menurut ketentuan-ketentuan dan syarat-syarat dalam perjanjian yang bersangkutan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-5/ayat-2",
+     "type": "AYAT",
+     "orderIndex": 2,
+     "label": "Ayat (2)",
+     "content": "Persiapan pembuatan perjanjian kredit luar negeri yang ternyata akan digunakan untuk proyek-proyek yang tidak termasuk dalam penetapan prioritas sebagaimana termaksud pada pasal 1 dihentikan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-21-tahun-1961/pasal-5/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Persiapan pembuatan perjanjian kredit luar negeri yang akan digunakan untuk membiayai proyek-proyek pembangunan yang mendapat prioritas sebagaimana termaksud dalam pasal 1, disesuaikan dengan ketentuan-ketentuan dalam Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-21-tahun-1961/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Peraturan Presiden ini mulai berlaku pada hari diundangkannya. Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Peraturan Presiden ini dengan penempatan dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 1961. Presiden Republik Indonesia, ttd. SOEKARNO. Diundangkan di Jakarta pada tanggal 30 Desember 1961. Sekretaris Negara, ttd. MOHD. ICHSAN.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
-  "skor": 0,
-  "keputusan": "QUARANTINE",
-  "issues": [
-   "PASAL KOSONG TOTAL: 0 pasal terbaca dari seluruh dokumen — kemungkinan scan rusak / format tidak dikenal / bukan naskah peraturan."
-  ],
-  "publishMode": "QUARANTINE"
+  "skor": 100,
+  "keputusan": "PASS",
+  "issues": [],
+  "publishMode": "AUTO_PUBLISH"
  }
 }

@@ -28,12 +28,60 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 0,
+  "bab": 5,
   "pasal": 0,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 5,
+  "cakupan": 1.0
  },
- "nodes": [],
+ "nodes": [
+  {
+   "canonicalPath": "perpu-no-5-tahun-1960/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Pada hari diundangkannya Peraturan Pemerintah Pengganti Undang-undang ini dihentikan berlakunya Undang-undang No. 17 tahun 1951, kecuali ketentuan-ketentuan sebagaimana diatur lebih lanjut dalam pasal-pasal berikut :",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-5-tahun-1960/pasal-2",
+   "type": "PASAL",
+   "orderIndex": 2,
+   "label": "Pasal 2",
+   "content": "Mulai 1 April 1960 uang-uang kertas Pemerintah Republik Indonesia Serikat dari Rp. 5,- dan Rp. 10,- yang dikeluarkan berdasarkan Undang-undang No. 17 tahun 1951 tersebut dalam pasal 1 sifatnya sebagai alat pembayaran yang sah dan ditarik kembali dari peredaran.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-5-tahun-1960/pasal-3",
+   "type": "PASAL",
+   "orderIndex": 3,
+   "label": "Pasal 3",
+   "content": "Menteri (Muda) Keuangan diberi kuasa untuk menyelenggarakan penarikan kembali uang kertas termaksud dalam pasal 2, dengan memberi kesempatan untuk menukar uang kertas Pemerintah Republik Indonesia Serikat tersebut seharga nominalnya dengan uang yang sah selama jangka waktu 3 bulan setelah tanggal tersebut dalam pasal 2.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-5-tahun-1960/pasal-4",
+   "type": "PASAL",
+   "orderIndex": 4,
+   "label": "Pasal 4",
+   "content": "Sesudah jangka waktu tersebut dalam pasal 3 segala hak piutang berdasarkan uang kertas Pemerintah atau bagian dari uang kertas Pemerintah, tersebut dalam pasal 2 menjadi hilang dan tidak akan diberi pengganti lagi berupa apapun juga.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpu-no-5-tahun-1960/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku pada hari diundangkan. Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 19 Pebruari 1960, Presiden Republik Indonesia, SOEKARNO. Diundangkan di Jakarta. pada tanggal 19 Pebruari 1960, Menteri Kehakiman, SAHARDJO.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  }
+ ],
  "validation": {
   "skor": 0,
   "keputusan": "QUARANTINE",

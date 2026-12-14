@@ -8,7 +8,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 19 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 156",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "pp-no-53-tahun-2004",
@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 1,
-  "pasal": 2,
-  "ayat_angka": 2,
-  "huruf": 0
+  "bab": 3,
+  "pasal": 6,
+  "ayat_angka": 4,
+  "huruf": 0,
+  "pasal_di_pdf": 6,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -63,7 +65,7 @@
        "type": "AYAT",
        "orderIndex": 1,
        "label": "Ayat (1)",
-       "content": "Pengurangan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari seluruh penambahan penyertaan modal negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) sebagaimana dimaksud dalam Pasal 2 ayat angka 2 Peraturan Pemerintah Nomor 49 Tahun 2004. sebesar Rp58.240.753.064,51 (lima puluh delapan miliar dua ratus empat puluh juta tujuh ratus lima puluh tiga ribu enam puluh empat rupiah lima puluh satu sen), dengan rincian sebagaimana tercantum dalam",
+       "content": "Pengurangan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari seluruh penambahan penyertaan modal negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) sebagaimana dimaksud dalam Pasal 2 ayat angka 2 Peraturan Pemerintah Nomor 49 Tahun 2004. sebesar Rp58.240.753.064,51 (lima puluh delapan miliar dua ratus empat puluh juta tujuh ratus lima puluh tiga ribu enam puluh empat rupiah lima puluh satu sen), dengan rincian sebagaimana tercantum dalam Lampiran II Peraturan Pemerintah Nomor 49 Tahun 2004.",
        "versionTag": "ORIGINAL",
        "children": []
       },
@@ -77,6 +79,83 @@
        "children": []
       }
      ]
+    },
+    {
+     "canonicalPath": "pp-no-53-tahun-2004/pasal-3",
+     "type": "PASAL",
+     "orderIndex": 3,
+     "label": "Pasal 3",
+     "content": "",
+     "versionTag": "ORIGINAL",
+     "children": [
+      {
+       "canonicalPath": "pp-no-53-tahun-2004/pasal-3/ayat-1",
+       "type": "AYAT",
+       "orderIndex": 1,
+       "label": "Ayat (1)",
+       "content": "Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari seluruh pengurangan penyertaan modal Negara pada modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) sebagaimana dimaksud dalam Pasal 2 ayat (1). sebesar seluruh nilai pengurangan penyertaan modal Negara pada modal saham Perusahaan perseroan … - - Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) sebagaimana dimaksud dalam Pasal 2 ayat (2).",
+       "versionTag": "ORIGINAL",
+       "children": []
+      },
+      {
+       "canonicalPath": "pp-no-53-tahun-2004/pasal-3/ayat-2",
+       "type": "AYAT",
+       "orderIndex": 2,
+       "label": "Ayat (2)",
+       "content": "Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat",
+       "versionTag": "ORIGINAL",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-2004/bab-ii",
+   "type": "BAB",
+   "orderIndex": 2,
+   "label": "BAB II",
+   "title": "PELAKSANAAN PENGURANGAN DAN PENAMBAHAN",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-53-tahun-2004/pasal-4",
+     "type": "PASAL",
+     "orderIndex": 4,
+     "label": "Pasal 4",
+     "content": "Pelaksanaan pengurangan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) dan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan V (PT Inhutani V) sebagaimana dimaksud dalam Pasal 1 dilakukan berdasarkan ketentuan Undang-Undang Nomor 1 Tahun dengan memperhatikan ketentuan-ketentuan sebagaimana tercantum dalam Undang-Undang Nomor 17 Tahun 2003, Undang-Undang Nomor 19 Tahun 2003, Undang-Undang Nomor 1 Tahun 2004, Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001 dan Peraturan Pemerintah Nomor 41 Tahun 2003, serta ketentuan peraturan perundang-undangan lainnya yang berlaku.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-53-tahun-2004/bab-iii",
+   "type": "BAB",
+   "orderIndex": 3,
+   "label": "BAB III",
+   "title": "KETENTUAN PENUTUP",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "pp-no-53-tahun-2004/pasal-5",
+     "type": "PASAL",
+     "orderIndex": 5,
+     "label": "Pasal 5",
+     "content": "Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur oleh Menteri Keuangan dan Menteri Negara Badan Usaha Milik Negara, baik bersama-sama atau sendiri-sendiri sesuai dengan lingkup bidang tugas dan kewenangannya masing-masing. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "pp-no-53-tahun-2004/pasal-6",
+     "type": "PASAL",
+     "orderIndex": 6,
+     "label": "Pasal 6",
+     "content": "Agar … - - Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 19 Oktober 2004 PRESIDEN REPUBLIK INDONESIA, ttd MEGAWATI SOEKARNOPUTRI Diundangkan di Jakarta pada tanggal 19 Oktober 2004 SEKRETARIS NEGARA REPUBLIK INDONESIA, ttd BAMBANG KESOWO LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 156",
+     "versionTag": "ORIGINAL",
+     "children": []
     }
    ]
   }

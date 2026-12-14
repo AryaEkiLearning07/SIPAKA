@@ -24,12 +24,33 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 64,
-  "pasal": 64,
+  "bab": 66,
+  "pasal": 65,
   "ayat_angka": 4,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 89,
+  "cakupan": 0.742
  },
  "nodes": [
+  {
+   "canonicalPath": "perpres-no-92-tahun-2011/pasal-1",
+   "type": "PASAL",
+   "orderIndex": 1,
+   "label": "Pasal 1",
+   "content": "Beberapa ketentuan dalam Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 67 Tahun 2010, diubah sebagai berikut:",
+   "versionTag": "ORIGINAL",
+   "children": [
+    {
+     "canonicalPath": "perpres-no-92-tahun-2011/pasal-1/angka-1",
+     "type": "ANGKA",
+     "orderIndex": 1,
+     "label": "Angka 1",
+     "content": "Ketentuan Pasal 26 diubah sehingga berbunyi sebagai berikut: Pasal ....",
+     "versionTag": "ORIGINAL",
+     "children": []
+    }
+   ]
+  },
   {
    "canonicalPath": "perpres-no-92-tahun-2011/pasal-26",
    "type": "PASAL",
@@ -1212,12 +1233,22 @@
      "type": "ANGKA",
      "orderIndex": 40,
      "label": "Angka 40",
-     "content": "Pasal 704 dihapus. Pasal II",
+     "content": "Pasal 704 dihapus.",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "perpres-no-92-tahun-2011/pasal-11",
+   "type": "PASAL",
+   "orderIndex": 11,
+   "label": "Pasal 11",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "perpres-no-92-tahun-2011/pasal-650/angka-1",
+     "canonicalPath": "perpres-no-92-tahun-2011/pasal-11/angka-1",
      "type": "ANGKA",
      "orderIndex": 1,
      "label": "Angka 1",
@@ -1226,7 +1257,7 @@
      "children": []
     },
     {
-     "canonicalPath": "perpres-no-92-tahun-2011/pasal-650/angka-2",
+     "canonicalPath": "perpres-no-92-tahun-2011/pasal-11/angka-2",
      "type": "ANGKA",
      "orderIndex": 2,
      "label": "Angka 2",
@@ -1238,10 +1269,11 @@
   }
  ],
  "validation": {
-  "skor": 85,
+  "skor": 45,
   "keputusan": "QUARANTINE",
   "issues": [
-   "PASAL GAP (nomor hilang dari 1..650): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]…"
+   "CAKUPAN RENDAH: hanya 74% judul pasal di PDF yang terbaca (89 di PDF) — kemungkinan terpotong",
+   "PASAL GAP (nomor hilang dari 1..650): [2, 3, 4, 5, 6, 7, 8, 9, 10, 12]…"
   ],
   "publishMode": "QUARANTINE"
  }

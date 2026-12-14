@@ -26,10 +26,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 8,
+  "bab": 9,
   "pasal": 6,
   "ayat_angka": 0,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 9,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -110,12 +112,22 @@
      "type": "AYAT",
      "orderIndex": 1,
      "label": "Ayat (1)",
-     "content": "Barang impor sebagaimana dimaksud dalam Pasal 3, dibebaskan dari bea masuk dan tidak dipungut cukai, Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah dan Pajak Penghasilan Pasal 22.",
+     "content": "Barang impor sebagaimana dimaksud dalam Pasal 3, dibebaskan dari bea masuk dan tidak dipungut cukai, Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah dan Pajak Penghasilan",
      "versionTag": "ORIGINAL",
      "children": []
-    },
+    }
+   ]
+  },
+  {
+   "canonicalPath": "pp-no-2-tahun-1996/pasal-22",
+   "type": "PASAL",
+   "orderIndex": 22,
+   "label": "Pasal 22",
+   "content": "",
+   "versionTag": "ORIGINAL",
+   "children": [
     {
-     "canonicalPath": "pp-no-2-tahun-1996/pasal-4/ayat-2",
+     "canonicalPath": "pp-no-2-tahun-1996/pasal-22/ayat-2",
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
@@ -163,9 +175,11 @@
   }
  ],
  "validation": {
-  "skor": 100,
-  "keputusan": "PASS",
-  "issues": [],
-  "publishMode": "AUTO_PUBLISH"
+  "skor": 85,
+  "keputusan": "QUARANTINE",
+  "issues": [
+   "PASAL GAP (nomor hilang dari 1..22): [9, 10, 11, 12, 13, 14, 15, 16, 17, 18]…"
+  ],
+  "publishMode": "QUARANTINE"
  }
 }

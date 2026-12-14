@@ -6,7 +6,7 @@
   ],
   "mengingat": []
  },
- "penutup": "Diundangkan di Jakarta pada tanggal 4 Januari 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 3 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Perekonomian, ttd. Retno Pudji Budi Astuti",
+ "penutup": "",
  "source": {
   "url": {
    "slug": "perpres-no-96-tahun-2011",
@@ -24,10 +24,12 @@
   "status": "PARSED_AUTO_MENUNGGU_KURASI"
  },
  "stats": {
-  "bab": 4,
-  "pasal": 17,
+  "bab": 7,
+  "pasal": 19,
   "ayat_angka": 4,
-  "huruf": 0
+  "huruf": 0,
+  "pasal_di_pdf": 7,
+  "cakupan": 1.0
  },
  "nodes": [
   {
@@ -255,11 +257,56 @@
      "type": "AYAT",
      "orderIndex": 2,
      "label": "Ayat (2)",
-     "content": "Rincian … Rincian alokasi untuk daerah provinsi dan kabupaten/kota adalah sebagaimana tercantum dalam",
+     "content": "Rincian … Rincian alokasi untuk daerah provinsi dan kabupaten/kota adalah sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-96-tahun-2011/pasal-4/ayat-3",
+     "type": "AYAT",
+     "orderIndex": 3,
+     "label": "Ayat (3)",
+     "content": "Dana Alokasi Umum Tahun Anggaran 2012 merupakan bagian dari pendapatan daerah yang dianggarkan dalam Anggaran Pendapatan dan Belanja Daerah Tahun Anggaran 2012 dan/atau Anggaran Pendapatan dan Belanja Daerah Perubahan Tahun Anggaran 2012.",
+     "versionTag": "ORIGINAL",
+     "children": []
+    },
+    {
+     "canonicalPath": "perpres-no-96-tahun-2011/pasal-4/ayat-4",
+     "type": "AYAT",
+     "orderIndex": 4,
+     "label": "Ayat (4)",
+     "content": "Dana Alokasi Umum Tahun Anggaran 2012 disediakan untuk daerah melalui penerbitan Daftar Isian Pelaksanaan Anggaran Tahun Anggaran 2012.",
      "versionTag": "ORIGINAL",
      "children": []
     }
    ]
+  },
+  {
+   "canonicalPath": "perpres-no-96-tahun-2011/pasal-5",
+   "type": "PASAL",
+   "orderIndex": 5,
+   "label": "Pasal 5",
+   "content": "Pemeriksaan dan/atau pengawasan intern atas pelaksanaan kegiatan dan pengelolaan keuangan Dana Alokasi Umum dilakukan sesuai dengan peraturan perundang-undangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-96-tahun-2011/pasal-6",
+   "type": "PASAL",
+   "orderIndex": 6,
+   "label": "Pasal 6",
+   "content": "Ketentuan mengenai pelaksanaan penyaluran Dana Alokasi Umum kepada masing-masing daerah diatur dengan Peraturan Menteri Keuangan.",
+   "versionTag": "ORIGINAL",
+   "children": []
+  },
+  {
+   "canonicalPath": "perpres-no-96-tahun-2011/pasal-7",
+   "type": "PASAL",
+   "orderIndex": 7,
+   "label": "Pasal 7",
+   "content": "Peraturan Presiden ini mulai berlaku pada tanggal 1 Januari 2012. Agar … Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia. Ditetapkan di Jakarta pada tanggal 30 Desember 2011 PRESIDEN REPUBLIK INDONESIA, ttd. DR. H. SUSILO BAMBANG YUDHOYONO Diundangkan di Jakarta pada tanggal 4 Januari 2012 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA, ttd. AMIR SYAMSUDIN LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2012 NOMOR 3 Salinan sesuai dengan aslinya SEKRETARIAT KABINET RI Deputi Bidang Perekonomian, ttd. Retno Pudji Budi Astuti",
+   "versionTag": "ORIGINAL",
+   "children": []
   }
  ],
  "validation": {
