@@ -99,7 +99,7 @@ export default function HomePage() {
                     onChange={setSearchKeyword}
                     onSubmit={handleHeroSearch}
                     laws={laws}
-                    placeholder="Nama, nomor, atau topik peraturan… (mis. UU ITE, PP 35/2021, KUHP)"
+                    placeholder="Cari nama, nomor, atau topik…"
                     showQuickPills={true}
                   />
                   <p className="mt-2 text-[11.5px] text-white/70">Langsung ke daftar peraturan dan pasal, tanpa ringkasan AI.</p>

@@ -23,9 +23,13 @@ export function useInspector(
     if (!selectedTimeline) return;
     setActiveNodePath(node.canonicalPath);
 
-    const relOps = operations.filter(
-      (o) => o.targetCanonicalPath === node.canonicalPath || o.targetCanonicalPath.startsWith(node.canonicalPath + '/')
-    );
+    // Hanya perubahan yang sudah berlaku pada titik waktu yang dipilih (jangan campur dengan perubahan sesudahnya).
+    const tahunDipilih = Number(selectedTimeline);
+    const relOps = operations.filter((o) => {
+      if (!(o.targetCanonicalPath === node.canonicalPath || o.targetCanonicalPath.startsWith(node.canonicalPath + '/'))) return false;
+      const tahunOp = o.amenderYear ?? new Date(o.effectiveFrom).getUTCFullYear();
+      return !Number.isFinite(tahunDipilih) || tahunOp <= tahunDipilih;
+    });
     const hasAmendment =
       relOps.length > 0 || node.isRepealed === true || (node.versionTag ?? '').startsWith('AMEND');
 

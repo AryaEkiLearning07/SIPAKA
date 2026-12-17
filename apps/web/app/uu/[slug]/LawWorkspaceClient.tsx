@@ -450,12 +450,18 @@ export default function LawWorkspaceClient(props: LawWorkspaceClientProps) {
                                     {op.sourceReference && (
                                       <p className="text-[11px] font-mono text-slate-500">{op.sourceReference}</p>
                                     )}
-                                    {op.newContent && (
+                                    {op.normUnchanged && (
+                                      <p className="text-sky-900 leading-relaxed bg-sky-50 p-2.5 rounded-lg border border-sky-200">
+                                        Bunyi norma tidak berubah; yang diubah adalah Penjelasan-nya
+                                        {op.newExplanation ? <>: &ldquo;{op.newExplanation}&rdquo;</> : '.'}
+                                      </p>
+                                    )}
+                                    {!op.normUnchanged && op.newContent && (
                                       <p className="text-slate-800 leading-relaxed bg-white p-2.5 rounded-lg border border-slate-200/70">
                                         {op.newContent}
                                       </p>
                                     )}
-                                    {op.previousContent && (
+                                    {!op.normUnchanged && op.previousContent && (
                                       <p className="text-slate-500 text-[11px] leading-relaxed line-through">
                                         Sebelumnya: {op.previousContent}
                                       </p>

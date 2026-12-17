@@ -21,6 +21,7 @@ export function registerOperationsRoute(server: FastifyInstance): void {
       const rows = await prisma.$queryRawUnsafe<Record<string, unknown>[]>(
         `SELECT co.id, co.operationType, co.sourceReference,
                 co.previousContent, co.newContent, co.orderInSet,
+                JSON_UNQUOTE(JSON_EXTRACT(co.payloadJson, '$.newExplanation')) AS newExplanation,
                 p.canonicalPath AS targetCanonicalPath, p.label AS targetLabel,
                 cs.title AS changeSetTitle, am.effectiveFrom AS effectiveFrom,
                 am.slug AS amenderSlug, am.number AS amenderNumber, am.year AS amenderYear,
@@ -44,6 +45,11 @@ export function registerOperationsRoute(server: FastifyInstance): void {
         targetLabel: String(r.targetLabel ?? ''),
         previousContent: r.previousContent === null || r.previousContent === undefined ? null : String(r.previousContent),
         newContent: r.newContent === null || r.newContent === undefined ? null : String(r.newContent),
+        // Penjelasan baru (bila perubahan menyentuh Penjelasan) + penanda bunyi norma tidak berubah
+        newExplanation: r.newExplanation === null || r.newExplanation === undefined || String(r.newExplanation) === 'null' ? null : String(r.newExplanation),
+        normUnchanged:
+          !!r.previousContent && !!r.newContent &&
+          String(r.previousContent).replace(/\s+/g, ' ').trim() === String(r.newContent).replace(/\s+/g, ' ').trim(),
         changeSetTitle: String(r.changeSetTitle ?? ''),
         effectiveFrom: r.effectiveFrom instanceof Date ? r.effectiveFrom.toISOString() : String(r.effectiveFrom),
         amender: `${String(r.amenderType)} No. ${Number(r.amenderNumber)} Tahun ${Number(r.amenderYear)}`,

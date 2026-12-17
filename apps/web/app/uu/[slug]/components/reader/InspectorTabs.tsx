@@ -179,10 +179,16 @@ export default function InspectorTabs(p: InspectorTabsProps) {
                       <span className={`text-[9.5px] font-mono font-bold px-1.5 py-0.5 rounded border ${k.badge}`}>{k.label}</span>
                     </div>
                     <div className="p-3 space-y-2 text-[11.5px] leading-relaxed">
-                      {op.previousContent && (
+                      {op.normUnchanged && (
+                        <p className="rounded-lg bg-sky-50 border border-sky-200 text-sky-900 px-2.5 py-2">
+                          <strong>Bunyi norma tidak berubah.</strong> Yang diubah oleh perubahan ini adalah <strong>Penjelasan</strong>-nya
+                          {op.newExplanation ? <>: &ldquo;{op.newExplanation}&rdquo;</> : '.'}
+                        </p>
+                      )}
+                      {!op.normUnchanged && op.previousContent && (
                         <p className="text-slate-600 line-through decoration-rose-400/70"><span className="no-underline font-mono text-[9.5px] uppercase text-rose-600 mr-1">Sebelumnya</span>{op.previousContent}</p>
                       )}
-                      {op.newContent && (
+                      {!op.normUnchanged && op.newContent && (
                         <p className="text-slate-900"><span className="font-mono text-[9.5px] uppercase text-emerald-700 mr-1">Sesudah</span>{op.newContent}</p>
                       )}
                       {!op.newContent && op.operationType === 'REPEAL_PROVISION' && (
@@ -233,8 +239,18 @@ export default function InspectorTabs(p: InspectorTabsProps) {
             </div>
           )}
 
+          {/* Perubahan hanya pada Penjelasan: bunyi norma sama di kedua versi */}
+          {nodeChange.penjelasanSaja && (
+            <div className="p-3.5 rounded-xl bg-sky-50 border border-sky-200 space-y-1.5 text-xs leading-relaxed text-sky-900">
+              <p><strong>Bunyi norma sama pada kedua versi.</strong> Perubahan pada bagian ini hanya menyentuh Penjelasan.</p>
+              {nodeChange.direct.find((o) => o.newExplanation)?.newExplanation && (
+                <p className="font-serif italic">&ldquo;{nodeChange.direct.find((o) => o.newExplanation)?.newExplanation}&rdquo;</p>
+              )}
+            </div>
+          )}
+
           {/* Teks Sebelum */}
-          {!innerOnly && (<>
+          {!innerOnly && !nodeChange.penjelasanSaja && (<>
           <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200/90 space-y-1">
             <div className="flex items-center justify-between">
               <span className="text-[10px] font-mono uppercase tracking-wider font-bold text-rose-600 flex items-center gap-1.5">

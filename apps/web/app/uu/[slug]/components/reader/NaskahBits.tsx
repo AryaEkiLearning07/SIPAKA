@@ -114,7 +114,7 @@ export function AyatRow({
           )}
           {showAnnotations && ayatIsAmended && (
             <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 border border-amber-300">
-              🟡 Redaksi Diubah
+              🟡 {op?.normUnchanged ? 'Penjelasan Diubah' : 'Redaksi Diubah'}
             </span>
           )}
           {showAnnotations && ayatIsRepealed && (
@@ -138,7 +138,7 @@ export function AyatRow({
             </span>
           )}
 
-          {hasAyatAmendment && op?.previousContent && !isAyatPreviousSelected && (
+          {hasAyatAmendment && op?.previousContent && !op?.normUnchanged && !isAyatPreviousSelected && (
             <button
               onClick={(e) => {
                 e.stopPropagation();

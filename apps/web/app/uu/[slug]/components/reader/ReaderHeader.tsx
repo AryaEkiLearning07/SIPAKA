@@ -27,6 +27,12 @@ interface ReaderHeaderProps {
   setShowAnnotations: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
+/** True bila judul singkat hanya mengulang "UU No. X Tahun Y" (hindari judul ganda). */
+function serupaDenganNomor(short: string, meta: { number: number; year: number }): boolean {
+  const n = short.toLowerCase().replace(/[^a-z0-9]/g, '');
+  return n.includes(`no${meta.number}tahun${meta.year}`) || n.includes(`nomor${meta.number}tahun${meta.year}`);
+}
+
 const TYPE_SHORT: Record<string, string> = {
   UU: 'UU', PERPPU: 'Perppu', PP: 'PP', PERPRES: 'Perpres', PERMEN: 'Permen',
   PERDA_PROV: 'Perda Prov.', PERDA_KABKOT: 'Perda', PERGUB: 'Pergub', PERBUP: 'Perbup', PERWALI: 'Perwali',
@@ -50,7 +56,7 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
           <div className="min-w-0">
             <h1 className="font-sans font-bold text-sm text-slate-900 leading-tight truncate flex items-center gap-2">
               {p.meta ? (p.meta.type === 'UUD1945' ? 'Undang-Undang Dasar 1945' : `${TYPE_SHORT[p.meta.type] ?? p.meta.type} No. ${p.meta.number} Tahun ${p.meta.year}`) : 'Memuat Peraturan…'}
-              {p.meta?.shortTitle && p.meta.type !== 'UUD1945' && (
+              {p.meta?.shortTitle && p.meta.type !== 'UUD1945' && !serupaDenganNomor(p.meta.shortTitle, p.meta) && (
                 <span className="text-slate-500 font-normal">({p.meta.shortTitle})</span>
               )}
             </h1>
@@ -202,6 +208,13 @@ export default function ReaderHeader(p: ReaderHeaderProps) {
       {!p.showRiwayat && !p.isCompareMode && p.meta?.amendments && p.meta.amendments.length > 0 && (
         <div className="bg-white border-t border-slate-200/60 px-4 sm:px-6 py-1.5 overflow-x-auto no-scrollbar">
           <ChangeLegend className="whitespace-nowrap" />
+        </div>
+      )}
+      {!p.showRiwayat && !p.isCompareMode && p.meta?.amendments?.some((a) => a.title.startsWith('[otomatis]')) &&
+        p.selectedTimeline && p.years && p.selectedTimeline !== p.years[0] && (
+        <div role="note" className="bg-amber-50 border-t border-amber-200 px-4 sm:px-6 py-1.5 text-[11.5px] text-amber-900 leading-snug">
+          <strong>Naskah gabungan disusun otomatis dari UU pengubah.</strong> Perubahan pada Penjelasan, BAB, Bagian, dan
+          Lampiran serta sebagian pasal mungkin belum tergabung. Rujuk naskah resmi (PDF) untuk kepastian hukum.
         </div>
       )}
     </div>

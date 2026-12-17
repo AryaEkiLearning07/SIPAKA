@@ -510,7 +510,7 @@ function CatalogContent() {
                 placeholder={
                   searchMode === 'PROVISIONS'
                     ? 'Ketik isi materi pasal (misal: pencemaran nama baik, ganti rugi, direksi, rahasia)…'
-                    : 'Ketik kata kunci, nomor UU, atau topik (misal: UU 1 2024, KUHP, Tipikor, ITE)…'
+                    : 'Cari nama, nomor, atau topik…'
                 }
                 className="w-full py-2.5 px-2 bg-transparent text-slate-900 placeholder:text-slate-400 text-sm sm:text-base font-medium focus:outline-none"
               />

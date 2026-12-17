@@ -35,7 +35,7 @@ export default function StatusBanner({ meta, relations }: { meta: InstrumentMeta
             ) : null}
             {r.source?.shortTitle || r.source?.title ? <span className="opacity-80"> — {(r.source.shortTitle || r.source.title).slice(0, 110)}</span> : null}
             {r.sumberKlausa && (
-              <span className="block text-[10.5px] opacity-75 mt-0.5 break-words">Sumber: {r.sumberKlausa}</span>
+              <span className="block text-[10.5px] opacity-75 mt-0.5 break-words">Sumber: {r.sumberKlausa}{r.sumberKlausa && r.sumberKlausa.length >= 90 && !/[.)]$/.test(r.sumberKlausa) ? '…' : ''}</span>
             )}
           </li>
         ))}

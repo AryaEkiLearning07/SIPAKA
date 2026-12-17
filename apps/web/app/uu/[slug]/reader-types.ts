@@ -75,6 +75,8 @@ export interface OpsRow {
   targetLabel: string;
   previousContent: string | null;
   newContent: string | null;
+  newExplanation?: string | null;
+  normUnchanged?: boolean;
   changeSetTitle: string;
   effectiveFrom: string;
   amender: string;

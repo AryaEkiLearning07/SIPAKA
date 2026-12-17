@@ -32,12 +32,12 @@ interface InspectorPanelProps {
 
 /** Lencana status node: diturunkan dari operasi pada node DAN anak-anaknya (standar warna: change-style.ts). */
 function StatusBadge({ ops, nodePath }: { ops: OpsRow[]; nodePath: string }) {
-  const { kind } = describeNodeChange(nodePath, ops ?? []);
+  const { kind, penjelasanSaja } = describeNodeChange(nodePath, ops ?? []);
   const st = CHANGE_STYLE[kind];
   return (
     <span className={`inline-flex items-center gap-1.5 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border ${st.badge}`}>
       <span className={`w-1.5 h-1.5 rounded-full ${st.dot}`} />
-      {st.label}
+      {penjelasanSaja ? 'Penjelasan diubah' : st.label}
     </span>
   );
 }

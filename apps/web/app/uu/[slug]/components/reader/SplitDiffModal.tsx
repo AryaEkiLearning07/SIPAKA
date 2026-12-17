@@ -105,6 +105,13 @@ export default function SplitDiffModal({
         )}
 
         {/* Split Screen 2 Kolom */}
+        {opUtama?.normUnchanged && (
+          <div role="note" className="px-6 py-2.5 bg-sky-50 border-b border-sky-200 text-xs text-sky-900 leading-relaxed shrink-0">
+            <strong>Bunyi norma pada bagian ini tidak berubah.</strong> Perubahan oleh {opUtama.amender} hanya menyentuh{' '}
+            <strong>Penjelasan</strong>-nya
+            {opUtama.newExplanation ? <>: &ldquo;{opUtama.newExplanation}&rdquo;</> : '.'}
+          </div>
+        )}
         <div className="flex-1 grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-200 overflow-hidden bg-slate-50/30">
           {/* Kolom Kiri: Sebelum Perubahan (Lama) */}
           <div className="flex flex-col h-full overflow-hidden">

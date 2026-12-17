@@ -86,6 +86,8 @@ export interface NodeChange {
   direct: OpsRow[];
   /** Operasi yang menyasar bagian di dalam node (ayat/huruf). */
   inner: OpsRow[];
+  /** True bila semua perubahan langsung hanya menyentuh Penjelasan (bunyi norma tetap). */
+  penjelasanSaja?: boolean;
 }
 
 /** Status node diturunkan dari operasi pada node itu sendiri DAN pada anak-anaknya. */
@@ -102,7 +104,8 @@ export function describeNodeChange(nodePath: string, ops: OpsRow[]): NodeChange 
   } else if (inner.length > 0) {
     kind = 'SEBAGIAN';
   }
-  return { kind, direct, inner };
+  const penjelasanSaja = direct.length > 0 && direct.every((o) => o.operationType === 'REPLACE_PROVISION' && o.normUnchanged === true);
+  return { kind, direct, inner, penjelasanSaja };
 }
 
 /** Label bagian dari path: ".../pasal-27/ayat-3" -> "Ayat (3)". */
